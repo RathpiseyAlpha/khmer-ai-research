@@ -57,7 +57,7 @@
   .quiet { color: var(--quiet); }
   .lotus { color: var(--lotus); }
 
-  .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 2rem; padding: 1.25rem var(--gutter); }
+  .top { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 2rem; padding: 1.25rem var(--gutter); }
   .top .name { font-weight: 600; text-decoration: none; margin-inline-end: auto; }
   /* The menu is a popover. From 48rem on it is laid out as a row, whether or not it is "open". */
   .top nav ul { position: static; inline-size: auto; block-size: auto; overflow: visible; border: 0; background: none; color: inherit; }
@@ -66,11 +66,10 @@
   .top nav a:hover { color: var(--ink); }
   .top nav a[aria-current] { color: var(--ink); border-color: currentColor; }
   .switches { display: flex; align-items: center; gap: 0.75rem; }
-  .switches a { padding-block: 0.3rem; color: var(--quiet); text-decoration: none; white-space: nowrap; }
-  .switches a:hover { color: var(--ink); }
-  .theme, .menu { place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-inline-end: -0.7rem; padding: 0; background: none; border: 0; border-radius: 4px; color: var(--quiet); cursor: pointer; }
-  .theme { display: grid; }
-  .theme:hover, .menu:hover { color: var(--ink); background: var(--wash); }
+  .theme, .menu, .language { place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-inline-end: -0.7rem; padding: 0; background: none; border: 0; border-radius: 4px; color: var(--quiet); cursor: pointer; }
+  .theme, .language { display: grid; }
+  .theme:hover, .menu:hover, .language:hover { color: var(--ink); background: var(--wash); }
+  .language svg { display: block; inline-size: 1.5rem; block-size: 1.5rem; fill: currentColor; }
   .theme svg, .menu svg { display: block; inline-size: 1.35rem; block-size: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
   /* The button names what it will do: bright while the page is dark, dark while it is bright. */
   .to-bright { display: none; }
@@ -165,7 +164,7 @@
   }
   /* On a phone the menu opens under the header from a button at the end of the first row. */
   @media (max-width: 47.99rem) {
-    .top { align-items: center; padding-block: 0.75rem; anchor-name: --top; }
+    .top { padding-block: 0.75rem; anchor-name: --top; }
     .top nav { flex-basis: auto; margin-inline-start: -0.5rem; }
     .menu { display: grid; color: var(--ink); }
     .menu .cross { display: none; }
