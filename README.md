@@ -27,12 +27,13 @@ npm run dev                                                 # http://localhost:4
 
 ## How the pipeline works
 
-1. **Fetch.** One module per source in `pipeline/sources/`. Each host has one queue with a minimum gap, `Retry-After` is respected, and every response is cached on disk. Only official APIs are used. A site that blocks programs (DBLP does) is left out.
+1. **Fetch.** One module per source in `pipeline/sources/`. Each host has one queue with a minimum gap, `Retry-After` is respected, and every response is cached on disk. Only official APIs are used. A site that blocks programs (DBLP does) or gives them no way in (Google Scholar) is left out. Nothing the pipeline uses costs money.
 2. **Normalise.** Every source is turned into one record shape (`record.py`). Affiliations are matched one string at a time (`affiliations.py`), because names such as "International University" exist in several countries.
 3. **Classify.** Rules on the title and abstract decide the area, the Khmer task, and whether the work is about Khmer or only mentions it (`classify.py`).
 4. **Merge.** Records of one work are joined by DOI, arXiv number, title and authors. The published version leads its preprint (`merge.py`).
 5. **Link people.** Mentions are joined by ORCID, or by name plus a shared co-author or institution. Khmer names appear in both orders, so order is ignored (`people.py`).
-6. **Check.** Known answers in `curated/checks.yml` must hold, counts must not collapse, and no e-mail address or abstract may appear. If a check fails, nothing is written (`validate.py`).
+6. **Add the rest of a person's work.** A paper that is not signed from Cambodia and not about Khmer is not in the index, but its author's page shows it under "other AI papers" (`data/elsewhere.json`). OpenAlex's author number finds these papers, and since one number can cover two people of one name, a paper is shown only with proof: their own ORCID record lists it, or an institution or a co-author leads back to a paper we know (`people.proven`). These papers never decide who is listed, where somebody is, or any count.
+7. **Check.** Known answers in `curated/checks.yml` must hold, counts must not collapse, and no e-mail address or abstract may appear. If a check fails, nothing is written (`validate.py`).
 
 If a source fails or suddenly returns far less, its last good snapshot stays in use and the About page says so.
 
@@ -44,6 +45,7 @@ OpenAlex, arXiv, HAL, theses.fr, OpenAIRE, CiNii, ORCID, Hugging Face, GitHub.
 
 - Nationality is never guessed, and a name is never evidence.
 - Every person linked to Cambodia has a recorded reason: study or work on their ORCID record, a paper signed from a Cambodian institution, a thesis, or a checked entry.
+- Papers found by author number alone can add to a person's page. They never move or remove anybody.
 - E-mail addresses are not kept. Raw responses stay in `.cache/`, which is not committed.
 
 ## Correct the data by hand
@@ -56,7 +58,7 @@ Everything a person decides is in `curated/`, and it wins over the sources.
 | `theses.yml` | Add a thesis no source has. Open the record first and link to it |
 | `works.yml` | Add a paper no source has, or correct a record that a source has wrong |
 | `logos.yml` | Say where an institution's logo was taken from |
-| `people.yml` | Join two spellings of one person, or hide someone (`hide: true`) |
+| `people.yml` | Join two spellings of one person, hide someone (`hide: true`), or confirm that all papers under an OpenAlex author number are theirs (`openalex: [A123]`) |
 | `labs.yml` | Add a lab or graduate programme, with the date its page was read |
 | `excludes.yml` | Leave out a work, with the reason |
 | `schools.yml` | Give the country of a foreign university |

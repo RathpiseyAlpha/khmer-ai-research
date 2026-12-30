@@ -12027,6 +12027,738 @@
   "openalex:W7204045580": [
    "1ea1942215",
    "2026-12-30"
+  ],
+  "doi:10.1109/icsengt.2018.8606398": [
+   "669892cbac",
+   "2026-12-30"
+  ],
+  "openalex:W2910603167": [
+   "669892cbac",
+   "2026-12-30"
+  ],
+  "title:False:speedcontrolsystemofbldcmotorusingpiantiwindupcontrolleronanautonomousvehicleprototypeavp": [
+   "669892cbac",
+   "2026-12-30"
+  ],
+  "doi:10.1109/skima66621.2025.11155642": [
+   "6e63c2ea3b",
+   "2026-12-30"
+  ],
+  "openalex:W4414231158": [
+   "6e63c2ea3b",
+   "2026-12-30"
+  ],
+  "title:False:machinelearningapproachesforanomalydetectioniniotnetworksasurvey": [
+   "6e63c2ea3b",
+   "2026-12-30"
+  ],
+  "doi:10.1109/amict65811.2025.11402669": [
+   "8ad466bee8",
+   "2026-12-30"
+  ],
+  "openalex:W7131374749": [
+   "8ad466bee8",
+   "2026-12-30"
+  ],
+  "title:False:ahybriddatacollectionframeworkforanomalydetectioninmodbusbasediiotnetworks": [
+   "8ad466bee8",
+   "2026-12-30"
+  ],
+  "openalex:W1212668227": [
+   "81c136733d",
+   "2026-12-30"
+  ],
+  "title:False:recentadvancesinautomaticspeechrecognitionforvietnamese": [
+   "81c136733d",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icassp.2008.4518611": [
+   "88f114dead",
+   "2026-12-30"
+  ],
+  "openalex:W2106101143": [
+   "88f114dead",
+   "2026-12-30"
+  ],
+  "title:False:wordsubwordlatticesdecompositionandcombinationforspeechrecognition": [
+   "88f114dead",
+   "2026-12-30"
+  ],
+  "doi:10.1109/ecticon.2008.4600482": [
+   "830041ba9b",
+   "2026-12-30"
+  ],
+  "openalex:W2152868887": [
+   "830041ba9b",
+   "2026-12-30"
+  ],
+  "title:False:optimumshaperepresentationbasedonfishersdiscriminantanalysis": [
+   "830041ba9b",
+   "2026-12-30"
+  ],
+  "openalex:W2625685237": [
+   "7a61ff5532",
+   "2026-12-30"
+  ],
+  "title:False:segmentationmultipledunfluxdedonneestextuellespourlamodelisationstatistiquedulangage": [
+   "7a61ff5532",
+   "2026-12-30"
+  ],
+  "openalex:W2251364186": [
+   "c4211bf17e",
+   "2026-12-30"
+  ],
+  "title:False:boostingngramcoverageforunsegmentedlanguagesusingmultipletextsegmentationapproach": [
+   "c4211bf17e",
+   "2026-12-30"
+  ],
+  "openalex:W2296152763": [
+   "cb0c74b0c2",
+   "2026-12-30"
+  ],
+  "title:False:autonomousacousticmodeladaptationformultilingualmeetingtranscriptioninvolvinghighandlowresourcedlanguages": [
+   "cb0c74b0c2",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icpr.2010.662": [
+   "3d9e4048be",
+   "2026-12-30"
+  ],
+  "openalex:W1995576048": [
+   "3d9e4048be",
+   "2026-12-30"
+  ],
+  "title:False:onlinehandwritingwordrecognitionusingabicharactermodel": [
+   "3d9e4048be",
+   "2026-12-30"
+  ],
+  "doi:10.21437/interspeech.2010-104": [
+   "838c90851d",
+   "2026-12-30"
+  ],
+  "openalex:W87555783": [
+   "838c90851d",
+   "2026-12-30"
+  ],
+  "title:False:unsupervisedacousticmodeladaptationformultioriginnonnativeasr": [
+   "838c90851d",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icfhr.2010.38": [
+   "4bd4eb4738",
+   "2026-12-30"
+  ],
+  "openalex:W2146895118": [
+   "4bd4eb4738",
+   "2026-12-30"
+  ],
+  "title:False:cursiveonlinehandwritingwordrecognitionusingabicharactermodelforlargelexiconapplications": [
+   "4bd4eb4738",
+   "2026-12-30"
+  ],
+  "openalex:W2624404318": [
+   "1d14fb272b",
+   "2026-12-30"
+  ],
+  "title:False:onlineunsupervisedmultilingualacousticmodelfornonnativeasr": [
+   "1d14fb272b",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icdar.2011.173": [
+   "052db1ba47",
+   "2026-12-30"
+  ],
+  "openalex:W2071982474": [
+   "052db1ba47",
+   "2026-12-30"
+  ],
+  "title:False:writeridentificationusingtfidfforcursivehandwrittenwordrecognition": [
+   "052db1ba47",
+   "2026-12-30"
+  ],
+  "openalex:W2623809124": [
+   "c99e4aee57",
+   "2026-12-30"
+  ],
+  "title:False:onlineunsupervisedmulilingualacousticmodeladaptationfornonnativeasr": [
+   "c99e4aee57",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icdar.2013.80": [
+   "b8cf63856c",
+   "2026-12-30"
+  ],
+  "openalex:W2135770305": [
+   "b8cf63856c",
+   "2026-12-30"
+  ],
+  "title:False:adiscriminativeapproachtoonlinehandwritingrecognitionusingbicharactermodels": [
+   "b8cf63856c",
+   "2026-12-30"
+  ],
+  "doi:10.70675/2e34b78bza1bez4025z8d94zda6c61adce88": [
+   "b341a4d00e",
+   "2026-12-30"
+  ],
+  "openalex:W7147096781": [
+   "b341a4d00e",
+   "2026-12-30"
+  ],
+  "title:True:ontheuseofadiscriminantapproachforhandwrittenwordrecognitionbasedonbicharactermodels": [
+   "b341a4d00e",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icdar.2015.7333843": [
+   "f28b2f7bef",
+   "2026-12-30"
+  ],
+  "openalex:W2096841341": [
+   "f28b2f7bef",
+   "2026-12-30"
+  ],
+  "title:False:aninitialstudyontheconstructionofgroundtruthbinarizedimagesofancientpalmleafmanuscripts": [
+   "f28b2f7bef",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icdar.2015.7333943": [
+   "93506259c0",
+   "2026-12-30"
+  ],
+  "openalex:W2143425792": [
+   "93506259c0",
+   "2026-12-30"
+  ],
+  "title:False:icdar2015competitiononsmartphonedocumentcaptureandocrsmartdoc": [
+   "93506259c0",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icdar.2015.7333960": [
+   "2cff361f60",
+   "2026-12-30"
+  ],
+  "openalex:W2143694671": [
+   "2cff361f60",
+   "2026-12-30"
+  ],
+  "openalex:W2996025945": [
+   "2cff361f60",
+   "2026-12-30"
+  ],
+  "title:False:smartdocqaadatasetforqualityassessmentofsmartphonecaptureddocumentimagessingleandmultipledistortions": [
+   "2cff361f60",
+   "2026-12-30"
+  ],
+  "doi:10.1109/ipta.2015.7367134": [
+   "03ab35eb13",
+   "2026-12-30"
+  ],
+  "openalex:W2220635983": [
+   "03ab35eb13",
+   "2026-12-30"
+  ],
+  "title:False:ananalysisofgroundtruthbinarizedimagevariabilityofpalmleafmanuscripts": [
+   "03ab35eb13",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icfhr.2016.0081": [
+   "a7f70ecc7a",
+   "2026-12-30"
+  ],
+  "openalex:W2575491728": [
+   "a7f70ecc7a",
+   "2026-12-30"
+  ],
+  "openalex:W2746232977": [
+   "a7f70ecc7a",
+   "2026-12-30"
+  ],
+  "title:False:fusionofexplicitsegmentationbasedsystemandsegmentationfreebasedsystemforonlinearabichandwrittenwordrecognition": [
+   "a7f70ecc7a",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icpr.2016.7900262": [
+   "c8e75145fc",
+   "2026-12-30"
+  ],
+  "openalex:W2609422300": [
+   "c8e75145fc",
+   "2026-12-30"
+  ],
+  "title:False:studyonfeatureextractionmethodsforcharacterrecognitionofbalinesescriptonpalmleafmanuscriptimages": [
+   "c8e75145fc",
+   "2026-12-30"
+  ],
+  "doi:10.65136/jati.v2i2.293": [
+   "cb177776ad",
+   "2026-12-30"
+  ],
+  "openalex:W7125706311": [
+   "cb177776ad",
+   "2026-12-30"
+  ],
+  "title:False:reviewofcarmakemodelrecognitionsystems": [
+   "cb177776ad",
+   "2026-12-30"
+  ],
+  "openalex:W7219546793": [
+   "4d93c21b2c",
+   "2026-12-30"
+  ],
+  "title:False:simpleonlineandrealtimetrackingwithfeaturematchingenhancementforreidentificationafterocclusion": [
+   "4d93c21b2c",
+   "2026-12-30"
+  ],
+  "openalex:W3028720343": [
+   "bbe17fddf6",
+   "2026-12-30"
+  ],
+  "title:False:amyanmarburmeseenglishnamedentitytransliterationdictionary": [
+   "bbe17fddf6",
+   "2026-12-30"
+  ],
+  "doi:10.1109/access.2021.3101871": [
+   "4c178b45d9",
+   "2026-12-30"
+  ],
+  "openalex:W3187424755": [
+   "4c178b45d9",
+   "2026-12-30"
+  ],
+  "title:False:reliablefederatedlearningsystemsbasedonintelligentresourcesharingschemeforbigdatainternetofthings": [
+   "4c178b45d9",
+   "2026-12-30"
+  ],
+  "doi:10.1109/access.2021.3120382": [
+   "f84cdac95c",
+   "2026-12-30"
+  ],
+  "openalex:W3205522894": [
+   "f84cdac95c",
+   "2026-12-30"
+  ],
+  "title:False:constituencyparsingbycrosslingualdelexicalization": [
+   "f84cdac95c",
+   "2026-12-30"
+  ],
+  "openalex:W3212989702": [
+   "a06efe91e9",
+   "2026-12-30"
+  ],
+  "title:False:efficientresourceslicingschemeforoptimizingfederatedlearningcommunicationsinsoftwaredefinediotnetworks": [
+   "a06efe91e9",
+   "2026-12-30"
+  ],
+  "doi:10.1109/jstars.2021.3120724": [
+   "385847adcb",
+   "2026-12-30"
+  ],
+  "openalex:W3214227590": [
+   "385847adcb",
+   "2026-12-30"
+  ],
+  "title:False:adaptiveresourceoptimizededgefederatedlearninginrealtimeimagesensingclassifications": [
+   "385847adcb",
+   "2026-12-30"
+  ],
+  "doi:10.48550/arxiv.2102.09475": [
+   "44148030e4",
+   "2026-12-30"
+  ],
+  "arxiv:2102.09475": [
+   "44148030e4",
+   "2026-12-30"
+  ],
+  "openalex:W3159449784": [
+   "44148030e4",
+   "2026-12-30"
+  ],
+  "title:False:gifsplanationvialatentshiftasimpleautoencoderapproachtocounterfactualgenerationforchestxrays": [
+   "44148030e4",
+   "2026-12-30"
+  ],
+  "doi:10.32604/cmc.2022.023215": [
+   "54566e5d52",
+   "2026-12-30"
+  ],
+  "openalex:W4200282099": [
+   "54566e5d52",
+   "2026-12-30"
+  ],
+  "title:False:multiagentdeepqnetworksforefficientedgefederatedlearningcommunicationsinsoftwaredefinediot": [
+   "54566e5d52",
+   "2026-12-30"
+  ],
+  "doi:10.7472/jksii.2021.22.6.1": [
+   "e3df5cd904",
+   "2026-12-30"
+  ],
+  "openalex:W7247734156": [
+   "e3df5cd904",
+   "2026-12-30"
+  ],
+  "title:False:deepneuralnetworkbasedcriticalpacketinspectionforimprovingtrafficsteeringinsoftwaredefinediot": [
+   "e3df5cd904",
+   "2026-12-30"
+  ],
+  "doi:10.1109/tnse.2022.3200057": [
+   "62ee51e381",
+   "2026-12-30"
+  ],
+  "openalex:W4292387561": [
+   "62ee51e381",
+   "2026-12-30"
+  ],
+  "title:False:optimizedmultiservicetasksoffloadingforfederatedlearninginedgevirtualization": [
+   "62ee51e381",
+   "2026-12-30"
+  ],
+  "doi:10.1016/j.comnet.2022.109324": [
+   "8e7de7257e",
+   "2026-12-30"
+  ],
+  "openalex:W4293473855": [
+   "8e7de7257e",
+   "2026-12-30"
+  ],
+  "title:False:energyefficientfullduplexd2dforswiptempoweredunderlaycellularnetworksusingadeepneuralnetwork": [
+   "8e7de7257e",
+   "2026-12-30"
+  ],
+  "doi:10.3390/electronics11203371": [
+   "7fd38a66b4",
+   "2026-12-30"
+  ],
+  "openalex:W4306836169": [
+   "7fd38a66b4",
+   "2026-12-30"
+  ],
+  "title:False:graphneuralnetworksforintelligentmodellinginnetworkmanagementandorchestrationasurveyoncommunications": [
+   "7fd38a66b4",
+   "2026-12-30"
+  ],
+  "doi:10.7472/jksii.2022.23.5.17": [
+   "90e648c7ad",
+   "2026-12-30"
+  ],
+  "openalex:W7247696948": [
+   "90e648c7ad",
+   "2026-12-30"
+  ],
+  "title:False:modifieddeepreinforcementlearningagentfordynamicresourceplacementiniotnetworkslicing": [
+   "90e648c7ad",
+   "2026-12-30"
+  ],
+  "doi:10.1109/o-cocosda202257103.2022.9997917": [
+   "114f0db6e5",
+   "2026-12-30"
+  ],
+  "openalex:W4313203122": [
+   "114f0db6e5",
+   "2026-12-30"
+  ],
+  "title:False:nicttib1apublicspeechcorpusoflhasadialectforbenchmarkingtibetanlanguagespeechrecognitionsystems": [
+   "114f0db6e5",
+   "2026-12-30"
+  ],
+  "doi:10.23919/apsipaasc55919.2022.9979962": [
+   "018f91af1d",
+   "2026-12-30"
+  ],
+  "openalex:W4312095902": [
+   "018f91af1d",
+   "2026-12-30"
+  ],
+  "title:False:optimaldeepmultirouteselfattentionforsingleimagesuperresolution": [
+   "018f91af1d",
+   "2026-12-30"
+  ],
+  "doi:10.1007/978-981-99-1252-0_78": [
+   "46e37c3a39",
+   "2026-12-30"
+  ],
+  "openalex:W4379108679": [
+   "46e37c3a39",
+   "2026-12-30"
+  ],
+  "title:False:privacyawareintelligenthealthcareserviceswithfederatedlearningarchitectureandreinforcementlearningagent": [
+   "46e37c3a39",
+   "2026-12-30"
+  ],
+  "doi:10.3390/electronics12173615": [
+   "04633b1f61",
+   "2026-12-30"
+  ],
+  "openalex:W4386222753": [
+   "04633b1f61",
+   "2026-12-30"
+  ],
+  "title:False:enhancingqoswithlstmbasedpredictionforcongestionawareaggregationschedulinginedgefederatedlearning": [
+   "04633b1f61",
+   "2026-12-30"
+  ],
+  "doi:10.3934/era.2024062": [
+   "92ba9fccac",
+   "2026-12-30"
+  ],
+  "openalex:W4391436209": [
+   "92ba9fccac",
+   "2026-12-30"
+  ],
+  "title:False:asurveyonstateoftheartexperimentalsimulationsforprivacypreservingfederatedlearninginintelligentnetworking": [
+   "92ba9fccac",
+   "2026-12-30"
+  ],
+  "doi:10.1109/icoin59985.2024.10572131": [
+   "010676ea63",
+   "2026-12-30"
+  ],
+  "openalex:W4400277191": [
+   "010676ea63",
+   "2026-12-30"
+  ],
+  "title:False:enhancingenergyefficiencyinunderlaycellularnetworksleveragingdeeplearningforfullduplexswiptbasedd2dcommunications": [
+   "010676ea63",
+   "2026-12-30"
+  ],
+  "doi:10.3390/electronics13050994": [
+   "4c235cf614",
+   "2026-12-30"
+  ],
+  "openalex:W4392517920": [
+   "4c235cf614",
+   "2026-12-30"
+  ],
+  "title:False:asurveyofintelligentendtoendnetworkingsolutionsintegratinggraphneuralnetworksanddeepreinforcementlearningapproaches": [
+   "4c235cf614",
+   "2026-12-30"
+  ],
+  "doi:10.63317/57hfe6yoj2ms": [
+   "0e832d5454",
+   "2026-12-30"
+  ],
+  "openalex:W7131780810": [
+   "0e832d5454",
+   "2026-12-30"
+  ],
+  "title:False:overcomingearlysaturationonlowresourcelanguagesinmultilingualdependencyparsing": [
+   "0e832d5454",
+   "2026-12-30"
+  ],
+  "doi:10.3390/electronics13132552": [
+   "4d56091104",
+   "2026-12-30"
+  ],
+  "openalex:W4400200890": [
+   "4d56091104",
+   "2026-12-30"
+  ],
+  "title:False:handlingefficientvnfplacementwithgraphbasedreinforcementlearningforsfcfaulttolerance": [
+   "4d56091104",
+   "2026-12-30"
+  ],
+  "doi:10.48550/arxiv.2409.12683": [
+   "54a466ae4d",
+   "2026-12-30"
+  ],
+  "arxiv:2409.12683": [
+   "54a466ae4d",
+   "2026-12-30"
+  ],
+  "openalex:W4403747693": [
+   "54a466ae4d",
+   "2026-12-30"
+  ],
+  "title:False:connectingideasinlowerresourcescenariosnlpfornationalvarietiescreolesandotherlowresourcescenarios": [
+   "54a466ae4d",
+   "2026-12-30"
+  ],
+  "doi:10.12928/biste.v6i3.11306": [
+   "1785cf9b83",
+   "2026-12-30"
+  ],
+  "openalex:W4406032393": [
+   "1785cf9b83",
+   "2026-12-30"
+  ],
+  "title:False:hnihahybridnatureinspiredimbalancehandlingalgorithmtoaddressingimbalanceddatasetsforimprovedclassificationincaseofanemia": [
+   "1785cf9b83",
+   "2026-12-30"
+  ],
+  "doi:10.1109/ojvt.2024.3507288": [
+   "839744bf98",
+   "2026-12-30"
+  ],
+  "openalex:W4404787962": [
+   "839744bf98",
+   "2026-12-30"
+  ],
+  "title:False:optimizingenergyconsumptionandlatencyiniotthroughedgecomputinginairgroundintegratednetworkwithdeepreinforcementlearning": [
+   "839744bf98",
+   "2026-12-30"
+  ],
+  "doi:10.5715/jnlp.32.219": [
+   "513f8c257a",
+   "2026-12-30"
+  ],
+  "openalex:W4408466240": [
+   "513f8c257a",
+   "2026-12-30"
+  ],
+  "title:False:dataaugmentationforlowresourcelanguagesinmultilingualdependencyparsing": [
+   "513f8c257a",
+   "2026-12-30"
+  ],
+  "doi:10.1109/access.2025.3559981": [
+   "f525a85b79",
+   "2026-12-30"
+  ],
+  "openalex:W4409356679": [
+   "f525a85b79",
+   "2026-12-30"
+  ],
+  "title:False:enhancingsecureenergyefficiencyofswiptiotnetworkconsideringirsandartificialnoiseadeeplearningapproach": [
+   "f525a85b79",
+   "2026-12-30"
+  ],
+  "doi:10.48550/arxiv.2508.12803": [
+   "d76936ec98",
+   "2026-12-30"
+  ],
+  "arxiv:2508.12803": [
+   "d76936ec98",
+   "2026-12-30"
+  ],
+  "openalex:W4414490288": [
+   "d76936ec98",
+   "2026-12-30"
+  ],
+  "title:False:whenalignmenthurtsdecouplingrepresentationalspacesinmultilingualmodels": [
+   "d76936ec98",
+   "2026-12-30"
+  ],
+  "doi:10.59277/romjist.2025.4.02": [
+   "7f140a42fa",
+   "2026-12-30"
+  ],
+  "openalex:W4415350832": [
+   "7f140a42fa",
+   "2026-12-30"
+  ],
+  "title:False:deepreinforcementlearningandmetaheuristicapproachestomaximizedownlinksumrateforinternetofthingssystemsinnonorthogonalmul": [
+   "7f140a42fa",
+   "2026-12-30"
+  ],
+  "doi:10.48448/paxn-6s85": [
+   "dc4b0bf8ff",
+   "2026-12-30"
+  ],
+  "arxiv:2512.05100": [
+   "dc4b0bf8ff",
+   "2026-12-30"
+  ],
+  "openalex:W7130370168": [
+   "dc4b0bf8ff",
+   "2026-12-30"
+  ],
+  "openalex:W7138344838": [
+   "dc4b0bf8ff",
+   "2026-12-30"
+  ],
+  "openalex:W4417087244": [
+   "dc4b0bf8ff",
+   "2026-12-30"
+  ],
+  "title:False:structureddocumenttranslationviaformatreinforcementlearning": [
+   "dc4b0bf8ff",
+   "2026-12-30"
+  ],
+  "doi:10.48448/vdr2-ce95": [
+   "7d6746c44c",
+   "2026-12-30"
+  ],
+  "openalex:W7130403268": [
+   "7d6746c44c",
+   "2026-12-30"
+  ],
+  "openalex:W7138039816": [
+   "7d6746c44c",
+   "2026-12-30"
+  ],
+  "title:False:imagetrarealtimetranslationfortextsinimageandvideo": [
+   "7d6746c44c",
+   "2026-12-30"
+  ],
+  "doi:10.31557/apjcp.2026.27.1.5": [
+   "edb443713e",
+   "2026-12-30"
+  ],
+  "openalex:W7125427587": [
+   "edb443713e",
+   "2026-12-30"
+  ],
+  "title:False:advancingdiagnosticaccuracyinlivercancerasystematicreviewofartificialintelligenceapplicationsinhepatocellularcarcinomaan": [
+   "edb443713e",
+   "2026-12-30"
+  ],
+  "doi:10.18653/2026.findings-emnlp.2473": [
+   "e16fa12811",
+   "2026-12-30"
+  ],
+  "openalex:W7162761005": [
+   "e16fa12811",
+   "2026-12-30"
+  ],
+  "title:False:excamexplainableculturalawarenessmetrics": [
+   "e16fa12811",
+   "2026-12-30"
+  ],
+  "doi:10.1007/s44443-025-00427-2": [
+   "17bdd4420a",
+   "2026-12-30"
+  ],
+  "openalex:W7119754134": [
+   "17bdd4420a",
+   "2026-12-30"
+  ],
+  "title:False:computingefficiencyandlatencyoptimizationinintelligentreflectingsurfaceenhanceddevicetodevicemobileedgecomputingvialagra": [
+   "17bdd4420a",
+   "2026-12-30"
+  ],
+  "doi:10.1038/s41598-026-43387-x": [
+   "accd126400",
+   "2026-12-30"
+  ],
+  "openalex:W7140210166": [
+   "accd126400",
+   "2026-12-30"
+  ],
+  "title:False:automatedrealtimesurveillanceofbithyniasnailsusingacomparativeyolobasedapproachforliverflukehostdetection": [
+   "accd126400",
+   "2026-12-30"
+  ],
+  "doi:10.1016/j.engappai.2026.115492": [
+   "b6dbb1f085",
+   "2026-12-30"
+  ],
+  "openalex:W7166878000": [
+   "b6dbb1f085",
+   "2026-12-30"
+  ],
+  "title:False:enhancingfairnessinenergyefficiencyandpeakageofinformationinlowearthorbitaidedunmannedaerialvehicleintegratedsensingandc": [
+   "b6dbb1f085",
+   "2026-12-30"
+  ],
+  "doi:10.1007/978-3-032-39385-2_31": [
+   "97f0ae054a",
+   "2026-12-30"
+  ],
+  "openalex:W7171481314": [
+   "97f0ae054a",
+   "2026-12-30"
+  ],
+  "title:False:llmassistedresourceawareweaklysupervisedmultimodalextractionofclimaterisksignalsfromesgdocuments": [
+   "97f0ae054a",
+   "2026-12-30"
   ]
  },
  "people": {
@@ -12808,7 +13540,8 @@
   "name:guangyi xu#2": "guangyi-xu-2",
   "name:kimleang ly#2": "kimleang-ly",
   "name:phannet pov#2": "phannet-pov",
-  "name:mok sarom#2": "sarom-mok-2"
+  "name:mok sarom#2": "sarom-mok-2",
+  "name:kimsreng lim": "kimsreng-lim"
  },
  "started": "2026-12-30"
 }

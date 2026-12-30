@@ -12,7 +12,7 @@ from . import affiliations, validate
 from .affiliations import UNNAMED, vouches
 from .fetch import DATA, load, write_json
 from .merge import cluster, combine
-from .people import assign_slugs, describe, group_mentions
+from .people import assign_slugs, describe, group_mentions, others_of, proven, visited
 from .record import author, work as make_work
 from .text import fold, name_key, norm_doi, title_key
 
@@ -63,15 +63,31 @@ def _countries(records: list[dict], profiles: dict) -> dict[str, str]:
     return known | {fold(row["name"]): row["country"] for row in _yaml("schools.yml")}
 
 
+def _combined(records: list[dict], by_number: list[dict], rules: list[dict]) -> tuple[list[dict], list[dict]]:
+    """The works of the index, and those that only an author number brought.
+
+    Such a record joins the first list when it can stand there by itself: signed
+    from Cambodia, or about Khmer. A work we already have is not touched by it.
+    """
+    alone = [r for r in by_number if not (r.get("khmer") or r.get("heritage") or any(vouches([i for i in a.get("kh") or [] if i not in UNNAMED]) for a in r["authors"]))]
+    skip = {id(r) for r in alone}
+    first, second = [], []
+    for group in cluster(records + by_number):
+        base = [r for r in group if id(r) not in skip]
+        work = combine(base or group)
+        if not _excluded(work, rules):
+            (first if base else second).append(work)
+    return first, second
+
+
 def _tags(work: dict) -> list[str]:
     tags = [f"doi:{work['doi']}"] if work.get("doi") else []
     tags += [f"arxiv:{work['arxiv']}"] if work.get("arxiv") else []
     return tags + work["_ids"] + [f"title:{work['kind'] == 'thesis'}:{title_key(work['title'])[:120]}"]
 
 
-def _keep_ids(works: list[dict], history: dict, today: str) -> None:
+def _keep_ids(works: list[dict], history: dict, today: str, taken: set[str]) -> None:
     """The same id and first-seen date for a work, whatever source brings it."""
-    taken = set()
     for work in sorted(works, key=lambda w: w.get("date") or ""):
         tags = _tags(work)
         old = [history[t] for t in tags if t in history and history[t][0] not in taken]
@@ -83,6 +99,8 @@ def _keep_ids(works: list[dict], history: dict, today: str) -> None:
         work["key"], work["seen"] = key, seen
         for tag in tags:
             history.setdefault(tag, [key, seen])
+        if (work.get("date") or "") > today:            # a journal issue may be dated ahead; until then, show the day it was found
+            work["date"], work["year"] = seen, int(seen[:4])
 
 
 def _excluded(work: dict, rules: list[dict]) -> bool:
@@ -94,6 +112,11 @@ def _excluded(work: dict, rules: list[dict]) -> bool:
         if rule.get("author") and name_key(rule["author"]) in {name_key(a["name"]) for a in work["authors"]}:
             return True
     return False
+
+
+def _uploaded(work: dict) -> bool:
+    """On a general upload site only: nobody but the author has looked at it."""
+    return work["kind"] == "preprint" and not work.get("arxiv") or (work.get("venue") or "").startswith("Zenodo")
 
 
 def _self_published(work: dict, who: dict) -> bool:
@@ -120,11 +143,11 @@ def run() -> int:
     history = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"works": {}, "people": {}, "started": today}
     records = [r for name in WORK_SOURCES for r in load(name)] + _curated_theses() + _curated_works()
     rules = _yaml("excludes.yml")
-    works = [w for w in (combine(c) for c in cluster(records)) if not _excluded(w, rules)]
-    _keep_ids(works, history["works"], today)
-    for w in works:                                     # a journal issue may be dated ahead; until then, show the day it was found
-        if (w.get("date") or "") > today:
-            w["date"], w["year"] = w["seen"], int(w["seen"][:4])
+    works, more = _combined(records, load("openalex_authors"), rules)
+    start = len(works)                                  # from here on: found by author number alone
+    works += more
+    taken: set[str] = set()
+    _keep_ids(works[:start], history["works"], today, taken)
 
     curated = _yaml("people.yml")
     profiles = {p["id"]: p for p in load("orcid")}
@@ -133,7 +156,8 @@ def run() -> int:
         if w.get("school") and not w["school"].get("country"):
             w["school"] = {**w["school"], "country": countries.get(fold(w["school"]["name"]), "")}
     notes = {name_key(c["name"]): c for c in curated}
-    grouped = group_mentions(works, profiles, curated)
+    grouped = group_mentions(works[:start], profiles, curated)
+    further = others_of(grouped, works, start, curated)
     people = [(g, describe(g, works, profiles, notes)) for g in grouped]
 
     # Why each work is in the index.
@@ -155,24 +179,39 @@ def run() -> int:
     kept = {i for i, w in enumerate(works) if w["basis"] and w.get("year") and w["kind"] != "dataset"}
 
     chosen = []
-    for group, person in people:
+    for (group, person), more in zip(people, further):
         mine = sorted({n["work"] for n in group["mentions"]} & kept, key=lambda i: works[i].get("date") or "", reverse=True)
         about_khmer = sum(works[i]["khmer"] for i in mine)
         if not mine or notes.get(group["key"], {}).get("hide") or not (person["linked"] or about_khmer >= 2):
             continue
-        person["_mine"], person["_mentions"] = mine, group["mentions"]
+        person["_mine"] = mine
         person["works"] = [works[i]["key"] for i in mine]
+        # The rest of their AI papers, written elsewhere or before: on their own page only, counted nowhere.
+        # Not for people outside, whose other work is no concern of this index, and no essays from upload sites.
+        rest = proven(group, set(mine), works, more, profiles.get(group["orcid"], {}), notes.get(group["key"], {})) if person["linked"] else set()
+        person["_other"] = sorted((i for i in rest - kept if works[i].get("year") and works[i]["kind"] != "dataset"
+                                   and not _uploaded(works[i])), key=lambda i: works[i].get("date") or "", reverse=True)
+        # Somebody who signed one paper here in passing keeps that paper, and no more is added.
+        if all(e["type"] == "paper" for e in person["evidence"]) and visited([works[i].get("date") or "" for i in mine], [works[i].get("date") or "" for i in person["_other"]]):
+            person["_other"] = []
+        person["_mentions"] = group["mentions"] + more
         person["khmer_works"] = about_khmer
         areas = Counter(a for i in mine for a in works[i]["areas"])
         person["areas"] = [a for a, _ in areas.most_common(3)]
         person["years"] = [min(works[i]["year"] for i in mine), max(works[i]["year"] for i in mine)]
         chosen.append(person)
+    elsewhere = {i for p in chosen for i in p["_other"]}
+    _keep_ids([works[i] for i in sorted(elsewhere) if i >= start], history["works"], today, taken)
     chosen.sort(key=lambda p: (-p["khmer_works"], -len(p["works"]), p["name"]))
     assign_slugs(chosen, history["people"])
     for person in chosen:
         person.pop("from_cambodia"), person.pop("linked")
+        others = person.pop("_other")
+        if others:
+            person["elsewhere"] = [works[i]["key"] for i in others]
         for n in person.pop("_mentions"):
-            n["author"]["person"] = person["id"]
+            if n["work"] in kept or n["work"] in others:
+                n["author"]["person"] = person["id"]
         person.pop("_mine")
 
     names = {i["id"]: i for i in affiliations.institutions()}
@@ -183,11 +222,12 @@ def run() -> int:
                     for i, c in counts.items() if i in names]
     institutions.sort(key=lambda i: (-i["works"], i["name"]))
 
-    outputs = {"works": out_works, "people": chosen, "institutions": institutions,
+    out_other = sorted((_public(works[i]) for i in elsewhere), key=lambda w: (w["date"], w["title"]), reverse=True)
+    outputs = {"works": out_works, "elsewhere": out_other, "people": chosen, "institutions": institutions,
                "resources": sorted(load("huggingface") + load("github"), key=lambda r: (-(r.get("stars") or 0), r["name"].lower())), "labs": _yaml("labs.yml")}
     status = json.loads((DATA / "status.json").read_text(encoding="utf-8"))
     outputs["meta"] = {"built": today, "started": history["started"], "sources": status,
-                       "counts": {"works": len(out_works), "khmer": sum(w.get("khmer", False) for w in out_works),
+                       "counts": {"works": len(out_works), "elsewhere": len(out_other), "khmer": sum(w.get("khmer", False) for w in out_works),
                                   "theses": sum(w["kind"] == "thesis" for w in out_works), "people": len(chosen),
                                   "abroad": sum(p["group"] == "abroad" for p in chosen), "institutions": len(institutions)}}
     problems = validate.check(outputs, DATA)

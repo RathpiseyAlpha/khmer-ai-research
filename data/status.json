@@ -1,62 +1,68 @@
 {
  "arxiv": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 45,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
  },
  "cinii": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 2,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
  },
  "github": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 25,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
  },
  "hal": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 59,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
  },
  "huggingface": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 162,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
  },
  "openaire": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 14,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
  },
  "openalex": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 750,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
+ },
+ "openalex_authors": {
+  "checked": "2026-12-30T16:56Z",
+  "ok": true,
+  "count": 849,
+  "updated": "2026-12-30T16:56Z"
  },
  "openalex_people": {
-  "checked": "2026-12-30T15:39Z",
+  "checked": "2026-12-30T16:56Z",
   "ok": true,
   "count": 361,
-  "updated": "2026-12-30T15:39Z"
+  "updated": "2026-12-30T16:56Z"
  },
  "orcid": {
-  "checked": "2026-12-30T15:39Z",
+  "checked": "2026-12-30T16:56Z",
   "ok": true,
   "count": 439,
-  "updated": "2026-12-30T15:39Z"
+  "updated": "2026-12-30T16:56Z"
  },
  "theses_fr": {
-  "checked": "2026-12-30T15:38Z",
+  "checked": "2026-12-30T16:55Z",
   "ok": true,
   "count": 11,
-  "updated": "2026-12-30T15:38Z"
+  "updated": "2026-12-30T16:55Z"
  }
 }

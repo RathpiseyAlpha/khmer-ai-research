@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from .. import affiliations
 from ..classify import classify
 from ..http import FetchError
-from ..text import clean
+from ..text import clean, norm_doi, title_key
 
 API = "https://pub.orcid.org/v3.0/"
 JSON = {"Accept": "application/json"}
@@ -73,11 +73,18 @@ def person(client, orcid: str) -> dict | None:
     education = _rows(acts.get("educations"), "education-summary")
     for row in education:
         row["degree"] = degree(row.get("role", ""))
-    titles = [clean((((g.get("work-summary") or [{}])[0].get("title") or {}).get("title") or {}).get("value")) for g in (acts.get("works") or {}).get("group") or []]
+    groups = (acts.get("works") or {}).get("group") or []
+    titles = [clean((((g.get("work-summary") or [{}])[0].get("title") or {}).get("title") or {}).get("value")) for g in groups]
+    own = set()                        # what they list themselves, to prove a paper is theirs: its DOI, or its title when it has none
+    for g, title in zip(groups, titles):
+        dois = {norm_doi(e.get("external-id-value") or "") for s in g.get("work-summary") or [] for e in (s.get("external-ids") or {}).get("external-id") or []
+                if e.get("external-id-type") == "doi"} - {""}
+        own |= dois or {title_key(title)[:120]}
     words = [k.get("content", "") for k in ((data.get("person") or {}).get("keywords") or {}).get("keyword") or []]
     return {"id": orcid, "name": clean(f"{(name.get('given-names') or {}).get('value', '')} {(name.get('family-name') or {}).get('value', '')}"),
             "education": education, "employment": _rows(acts.get("employments"), "employment-summary"),
             "ai_works": sum(classify(t)["strong"] for t in titles), "works": len(titles),
+            "own": " ".join(sorted(own - {""})),
             "ai_words": sum(classify(w)["strong"] for w in words)}
 
 

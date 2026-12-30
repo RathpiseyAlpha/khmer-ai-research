@@ -2,7 +2,7 @@
 import Page from '../../../layouts/Page.astro';
 import PaperRow from '../../../components/PaperRow.astro';
 import Term from '../../../components/Term.astro';
-import { instById, people, REPO, safe, workById, type Evidence, type Person } from '../../../lib/data';
+import { elsewhereById, instById, people, REPO, safe, workById, type Evidence, type Person } from '../../../lib/data';
 import { routes, tools } from '../../../lib/lang';
 import { onMap } from '../../../lib/network';
 export const getStaticPaths = () => routes().flatMap(({ params }) => people.map((person) => ({ params: { ...params, id: person.id }, props: { person } })));
@@ -12,6 +12,8 @@ const L = tools(Astro.url);
 const { t } = L;
 const at = L.place(p);
 const list = p.works.map((id) => workById.get(id)!);
+const other = (p.elsewhere ?? []).map((id) => elsewhereById.get(id)!);
+const record = (id?: string) => safe((workById.get(id ?? '') ?? elsewhereById.get(id ?? ''))?.url);
 const orgOf = (e: Evidence) => (e.kh === 'other-kh' ? { text: t('person.address') } : L.inst(e.kh) ?? L.words(e.kh ?? e.org ?? ''));
 const SAY: Record<string, string> = { education: 'person.studied', employment: 'person.worked', paper: 'person.signed' };
 const when = (e: Evidence) => (e.type === 'paper' ? `${e.start ?? ''}` : L.span(e.start, e.end));
@@ -31,17 +33,26 @@ const says = p.evidence.map((e) => ({ e, org: orgOf(e), text: SAY[e.type] ? L.ar
     </p>
   </header>
   <div class="two">
+    <div class="stack main">
     <section class="block" aria-labelledby="papers">
       <h2 id="papers">{L.count('count.papers', list.length)}{p.khmer_works > 0 && `, ${t('count.khmer', { n: p.khmer_works })}`}</h2>
       <ul class="rows papers narrow">{list.map((w) => <PaperRow work={w} self={p.id} />)}</ul>
     </section>
+    {other.length > 0 && (
+      <section class="block" aria-labelledby="other">
+        <h2 id="other">{L.count('person.other', other.length)}</h2>
+        <p class="quiet note">{t('person.other.why')}</p>
+        <ul class="rows papers narrow">{other.map((w) => <PaperRow work={w} self={p.id} old />)}</ul>
+      </section>
+    )}
+    </div>
     <div class="stack side">
       {p.degrees.length > 0 && (
         <section class="block" aria-labelledby="degrees">
           <h2 id="degrees">{t('person.degrees')}</h2>
           <ul class="facts">{p.degrees.map((d) => (
             <li><p>{L.degree(d)}{d.unit && <>, <Term of={L.words(d.unit)} /></>}</p><p class="quiet"><Term of={L.words(d.org)} />{d.country && `, ${L.country(d.country)}`} {L.span(d.start, d.end, d.status === 'ongoing')}</p>
-              {d.thesis && workById.get(d.thesis) && <p><a href={safe(workById.get(d.thesis)!.url)}>{t('person.thesis')}</a></p>}</li>))}
+              {record(d.thesis) && <p><a href={record(d.thesis)}>{t('person.thesis')}</a></p>}</li>))}
           </ul>
         </section>
       )}
@@ -59,6 +70,8 @@ const says = p.evidence.map((e) => ({ e, org: orgOf(e), text: SAY[e.type] ? L.ar
   </div>
 </Page>
 <style>
-  .side { align-content: start; }
+  .side, .main { align-content: start; }
+  .main { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+  .note { margin-block-end: 0.75rem; }
   .ask { padding-top: 0.75rem; border-top: 1px solid var(--line); }
 </style>

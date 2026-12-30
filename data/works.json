@@ -13251,6 +13251,40 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "8ad466bee8",
+  "title": "A Hybrid Data Collection Framework for Anomaly Detection in Modbus-Based IIoT Networks",
+  "year": 2025,
+  "date": "2025-11-20",
+  "kind": "conference",
+  "venue": "International Conference on Advances in Machine Intelligence and Cybersecurity Technologies (AMICT)",
+  "areas": [
+   "ml"
+  ],
+  "basis": "affiliation",
+  "authors": [
+   {
+    "name": "Kimsreng Lim",
+    "person": "kimsreng-lim",
+    "kh": [
+     "camtech"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "kh": [
+     "camtech"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/amict65811.2025.11402669",
+  "doi": "10.1109/amict65811.2025.11402669",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "e199d2f9bc",
   "title": "Distributed Computing with Language Models at the Edge: A Framework and Prototype",
   "year": 2025,
@@ -15769,6 +15803,41 @@
   ],
   "url": "https://doi.org/10.1109/skima66621.2025.11155860",
   "doi": "10.1109/skima66621.2025.11155860",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "6e63c2ea3b",
+  "title": "Machine Learning Approaches for Anomaly Detection in IoT Networks: A Survey",
+  "year": 2025,
+  "date": "2025-06-09",
+  "kind": "conference",
+  "venue": "International Conference on Software, Knowledge, Information Management and Applications (SKIMA)",
+  "areas": [
+   "ml"
+  ],
+  "basis": "affiliation",
+  "authors": [
+   {
+    "name": "Kimsreng Lim",
+    "person": "kimsreng-lim",
+    "kh": [
+     "camtech"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "kh": [
+     "camtech"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/skima66621.2025.11155642",
+  "doi": "10.1109/skima66621.2025.11155642",
+  "cited": 5,
   "sources": [
    "openalex"
   ],
@@ -26770,6 +26839,52 @@
   "url": "https://doi.org/10.1007/978-3-030-00214-5_56",
   "doi": "10.1007/978-3-030-00214-5_56",
   "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "669892cbac",
+  "title": "Speed Control System of BLDC Motor using PI Anti – Windup Controller on an Autonomous Vehicle Prototype (AVP)",
+  "year": 2018,
+  "date": "2018-10-01",
+  "kind": "conference",
+  "venue": "IEEE International Conference on System Engineering and Technology (ICSET)",
+  "areas": [
+   "ai"
+  ],
+  "basis": "affiliation",
+  "authors": [
+   {
+    "name": "Fachrur Razy Rahman",
+    "abroad": [
+     "ID"
+    ]
+   },
+   {
+    "name": "Arief Syaichu Rohman",
+    "abroad": [
+     "ID"
+    ]
+   },
+   {
+    "name": "Iyas Munawar",
+    "abroad": [
+     "ID"
+    ]
+   },
+   {
+    "name": "Sarin Sereyvatha",
+    "person": "sarin-sereyvatha",
+    "kh": [
+     "npic"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icsengt.2018.8606398",
+  "doi": "10.1109/icsengt.2018.8606398",
+  "cited": 4,
   "sources": [
    "openalex"
   ],

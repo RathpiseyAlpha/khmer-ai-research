@@ -11,13 +11,23 @@ from datetime import date
 
 from .affiliations import UNNAMED, vouches
 from .merge import Groups
-from .text import name_key, slug, tidy_name
+from .text import fold, name_key, slug, tidy_name, title_key
 
 THIS_YEAR = date.today().year
 
 
 def _aliases(entries: list[dict]) -> dict[str, str]:
     return {name_key(n): name_key(e["name"]) for e in entries for n in e.get("also") or []}
+
+
+def _nodes(works: list[dict], alias: dict[str, str], start: int = 0) -> list[dict]:
+    nodes = []
+    for w, work in enumerate(works[start:], start):
+        keys = [alias.get(name_key(a["name"]), name_key(a["name"])) for a in work["authors"]]
+        for a, key in zip(work["authors"], keys):
+            orgs = set(a.get("kh") or []) | {o["name"] for o in a.get("abroad") or []}
+            nodes.append({"work": w, "author": a, "key": key, "orgs": orgs - UNNAMED, "with": set(keys) - {key}, "orcid": a.get("orcid", "")})
+    return nodes
 
 
 def group_mentions(works: list[dict], profiles: dict[str, dict], curated: list[dict]) -> list[dict]:
@@ -27,12 +37,7 @@ def group_mentions(works: list[dict], profiles: dict[str, dict], curated: list[d
     for number, profile in profiles.items():
         orcid_by_name[name_key(profile["name"])].add(number)
 
-    nodes = []
-    for w, work in enumerate(works):
-        keys = [alias.get(name_key(a["name"]), name_key(a["name"])) for a in work["authors"]]
-        for a, key in zip(work["authors"], keys):
-            orgs = set(a.get("kh") or []) | {o["name"] for o in a.get("abroad") or []}
-            nodes.append({"work": w, "author": a, "key": key, "orgs": orgs - UNNAMED, "with": set(keys) - {key}, "orcid": a.get("orcid", "")})
+    nodes = _nodes(works, alias)
     groups = Groups(len(nodes))
     first: dict[str, int] = {}
     for i, node in enumerate(nodes):
@@ -97,6 +102,51 @@ def _join_same_orcid(people: list[dict]) -> list[dict]:
     return out
 
 
+def proven(person: dict, known: set[int], works: list[dict], more: list[dict], profile: dict, note: dict) -> set[int]:
+    """Other works that are this person's beyond doubt: their earlier papers, or those written abroad.
+
+    An author number of OpenAlex, or an ORCID it filled in, is not enough: one
+    number sometimes covers two people of one name. The person's own ORCID record
+    must list the work, or an institution or a co-author must lead back, step by
+    step, to that record or to a work we know. curated/people.yml can also settle it.
+    """
+    mentions = person["mentions"] + more
+    own, sure = set((profile.get("own") or "").split()), set(note.get("openalex") or [])
+
+    def listed(n: dict) -> bool:
+        w = works[n["work"]]
+        return n["work"] in known or w.get("doi") in own or title_key(w["title"])[:120] in own or n["author"].get("openalex") in sure
+    places = {fold(r["org"]) for r in (profile.get("education") or []) + (profile.get("employment") or [])}
+    people: set[str] = set()
+    mine, rest = [n for n in mentions if listed(n)], [n for n in mentions if not listed(n)]
+    fresh = mine
+    while True:
+        people |= set().union(*(n["with"] for n in fresh))
+        places |= {fold(o) for n in fresh for o in n["orgs"]}
+        fresh = [n for n in rest if n["with"] & people or {fold(o) for o in n["orgs"]} & places]
+        if not fresh:
+            return {n["work"] for n in mine} - known
+        mine, rest = mine + fresh, [n for n in rest if n not in fresh]
+
+
+def visited(signed: list[str], elsewhere: list[str]) -> bool:
+    """One paper signed from Cambodia, then many from elsewhere, later ones too: a visit. Dates of the papers."""
+    return len(signed) == 1 and len(elsewhere) >= 5 and max(elsewhere) > signed[0]
+
+
+def others_of(people: list[dict], works: list[dict], start: int, curated: list[dict]) -> list[list[dict]]:
+    """For each person, the mentions in works[start:] that carry their OpenAlex number and name.
+
+    These works came from the author number alone, so they are looked at only
+    after everything else about a person is settled, and can change none of it.
+    """
+    index = defaultdict(list)
+    for n in _nodes(works, _aliases(curated), start):
+        if n["author"].get("openalex"):
+            index[n["author"]["openalex"], n["key"]].append(n)
+    return [[n for tag in {(m["author"].get("openalex"), m["key"]) for m in person["mentions"]} for n in index.get(tag, [])] for person in people]
+
+
 def _foreign_thesis(work: dict) -> bool:
     return work["kind"] == "thesis" and bool(work.get("level")) and (work.get("school") or {}).get("country") not in (None, "", "KH")
 
@@ -143,7 +193,10 @@ def describe(person: dict, works: list[dict], profiles: dict[str, dict], curated
     foreign_only = [n for n in mentions if n["author"].get("abroad") and not n["author"].get("kh")]
     if not alone and any(works[n["work"]]["kind"] == "thesis" or works[n["work"]]["khmer"] for n in mentions):
         alone = signed
-    paper_link = bool(alone) and not (len(foreign_only) >= 5 and len(alone) == 1)
+    # A visit is not a link, unless the paper is about Khmer.
+    dated = lambda rows: [works[n["work"]].get("date") or "" for n in rows]
+    visit = visited(dated(alone), dated(foreign_only)) and not works[alone[0]["work"]]["khmer"]
+    paper_link = bool(alone) and not visit
 
     evidence = []
     for kind in ("education", "employment"):

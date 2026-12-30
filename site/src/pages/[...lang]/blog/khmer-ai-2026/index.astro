@@ -68,7 +68,7 @@ const catalogue = L.href(`${PATH}catalogue/`);
   @media (min-width: 80rem) {
     .story { grid-template-columns: 12rem minmax(0, 1fr); }
     .story > .head { grid-column: 1 / -1; }
-    .contents { position: sticky; top: 1.5rem; align-self: start; margin: 0; max-block-size: calc(100dvh - 3rem); overflow-y: auto; }
+    .contents { position: sticky; top: calc(var(--bar) + 1.5rem); align-self: start; margin: 0; max-block-size: calc(100dvh - var(--bar) - 3rem); overflow-y: auto; }
     .contents ul { display: grid; }
     .contents li { border-inline-start: 2px solid var(--line); }
     .contents a { display: block; padding-inline-start: 0.9rem; margin-inline-start: -2px; border-inline-start: 2px solid transparent; }

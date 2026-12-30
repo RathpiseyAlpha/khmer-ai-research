@@ -2,8 +2,8 @@
 import Term from './Term.astro';
 import { isNew, safe, type Work } from '../lib/data';
 import { both, seek, tools } from '../lib/lang';
-interface Props { work: Work; self?: string }
-const { work: w, self } = Astro.props;
+interface Props { work: Work; self?: string; /** Never marked as new: it was only found now. */ old?: boolean }
+const { work: w, self, old } = Astro.props;
 const L = tools(Astro.url);
 const insts = [...new Set(w.authors.flatMap((a) => a.kh ?? []))];
 const shown = w.authors.length > 12 ? w.authors.slice(0, 10) : w.authors;
@@ -24,7 +24,7 @@ const words = seek([w.title, w.title_original, w.venue, w.school?.name, ...w.aut
       <span lang={L.as('')}>{shown.map((a, i) => <>{i > 0 && ', '}{a.person && a.person !== self ? <a href={L.href(`people/${a.person}/`)}>{a.name}</a> : a.name}</>)}</span>{shown.length < w.authors.length && L.t('paper.more', { n: w.authors.length - shown.length })}
     </p>
   </div>
-  <p class="when num">{L.day(w.date)}{isNew(w.seen) && <span class="lotus"> {L.t('paper.new')}</span>}</p>
+  <p class="when num">{L.day(w.date)}{!old && isNew(w.seen) && <span class="lotus"> {L.t('paper.new')}</span>}</p>
   <p class="by">{thesis
     ? <>{school && <Term of={school} />}{school && w.school?.country && ', '}{w.school?.country && L.country(w.school.country)}{(school || w.school?.country) && <br />}</>
     : w.venue && <><Term of={L.words(w.venue)} /><br /></>}{kind}</p>

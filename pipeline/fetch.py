@@ -15,7 +15,7 @@ from pathlib import Path
 import yaml
 
 from . import http
-from .affiliations import CURATED
+from .affiliations import CURATED, UNNAMED, vouches
 from .sources import arxiv, cinii, hal, openaire, openalex, orcid, resources, theses_fr
 from .text import name_key
 
@@ -79,7 +79,10 @@ def run(ttl_hours: float = 20, offline: bool = False, accept_drop: bool = False)
     _store("orcid", lambda: [p for p in orcid.fetch(client, known) if name_key(p["name"]) not in hidden], status, accept_drop)
     linked = [p["id"] for p in load("orcid") if (p["ai_works"] or p["ai_words"])
               and any(row.get("kh") for row in p["education"] + p["employment"])]
+    authors = {a["openalex"].rsplit("/", 1)[-1] for r in load("openalex") for a in r["authors"] if a.get("openalex")
+               and vouches([i for i in a.get("kh") or [] if i not in UNNAMED])}
     _store("openalex_people", lambda: openalex.fetch_people(client, linked), status, accept_drop)
+    _store("openalex_authors", lambda: openalex.fetch_authors(client, sorted(authors)), status, accept_drop)
     write_json(path, dict(sorted(status.items())))
     print(f"  requests: {client.stats['network']} network, {client.stats['cache']} cached")
     return status

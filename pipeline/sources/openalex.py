@@ -78,12 +78,25 @@ def fetch(client) -> list[dict]:
     return [r for r in seen.values() if r]
 
 
-def fetch_people(client, orcids: list[str]) -> list[dict]:
-    """AI works of people whose ORCID record shows a Cambodian link."""
+def _by_author(client, field: str, ids: list[str]) -> list[dict]:
     found: dict[str, dict | None] = {}
-    for start in range(0, len(orcids), 50):
-        batch = "|".join(sorted(orcids)[start:start + 50])
-        for item in _pages(client, f"authorships.author.orcid:{batch},primary_topic.field.id:17|22|18|26", limit=5):
+    for start in range(0, len(ids), 40):
+        batch = "|".join(sorted(ids)[start:start + 40])
+        for item in _pages(client, f"authorships.author.{field}:{batch},primary_topic.field.id:17|22|18|26", limit=8):
             if item["id"] not in found:
                 found[item["id"]] = to_record(item)
     return [r for r in found.values() if r]
+
+
+def fetch_people(client, orcids: list[str]) -> list[dict]:
+    """AI works of people whose ORCID record shows a Cambodian link."""
+    return _by_author(client, "orcid", orcids)
+
+
+def fetch_authors(client, numbers: list[str]) -> list[dict]:
+    """AI works of people who signed from Cambodia, wherever they wrote them, by OpenAlex's own author number.
+
+    It reaches people without an ORCID. The number sometimes covers two people of
+    one name, so the build asks for proof (people.proven) before it shows a work.
+    """
+    return _by_author(client, "id", numbers)

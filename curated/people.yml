@@ -1,5 +1,6 @@
 # Corrections and additions about people. Keep a reason or a source for each.
 #   also: other spellings of the same person
+#   openalex: [A123] all papers under this OpenAlex author number are theirs, checked by somebody who knows them
 #   hide: true leaves the person off the People page (also used for removal requests)
 - {name: Kak Soky, also: [カーク ソキー]}
 - {name: Yoshinori Shiga, hide: true, reason: "OpenAlex attached a Cambodian co-author's address to this author on one 2019 paper"}

@@ -1,4 +1,4 @@
-from pipeline.people import assign_slugs, describe, group_mentions
+from pipeline.people import assign_slugs, describe, group_mentions, others_of, proven, visited
 from pipeline.text import name_key, tidy_name
 
 FR = {"name": "La Rochelle", "country": "FR"}
@@ -107,3 +107,59 @@ def test_work_on_khmer_is_a_second_sign():
 def test_someone_without_an_institution_is_still_in_cambodia():
     who = person([work(khmer=False, authors=[{**ME, "kh": ["no-institution"]}])])
     assert who["group"] == "cambodia" and who["now"]["kh"] == "other-kh"
+
+
+def test_a_visit_is_not_a_link_but_a_new_job_is():
+    abroad = [work(f"F{y}", khmer=False, year=y, date=str(y), authors=[{**ME, "abroad": [FR]}]) for y in range(2015, 2021)]
+    here = {**ME, "kh": ["cadt"]}
+    moved = work("New", khmer=False, year=2025, date="2025", authors=[here])
+    visited = work("Visit", khmer=False, year=2017, date="2017-05", authors=[here])
+    assert person([*abroad, moved])["group"] == "cambodia"
+    assert person([*abroad, visited])["group"] == "international"
+
+
+def found_by_number(known, further, profile=None, note=None):
+    """The further works that are shown on the page of the author of known[0]."""
+    works = [*known, *further]
+    groups = group_mentions(known, {}, [])
+    more = others_of(groups, works, len(known), [])
+    n = next(i for i, g in enumerate(groups) if g["key"] == "dara sok")
+    return {works[i]["title"] for i in proven(groups[n], set(range(len(known))), works, more[n], profile or {}, note or {})}
+
+
+NUMBER = {"name": "Dara Sok", "openalex": "A1"}
+KNOWN = work("Known", authors=[{**NUMBER, "kh": ["itc"]}, {"name": "Teacher One"}])
+
+
+def test_a_paper_needs_more_than_an_author_number():
+    team = work("Same team abroad", authors=[{**NUMBER, "abroad": [FR]}, {"name": "Teacher One"}])
+    lab = work("Same lab abroad", authors=[{**NUMBER, "abroad": [FR]}, {"name": "Lab Mate"}])
+    other = work("Somebody else", authors=[{**NUMBER, "abroad": [{"name": "Delhi", "country": "IN"}]}, {"name": "No One"}])
+    assert found_by_number([KNOWN], [other, lab, team]) == {"Same team abroad", "Same lab abroad"}
+    assert found_by_number([KNOWN], [other, lab]) == set()
+
+
+def test_an_orcid_that_openalex_filled_in_is_not_proof_but_the_own_record_is():
+    tokyo = work("Tokyo", authors=[{**NUMBER, "orcid": "1", "abroad": [{"name": "Tokyo", "country": "JP"}]}, {"name": "C D"}])
+    assert found_by_number([KNOWN], [tokyo]) == set()
+    assert found_by_number([KNOWN], [tokyo], {"own": "10.1/x tokyo"}) == {"Tokyo"}
+    assert found_by_number([KNOWN], [tokyo], {"education": [row("Tokyo", "JP", "phd")]}) == {"Tokyo"}
+    assert found_by_number([KNOWN], [tokyo], note={"openalex": ["A1"]}) == {"Tokyo"}
+
+
+def test_papers_found_by_number_come_after_the_person_is_settled():
+    # A later paper from abroad must not move or remove somebody listed for work in Cambodia.
+    later = work("Later", khmer=False, year=2026, date="2026", authors=[{**NUMBER, "abroad": [FR]}, {"name": "Teacher One"}])
+    groups = group_mentions([KNOWN], {}, [])
+    assert len(next(g for g in groups if g["key"] == "dara sok")["mentions"]) == 1
+    who = describe(next(g for g in groups if g["key"] == "dara sok"), [KNOWN, later], {}, {})
+    assert who["group"] == "cambodia" and who["linked"]
+    assert found_by_number([KNOWN], [later]) == {"Later"}
+
+
+def test_one_paper_in_passing_is_a_visit():
+    abroad = [f"20{y}" for y in range(15, 21)]
+    assert visited(["2017"], abroad)
+    assert not visited(["2025"], abroad)             # the latest step: they moved here
+    assert not visited(["2016", "2017"], abroad)
+    assert not visited(["2017"], abroad[:4])

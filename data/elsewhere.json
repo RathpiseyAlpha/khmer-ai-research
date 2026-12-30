@@ -1,0 +1,4053 @@
+[
+ {
+  "id": "97f0ae054a",
+  "title": "LLM-Assisted Resource-Aware Weakly Supervised Multimodal Extraction of Climate-Risk Signals from ESG Documents",
+  "year": 2026,
+  "date": "2026-10-01",
+  "kind": "conference",
+  "venue": "Lecture Notes in Computer Science",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Panhapin Theang",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/978-3-032-39385-2_31",
+  "doi": "10.1007/978-3-032-39385-2_31",
+  "pdf": "https://hal.science/hal-05667766v1/document",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "ae33dc7c05",
+  "title": "PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions",
+  "year": 2026,
+  "date": "2026-09-14",
+  "kind": "preprint",
+  "venue": "arXiv",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN",
+     "FR"
+    ]
+   },
+   {
+    "name": "Jun Du",
+    "abroad": [
+     "CN",
+     "FR"
+    ]
+   },
+   {
+    "name": "Panhapin Theang",
+    "abroad": [
+     "CN",
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.48550/arxiv.2609.31651",
+  "doi": "10.48550/arxiv.2609.31651",
+  "arxiv": "2609.31651",
+  "pdf": "https://arxiv.org/pdf/2609.31651",
+  "sources": [
+   "arxiv",
+   "hal",
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "b6dbb1f085",
+  "title": "Enhancing fairness in energy efficiency and peak age of information in low earth orbit-aided unmanned aerial vehicle-integrated sensing and communication networks: Attention-aided multi-agent proximal policy optimization approach",
+  "year": 2026,
+  "date": "2026-07-01",
+  "kind": "article",
+  "venue": "Engineering Applications of Artificial Intelligence",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Kimchheang Chhea",
+    "person": "kimchheang-chhea",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jung-Ryun Lee",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/j.engappai.2026.115492",
+  "doi": "10.1016/j.engappai.2026.115492",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "accd126400",
+  "title": "Automated real-time surveillance of Bithynia snails using a comparative YOLO based approach for liver fluke host detection",
+  "year": 2026,
+  "date": "2026-03-24",
+  "kind": "article",
+  "venue": "Scientific Reports",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Thannaree Jenwithee",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Thirayu Meererksom",
+    "person": "thirayu-meererksom",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Yanin Limpanont",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Banchob Sripa",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Thewarach Laha",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Apiporn Thinkhamrop Suwannatrai",
+    "abroad": [
+     "TH"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1038/s41598-026-43387-x",
+  "doi": "10.1038/s41598-026-43387-x",
+  "pdf": "https://www.nature.com/articles/s41598-026-43387-x_reference.pdf",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "17bdd4420a",
+  "title": "Computing efficiency and latency optimization in intelligent reflecting surface-enhanced device-to-device mobile edge computing via lagrange-dual deep learning",
+  "year": 2026,
+  "date": "2026-01-10",
+  "kind": "article",
+  "venue": "Journal of King Saud University - Computer and Information Sciences",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kimchheang Chhea",
+    "person": "kimchheang-chhea",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jung-Ryun Lee",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/s44443-025-00427-2",
+  "doi": "10.1007/s44443-025-00427-2",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4568f6b5f0",
+  "title": "PALM-LAY: A Multi-script Cross-Regional Dataset for Layout Analysis of Palm Leaf Manuscripts",
+  "year": 2026,
+  "date": "2026-01-02",
+  "kind": "conference",
+  "venue": "Lecture Notes in Computer Science",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jun Du",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Panhapin Theang",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Ratana Thuon",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/978-3-032-09371-4_15",
+  "doi": "10.1007/978-3-032-09371-4_15",
+  "pdf": "https://hal.science/hal-05220442/document",
+  "cited": 5,
+  "sources": [
+   "hal",
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "e16fa12811",
+  "title": "ExCAM: Explainable Cultural Awareness Metrics",
+  "year": 2026,
+  "date": "2026-01-01",
+  "kind": "conference",
+  "venue": "Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP)",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Christoph Leiter",
+    "abroad": [
+     "DE"
+    ]
+   },
+   {
+    "name": "Haiyue Song",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Jin Tei",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hideki Tanaka",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Steffen Eger",
+    "abroad": [
+     "DE"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.18653/2026.findings-emnlp.2473",
+  "doi": "10.18653/2026.findings-emnlp.2473",
+  "pdf": "https://aclanthology.org/2026.findings-emnlp.2473.pdf",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "edb443713e",
+  "title": "Advancing Diagnostic Accuracy in Liver Cancer: A Systematic Review of Artificial Intelligence Applications in Hepatocellular Carcinoma and Cholangiocarcinoma Detection Using Abdominal CT Imaging",
+  "year": 2026,
+  "date": "2026-01-01",
+  "kind": "article",
+  "venue": "Asian Pacific Journal of Cancer Prevention",
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Schawanya Kaewpitoon Rattanapitoon",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Patpitcha Arunsarn",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Thirayu Meererksom",
+    "person": "thirayu-meererksom",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Chutharat Thanchonnang",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Alisa Boonsuya",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Sirichai Phinsiri",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Parichart Nomsungnoen",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Pattarasuda Pongseeda",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Nattawut Keeratibharat",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Jirapa Chansangrat",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Phornphitcha Pechdee",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Nathkapach Kaewpitoon Rattanapitoon",
+    "abroad": [
+     "TH"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.31557/apjcp.2026.27.1.5",
+  "doi": "10.31557/apjcp.2026.27.1.5",
+  "pdf": "https://journal.waocp.org/article_92005_27ec59f4637b0a6b78c553f122563601.pdf",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "dc4b0bf8ff",
+  "title": "Structured Document Translation via Format Reinforcement Learning",
+  "year": 2025,
+  "date": "2025-12-01",
+  "kind": "article",
+  "venue": "Underline Science Inc.",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Nathaniel Berger",
+    "abroad": [
+     "DE"
+    ]
+   },
+   {
+    "name": "Bianka Buschbeck",
+    "abroad": [
+     "DE"
+    ]
+   },
+   {
+    "name": "Sumire Honda",
+    "abroad": [
+     "DE"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Haiyue Song",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hideki Tanaka",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.48448/paxn-6s85",
+  "doi": "10.48448/paxn-6s85",
+  "arxiv": "2512.05100",
+  "pdf": "https://aclanthology.org/2025.ijcnlp-long.38.pdf",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "7d6746c44c",
+  "title": "ImageTra: Real-Time Translation for Texts in Image and Video",
+  "year": 2025,
+  "date": "2025-12-01",
+  "kind": "article",
+  "venue": "Underline Science Inc.",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Chenchen Ding",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Jiannan Mao",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hideki Tanaka",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.48448/vdr2-ce95",
+  "doi": "10.48448/vdr2-ce95",
+  "pdf": "https://aclanthology.org/2025.ijcnlp-demo.1.pdf",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "7f140a42fa",
+  "title": "Deep Reinforcement Learning and Metaheuristic Approaches to Maximize Downlink Sum-Rate for Internet of Things Systems in Non-Orthogonal Multiple Access-based Space-Air-Ground Integrated Networks",
+  "year": 2025,
+  "date": "2025-10-09",
+  "kind": "article",
+  "venue": "Romanian Journal of Information Science and Technology",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sothearath Meng",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Kimchheang Chhea",
+    "person": "kimchheang-chhea",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Sengly Muy",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.59277/romjist.2025.4.02",
+  "doi": "10.59277/romjist.2025.4.02",
+  "pdf": "https://romjist.ro/full-texts/paper812.pdf",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "d76936ec98",
+  "title": "When Alignment Hurts: Decoupling Representational Spaces in Multilingual Models",
+  "year": 2025,
+  "date": "2025-08-18",
+  "kind": "preprint",
+  "venue": "arXiv",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Ahmed Farouk Zakaria Elshabrawy",
+    "abroad": [
+     "AE"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Haiyue Song",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Alham Fikri Aji",
+    "abroad": [
+     "AE"
+    ]
+   },
+   {
+    "name": "Hideki Tanaka",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Raj Dabre",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.48550/arxiv.2508.12803",
+  "doi": "10.48550/arxiv.2508.12803",
+  "arxiv": "2508.12803",
+  "pdf": "https://arxiv.org/pdf/2508.12803",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4fed0de3cf",
+  "title": "A Low-Intervention Dual-Loop Iterative Process for Efficient Dataset Expansion and Classification in Palm Leaf Manuscript Analysis",
+  "year": 2025,
+  "date": "2025-05-18",
+  "kind": "article",
+  "venue": "International Journal on Document Analysis and Recognition (IJDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jun Du",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Panhapin Theang",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Ratana Thuon",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/s10032-025-00532-y",
+  "doi": "10.1007/s10032-025-00532-y",
+  "cited": 5,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "3ce6a4c869",
+  "title": "Multi-low resource languages in palm leaf manuscript recognition: Syllable-based augmentation and error analysis",
+  "year": 2025,
+  "date": "2025-05-13",
+  "kind": "article",
+  "venue": "Pattern Recognition Letters",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jun Du",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Panhapin Theang",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Ranysakol Thuon",
+    "person": "ranysakol-thuon",
+    "abroad": [
+     "ID"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/j.patrec.2025.04.031",
+  "doi": "10.1016/j.patrec.2025.04.031",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "f525a85b79",
+  "title": "Enhancing Secure Energy Efficiency of SWIPT IoT Network Considering IRS and Artificial-Noise: A Deep Learning Approach",
+  "year": 2025,
+  "date": "2025-01-01",
+  "kind": "article",
+  "venue": "IEEE Access",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kimchheang Chhea",
+    "person": "kimchheang-chhea",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jung-Ryun Lee",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/access.2025.3559981",
+  "doi": "10.1109/access.2025.3559981",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "513f8c257a",
+  "title": "Data Augmentation for Low-Resource Languages in Multilingual Dependency Parsing",
+  "year": 2025,
+  "date": "2025-01-01",
+  "kind": "article",
+  "venue": "Journal of Natural Language Processing",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Jiannan Mao",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Chenchen Ding",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hideki Tanaka",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tadahiro Matsumoto",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.5715/jnlp.32.219",
+  "doi": "10.5715/jnlp.32.219",
+  "pdf": "https://www.jstage.jst.go.jp/article/jnlp/32/1/32_219/_pdf",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "53dee6fff0",
+  "title": "Human pose feature enhancement for human anomaly detection and tracking",
+  "year": 2024,
+  "date": "2024-12-16",
+  "kind": "article",
+  "venue": "International Journal of Information Technology",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sotheany Nou",
+    "person": "sotheany-nou",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Joong-Sun Lee",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Nagaaki Ohyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Takashi Obi",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/s41870-024-02363-2",
+  "doi": "10.1007/s41870-024-02363-2",
+  "pdf": "https://link.springer.com/content/pdf/10.1007/s41870-024-02363-2.pdf",
+  "cited": 15,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "839744bf98",
+  "title": "Optimizing Energy Consumption and Latency in IoT Through Edge Computing in Air–Ground Integrated Network With Deep Reinforcement Learning",
+  "year": 2024,
+  "date": "2024-11-27",
+  "kind": "article",
+  "venue": "IEEE Open Journal of Vehicular Technology",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Vitou That",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Kimchheang Chhea",
+    "person": "kimchheang-chhea",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jung-Ryun Lee",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/ojvt.2024.3507288",
+  "doi": "10.1109/ojvt.2024.3507288",
+  "pdf": "https://ieeexplore.ieee.org/ielx8/8782711/10774192/10768987.pdf?arnumber=10768987",
+  "cited": 8,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "d3541118fd",
+  "title": "Efficient Fabric Classification and Object Detection Using YOLOv10",
+  "year": 2024,
+  "date": "2024-09-28",
+  "kind": "article",
+  "venue": "Electronics",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Makara Mao",
+    "person": "makara-mao",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Ahyoung Lee",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Min Hong",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/electronics13193840",
+  "doi": "10.3390/electronics13193840",
+  "cited": 73,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "1785cf9b83",
+  "title": "HNIHA: Hybrid Nature-Inspired Imbalance Handling Algorithm to Addressing Imbalanced Datasets for Improved Classification: In Case of Anemia Identification",
+  "year": 2024,
+  "date": "2024-09-27",
+  "kind": "article",
+  "venue": "Buletin Ilmiah Sarjana Teknik Elektro",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Dimas Chaerul Ekty Saputra",
+    "abroad": [
+     "ID"
+    ]
+   },
+   {
+    "name": "Tri Ratnaningsih",
+    "abroad": [
+     "ID"
+    ]
+   },
+   {
+    "name": "Irianna Futri",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Elvaro Islami Muryadi",
+    "abroad": [
+     "ID"
+    ]
+   },
+   {
+    "name": "Raksmey Phann",
+    "person": "raksmey-phann",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Su Sandi Hla Tun",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Ritchie Natuan Caibigan"
+   }
+  ],
+  "url": "https://doi.org/10.12928/biste.v6i3.11306",
+  "doi": "10.12928/biste.v6i3.11306",
+  "pdf": "https://journal2.uad.ac.id/index.php/biste/article/download/11306/4798",
+  "cited": 4,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "54a466ae4d",
+  "title": "Connecting Ideas in 'Lower-Resource' Scenarios: NLP for National Varieties, Creoles and Other Low-resource Scenarios",
+  "year": 2024,
+  "date": "2024-09-19",
+  "kind": "preprint",
+  "venue": "arXiv",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Aditya Joshi",
+    "abroad": [
+     "AU"
+    ]
+   },
+   {
+    "name": "Diptesh Kanojia",
+    "abroad": [
+     "GB"
+    ]
+   },
+   {
+    "name": "Heather Lent",
+    "abroad": [
+     "DK"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Haiyue Song",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.48550/arxiv.2409.12683",
+  "doi": "10.48550/arxiv.2409.12683",
+  "arxiv": "2409.12683",
+  "pdf": "https://arxiv.org/pdf/2409.12683",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "783658886a",
+  "title": "Deep Learning Innovations in Video Classification: A Survey on Techniques and Dataset Evaluations",
+  "year": 2024,
+  "date": "2024-07-11",
+  "kind": "article",
+  "venue": "Electronics",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Makara Mao",
+    "person": "makara-mao",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Ahyoung Lee",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Min Hong",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/electronics13142732",
+  "doi": "10.3390/electronics13142732",
+  "pdf": "https://www.mdpi.com/2079-9292/13/14/2732/pdf?version=1721891843",
+  "cited": 29,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4d56091104",
+  "title": "Handling Efficient VNF Placement with Graph-Based Reinforcement Learning for SFC Fault Tolerance",
+  "year": 2024,
+  "date": "2024-06-28",
+  "kind": "article",
+  "venue": "Electronics",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Seyha Ros",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Inseok Song",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seungwoo Kang",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/electronics13132552",
+  "doi": "10.3390/electronics13132552",
+  "pdf": "https://www.mdpi.com/2079-9292/13/13/2552/pdf?version=1720521164",
+  "cited": 22,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "1430ecab7b",
+  "title": "Generate, transform, and clean: the role of GANs and transformers in palm leaf manuscript generation and enhancement",
+  "year": 2024,
+  "date": "2024-05-20",
+  "kind": "article",
+  "venue": "International Journal on Document Analysis and Recognition (IJDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jun Du",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Zhenrong Zhang",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jiefeng Ma",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Pengfei Hu",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/s10032-024-00472-z",
+  "doi": "10.1007/s10032-024-00472-z",
+  "cited": 19,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "105d5aa843",
+  "title": "Artificial Intelligence and Augmented Reality: A Business Fortune to Sustainability in the Digital Age",
+  "year": 2024,
+  "date": "2024-05-07",
+  "kind": "chapter",
+  "venue": "Emerald Group Publishing Limited eBooks",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Henry Jonathan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Hesham A. E. Magd",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1108/978-1-83549-272-720241005",
+  "doi": "10.1108/978-1-83549-272-720241005",
+  "cited": 23,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "0e832d5454",
+  "title": "Overcoming Early Saturation on Low-Resource Languages in Multilingual Dependency Parsing",
+  "year": 2024,
+  "date": "2024-05-01",
+  "kind": "conference",
+  "venue": "Language Resources and Evaluation Conference (LREC)",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Jiannan Mao",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Chenchen Ding",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing"
+   },
+   {
+    "name": "Hideki Tanaka",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tadahiro Matsumoto.",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.63317/57hfe6yoj2ms",
+  "doi": "10.63317/57hfe6yoj2ms",
+  "pdf": "http://www.lrec-conf.org/proceedings/lrec-coling-2024/mwe/pdf/2024.mweud-1.10.pdf",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "51d1ba27bd",
+  "title": "The improvement of ground truth annotation in public datasets for human detection",
+  "year": 2024,
+  "date": "2024-04-08",
+  "kind": "article",
+  "venue": "Machine Vision and Applications",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Sotheany Nou",
+    "person": "sotheany-nou",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Joong-Sun Lee",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Nagaaki Ohyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Takashi Obi",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/s00138-024-01527-1",
+  "doi": "10.1007/s00138-024-01527-1",
+  "pdf": "https://link.springer.com/content/pdf/10.1007/s00138-024-01527-1.pdf",
+  "cited": 9,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "a40f129110",
+  "title": "Applications of Artificial Intelligence in Environmental Resource Business Management and Sustainability",
+  "year": 2024,
+  "date": "2024-03-07",
+  "kind": "chapter",
+  "venue": "Advances in computational intelligence and robotics book series",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Arshi Naim",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Arshiya Begum Mohammed",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Numa Fatima"
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Mrim M. Alnfiai",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Praveen Kumar Malik",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.4018/979-8-3693-5266-3.ch001",
+  "doi": "10.4018/979-8-3693-5266-3.ch001",
+  "cited": 22,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4c235cf614",
+  "title": "A Survey of Intelligent End-to-End Networking Solutions: Integrating Graph Neural Networks and Deep Reinforcement Learning Approaches",
+  "year": 2024,
+  "date": "2024-03-06",
+  "kind": "article",
+  "venue": "Electronics",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seyha Ros",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Inseok Song",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seungwoo Kang",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/electronics13050994",
+  "doi": "10.3390/electronics13050994",
+  "pdf": "https://www.mdpi.com/2079-9292/13/5/994/pdf?version=1709714929",
+  "cited": 65,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "010676ea63",
+  "title": "Enhancing Energy Efficiency in Underlay Cellular Networks: Leveraging Deep Learning for Full-Duplex SWIPT-based D2D Communications",
+  "year": 2024,
+  "date": "2024-01-17",
+  "kind": "conference",
+  "venue": "International Conference on Information Networking",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kimchheang Chhea",
+    "person": "kimchheang-chhea",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Sothearath Meng",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jung-Ryun Lee",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icoin59985.2024.10572131",
+  "doi": "10.1109/icoin59985.2024.10572131",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "cb77395f01",
+  "title": "Video Classification of Cloth Simulations: Deep Learning and Position-Based Dynamics for Stiffness Prediction",
+  "year": 2024,
+  "date": "2024-01-15",
+  "kind": "article",
+  "venue": "Sensors",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Makara Mao",
+    "person": "makara-mao",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Hongly Va",
+    "person": "hongly-va",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Min Hong",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/s24020549",
+  "doi": "10.3390/s24020549",
+  "pdf": "https://www.mdpi.com/1424-8220/24/2/549/pdf?version=1705340039",
+  "cited": 12,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "bb8d11e1a7",
+  "title": "XAI in Society 5.0 through the lens of marketing and HRM",
+  "year": 2024,
+  "date": "2024-01-01",
+  "kind": "chapter",
+  "venue": "Elsevier eBooks",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Arshi Naim",
+    "abroad": [
+     "SA"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00004-8",
+  "doi": "10.1016/b978-0-323-95315-3.00004-8",
+  "cited": 28,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4ae589c2be",
+  "title": "Robust Neural Machine Translation for Abugidas by Glyph Perturbation",
+  "year": 2024,
+  "date": "2024-01-01",
+  "kind": "conference",
+  "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Chenchen Ding",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hideki Tanaka",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.18653/v1/2024.eacl-short.27",
+  "doi": "10.18653/v1/2024.eacl-short.27",
+  "pdf": "https://aclanthology.org/2024.eacl-short.27.pdf",
+  "cited": 8,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "1dbdbb33f2",
+  "title": "Need for explainable artificial intelligence ethnic decision-making in society 5.0",
+  "year": 2024,
+  "date": "2024-01-01",
+  "kind": "chapter",
+  "venue": "Elsevier eBooks",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Hesham A. E. Magd",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Mohammad Sultan Ahmad Ansari",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00010-3",
+  "doi": "10.1016/b978-0-323-95315-3.00010-3",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "446d910227",
+  "title": "Envisioning toward modernization of society 5.0—A prospective glimpse on status, opportunities, and challenges with XAI",
+  "year": 2024,
+  "date": "2024-01-01",
+  "kind": "chapter",
+  "venue": "Elsevier eBooks",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Henry Jonathan Karyamsetty",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Anand Nayyar",
+    "abroad": [
+     "VN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00005-x",
+  "doi": "10.1016/b978-0-323-95315-3.00005-x",
+  "cited": 16,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "92ba9fccac",
+  "title": "A survey on state-of-the-art experimental simulations for privacy-preserving federated learning in intelligent networking",
+  "year": 2024,
+  "date": "2024-01-01",
+  "kind": "article",
+  "venue": "Electronic Research Archive",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Seyha Ros",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Inseok Song",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seungwoo Kang",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3934/era.2024062",
+  "doi": "10.3934/era.2024062",
+  "cited": 9,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "b1cd05ba65",
+  "title": "Review of Challenges and Need of Artificial Intelligence for the Modern Businesses in light of Strategic Vision documents of the GCC countries",
+  "year": 2023,
+  "date": "2023-12-16",
+  "kind": "conference",
+  "venue": "International Conference on Computer Theory and Applications (ICCTA)",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Hesham A. E. Magd",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/iccta60978.2023.10969368",
+  "doi": "10.1109/iccta60978.2023.10969368",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "fd80142933",
+  "title": "Coefficient Prediction for Physically-based Cloth Simulation Using Deep learning",
+  "year": 2023,
+  "date": "2023-08-28",
+  "kind": "article",
+  "venue": "International Journal on Advanced Science, Engineering and Information Technology",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Makara Mao",
+    "person": "makara-mao",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Hongly Va",
+    "person": "hongly-va",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Min Hong",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.18517/ijaseit.13.4.19019",
+  "doi": "10.18517/ijaseit.13.4.19019",
+  "pdf": "https://www.insightsociety.org/ojaseit/index.php/ijaseit/article/download/19019/3834",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "04633b1f61",
+  "title": "Enhancing QoS with LSTM-Based Prediction for Congestion-Aware Aggregation Scheduling in Edge Federated Learning",
+  "year": 2023,
+  "date": "2023-08-27",
+  "kind": "article",
+  "venue": "Electronics",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seungwoo Kang",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seyha Ros",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/electronics12173615",
+  "doi": "10.3390/electronics12173615",
+  "pdf": "https://www.mdpi.com/2079-9292/12/17/3615/pdf?version=1693214979",
+  "cited": 15,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "d7378efd66",
+  "title": "Supervised Video Cloth Simulation: Exploring Softness and Stiffness Variations on Fabric Types Using Deep Learning",
+  "year": 2023,
+  "date": "2023-08-22",
+  "kind": "article",
+  "venue": "Applied Sciences",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Makara Mao",
+    "person": "makara-mao",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Hongly Va",
+    "person": "hongly-va",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Ahyoung Lee",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Min Hong",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/app13179505",
+  "doi": "10.3390/app13179505",
+  "pdf": "https://www.mdpi.com/2076-3417/13/17/9505/pdf?version=1692753787",
+  "cited": 7,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "46e37c3a39",
+  "title": "Privacy-Aware Intelligent Healthcare Services with Federated Learning Architecture and Reinforcement Learning Agent",
+  "year": 2023,
+  "date": "2023-06-03",
+  "kind": "conference",
+  "venue": "Lecture Notes in Electrical Engineering",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Inseok Song",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seungwoo Kang",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/978-981-99-1252-0_78",
+  "doi": "10.1007/978-981-99-1252-0_78",
+  "cited": 6,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "030bd3e0d2",
+  "title": "Domain and Language Adaptation Using Heterogeneous Datasets for Wav2vec2.0-Based Speech Recognition of Low-Resource Language",
+  "year": 2023,
+  "date": "2023-05-05",
+  "kind": "conference",
+  "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Kak Soky",
+    "person": "kak-soky",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Sheng Li",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Chenhui Chu",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tatsuya Kawahara",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icassp49357.2023.10095644",
+  "doi": "10.1109/icassp49357.2023.10095644",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "d4b914ff21",
+  "title": "Artificial Intelligence—The Driving Force of Industry 4.0",
+  "year": 2022,
+  "date": "2022-11-30",
+  "kind": "chapter",
+  "venue": "Wiley eBooks",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Hesham A. E. Magd"
+   },
+   {
+    "name": "Henry Jonathan"
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Mohamed Elgeddawy",
+    "abroad": [
+     "SA"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1002/9781119905141.ch1",
+  "doi": "10.1002/9781119905141.ch1",
+  "cited": 24,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "21e1f7c28c",
+  "title": "Improving Isolated Glyph Classification Task for Palm Leaf Manuscripts",
+  "year": 2022,
+  "date": "2022-11-25",
+  "kind": "conference",
+  "venue": "Lecture Notes in Computer Science",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jun Du",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jianshu Zhang",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/978-3-031-21648-0_5",
+  "doi": "10.1007/978-3-031-21648-0_5",
+  "cited": 26,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "2eaad4cd85",
+  "title": "Deep neural network for retrieving material's permittivity from S‐parameters",
+  "year": 2022,
+  "date": "2022-11-12",
+  "kind": "article",
+  "venue": "Microwave and Optical Technology Letters",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Thorn Chrek",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Lihour Nov",
+    "person": "lihour-nov",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jae‐Young Chung",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1002/mop.33502",
+  "doi": "10.1002/mop.33502",
+  "cited": 5,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "018f91af1d",
+  "title": "Optimal Deep Multi-Route Self-Attention for Single Image Super-Resolution",
+  "year": 2022,
+  "date": "2022-11-07",
+  "kind": "conference",
+  "venue": "Asia-Pacific Signal and Information Processing Association Annual Summit and Conference (APSIPA ASC)",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Nisawan Ngambenjavichaikul",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Sovann Chen",
+    "person": "sovann-chen",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Supavadee Aramvith",
+    "abroad": [
+     "TH"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.23919/apsipaasc55919.2022.9979962",
+  "doi": "10.23919/apsipaasc55919.2022.9979962",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "114f0db6e5",
+  "title": "Nict-Tib1: A Public Speech Corpus Of Lhasa Dialect For Benchmarking Tibetan Language Speech Recognition Systems",
+  "year": 2022,
+  "date": "2022-11-01",
+  "kind": "conference",
+  "venue": "International Conference on Speech Database and Assessments",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Kak Soky",
+    "person": "kak-soky",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Zhuo Gong",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Sheng Li",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/o-cocosda202257103.2022.9997917",
+  "doi": "10.1109/o-cocosda202257103.2022.9997917",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4084baf5d8",
+  "title": "Precise Modeling of Active Component in Ka-Band Using Deep Neural Network Trained with S21 Data",
+  "year": 2022,
+  "date": "2022-10-31",
+  "kind": "conference",
+  "venue": "International Symposium on Antennas and Propagation",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Lihour Nov",
+    "person": "lihour-nov",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Thorn Chrek",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jae‐Young Chung",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/isap53582.2022.9998871",
+  "doi": "10.1109/isap53582.2022.9998871",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "90e648c7ad",
+  "title": "Modified Deep Reinforcement Learning Agent for Dynamic Resource Placement in IoT Network Slicing",
+  "year": 2022,
+  "date": "2022-10-31",
+  "kind": "article",
+  "venue": "Journal of Internet Computing and services",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Seyha Ros"
+   },
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam"
+   },
+   {
+    "name": "김석훈"
+   }
+  ],
+  "url": "https://doi.org/10.7472/jksii.2022.23.5.17",
+  "doi": "10.7472/jksii.2022.23.5.17",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "7fd38a66b4",
+  "title": "Graph Neural Networks for Intelligent Modelling in Network Management and Orchestration: A Survey on Communications",
+  "year": 2022,
+  "date": "2022-10-19",
+  "kind": "article",
+  "venue": "Electronics",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Inseok Song",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seungwoo Kang",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seyha Ros",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/electronics11203371",
+  "doi": "10.3390/electronics11203371",
+  "pdf": "https://www.mdpi.com/2079-9292/11/20/3371/pdf?version=1666170696",
+  "cited": 70,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "a5ad34e44f",
+  "title": "Leveraging Simultaneous Translation for Enhancing Transcription of Low-resource Language via Cross Attention Mechanism",
+  "year": 2022,
+  "date": "2022-09-18",
+  "kind": "conference",
+  "venue": "Interspeech (USB)",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Kak Soky",
+    "person": "kak-soky",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Sheng Li",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masato Mimura",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Chenhui Chu",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tatsuya Kawahara",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.21437/interspeech.2022-343",
+  "doi": "10.21437/interspeech.2022-343",
+  "cited": 5,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "8e7de7257e",
+  "title": "Energy-efficient full-duplex D2D for SWIPT-empowered underlay cellular networks using a deep neural network",
+  "year": 2022,
+  "date": "2022-08-29",
+  "kind": "article",
+  "venue": "Computer Networks",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kimchheang Chhea",
+    "person": "kimchheang-chhea",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jung-Ryun Lee",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/j.comnet.2022.109324",
+  "doi": "10.1016/j.comnet.2022.109324",
+  "cited": 5,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "62ee51e381",
+  "title": "Optimized Multi-Service Tasks Offloading for Federated Learning in Edge Virtualization",
+  "year": 2022,
+  "date": "2022-08-19",
+  "kind": "article",
+  "venue": "IEEE Transactions on Network Science and Engineering",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Sa Math",
+    "person": "sa-math",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/tnse.2022.3200057",
+  "doi": "10.1109/tnse.2022.3200057",
+  "cited": 35,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "686d9980f9",
+  "title": "Centralized Machine Learning Versus Federated Averaging: A Comparison using MNIST Dataset",
+  "year": 2022,
+  "date": "2022-02-28",
+  "kind": "article",
+  "venue": "KSII Transactions on Internet and Information Systems",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sony Peng",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Yixuan Yang",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Makara Mao",
+    "person": "makara-mao",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Doo-Soon Park",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3837/tiis.2022.02.020",
+  "doi": "10.3837/tiis.2022.02.020",
+  "pdf": "https://itiis.org/digital-library/manuscript/file/25317/TIIS Vol 16, No 2-20.pdf",
+  "cited": 27,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "b2f30b0e76",
+  "title": "Broadband Permittivity Characterization of a Substrate Material Using Deep Neural Network Trained With Full-Wave Simulations",
+  "year": 2022,
+  "date": "2022-01-01",
+  "kind": "article",
+  "venue": "IEEE Access",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Lihour Nov",
+    "person": "lihour-nov",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Jae‐Young Chung",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "James L Park",
+    "abroad": [
+     "US"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/access.2022.3172300",
+  "doi": "10.1109/access.2022.3172300",
+  "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09766317.pdf",
+  "cited": 20,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "e3df5cd904",
+  "title": "Deep Neural Network-Based Critical Packet Inspection for Improving Traffic Steering in Software-Defined IoT",
+  "year": 2021,
+  "date": "2021-12-31",
+  "kind": "article",
+  "venue": "Journal of Internet Computing and services",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam"
+   },
+   {
+    "name": "Sa Math",
+    "person": "sa-math"
+   },
+   {
+    "name": "Seokhoon Kim"
+   }
+  ],
+  "url": "https://doi.org/10.7472/jksii.2021.22.6.1",
+  "doi": "10.7472/jksii.2021.22.6.1",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "54566e5d52",
+  "title": "Multi-Agent Deep Q-Networks for Efficient Edge Federated Learning Communications in Software-Defined IoT",
+  "year": 2021,
+  "date": "2021-12-07",
+  "kind": "article",
+  "venue": "Computers, Materials & Continua",
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Sa Math",
+    "person": "sa-math",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Ahyoung Lee",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.32604/cmc.2022.023215",
+  "doi": "10.32604/cmc.2022.023215",
+  "pdf": "https://www.techscience.com/ueditor/files/cmc/TSP_CMC-71-2/TSP_CMC_23215/TSP_CMC_23215.pdf",
+  "cited": 30,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "44148030e4",
+  "title": "Gifsplanation via Latent Shift: A Simple Autoencoder Approach to Counterfactual Generation for Chest X-rays",
+  "year": 2021,
+  "date": "2021-08-25",
+  "kind": "conference",
+  "venue": "Medical Imaging with Deep Learning",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Joseph Paul Cohen",
+    "abroad": [
+     "CA",
+     "US"
+    ]
+   },
+   {
+    "name": "Rupert Brooks",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Evan James Zucker",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Anuj Pareek",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Matthew P. Lungren",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Akshay Sanjay Chaudhari",
+    "abroad": [
+     "US"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.48550/arxiv.2102.09475",
+  "doi": "10.48550/arxiv.2102.09475",
+  "arxiv": "2102.09475",
+  "pdf": "https://proceedings.mlr.press/v143/cohen21a/cohen21a.pdf",
+  "cited": 91,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "2f57961337",
+  "title": "KFC: A clusterwise supervised learning procedure based on the aggregation of distances",
+  "year": 2021,
+  "date": "2021-04-10",
+  "kind": "article",
+  "venue": "Journal of Statistical Computation and Simulation",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sothea Has",
+    "person": "sothea-has",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Aurélie Fischer",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Mathilde Mougeot",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1080/00949655.2021.1891539",
+  "doi": "10.1080/00949655.2021.1891539",
+  "pdf": "https://hal.science/hal-02280297v3/file/KFC-Procedure.pdf",
+  "cited": 6,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4c178b45d9",
+  "title": "Reliable Federated Learning Systems Based on Intelligent Resource Sharing Scheme for Big Data Internet of Things",
+  "year": 2021,
+  "date": "2021-01-01",
+  "kind": "article",
+  "venue": "IEEE Access",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sa Math",
+    "person": "sa-math",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/access.2021.3101871",
+  "doi": "10.1109/access.2021.3101871",
+  "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09503402.pdf",
+  "cited": 33,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "a06efe91e9",
+  "title": "Efficient Resource Slicing Scheme for Optimizing Federated Learning Communications in Software-Defined IoT Networks",
+  "year": 2021,
+  "date": "2021-01-01",
+  "kind": "article",
+  "venue": "Journal of Internet Computing and services",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam"
+   },
+   {
+    "name": "Sa Math",
+    "person": "sa-math"
+   },
+   {
+    "name": "Seokhoon Kim"
+   }
+  ],
+  "url": "http://jics.or.kr/journals/jics/digital-library/25071",
+  "cited": 9,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "f84cdac95c",
+  "title": "Constituency Parsing by Cross-Lingual Delexicalization",
+  "year": 2021,
+  "date": "2021-01-01",
+  "kind": "article",
+  "venue": "IEEE Access",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Chenchen Ding",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Eiichiro Sumita",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Katsuhito Sudoh",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Satoshi Nakamura",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/access.2021.3120382",
+  "doi": "10.1109/access.2021.3120382",
+  "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09576537.pdf?arnumber=9576537",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "385847adcb",
+  "title": "Adaptive Resource Optimized Edge Federated Learning in Real-Time Image Sensing Classifications",
+  "year": 2021,
+  "date": "2021-01-01",
+  "kind": "article",
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Prohim Tam",
+    "person": "prohim-tam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Sa Math",
+    "person": "sa-math",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Chaebeen Nam",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Seokhoon Kim",
+    "abroad": [
+     "KR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/jstars.2021.3120724",
+  "doi": "10.1109/jstars.2021.3120724",
+  "pdf": "https://ieeexplore.ieee.org/ielx7/4609443/9314330/09580651.pdf",
+  "cited": 69,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "568a6d9229",
+  "title": "A ConvBiLSTM Deep Learning Model-Based Approach for Twitter Sentiment Classification",
+  "year": 2021,
+  "date": "2021-01-01",
+  "kind": "article",
+  "venue": "IEEE Access",
+  "areas": [
+   "nlp",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Tam Sakirin",
+    "person": "sakirin-tam",
+    "abroad": [
+     "TH",
+     "TR"
+    ]
+   },
+   {
+    "name": "Rachid Ben Said",
+    "abroad": [
+     "TR"
+    ]
+   },
+   {
+    "name": "Ömer Özgür Tanrıöver",
+    "abroad": [
+     "TR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/access.2021.3064830",
+  "doi": "10.1109/access.2021.3064830",
+  "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09373371.pdf",
+  "cited": 171,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "bbe17fddf6",
+  "title": "A Myanmar (Burmese)-English Named Entity Transliteration Dictionary",
+  "year": 2020,
+  "date": "2020-05-01",
+  "kind": "article",
+  "venue": "Language Resources and Evaluation",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Aye Myat Mon",
+    "abroad": [
+     "MM"
+    ]
+   },
+   {
+    "name": "Chenchen Ding",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Hour Kaing",
+    "person": "hour-kaing",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Khin Mar Soe",
+    "abroad": [
+     "MM"
+    ]
+   },
+   {
+    "name": "Masao Utiyama",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Eiichiro Sumita",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://www.aclweb.org/anthology/2020.lrec-1.364.pdf",
+  "cited": 7,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4d93c21b2c",
+  "title": "Simple Online and Real-time Tracking with Feature Matching Enhancement for Re-identification after Occlusion",
+  "year": 2019,
+  "date": "2019-12-26",
+  "kind": "article",
+  "venue": "INTERNATIONAL SCIENTIFIC JOURNAL OF ENGINEERING AND TECHNOLOGY (ISJET)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Koksal Chou",
+    "person": "koksal-chou",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Natsuda Kaothanthong",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Chawalit Jeenanunta",
+    "abroad": [
+     "TH"
+    ]
+   }
+  ],
+  "url": "https://ph02.tci-thaijo.org/index.php/isjet/article/view/188741",
+  "pdf": "https://ph02.tci-thaijo.org/index.php/isjet/article/download/188741/161735",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "f81ec1f7f3",
+  "title": "A clusterwise supervised learning procedure based on aggregation of distances",
+  "year": 2019,
+  "date": "2019-09-20",
+  "kind": "preprint",
+  "venue": "arXiv",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Aurélie Fisher",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Mathilde Mougeot",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sothea Has",
+    "person": "sothea-has",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.48550/arxiv.1909.09370",
+  "doi": "10.48550/arxiv.1909.09370",
+  "arxiv": "1909.09370",
+  "pdf": "https://arxiv.org/pdf/1909.09370",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "cb177776ad",
+  "title": "Review of Car Make & Model Recognition Systems",
+  "year": 2018,
+  "date": "2018-06-01",
+  "kind": "article",
+  "venue": "The Journal of Applied Technology and Innovation",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Zauraiz Alamgeer",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Sathish Kumar Selvaperumal",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Thang Ka Fei",
+    "abroad": [
+     "MY"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.65136/jati.v2i2.293",
+  "doi": "10.65136/jati.v2i2.293",
+  "pdf": "https://jati.apu.edu.my/index.php/JATI/article/download/293/256",
+  "cited": 9,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "875730ca54",
+  "title": "Vehicle classification using neural network",
+  "year": 2017,
+  "date": "2017-06-01",
+  "kind": "conference",
+  "venue": "International Conference on Electrical Engineering/Electronics, Computer, Telecommunications and Information Technology (ECTI-CON)",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sotheany Nou",
+    "person": "sotheany-nou",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Chaiwat Nuthong",
+    "abroad": [
+     "TH"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/ecticon.2017.8096269",
+  "doi": "10.1109/ecticon.2017.8096269",
+  "cited": 7,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "6fad579eff",
+  "title": "Feature Selection Using Meta Heuristic Algorithm for Human Age Estimation",
+  "year": 2017,
+  "date": "2017-05-01",
+  "kind": "article",
+  "venue": "Journal of Computational and Theoretical Nanoscience",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "D Karthikeyan",
+    "person": "dinesh-kumar-karthikeyan",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "G. Balakrishnan"
+   }
+  ],
+  "url": "https://doi.org/10.1166/jctn.2017.6808",
+  "doi": "10.1166/jctn.2017.6808",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "c8e75145fc",
+  "title": "Study on feature extraction methods for character recognition of Balinese script on palm leaf manuscript images",
+  "year": 2016,
+  "date": "2016-12-01",
+  "kind": "conference",
+  "venue": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Made Windu Antara Kesiman",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Jean-Christophe Burie",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icpr.2016.7900262",
+  "doi": "10.1109/icpr.2016.7900262",
+  "pdf": "https://hal.science/hal-01422135v1/file/PaperICPR2016_v5-cameraready.pdf",
+  "cited": 41,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "a7f70ecc7a",
+  "title": "Fusion of Explicit Segmentation Based System and Segmentation-Free Based System for On-Line Arabic Handwritten Word Recognition",
+  "year": 2016,
+  "date": "2016-10-01",
+  "kind": "conference",
+  "venue": "International Conference on Frontiers in Handwriting Recognition",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Khlif Hanen",
+    "abroad": [
+     "TN"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Yousri Kessentini",
+    "abroad": [
+     "TN"
+    ]
+   },
+   {
+    "name": "Slim Kanoun",
+    "abroad": [
+     "TN"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icfhr.2016.0081",
+  "doi": "10.1109/icfhr.2016.0081",
+  "pdf": "https://hal.science/hal-03030186/document",
+  "cited": 8,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "03ab35eb13",
+  "title": "An analysis of ground truth binarized image variability of palm leaf manuscripts",
+  "year": 2015,
+  "date": "2015-11-01",
+  "kind": "conference",
+  "venue": "International Conference on Image Processing Theory, Tools and Applications (IPTA)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Made Windu Antara Kesiman",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "I Made Gede Sunarya",
+    "abroad": [
+     "ID"
+    ]
+   },
+   {
+    "name": "Jean-Christophe Burie",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/ipta.2015.7367134",
+  "doi": "10.1109/ipta.2015.7367134",
+  "pdf": "https://hal.science/hal-01283094v1/file/PID3794649.pdf",
+  "cited": 20,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "2cff361f60",
+  "title": "SmartDoc-QA: A dataset for quality assessment of smartphone captured document images - single and multiple distortions",
+  "year": 2015,
+  "date": "2015-08-01",
+  "kind": "conference",
+  "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nibal Nayef",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sébastien Eskenazi",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Joseph Chazalon",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icdar.2015.7333960",
+  "doi": "10.1109/icdar.2015.7333960",
+  "cited": 50,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "93506259c0",
+  "title": "ICDAR2015 competition on smartphone document capture and OCR (SmartDoc)",
+  "year": 2015,
+  "date": "2015-08-01",
+  "kind": "conference",
+  "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Jc. Burie",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Joseph Chazalon"
+   },
+   {
+    "name": "Mickaël Coustaty",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sébastien Eskenazi",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Maroua Mehri",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Nibal Nayef",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "J-M. Ogier",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Marçal Rusiñol",
+    "abroad": [
+     "ES",
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icdar.2015.7333943",
+  "doi": "10.1109/icdar.2015.7333943",
+  "cited": 122,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "f28b2f7bef",
+  "title": "An initial study on the construction of ground truth binarized images of ancient palm leaf manuscripts",
+  "year": 2015,
+  "date": "2015-08-01",
+  "kind": "conference",
+  "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Made Windu Antara Kesiman",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean-Christophe Burie",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icdar.2015.7333843",
+  "doi": "10.1109/icdar.2015.7333843",
+  "pdf": "https://hal.science/hal-01283093v1/file/An-initial-Kesiman-PID3735259.pdf",
+  "cited": 37,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "b341a4d00e",
+  "title": "On the use of a discriminant approach for handwritten word recognition based on bi-character models",
+  "year": 2013,
+  "date": "2013-11-08",
+  "kind": "thesis",
+  "venue": "theses.fr (ABES)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.70675/2e34b78bza1bez4025z8d94zda6c61adce88",
+  "doi": "10.70675/2e34b78bza1bez4025z8d94zda6c61adce88",
+  "pdf": "https://theses.hal.science/tel-01140132v1/document",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "b8cf63856c",
+  "title": "A Discriminative Approach to On-Line Handwriting Recognition Using Bi-character Models",
+  "year": 2013,
+  "date": "2013-08-01",
+  "kind": "conference",
+  "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Muriel Visani",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Andreas Fischer",
+    "abroad": [
+     "CA"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icdar.2013.80",
+  "doi": "10.1109/icdar.2013.80",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "c99e4aee57",
+  "title": "Online Unsupervised Mulilingual Acoustic Model Adaptation For Non Native ASR",
+  "year": 2012,
+  "date": "2012-01-01",
+  "kind": "article",
+  "venue": "HAL",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sethserey Sam",
+    "person": "sethserey-sam"
+   },
+   {
+    "name": "Eric Castelli",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Laurent Besacier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-00953674",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "052db1ba47",
+  "title": "Writer Identification Using TF-IDF for Cursive Handwritten Word Recognition",
+  "year": 2011,
+  "date": "2011-09-01",
+  "kind": "conference",
+  "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Quang Anh Bui",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Muriel Visani",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icdar.2011.173",
+  "doi": "10.1109/icdar.2011.173",
+  "cited": 18,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "1d14fb272b",
+  "title": "Online Unsupervised Multilingual Acoustic Model for Nonnative ASR",
+  "year": 2011,
+  "date": "2011-01-01",
+  "kind": "conference",
+  "venue": "HAL",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sethserey Sam",
+    "person": "sethserey-sam"
+   },
+   {
+    "name": "Eric Castelli"
+   },
+   {
+    "name": "Laurent Besacier"
+   }
+  ],
+  "url": "https://hal.science/hal-00959152",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "4bd4eb4738",
+  "title": "Cursive On-line Handwriting Word Recognition Using a Bi-character Model for Large Lexicon Applications",
+  "year": 2010,
+  "date": "2010-11-01",
+  "kind": "conference",
+  "venue": "International Conference on Frontiers in Handwriting Recognition",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Muriel Visani",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "J-M. Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icfhr.2010.38",
+  "doi": "10.1109/icfhr.2010.38",
+  "cited": 8,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "838c90851d",
+  "title": "Unsupervised acoustic model adaptation for multi-origin non native ASR",
+  "year": 2010,
+  "date": "2010-09-26",
+  "kind": "conference",
+  "venue": "Interspeech (USB)",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sethserey Sam",
+    "person": "sethserey-sam",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Eric Castelli",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Besacier"
+   }
+  ],
+  "url": "https://doi.org/10.21437/interspeech.2010-104",
+  "doi": "10.21437/interspeech.2010-104",
+  "cited": 4,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "3d9e4048be",
+  "title": "On-Line Handwriting Word Recognition Using a Bi-character Model",
+  "year": 2010,
+  "date": "2010-08-01",
+  "kind": "conference",
+  "venue": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Muriel Visani",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean-Marc Ogier",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icpr.2010.662",
+  "doi": "10.1109/icpr.2010.662",
+  "cited": 12,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "c4211bf17e",
+  "title": "Boosting N-gram Coverage for Unsegmented Languages Using Multiple Text Segmentation Approach",
+  "year": 2010,
+  "date": "2010-01-01",
+  "kind": "conference",
+  "venue": "HAL",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Solomon Teferra Abate"
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Sopheap Seng",
+    "person": "sopheap-seng"
+   }
+  ],
+  "url": "https://hal.science/hal-00959193",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "cb0c74b0c2",
+  "title": "AUTONOMOUS ACOUSTIC MODEL ADAPTATION FOR MULTILINGUAL MEETING TRANSCRIPTION INVOLVING HIGH- AND LOW-RESOURCED LANGUAGES",
+  "year": 2010,
+  "date": "2010-01-01",
+  "kind": "conference",
+  "venue": "HAL",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Sethserey Sam",
+    "person": "sethserey-sam"
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Eric Castelli"
+   },
+   {
+    "name": "Bin Ma"
+   },
+   {
+    "name": "Cheung-Chi Leung"
+   }
+  ],
+  "url": "https://hal.science/hal-00959190",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "f10a4dbbaa",
+  "title": "Multiple text segmentation for statistical language modeling",
+  "year": 2009,
+  "date": "2009-09-06",
+  "kind": "conference",
+  "venue": "Interspeech (USB)",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng",
+    "person": "sopheap-seng"
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Brigitte Bigi"
+   },
+   {
+    "name": "Eric Castelli",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.21437/interspeech.2009-119",
+  "doi": "10.21437/interspeech.2009-119",
+  "pdf": "https://hal.science/hal-01393605v1/file/seng2009interspeech.pdf",
+  "cited": 4,
+  "sources": [
+   "hal",
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "7a61ff5532",
+  "title": "Segmentation multiple d'un flux de données textuelles pour la modélisation statistique du langage",
+  "year": 2009,
+  "date": "2009-01-01",
+  "kind": "conference",
+  "venue": "HAL",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng",
+    "person": "sopheap-seng"
+   },
+   {
+    "name": "Brigitte Bigi"
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Eric Castelli"
+   }
+  ],
+  "url": "https://hal.science/hal-00959203",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "830041ba9b",
+  "title": "Optimum shape representation based on Fisher’s discriminant analysis",
+  "year": 2008,
+  "date": "2008-05-01",
+  "kind": "conference",
+  "venue": "International Conference on Electrical Engineering/Electronics, Computer, Telecommunications and Information Technology (ECTI-CON)",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kosorl Thourn",
+    "person": "kosorl-thourn",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Kritsana Yawichai",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Yuttana Kitjaidure",
+    "abroad": [
+     "TH"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/ecticon.2008.4600482",
+  "doi": "10.1109/ecticon.2008.4600482",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "88f114dead",
+  "title": "Word/sub-word lattices decomposition and combination for speech recognition",
+  "year": 2008,
+  "date": "2008-03-01",
+  "kind": "conference",
+  "venue": "IEEE International Conference on Acoustics Speech and Signal Processing",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Viet-Bac Le",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sopheap Seng",
+    "person": "sopheap-seng",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Besacier",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Brigitte Bigi",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icassp.2008.4518611",
+  "doi": "10.1109/icassp.2008.4518611",
+  "pdf": "https://hal.science/hal-01392533/document",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "81c136733d",
+  "title": "Recent advances in Automatic Speech Recognition for Vietnamese",
+  "year": 2008,
+  "date": "2008-01-01",
+  "kind": "conference",
+  "venue": "HAL",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Viet-Bac Le",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Sopheap Seng",
+    "person": "sopheap-seng"
+   },
+   {
+    "name": "Brigitte Bigi"
+   },
+   {
+    "name": "Thi-Ngoc-Diep Do"
+   }
+  ],
+  "url": "https://hal.science/hal-01705670",
+  "pdf": "https://hal.science/hal-01705670/document",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ }
+]

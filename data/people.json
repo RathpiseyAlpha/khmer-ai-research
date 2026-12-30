@@ -556,7 +556,13 @@
    2008,
    2025
   ],
-  "id": "sethserey-sam"
+  "id": "sethserey-sam",
+  "elsewhere": [
+   "c99e4aee57",
+   "1d14fb272b",
+   "838c90851d",
+   "cb0c74b0c2"
+  ]
  },
  {
   "name": "Thuon Nimol",
@@ -604,7 +610,16 @@
    2018,
    2026
   ],
-  "id": "thuon-nimol"
+  "id": "thuon-nimol",
+  "elsewhere": [
+   "97f0ae054a",
+   "ae33dc7c05",
+   "4568f6b5f0",
+   "4fed0de3cf",
+   "3ce6a4c869",
+   "1430ecab7b",
+   "21e1f7c28c"
+  ]
  },
  {
   "name": "Vannkinh Nom",
@@ -1114,7 +1129,14 @@
    2008,
    2021
   ],
-  "id": "sopheap-seng"
+  "id": "sopheap-seng",
+  "elsewhere": [
+   "c4211bf17e",
+   "f10a4dbbaa",
+   "7a61ff5532",
+   "88f114dead",
+   "81c136733d"
+  ]
  },
  {
   "name": "Jin Tei",
@@ -1423,7 +1445,14 @@
  {
   "name": "Ye Kyaw Thu",
   "orcid": "0000-0003-3115-6166",
-  "evidence": [],
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "cadt",
+    "start": 2022,
+    "url": "https://doi.org/10.1109/isai-nlp56921.2022.9960286"
+   }
+  ],
   "degrees": [],
   "now": {
    "org": "National Science and Technology Development Agency",
@@ -1556,7 +1585,12 @@
    2019,
    2025
   ],
-  "id": "kak-soky"
+  "id": "kak-soky",
+  "elsewhere": [
+   "030bd3e0d2",
+   "114f0db6e5",
+   "a5ad34e44f"
+  ]
  },
  {
   "name": "Eiichiro Sumita",
@@ -1624,7 +1658,14 @@
  {
   "name": "Hour Kaing",
   "orcid": "0000-0003-4389-2144",
-  "evidence": [],
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2019,
+    "url": "https://doi.org/10.22146/ijitee.48545"
+   }
+  ],
   "degrees": [
    {
     "degree": "phd",
@@ -1644,7 +1685,7 @@
    "since": 2022,
    "basis": "orcid"
   },
-  "group": "international",
+  "group": "abroad",
   "kh": [
    "itc"
   ],
@@ -1665,7 +1706,19 @@
    2019,
    2025
   ],
-  "id": "hour-kaing"
+  "id": "hour-kaing",
+  "elsewhere": [
+   "e16fa12811",
+   "dc4b0bf8ff",
+   "7d6746c44c",
+   "d76936ec98",
+   "513f8c257a",
+   "54a466ae4d",
+   "0e832d5454",
+   "4ae589c2be",
+   "f84cdac95c",
+   "bbe17fddf6"
+  ]
  },
  {
   "name": "Laurent Besacier",
@@ -3085,7 +3138,11 @@
    2026,
    2026
   ],
-  "id": "sothea-has"
+  "id": "sothea-has",
+  "elsewhere": [
+   "2f57961337",
+   "f81ec1f7f3"
+  ]
  },
  {
   "name": "Eric Castelli",
@@ -3372,7 +3429,15 @@
    2023,
    2026
   ],
-  "id": "sa-math"
+  "id": "sa-math",
+  "elsewhere": [
+   "62ee51e381",
+   "e3df5cd904",
+   "54566e5d52",
+   "a06efe91e9",
+   "385847adcb",
+   "4c178b45d9"
+  ]
  },
  {
   "name": "Chenhui Chu",
@@ -5302,7 +5367,15 @@
    2022,
    2026
   ],
-  "id": "makara-mao"
+  "id": "makara-mao",
+  "elsewhere": [
+   "d3541118fd",
+   "783658886a",
+   "cb77395f01",
+   "fd80142933",
+   "d7378efd66",
+   "686d9980f9"
+  ]
  },
  {
   "name": "Sarot Srang",
@@ -5439,7 +5512,10 @@
    2023,
    2024
   ],
-  "id": "raksmey-phann"
+  "id": "raksmey-phann",
+  "elsewhere": [
+   "1785cf9b83"
+  ]
  },
  {
   "name": "Virbora Ny",
@@ -5663,7 +5739,12 @@
    2025,
    2026
   ],
-  "id": "hongly-va"
+  "id": "hongly-va",
+  "elsewhere": [
+   "cb77395f01",
+   "fd80142933",
+   "d7378efd66"
+  ]
  },
  {
   "name": "Phang Chhay",
@@ -6598,7 +6679,16 @@
    2026,
    2026
   ],
-  "id": "kimchheang-chhea"
+  "id": "kimchheang-chhea",
+  "elsewhere": [
+   "b6dbb1f085",
+   "17bdd4420a",
+   "7f140a42fa",
+   "f525a85b79",
+   "839744bf98",
+   "010676ea63",
+   "8e7de7257e"
+  ]
  },
  {
   "name": "Kimhak Dy",
@@ -7355,7 +7445,10 @@
    2026,
    2026
   ],
-  "id": "ranysakol-thuon"
+  "id": "ranysakol-thuon",
+  "elsewhere": [
+   "3ce6a4c869"
+  ]
  },
  {
   "name": "Rotha Pho",
@@ -8323,7 +8416,10 @@
    2020,
    2026
   ],
-  "id": "dinesh-kumar-karthikeyan"
+  "id": "dinesh-kumar-karthikeyan",
+  "elsewhere": [
+   "6fad579eff"
+  ]
  },
  {
   "name": "Rany Sam",
@@ -8843,7 +8939,22 @@
    2023,
    2025
   ],
-  "id": "prohim-tam"
+  "id": "prohim-tam",
+  "elsewhere": [
+   "4d56091104",
+   "4c235cf614",
+   "92ba9fccac",
+   "04633b1f61",
+   "46e37c3a39",
+   "90e648c7ad",
+   "7fd38a66b4",
+   "62ee51e381",
+   "e3df5cd904",
+   "54566e5d52",
+   "a06efe91e9",
+   "385847adcb",
+   "4c178b45d9"
+  ]
  },
  {
   "name": "Sarin Sok",
@@ -9996,7 +10107,64 @@
    2023,
    2026
   ],
-  "id": "sakirin-tam"
+  "id": "sakirin-tam",
+  "elsewhere": [
+   "568a6d9229"
+  ]
+ },
+ {
+  "name": "Sophea Prum",
+  "orcid": "0000-0002-4171-2595",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "camtech",
+    "start": 2023,
+    "url": "https://doi.org/10.1109/skima59232.2023.10387355"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "camtech",
+   "country": "KH",
+   "since": 2025,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "camtech"
+  ],
+  "pages": [],
+  "works": [
+   "8ad466bee8",
+   "6e63c2ea3b",
+   "ec65ecb85d",
+   "d8e69b1476"
+  ],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "vision"
+  ],
+  "years": [
+   2023,
+   2025
+  ],
+  "id": "sophea-prum",
+  "elsewhere": [
+   "cb177776ad",
+   "c8e75145fc",
+   "a7f70ecc7a",
+   "03ab35eb13",
+   "f28b2f7bef",
+   "93506259c0",
+   "2cff361f60",
+   "b341a4d00e",
+   "b8cf63856c",
+   "052db1ba47",
+   "4bd4eb4738",
+   "3d9e4048be"
+  ]
  },
  {
   "name": "Sotheany Nou",
@@ -10045,7 +10213,12 @@
    2025,
    2026
   ],
-  "id": "sotheany-nou"
+  "id": "sotheany-nou",
+  "elsewhere": [
+   "53dee6fff0",
+   "51d1ba27bd",
+   "875730ca54"
+  ]
  },
  {
   "name": "Vantha Chhoeum",
@@ -11853,6 +12026,43 @@
   "id": "kheang-seng"
  },
  {
+  "name": "Kimsreng Lim",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "camtech",
+    "start": 2025,
+    "url": "https://doi.org/10.1109/skima66621.2025.11155642"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "camtech",
+   "country": "KH",
+   "since": 2025,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "camtech"
+  ],
+  "pages": [],
+  "works": [
+   "8ad466bee8",
+   "6e63c2ea3b"
+  ],
+  "khmer_works": 0,
+  "areas": [
+   "ml"
+  ],
+  "years": [
+   2025,
+   2025
+  ],
+  "id": "kimsreng-lim"
+ },
+ {
   "name": "Kimtho Po",
   "orcid": "",
   "evidence": [
@@ -11985,7 +12195,12 @@
    2023,
    2026
   ],
-  "id": "lihour-nov"
+  "id": "lihour-nov",
+  "elsewhere": [
+   "2eaad4cd85",
+   "4084baf5d8",
+   "b2f30b0e76"
+  ]
  },
  {
   "name": "Ly Tong",
@@ -12430,6 +12645,43 @@
   "id": "sam-ean-lay"
  },
  {
+  "name": "Sarin Sereyvatha",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "npic",
+    "start": 2012,
+    "url": "https://doi.org/10.1109/icsengt.2012.6339355"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "npic",
+   "country": "KH",
+   "since": 2018,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "npic"
+  ],
+  "pages": [],
+  "works": [
+   "669892cbac",
+   "060785bca9"
+  ],
+  "khmer_works": 0,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2012,
+   2018
+  ],
+  "id": "sarin-sereyvatha"
+ },
+ {
   "name": "Sarith Chiv",
   "orcid": "0009-0000-0239-5307",
   "evidence": [
@@ -12638,7 +12890,16 @@
    2026,
    2026
   ],
-  "id": "shad-khan"
+  "id": "shad-khan",
+  "elsewhere": [
+   "105d5aa843",
+   "a40f129110",
+   "1dbdbb33f2",
+   "bb8d11e1a7",
+   "446d910227",
+   "b1cd05ba65",
+   "d4b914ff21"
+  ]
  },
  {
   "name": "Sieb Chanchamnan",
@@ -13081,44 +13342,6 @@
    2026
   ],
   "id": "sophat-phon"
- },
- {
-  "name": "Sophea Prum",
-  "orcid": "0000-0002-4171-2595",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "camtech",
-    "start": 2023,
-    "url": "https://doi.org/10.1109/skima59232.2023.10387355"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "camtech",
-   "country": "KH",
-   "since": 2023,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "camtech"
-  ],
-  "pages": [],
-  "works": [
-   "ec65ecb85d",
-   "d8e69b1476"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2023,
-   2023
-  ],
-  "id": "sophea-prum"
  },
  {
   "name": "Sophin Chheng",
@@ -15933,7 +16156,10 @@
    2023,
    2023
   ],
-  "id": "koksal-chou"
+  "id": "koksal-chou",
+  "elsewhere": [
+   "4d93c21b2c"
+  ]
  },
  {
   "name": "Kosal Dharany",
@@ -16012,7 +16238,10 @@
    2023,
    2023
   ],
-  "id": "kosorl-thourn"
+  "id": "kosorl-thourn",
+  "elsewhere": [
+   "830041ba9b"
+  ]
  },
  {
   "name": "Kristin Schuster",
@@ -19750,42 +19979,6 @@
   "id": "saren-sovann"
  },
  {
-  "name": "Sarin Sereyvatha",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "npic",
-    "start": 2012,
-    "url": "https://doi.org/10.1109/icsengt.2012.6339355"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "npic",
-   "country": "KH",
-   "since": 2012,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "npic"
-  ],
-  "pages": [],
-  "works": [
-   "060785bca9"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2012,
-   2012
-  ],
-  "id": "sarin-sereyvatha"
- },
- {
   "name": "Sarom Mok",
   "orcid": "0009-0006-4748-4788",
   "evidence": [
@@ -21737,7 +21930,10 @@
    2016,
    2016
   ],
-  "id": "sovann-chen"
+  "id": "sovann-chen",
+  "elsewhere": [
+   "018f91af1d"
+  ]
  },
  {
   "name": "Sovann En",
@@ -21773,7 +21969,10 @@
    2024,
    2024
   ],
-  "id": "sovann-en"
+  "id": "sovann-en",
+  "elsewhere": [
+   "44148030e4"
+  ]
  },
  {
   "name": "Sovann Prey",
@@ -22508,7 +22707,11 @@
    2025,
    2025
   ],
-  "id": "thirayu-meererksom"
+  "id": "thirayu-meererksom",
+  "elsewhere": [
+   "accd126400",
+   "edb443713e"
+  ]
  },
  {
   "name": "Thura Peou",

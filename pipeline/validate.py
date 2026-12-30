@@ -30,8 +30,10 @@ def check(outputs: dict, data: Path) -> list[str]:
         problems.append("two works share an id")
     if len({p["id"] for p in people}) != len(people):
         problems.append("two people share an id")
-    known = set(ids)
-    for w in works:
+    known, other = set(ids), {w["id"] for w in outputs["elsewhere"]}
+    if known & other:
+        problems.append("a work is both in the index and elsewhere")
+    for w in works + outputs["elsewhere"]:
         if not str(w.get("url", "")).startswith("http"):
             problems.append(f"no link: {w['title'][:60]}")
         if not 1960 <= w["year"] <= int(outputs["meta"]["built"][:4]) + 1:
@@ -43,6 +45,8 @@ def check(outputs: dict, data: Path) -> list[str]:
             problems.append(f"no evidence for the Cambodian link of {p['name']}")
         if not set(p["works"]) <= known:
             problems.append(f"{p['name']} points to a work that is not published")
+        if not set(p.get("elsewhere") or []) <= other:
+            problems.append(f"{p['name']} points to a paper from elsewhere that is not published")
     text = json.dumps(outputs, ensure_ascii=False)
     problems += [f"e-mail address in the data: {m}" for m in sorted(set(EMAIL.findall(text)))[:5]]
 

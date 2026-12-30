@@ -9,8 +9,8 @@
   "url": "https://itc.edu.kh",
   "works": 93,
   "khmer_works": 26,
-  "people": 82,
-  "alumni": 8
+  "people": 81,
+  "alumni": 9
  },
  {
   "id": "cadt",
@@ -114,6 +114,19 @@
   "alumni": 2
  },
  {
+  "id": "npic",
+  "name": "National Polytechnic Institute of Cambodia",
+  "short": "NPIC",
+  "km": "វិទ្យាស្ថានជាតិពហុបច្ចេកទេសកម្ពុជា",
+  "kind": "university",
+  "city": "Phnom Penh",
+  "url": "https://npic.edu.kh",
+  "works": 15,
+  "khmer_works": 1,
+  "people": 14,
+  "alumni": 1
+ },
+ {
   "id": "camed",
   "name": "CamEd Business School",
   "short": "CamEd",
@@ -123,19 +136,6 @@
   "works": 14,
   "khmer_works": 0,
   "people": 8,
-  "alumni": 1
- },
- {
-  "id": "npic",
-  "name": "National Polytechnic Institute of Cambodia",
-  "short": "NPIC",
-  "km": "វិទ្យាស្ថានជាតិពហុបច្ចេកទេសកម្ពុជា",
-  "kind": "university",
-  "city": "Phnom Penh",
-  "url": "https://npic.edu.kh",
-  "works": 14,
-  "khmer_works": 1,
-  "people": 14,
   "alumni": 1
  },
  {
@@ -188,6 +188,18 @@
   "alumni": 1
  },
  {
+  "id": "camtech",
+  "name": "Cambodia University of Technology and Science",
+  "short": "CamTech",
+  "kind": "university",
+  "city": "Phnom Penh",
+  "url": "https://camtech.edu.kh",
+  "works": 7,
+  "khmer_works": 1,
+  "people": 8,
+  "alumni": 0
+ },
+ {
   "id": "csuk",
   "name": "National University of Cheasim Kamchaymear",
   "short": "NUCK",
@@ -222,18 +234,6 @@
   "works": 5,
   "khmer_works": 0,
   "people": 4,
-  "alumni": 0
- },
- {
-  "id": "camtech",
-  "name": "Cambodia University of Technology and Science",
-  "short": "CamTech",
-  "kind": "university",
-  "city": "Phnom Penh",
-  "url": "https://camtech.edu.kh",
-  "works": 5,
-  "khmer_works": 1,
-  "people": 7,
   "alumni": 0
  },
  {
