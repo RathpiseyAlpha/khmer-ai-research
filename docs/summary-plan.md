@@ -14,7 +14,7 @@ The summaries are written **once, ahead of time**, and published as ordinary tex
 
 > The authors adapted an existing speech model, VoxCPM2, to Khmer and Korean with 25.5 hours of speech. They report that the score native listeners gave the Khmer voice rose from 3.85 to 4.23. Korean, which the model already spoke well, did not improve significantly.
 
-> អ្នកនិពន្ធបានបង្វឹកបន្ថែមគំរូសំឡេងដែលមានស្រាប់ឈ្មោះ VoxCPM2 សម្រាប់ភាសាខ្មែរ និងភាសាកូរ៉េ ដោយប្រើសំឡេង 25.5 ម៉ោង។ តាមការរាយការណ៍របស់ពួកគេ ពិន្ទុដែលអ្នកស្តាប់ជាម្ចាស់ភាសាបានឱ្យសំឡេងខ្មែរ កើនពី 3.85 ដល់ 4.23។ ចំណែកភាសាកូរ៉េ ដែលគំរូនេះនិយាយបានល្អស្រាប់ មិនមានការកើនឡើងគួរឱ្យកត់សម្គាល់ទេ។
+> អ្នកនិពន្ធបានបង្ហាត់បន្ថែមគំរូសំឡេងដែលមានស្រាប់ឈ្មោះ VoxCPM2 សម្រាប់ភាសាខ្មែរ និងភាសាកូរ៉េ ដោយប្រើសំឡេង 25.5 ម៉ោង។ តាមការរាយការណ៍របស់ពួកគេ ពិន្ទុដែលអ្នកស្ដាប់ជាម្ចាស់ភាសាបានដាក់ឱ្យសំឡេងខ្មែរ កើនពី 3.85 ដល់ 4.23។ ចំណែកភាសាកូរ៉េ ដែលគំរូនេះនិយាយបានល្អស្រាប់ មិនបានប្រសើរឡើងគួរឱ្យកត់សម្គាល់ទេ។
 
 ## Which summary features are worth having
 
