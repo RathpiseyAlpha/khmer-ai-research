@@ -1,0 +1,9 @@
+---
+/** An institution's logo on a white tile, because logos are drawn for white paper. Without a file: its initials. */
+import type { Institution } from '../lib/data';
+interface Props { of: Institution; big?: boolean }
+const { of: i, big } = Astro.props;
+const files = import.meta.glob<string>('../logos/*.webp', { eager: true, query: '?url', import: 'default' });
+const src = files[`../logos/${i.id}.webp`];
+---
+<span class:list={['logo', { big }]} aria-hidden="true">{src ? <img src={src} alt="" width="128" height="128" loading={big ? 'eager' : 'lazy'} decoding="async" /> : <span>{i.short}</span>}</span>

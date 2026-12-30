@@ -2,41 +2,65 @@
 import '@fontsource-variable/kantumruy-pro/index.css';
 import '../styles/site.css';
 import latin from '@fontsource-variable/kantumruy-pro/files/kantumruy-pro-latin-wght-normal.woff2?url';
-import { day, href, meta, REPO } from '../lib/data';
-interface Props { title: string; description: string; here?: string }
-const { title, description, here } = Astro.props;
-const nav = [['papers/', 'Papers'], ['theses/', 'Theses'], ['people/', 'People'], ['institutions/', 'Institutions'], ['resources/', 'Resources'], ['about/', 'About']];
-const full = here === 'home' ? 'Khmer AI Research' : `${title} | Khmer AI Research`;
+import khmer from '@fontsource-variable/kantumruy-pro/files/kantumruy-pro-khmer-wght-normal.woff2?url';
+import { meta, REPO } from '../lib/data';
+import { file, tools, twin } from '../lib/lang';
+interface Props { title: string; description: string; here?: string; oneLanguage?: boolean }
+const { title, description, here, oneLanguage } = Astro.props;
+const L = tools(Astro.url);
+const nav = ['papers', 'theses', 'people', 'institutions', 'resources', 'about'];
+const name = L.t('site.name');
+const full = here === 'home' ? name : `${title} | ${name}`;
+const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
 ---
 <!doctype html>
-<html lang="en">
+<html lang={L.lang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
+    <script is:inline>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('khmer-ai-research:color-scheme') || 'light dark'; } catch {}</script>
     <title>{full}</title>
     <meta name="description" content={description} />
     <meta property="og:title" content={full} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
-    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
-    <link rel="icon" href={href('icon.svg')} type="image/svg+xml" />
-    <link rel="alternate" type="application/atom+xml" title="New papers" href={href('feed.xml')} />
+    <meta property="og:locale" content={L.lang === 'km' ? 'km_KH' : 'en_GB'} />
+    {!oneLanguage && <Fragment>
+      <link rel="canonical" href={url(L.lang)} />
+      <link rel="alternate" hreflang="en" href={url('en')} />
+      <link rel="alternate" hreflang="km" href={url('km')} />
+      <link rel="alternate" hreflang="x-default" href={url('en')} />
+    </Fragment>}
+    <link rel="icon" href={file('icon.svg')} type="image/svg+xml" />
+    <link rel="alternate" type="application/atom+xml" title={L.t('foot.feed')} href={file('feed.xml')} />
     <link rel="preload" href={latin} as="font" type="font/woff2" crossorigin />
+    {L.lang === 'km' && <link rel="preload" href={khmer} as="font" type="font/woff2" crossorigin />}
   </head>
   <body>
     <header class="top">
-      <a class="skip" href="#main">Skip to the content</a>
-      <a class="name" href={href('')}>Khmer AI Research</a>
-      <nav aria-label="Main">
-        <ul>{nav.map(([path, label]) => <li><a href={href(path)} aria-current={here === path ? 'page' : undefined}>{label}</a></li>)}</ul>
+      <a class="skip" href="#main">{L.t('nav.skip')}</a>
+      <a class="name" href={L.href('')}>{name}</a>
+      <nav aria-label={L.t('nav.label')}>
+        <ul>{nav.map((id) => <li><a href={L.href(`${id}/`)} aria-current={here === `${id}/` ? 'page' : undefined}>{L.t(`nav.${id}`)}</a></li>)}</ul>
       </nav>
+      <div class="switches">
+        {L.lang === 'km'
+          ? <a href={oneLanguage ? file('') : twin(Astro.url, 'en')} lang="en" hreflang="en" data-twin>English</a>
+          : <a href={oneLanguage ? file('km/') : twin(Astro.url, 'km')} lang="km" hreflang="km" data-twin>ភាសាខ្មែរ</a>}
+        <button type="button" class="theme" data-theme-switch>
+          <span class="to-bright" title={L.t('theme.bright')}><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.25" /><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3 7 7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" /></svg><span class="visually-hidden">{L.t('theme.bright')}</span></span>
+          <span class="to-dark" title={L.t('theme.dark')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z" /></svg><span class="visually-hidden">{L.t('theme.dark')}</span></span>
+        </button>
+      </div>
     </header>
     <main id="main"><slot /></main>
+    <a class="up" href="#top" data-up aria-label={L.t('top')} title={L.t('top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" /></svg></a>
     <footer class="foot">
-      <p>Updated {day(meta.built)}</p>
-      <p><a href={href('feed.xml')}>Feed of new papers</a></p>
-      <p><a href={`${REPO}/issues/new`}>Report a mistake or ask to be removed</a></p>
+      <p>{L.t('foot.updated', { day: L.day(meta.built) })}</p>
+      <p><a href={file('feed.xml')}>{L.t('foot.feed')}</a></p>
+      <p><a href={`${REPO}/issues/new`}>{L.t('foot.report')}</a></p>
     </footer>
   </body>
 </html>
+<script>import '../scripts/switches';</script>

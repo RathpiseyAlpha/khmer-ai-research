@@ -1,0 +1,34 @@
+---
+import Page from '../../../layouts/Page.astro';
+import PersonRow from '../../../components/PersonRow.astro';
+import ListTools from '../../../components/ListTools.astro';
+import Pages from '../../../components/Pages.astro';
+import Pick from '../../../components/Pick.astro';
+import { institutions, people } from '../../../lib/data';
+import { routes, tools } from '../../../lib/lang';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const countries = [...new Set(people.map((p) => p.now.country).filter((c) => c && c !== 'KH') as string[])].sort((a, b) => L.byText(L.country(a), L.country(b)));
+const places = institutions.map((i) => [i.id, L.inst(i.id)!] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
+const study = ['phd-abroad', 'phd-now', 'phd-cambodia', 'master-abroad', 'master-cambodia', 'master-now'];
+---
+<Page title={t('people.title')} here="people/" description={t('people.desc')}>
+  <header class="head">
+    <h1>{t('people.title')}</h1>
+    <p>{t('people.lead')} <a href={L.href('about/#people')}>{t('people.how')}</a></p>
+  </header>
+  <form class="controls" data-list="#people" role="search">
+    <input type="search" name="q" aria-label={t('find.people')} placeholder={t('hint.people')} autocomplete="off" />
+    <Pick name="group" label={t('pick.group')} all={t('pick.group.all')} w={8} options={['cambodia', 'abroad', 'international'].map((k) => [k, t(`pick.group.${k}`)])} />
+    <Pick name="study" label={t('pick.study')} all={t('pick.study.all')} w={8} options={study.map((k) => [k, t(`study.${k}`)])} />
+    <Pick name="inst" label={t('pick.inst')} all={t('pick.inst.all')} w={9.75} options={places.map(([k, v]) => [k, v])} />
+    <Pick name="country" label={t('pick.country')} all={t('pick.country.all')} w={9} options={[['KH', L.country('KH')], ...countries.map((c): [string, string] => [c, L.country(c)])]} />
+    <Pick name="area" label={t('pick.area')} all={t('pick.area.all')} w={7.5} options={L.areas.map((k) => [k, L.area(k)])} />
+    <Pick name="sort" label={t('sort')} w={10} options={[['khmerworks-down', t('sort.khmerworks')], ['works-down', t('sort.works')], ['name-up', t('sort.name')]]} />
+  </form>
+  <ListTools count={people.length} of="people" />
+  <ul class="rows persons" id="people">{people.map((p) => <PersonRow person={p} />)}</ul>
+  <Pages />
+</Page>
+<script>import '../../../scripts/list';</script>

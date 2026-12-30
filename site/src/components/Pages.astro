@@ -1,0 +1,6 @@
+---
+/** Page links under a list. The list script fills them in; without it the whole list is on the page. */
+import { tools } from '../lib/lang';
+const L = tools(Astro.url);
+---
+<nav class="pages" aria-label={L.t('pages.label')} data-pages data-go={L.t('pages.go', { n: '{n}' })} data-prev={L.t('pages.prev')} data-next={L.t('pages.next')} hidden></nav>

@@ -10,3 +10,10 @@ Read `README.md` first: it explains the pipeline, the curated files and publishi
 - One colour has one meaning on the site: lotus marks work about the Khmer language. Do not use it for decoration.
 - Filters are named after `data-*` attributes on the rows (`site/src/scripts/list.ts`), so a new filter needs a control and an attribute, no script.
 - Layout rules: no sideways scrolling at any width, one row of controls on desktop, pages use the full width. Check 1920, 1366, 1280, 768 and 375 px, light and dark.
+- The site speaks English (`/`) and Khmer (`/km/`) from the same page files (`site/src/pages/[...lang]/`). Every text is a pair in `site/src/lib/strings.ts`; a page asks for `tools(Astro.url)` and uses `L.t('key')`. A missing text stops the build; a new word from the data (task, city, role) falls back to English and does not.
+- Text from the sources keeps its own language: mark it with `L.as(text)` or `<Term>`. People's names are never written in Khmer unless they did so themselves, and an institution's `km` name is added only after reading it on the institution's own website.
+- Option values and `data-*` keys stay in English in both languages, so a filtered address means the same on both sides.
+- Dropdowns go through `Pick.astro`; `w` is the width (rem) that keeps the resting label whole. The arrow is drawn in CSS.
+- Lists show 25 rows a page (`SIZE` in `list.ts`). Without JavaScript the whole list is shown.
+- Logos: `site/src/logos/<id>.webp`, 224 x 224 on white, source in `curated/logos.yml`. No file means initials; never draw or guess a logo.
+- The bright and dark choice is stored under `khmer-ai-research:color-scheme`, because all sites of one GitHub account share storage.

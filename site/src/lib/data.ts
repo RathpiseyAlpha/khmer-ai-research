@@ -20,7 +20,7 @@ export interface Person {
 }
 export interface Institution { id: string; name: string; short: string; km?: string; kind: string; city: string; url?: string; works: number; khmer_works: number; people: number; alumni: number }
 export interface Resource { id: string; kind: string; name: string; owner: string; host: string; url: string; about?: string; tasks: string[]; downloads?: number; stars?: number; licence?: string; updated: string }
-export interface Lab { id: string; kind: string; inst: string; name: string; about?: string; url: string; checked: string }
+export interface Lab { id: string; kind: string; inst: string; name: string; about?: string; about_km?: string; url: string; checked: string }
 
 export const works = worksJson as unknown as Work[];
 export const people = peopleJson as unknown as Person[];
@@ -35,38 +35,10 @@ export const meta = metaJson as unknown as {
 export const workById = new Map(works.map((w) => [w.id, w]));
 export const instById = new Map(institutions.map((i) => [i.id, i]));
 
-export const AREAS: Record<string, string> = {
-  nlp: 'Language (NLP)', speech: 'Speech', vision: 'Computer vision', ml: 'Machine learning', ai: 'AI, general',
-};
-export const KINDS: Record<string, string> = {
-  article: 'Article', conference: 'Conference paper', chapter: 'Book chapter', preprint: 'Preprint', thesis: 'Thesis', book: 'Book',
-};
 export const REPO = 'https://github.com/RathpiseyAlpha/khmer-ai-research';
-
-const regions = new Intl.DisplayNames(['en'], { type: 'region' });
-export const country = (code?: string) => { try { return code ? regions.of(code) ?? code : ''; } catch { return code ?? ''; } };
-
-/** A link inside the site, whatever folder it is served from. */
-export const href = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${path.replace(/^\//, '')}`;
 
 /** Only web addresses become links: titles and addresses come from outside. */
 export const safe = (url?: string) => (url && /^https?:\/\//i.test(url) ? url : undefined);
-
-export const day = (iso: string) => {
-  const [y, m, d] = iso.split('-').map(Number);
-  if (!m) return String(y);
-  return new Intl.DateTimeFormat('en-GB', { year: 'numeric', month: 'short', ...(d ? { day: 'numeric' } : {}), timeZone: 'UTC' }).format(Date.UTC(y, m - 1, d || 1));
-};
-
-export const placeOf = (p: Person) => {
-  const org = p.now.kh && p.now.kh !== 'other-kh' ? instById.get(p.now.kh)?.name ?? p.now.org : p.now.org;
-  return { org: org ?? '', country: country(p.now.country) };
-};
-
-const DEGREE: Record<string, string> = { phd: 'PhD', master: "Master's", bachelor: "Bachelor's" };
-export const degreeName = (d: Degree) => DEGREE[d.degree] ?? 'Degree';
-export const span = (from?: number, to?: number, ongoing = false) =>
-  from && to ? (from === to ? `${from}` : `${from} to ${to}`) : to ? `${to}` : from ? (ongoing ? `since ${from}` : `from ${from}`) : '';
 
 /** Filter words for the People page: phd-abroad, phd-now, master-abroad ... */
 export const studyTags = (p: Person) => {

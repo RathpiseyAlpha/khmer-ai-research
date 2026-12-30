@@ -8,7 +8,10 @@
 }
 
 :root {
+  /* Follows the device until the reader picks a side; the script in the head keeps the meta tag right. */
   color-scheme: light dark;
+  &:has(> head > meta[name='color-scheme'][content='light']) { color-scheme: light; }
+  &:has(> head > meta[name='color-scheme'][content='dark']) { color-scheme: dark; }
   /* One colour with one meaning: lotus is work about the Khmer language. */
   --lotus: light-dark(#b01657, #ff8db8);
   --paper: light-dark(#ffffff, #17131b);
@@ -30,7 +33,13 @@
   h1 { font-weight: 300; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3.4rem); line-height: 1.14; letter-spacing: -0.02em; text-wrap: balance; }
   h2 { font-weight: 500; font-size: 1.25rem; line-height: 1.3; }
   h3 { font-weight: 500; font-size: 1rem; }
+  /* Khmer stacks marks above and below the letters, so its lines need more room. */
+  html:lang(km) { font-size: 106.25%; }
   :lang(km) { line-height: 1.8; letter-spacing: 0; }
+  :lang(en) { line-height: 1.55; }
+  h1:lang(km) { font-size: clamp(1.6rem, 1.1rem + 2vw, 2.7rem); line-height: 1.6; }
+  h1:lang(en) { line-height: 1.14; }
+  h2:lang(km), h3:lang(km) { line-height: 1.7; }
   a { color: inherit; text-decoration-color: var(--mark); text-decoration-thickness: 1px; text-underline-offset: 0.22em; overflow-wrap: anywhere; }
   a:hover { text-decoration-color: currentColor; }
   :focus-visible { outline: 2px solid var(--lotus); outline-offset: 3px; border-radius: 2px; }
@@ -48,22 +57,60 @@
   .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 2rem; padding: 1.25rem var(--gutter); }
   .top .name { font-weight: 600; text-decoration: none; margin-inline-end: auto; }
   .top nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
-  .top nav a { display: inline-block; padding-block: 0.3rem; text-decoration: none; color: var(--quiet); }
+  .top nav a { display: inline-block; padding-block: 0.3rem; border-block-end: 2px solid transparent; text-decoration: none; color: var(--quiet); }
   .top nav a:hover { color: var(--ink); }
-  .top nav a[aria-current] { color: var(--ink); box-shadow: 0 2px 0 var(--ink); }
+  .top nav a[aria-current] { color: var(--ink); border-color: currentColor; }
+  .switches { display: flex; align-items: center; gap: 0.75rem; }
+  .switches a { padding-block: 0.3rem; color: var(--quiet); text-decoration: none; white-space: nowrap; }
+  .switches a:hover { color: var(--ink); }
+  .theme { display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; margin-inline-end: -0.6rem; padding: 0; background: none; border: 0; border-radius: 4px; color: var(--quiet); cursor: pointer; }
+  .theme:hover { color: var(--ink); background: var(--wash); }
+  .theme svg { display: block; inline-size: 1.35rem; block-size: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  /* The button names what it will do: bright while the page is dark, dark while it is bright. */
+  .to-bright { display: none; }
+  :root:has(> head > meta[name='color-scheme'][content='dark']) { .to-bright { display: block; } .to-dark { display: none; } }
+  @media (prefers-color-scheme: dark) { :root:has(> head > meta[name='color-scheme'][content='light dark']) { .to-bright { display: block; } .to-dark { display: none; } } }
+  @media (scripting: none) { .theme { display: none; } }
+
   .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding: 1.5rem var(--gutter); border-top: 1px solid var(--line); color: var(--quiet); font-size: 0.9375rem; }
 
   .head { display: grid; gap: 0.75rem; margin-bottom: 2rem; }
   .head p { color: var(--quiet); font-size: 1.0625rem; }
 
   /* One row of controls. They wrap; the page never scrolls sideways. */
-  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-bottom: 1rem; }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
   .controls input[type='search'], .controls select, .find input { min-height: 2.75rem; padding: 0.4rem 0.75rem; background: var(--paper); border: 1px solid var(--edge); border-radius: 4px; min-width: 0; }
-  .controls input[type='search'] { flex: 2 1 13rem; }
-  .controls select { flex: 1 1 7.75rem; max-width: 18rem; text-overflow: ellipsis; }
+  .controls input[type='search'] { flex: 2 1 10.5rem; }
+  /* Our own arrow, drawn in the page's colours, so that it keeps its distance from the edge in every browser. */
+  .controls select { appearance: none; flex: 1 1 var(--w, 9rem); max-width: 18rem; padding-inline: 0.65rem 2rem; text-overflow: ellipsis; cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--quiet) 50%), linear-gradient(135deg, var(--quiet) 50%, transparent 50%);
+    background-size: 0.35rem 0.35rem; background-repeat: no-repeat;
+    background-position: right 1.1rem top 55%, right 0.75rem top 55%; }
+  .controls select:hover, .controls input[type='search']:hover, .find input:hover { border-color: var(--quiet); }
+  .controls select:lang(km) { flex-basis: calc(var(--w, 9rem) * 0.92); }
+  .controls option { background: var(--paper); color: var(--ink); }
   .controls label.check { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; }
   .controls input[type='checkbox'] { inline-size: 1.15rem; block-size: 1.15rem; }
   .tally { color: var(--quiet); margin-bottom: 0.5rem; min-height: 1.55em; }
+  .tally:focus { outline: none; }
+  .pages { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  .pages[hidden] { display: none; }
+  .pages a, .pages span { display: grid; place-items: center; min-inline-size: 2.75rem; min-block-size: 2.75rem; padding-inline: 0.6rem; border-radius: 4px; text-decoration: none; font-variant-numeric: tabular-nums; }
+  .pages a:hover { background: var(--wash); }
+  .pages a[aria-current] { background: var(--ink); color: var(--paper); }
+  .pages span { color: var(--quiet); }
+  .up { position: fixed; inset: auto max(0.75rem, calc((var(--gutter) - 2.75rem) / 2)) 1.25rem auto; z-index: 1; display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem;
+    border: 1px solid var(--edge); border-radius: 50%; background: var(--paper); color: var(--ink); opacity: 0; visibility: hidden; transition: opacity 0.15s, visibility 0.15s; }
+  .up.on { opacity: 1; visibility: visible; }
+  .up:hover { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .up svg { inline-size: 1.2rem; block-size: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* A logo sits on white in both modes, because logos are drawn for white paper. */
+  .logo { display: grid; place-items: center; inline-size: 3.25rem; block-size: 3.25rem; padding: 0.25rem; background: #fff; border-radius: 4px; overflow: hidden; }
+  .logo.big { inline-size: 6.5rem; block-size: 6.5rem; padding: 0.5rem; }
+  .logo img { inline-size: 100%; block-size: 100%; object-fit: contain; }
+  .logo > span { color: #665d6e; font-size: 0.8125rem; font-weight: 600; line-height: 1.1; text-align: center; overflow-wrap: anywhere; }
+  .logo.big > span { font-size: 1.375rem; }
   .plain { background: none; border: 0; padding: 0.25rem 0; text-decoration: underline; text-underline-offset: 0.22em; cursor: pointer; }
   .none { padding: 2.5rem 0; border-top: 1px solid var(--line); }
 
@@ -74,6 +121,7 @@
   .rows .title { font-weight: 500; font-size: 1.0625rem; line-height: 1.4; }
   .rows .title a { text-decoration-color: transparent; }
   .rows .title a:hover { text-decoration-color: currentColor; }
+  .rows .title p { font-size: 1rem; font-weight: 400; }
   .rows .by { color: var(--quiet); }
   .rows .by a { color: var(--ink); }
   .is-khmer { display: inline-block; inline-size: 0.6rem; block-size: 0.6rem; border-radius: 50%; background: var(--lotus); margin-inline-end: 0.5rem; }
@@ -90,23 +138,27 @@
   @media (min-width: 62rem) {
     .papers > li { grid-template-columns: 6.5rem minmax(0, 1fr) minmax(0, 17rem) minmax(0, 12rem); }
     .papers.narrow > li { grid-template-columns: minmax(0, 1fr); }
-    .persons > li { grid-template-columns: minmax(0, 15rem) minmax(0, 1.3fr) minmax(0, 1.3fr) minmax(0, 1fr) 7rem; }
-    .places > li { grid-template-columns: minmax(0, 1fr) 9rem 6rem 6rem 6rem 6rem; }
+    .persons > li { grid-template-columns: minmax(0, 15rem) minmax(0, 1.3fr) minmax(0, 1.3fr) minmax(0, 1fr) 8.25rem; }
+    .places > li { grid-template-columns: 3.25rem minmax(0, 1fr) 9rem 5.5rem 5.5rem 6.5rem 7rem; align-items: center; }
     .things > li { grid-template-columns: 5rem minmax(0, 1fr) minmax(0, 16rem) 8rem 8rem; }
     .two { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
     .even { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .papers:not(.narrow) .when { order: -1; }
   }
+  /* On a narrow screen the switches stay beside the name, and the menu gets its own row. */
   @media (max-width: 61.99rem) {
+    .top { gap: 0.25rem 1rem; }
+    .top nav { order: 1; flex-basis: 100%; }
     .controls input[type='search'] { flex-basis: 100%; }
     .controls select { flex: 1 1 9rem; max-width: none; }
     .places .cell::before, .things .cell::before { content: attr(data-label) ' '; color: var(--quiet); }
-    .places > li { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .places .title { grid-column: 1 / -1; }
+    .places > li { grid-template-columns: 3.25rem repeat(2, minmax(0, 1fr)); align-items: start; }
+    .places .logo { grid-row: 1 / span 4; }
+    .places .title { grid-column: 2 / -1; }
     .column-names { display: none !important; }
   }
   .column-names { display: grid; gap: 0 var(--gap); color: var(--quiet); padding-bottom: 0.5rem; }
-  @media (min-width: 62rem) { .column-names.for-places { grid-template-columns: minmax(0, 1fr) 9rem 6rem 6rem 6rem 6rem; } }
+  @media (min-width: 62rem) { .column-names.for-places { grid-template-columns: 3.25rem minmax(0, 1fr) 9rem 5.5rem 5.5rem 6.5rem 7rem; align-items: end; } .column-names .wide { grid-column: 1 / span 2; } }
 }
 @media (prefers-reduced-motion: no-preference) { :root { scroll-behavior: smooth; } }
-@media (forced-colors: active) { .is-khmer, .plot b { forced-color-adjust: none; } }
+@media (forced-colors: active) { .is-khmer, .plot b { forced-color-adjust: none; } .controls select { appearance: auto; background-image: none; padding-inline-end: 0.75rem; } }

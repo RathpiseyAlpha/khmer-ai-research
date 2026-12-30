@@ -1,0 +1,7 @@
+---
+/** A name or title from outside, marked with its own language when that differs from the page. */
+import type { Words } from '../lib/lang';
+interface Props { of: Words }
+const { of } = Astro.props;
+---
+{of.lang ? <span lang={of.lang}>{of.text}</span> : of.text}

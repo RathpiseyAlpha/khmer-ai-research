@@ -3221,31 +3221,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "c383125d1a",
-  "title": "Cambodia's Green Ledger: ecological transition pathways for waste, water, energy and forests — a pre-feasibility study",
-  "year": 2026,
-  "date": "2026-09-29",
-  "kind": "article",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "areas": [
-   "ai"
-  ],
-  "khmer": true,
-  "basis": "khmer",
-  "authors": [
-   {
-    "name": "Louis Robert Bouille"
-   }
-  ],
-  "url": "https://doi.org/10.5281/zenodo.23038576",
-  "doi": "10.5281/zenodo.23038576",
-  "pdf": "https://zenodo.org/records/23268809/files/Zero_budget_moves_extract_rev2.4.pdf",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "074133efd8",
   "title": "THA: Weighted Finite-State Text Normalization and Inverse Text Normalization for Khmer",
   "year": 2026,
@@ -7998,36 +7973,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "6fa28ccf28",
-  "title": "Diaspora-to-Cambodia Gratitude Remittance: An Economic-Anthropological Account of Ritualized Cross-Border Gratitude Flow",
-  "year": 2026,
-  "date": "2026-05-22",
-  "kind": "article",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "areas": [
-   "ai"
-  ],
-  "khmer": true,
-  "basis": "khmer",
-  "authors": [
-   {
-    "name": "Thon Ly",
-    "person": "thon-ly"
-   },
-   {
-    "name": "Aquarius",
-    "person": "aquarius"
-   }
-  ],
-  "url": "https://doi.org/10.5281/zenodo.23084946",
-  "doi": "10.5281/zenodo.23084946",
-  "pdf": "https://zenodo.org/records/23955638/files/diaspora-cambodia-remittance.pdf",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "5f32788db8",
   "title": "Smart Agriculture and Explainable Artificial Intelligence: A Case Study of Cambodia",
   "year": 2026,
@@ -10858,37 +10803,6 @@
   "doi": "10.3390/futuretransp6010039",
   "pdf": "https://www.mdpi.com/2673-7590/6/1/39/pdf?version=1770793463",
   "cited": 2,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "ba1243da12",
-  "title": "Structural Barriers, Community Participation, and Sustainable Tourism Development: A Mixed-Methods Study of the Khmer Ok Om Bok Festival",
-  "year": 2026,
-  "date": "2026-02-02",
-  "kind": "article",
-  "venue": "International Journal of Research and Innovation in Social Science",
-  "areas": [
-   "nlp"
-  ],
-  "khmer": true,
-  "basis": "khmer",
-  "authors": [
-   {
-    "name": "Thị Nhã Trúc Lê",
-    "abroad": [
-     "VN"
-    ]
-   },
-   {
-    "name": "Le Xuan Quynh"
-   }
-  ],
-  "url": "https://doi.org/10.47772/ijriss.2026.10100237",
-  "doi": "10.47772/ijriss.2026.10100237",
-  "pdf": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss1-pg3027-3041-202602_pdf.pdf",
   "sources": [
    "openalex"
   ],

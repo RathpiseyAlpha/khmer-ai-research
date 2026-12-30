@@ -5,6 +5,7 @@
   "inst": "itc",
   "name": "Lab of Computer Vision and Natural Language Processing",
   "about": "Khmer ancient script and handwriting recognition, air-written Khmer characters, crop disease detection.",
+  "about_km": "ការសម្គាល់អក្សរខ្មែរបុរាណ និងអក្សរសរសេរដៃ អក្សរខ្មែរសរសេរក្នុងខ្យល់ និងការរកជំងឺដំណាំ។",
   "url": "https://sites.google.com/view/graduate-school-of-itc/programs/master-programs/computer-science",
   "checked": "2026-12-30"
  },
@@ -14,6 +15,7 @@
   "inst": "cadt",
   "name": "Khmer NLP research team",
   "about": "Khmer machine translation, text recognition, text to speech and speech to text.",
+  "about_km": "ការបកប្រែភាសាខ្មែរដោយម៉ាស៊ីន ការសម្គាល់អក្សរ ការបំប្លែងអត្ថបទទៅជាសំឡេង និងសំឡេងទៅជាអត្ថបទ។",
   "url": "https://www.cadt.edu.kh/research/nlp/",
   "checked": "2026-12-30"
  },
@@ -23,6 +25,7 @@
   "inst": "cadt",
   "name": "Institute of Digital Research and Innovation (IDRI)",
   "about": "Khmer NLP, data science and AI, robotics and IoT.",
+  "about_km": "NLP ភាសាខ្មែរ វិទ្យាសាស្ត្រទិន្នន័យ និង AI មនុស្សយន្ត និង IoT។",
   "url": "https://idri.edu.kh/?p=20",
   "checked": "2026-12-30"
  },
@@ -32,6 +35,7 @@
   "inst": "camtech",
   "name": "AI Lab for Education",
   "about": "AI in education, started in December 2022.",
+  "about_km": "AI ក្នុងវិស័យអប់រំ ចាប់ផ្តើមនៅខែធ្នូ ឆ្នាំ 2022។",
   "url": "https://camtech.edu.kh/ai-lab/",
   "checked": "2026-12-30"
  },
@@ -41,6 +45,7 @@
   "inst": "itc",
   "name": "Master of Computer Science",
   "about": "Machine learning, computer vision, natural language processing and information security. Taught in English.",
+  "about_km": "ការរៀនរបស់ម៉ាស៊ីន ចក្ខុវិស័យកុំព្យូទ័រ ការដំណើរការភាសាធម្មជាតិ និងសន្តិសុខព័ត៌មាន។ បង្រៀនជាភាសាអង់គ្លេស។",
   "url": "https://sites.google.com/view/graduate-school-of-itc/programs/master-programs/computer-science",
   "checked": "2026-12-30"
  },
@@ -50,6 +55,7 @@
   "inst": "cadt",
   "name": "Master of Computer Science, AI and Data Science",
   "about": "For research or industry, with PhD scholarships listed among its benefits.",
+  "about_km": "សម្រាប់ការស្រាវជ្រាវ ឬឧស្សាហកម្ម ដោយមានអាហារូបករណ៍ថ្នាក់បណ្ឌិតក្នុងចំណោមអត្ថប្រយោជន៍។",
   "url": "https://graduate-school.cadt.edu.kh/",
   "checked": "2026-12-30"
  },

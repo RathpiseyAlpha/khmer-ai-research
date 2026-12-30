@@ -1,0 +1,62 @@
+---
+import Page from '../../../layouts/Page.astro';
+import PaperRow from '../../../components/PaperRow.astro';
+import Term from '../../../components/Term.astro';
+import { instById, people, REPO, safe, workById, type Evidence, type Person } from '../../../lib/data';
+import { routes, tools } from '../../../lib/lang';
+export const getStaticPaths = () => routes().flatMap(({ params }) => people.map((person) => ({ params: { ...params, id: person.id }, props: { person } })));
+interface Props { person: Person }
+const { person: p } = Astro.props;
+const L = tools(Astro.url);
+const { t } = L;
+const at = L.place(p);
+const list = p.works.map((id) => workById.get(id)!);
+const orgOf = (e: Evidence) => (e.kh === 'other-kh' ? { text: t('person.address') } : L.inst(e.kh) ?? L.words(e.kh ?? e.org ?? ''));
+const SAY: Record<string, string> = { education: 'person.studied', employment: 'person.worked', paper: 'person.signed' };
+const when = (e: Evidence) => (e.type === 'paper' ? `${e.start ?? ''}` : L.span(e.start, e.end));
+const from = p.now.basis && ['orcid', 'paper', 'thesis'].includes(p.now.basis) ? (p.now.basis === 'paper' ? t('person.from.paper', { year: p.now.since ?? '' }) : t(`person.from.${p.now.basis}`)) : '';
+const site = p.kh.filter((i) => instById.has(i));
+const says = p.evidence.map((e) => ({ e, org: orgOf(e), text: SAY[e.type] ? L.around(SAY[e.type], 'org') : undefined }));
+---
+<Page title={p.name} description={t('person.desc', { name: p.name, areas: p.areas.map(L.area).join(', ') })}>
+  <header class="head">
+    <h1 lang={L.as(p.name)}>{p.name}</h1>
+    <p>{p.now.role && <><Term of={L.role(p.now.role)} />, </>}{at.org.text && <Term of={at.org} />}{at.country && at.country !== at.org.text && `${at.org.text ? ', ' : ''}${at.country}`}{from && ` (${from})`}</p>
+    <p class="links">
+      {p.orcid && <a href={`https://orcid.org/${p.orcid}`}>ORCID</a>}
+      {p.pages.map((x) => <a href={safe(x.url)} lang={L.as(x.label)}>{x.label}</a>)}
+      {site.map((i) => <a href={L.href(`institutions/${i}/`)}><Term of={L.inst(i)!} /></a>)}
+    </p>
+  </header>
+  <div class="two">
+    <section class="block" aria-labelledby="papers">
+      <h2 id="papers">{L.count('count.papers', list.length)}{p.khmer_works > 0 && `, ${t('count.khmer', { n: p.khmer_works })}`}</h2>
+      <ul class="rows papers narrow">{list.map((w) => <PaperRow work={w} self={p.id} />)}</ul>
+    </section>
+    <div class="stack side">
+      {p.degrees.length > 0 && (
+        <section class="block" aria-labelledby="degrees">
+          <h2 id="degrees">{t('person.degrees')}</h2>
+          <ul class="facts">{p.degrees.map((d) => (
+            <li><p>{L.degree(d)}{d.unit && <>, <Term of={L.words(d.unit)} /></>}</p><p class="quiet"><Term of={L.words(d.org)} />{d.country && `, ${L.country(d.country)}`} {L.span(d.start, d.end, d.status === 'ongoing')}</p>
+              {d.thesis && workById.get(d.thesis) && <p><a href={safe(workById.get(d.thesis)!.url)}>{t('person.thesis')}</a></p>}</li>))}
+          </ul>
+        </section>
+      )}
+      <section class="block" aria-labelledby="why">
+        <h2 id="why">{t('person.why')}</h2>
+        <ul class="facts">
+          {says.length ? says.map(({ e, org, text }) => {
+            const url = safe(e.url);
+            return <li><p>{text ? <>{url ? <a href={url}>{text[0]}<Term of={org} />{text[1]}</a> : <>{text[0]}<Term of={org} />{text[1]}</>}</> : url ? <a href={url}>{e.org ?? t('person.hand')}</a> : e.org ?? t('person.hand')}</p><p class="quiet num">{when(e)}</p></li>;
+          }) : <li>{t('person.wrote', { n: p.khmer_works })}</li>}
+        </ul>
+        <p class="ask"><a href={`${REPO}/issues/new?title=${encodeURIComponent(`Correct or remove: ${p.name}`)}`}>{t('person.fix')}</a></p>
+      </section>
+    </div>
+  </div>
+</Page>
+<style>
+  .side { align-content: start; }
+  .ask { padding-top: 0.75rem; border-top: 1px solid var(--line); }
+</style>

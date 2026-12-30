@@ -1,16 +1,20 @@
 ---
-import { AREAS, country, degreeName, href, instById, placeOf, studyTags, type Person } from '../lib/data';
+import Term from './Term.astro';
+import { studyTags, type Person } from '../lib/data';
+import { both, seek, tools } from '../lib/lang';
 interface Props { person: Person }
 const { person: p } = Astro.props;
-const at = placeOf(p);
+const L = tools(Astro.url);
+const at = L.place(p);
 const higher = p.degrees.filter((d) => d.degree === 'phd' || d.degree === 'master');
-const words = [p.name, at.org, at.country, ...p.kh.map((i) => `${instById.get(i)?.name} ${instById.get(i)?.short}`), ...p.degrees.map((d) => `${d.org} ${country(d.country)}`), ...p.areas.map((a) => AREAS[a])].join(' ');
+const student = p.now.role && p.group === 'abroad' && /student/i.test(p.now.role);
+const words = seek([p.name, p.now.org, both.country(p.now.country), ...p.kh.map(both.inst), ...p.degrees.map((d) => `${d.org} ${both.country(d.country)}`), ...p.areas.map(both.area)]);
 ---
-<li data-words={words.toLowerCase()} data-group={p.group} data-area={p.areas.join(' ')} data-inst={p.kh.join(' ')} data-study={studyTags(p)} data-country={p.now.country ?? ''}
+<li data-words={words} data-group={p.group} data-area={p.areas.join(' ')} data-inst={p.kh.join(' ')} data-study={studyTags(p)} data-country={p.now.country ?? ''}
     data-works={p.works.length} data-khmerworks={p.khmer_works} data-name={p.name}>
-  <h3 class="title"><a href={href(`people/${p.id}/`)}>{p.name}</a></h3>
-  <p>{p.now.role && p.group === 'abroad' && /student/i.test(p.now.role) ? `${p.now.role}, ` : ''}{at.org || <span class="quiet">Not recorded</span>}{at.country && at.country !== 'Cambodia' && <>, {at.country}</>}</p>
-  <p class="by">{higher.slice(0, 2).map((d, i) => <>{i > 0 && <br />}{degreeName(d)}{d.status === 'ongoing' ? ' in progress' : ''}, {d.org}{d.country && d.country !== 'KH' ? `, ${country(d.country)}` : ''}</>)}</p>
-  <p class="by">{p.areas.map((a) => AREAS[a]).join(', ')}</p>
-  <p class="num">{p.works.length} {p.works.length === 1 ? 'paper' : 'papers'}{p.khmer_works > 0 && <><br /><span class="is-khmer" aria-hidden="true"></span>{p.khmer_works} on Khmer</>}</p>
+  <h3 class="title"><a href={L.href(`people/${p.id}/`)} lang={L.as(p.name)}>{p.name}</a></h3>
+  <p>{student && <><Term of={L.role(p.now.role!)} />, </>}{at.org.text ? <Term of={at.org} /> : <span class="quiet">{L.t('people.unknown')}</span>}{p.now.country && p.now.country !== 'KH' && <>, {at.country}</>}</p>
+  <p class="by">{higher.slice(0, 2).map((d, i) => <>{i > 0 && <br />}{L.degree(d)}, <Term of={L.words(d.org)} />{d.country && d.country !== 'KH' ? `, ${L.country(d.country)}` : ''}</>)}</p>
+  <p class="by">{p.areas.map(L.area).join(', ')}</p>
+  <p class="num">{L.count('count.papers', p.works.length)}{p.khmer_works > 0 && <><br /><span class="is-khmer" aria-hidden="true"></span>{L.t('count.khmer', { n: p.khmer_works })}</>}</p>
 </li>

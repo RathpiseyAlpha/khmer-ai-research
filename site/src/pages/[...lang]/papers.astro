@@ -1,0 +1,34 @@
+---
+import Page from '../../layouts/Page.astro';
+import PaperRow from '../../components/PaperRow.astro';
+import ListTools from '../../components/ListTools.astro';
+import Pages from '../../components/Pages.astro';
+import Pick from '../../components/Pick.astro';
+import { institutions, works } from '../../lib/data';
+import { routes, tools } from '../../lib/lang';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const years = [...new Set(works.map((w) => w.year))].sort((a, b) => b - a);
+const tasks = [...new Set(works.flatMap((w) => w.tasks ?? []))].map((x) => [x.replaceAll(' ', '_'), L.task(x)] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
+const places = institutions.map((i) => [i.id, L.inst(i.id)!] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
+---
+<Page title={t('papers.title')} here="papers/" description={t('papers.desc')}>
+  <header class="head">
+    <h1>{t('papers.title')}</h1>
+    <p><span class="is-khmer" aria-hidden="true"></span>{t('papers.note')}</p>
+  </header>
+  <form class="controls" data-list="#papers" role="search">
+    <input type="search" name="q" aria-label={t('find.papers')} placeholder={t('hint.papers')} autocomplete="off" />
+    <label class="check"><input type="checkbox" name="khmer" /> {t('pick.khmer')}</label>
+    <Pick name="area" label={t('pick.area')} all={t('pick.area.all')} w={7.5} options={L.areas.map((k) => [k, L.area(k)])} />
+    <Pick name="task" label={t('pick.task')} all={t('pick.task.all')} w={8} options={tasks.map(([k, v]) => [k, v])} />
+    <Pick name="inst" label={t('pick.inst')} all={t('pick.inst.all')} w={9.75} options={places.map(([k, v]) => [k, v])} />
+    <Pick name="year" label={t('pick.year')} all={t('pick.year.all')} w={7.5} options={years.map((y) => [y, String(y)])} />
+    <Pick name="sort" label={t('sort')} w={8.5} options={[['date-down', t('sort.date')], ['cited-down', t('sort.cited')]]} />
+  </form>
+  <ListTools count={works.length} of="papers" />
+  <ul class="rows papers" id="papers">{works.map((w) => <PaperRow work={w} />)}</ul>
+  <Pages />
+</Page>
+<script>import '../../scripts/list';</script>

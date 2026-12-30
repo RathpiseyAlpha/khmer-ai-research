@@ -1,0 +1,43 @@
+# Where each logo in site/src/logos/ was taken from (read on 2026-12-30). The logos belong to the institutions.
+# To change one: put a square WebP of 224 x 224 px on white in site/src/logos/<id>.webp. Without a file the site shows the initials.
+- {id: angkor-u, source: "https://angkor.edu.kh/assets/images/AU-LOGO.webp"}
+- {id: aub, source: "https://www.aub.edu.kh/tc/assets/layout/logo1.png"}
+- {id: aupp, source: "https://www.aupp.edu.kh/wp-content/uploads/AUPP-Main-Logo.png"}
+- {id: bbu, source: "https://bbu.edu.kh/assets/LOGO-BBU.webp"}
+- {id: beltei, source: "https://www.beltei.edu.kh/asset/img/beltei_group_in_cambodia.png"}
+- {id: btec, source: "https://btec.edu.kh/assets/img/logo/btec-logo-white.png"}
+- {id: cadt, source: "https://cadt.edu.kh/wp-content/uploads/2021/09/cropped-CADT-Masterbrand-Logos-Navy_CADT-Secondary-Logo-bg-white-192x192.png"}
+- {id: camed, source: "https://cam-ed.edu.kh/wp-content/uploads/2021/01/Orignal-CamEd-logo-800x347.png"}
+- {id: camtech, source: "https://camtech.edu.kh/wp-content/uploads/2021/06/ms-icon-310x310-1-150x150.png"}
+- {id: cdri, source: "https://cdri.org.kh/logo/favicon/apple-icon-152x152.png"}
+- {id: cmu-kh, source: "https://mekong.edu.kh/wp-content/themes/cmu/assets/images/cmu_logo1.png"}
+- {id: csuk, source: "https://nuck.edu.kh/images/logo_footer/nuck_logo.png"}
+- {id: cus, source: "https://cus.edu.kh/images/CUS Logo.jpg"}
+- {id: iic, source: "https://iic.edu.kh/images/s_logo.gif"}
+- {id: itc, source: "https://itc.edu.kh/wp-content/uploads/2026/11/cropped-Logo-ITC-1024x1004.png"}
+- {id: iu, source: "https://www.iu.edu.kh/logo-2.png"}
+- {id: mptc, source: "https://mptc.obsv3.kh-gov-1.mptccloud.gov.kh/2020/05/hfpmecBP-cropped-PTC-HD-LOGO-512px.png"}
+- {id: nie, source: "https://nie.edu.kh/wp-content/uploads/2025/02/cropped-nie_logo_only-192x192.png"}
+- {id: nmu, source: "https://nmu.edu.kh/wp-content/uploads/2023/05/cropped-NMU-Logo-Final-White-BG-green​២-RGB-blue-text.jpg_thumb-Copy-192x192.jpg"}
+- {id: norton, source: "https://norton-u.com/images/logo-banner-blue.png"}
+- {id: npic, source: "https://npic.edu.kh/storage/2026/05/cropped-npicfavicon-192x192.png"}
+- {id: num, source: "https://numuniversity.com/wp-content/uploads/2025/08/cropped-NUM-Logo-oiriginal-1-150x150.png"}
+- {id: open-institute, source: "https://open.org.kh/sites/default/files/logo.gif"}
+- {id: paragon, source: "https://www.paragoniu.edu.kh/wp-content/uploads/2020/04/cropped-favicon-white-round-192x192.png"}
+- {id: pasteur, source: "https://www.pasteur-kh.org/wp-content/uploads/2021/04/cropped-IPCMobileLogo-192x192.jpg"}
+- {id: ppiedu, source: "https://www.ptec.edu.kh/wp-content/uploads/2026/04/cropped-android-chrome-512x512-2-2-150x150.webp"}
+- {id: psbu, source: "https://psbu.edu.kh/images/logo.png"}
+- {id: puc, source: "https://www.puc.edu.kh/wp-content/uploads/2024/10/PUC-logo-Website-blue-1-840x186.png"}
+- {id: rpitssr, source: "https://rpitssr.edu.kh/images/logo.png"}
+- {id: rua, source: "https://rua.edu.kh/assets/images/website_infos/logo.png"}
+- {id: rule, source: "https://rule.edu.kh/assets/images/logo.png"}
+- {id: rupp, source: "https://www.rupp.edu.kh/assets/logo.svg"}
+- {id: sru, source: "https://sru.edu.kh/apple-touch-icon.png"}
+- {id: techo, source: "https://tsc.gov.kh/logo/tsc.png"}
+- {id: uc, source: "https://uc.uc.edu.kh/images/uc.png"}
+- {id: uhs, source: "https://www.uhs.edu.kh/assets/images/UHS logo.png"}
+- {id: uhst, source: "https://uhst.edu.kh/backend-assets/img/logo/uhst-logo.png"}
+- {id: ume, source: "https://ume.edu.kh/images/New Logo UME 2011.png"}
+- {id: up, source: "https://www.puthisastra.edu.kh/wp-content/uploads/2025/10/up-logo-25.png"}
+- {id: ute, source: "https://ute.edu.kh/static/img/logo.svg"}
+- {id: western, source: "https://static.wixstatic.com/media/3e2458_2ade346f009846cca13b37725a66d80f~mv2.png/v1/fill/w_84,h_82,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Logo-WIS.png"}

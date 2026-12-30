@@ -1,0 +1,55 @@
+---
+import Page from '../../../layouts/Page.astro';
+import PaperRow from '../../../components/PaperRow.astro';
+import Logo from '../../../components/Logo.astro';
+import Term from '../../../components/Term.astro';
+import { institutions, labs, people, safe, works, type Institution } from '../../../lib/data';
+import { routes, tools } from '../../../lib/lang';
+export const getStaticPaths = () => routes().flatMap(({ params }) => institutions.map((place) => ({ params: { ...params, id: place.id }, props: { place } })));
+interface Props { place: Institution }
+const { place: i } = Astro.props;
+const L = tools(Astro.url);
+const { t } = L;
+const SHOWN = 15;
+const name = L.inst(i.id)!;
+const second = L.lang === 'km' ? (i.km ? i.name : undefined) : i.km;
+const list = works.filter((w) => w.authors.some((a) => a.kh?.includes(i.id)));
+const here = people.filter((p) => p.kh.includes(i.id) && p.group !== 'abroad');
+const away = people.filter((p) => p.kh.includes(i.id) && p.group === 'abroad');
+const own = labs.filter((l) => l.inst === i.id);
+---
+<Page title={name.text} description={t('inst.page.desc', { name: name.text })}>
+  <header class="head place">
+    <Logo of={i} big />
+    <div>
+      <h1 lang={name.lang}>{name.text}</h1>
+      {second && <p lang={L.as(second)}>{second}</p>}
+      <p class="links"><Term of={L.city(i.city)} />{safe(i.url) && <a href={safe(i.url)}>{t('inst.site')}</a>}</p>
+    </div>
+  </header>
+  <div class="two">
+    <section class="block" aria-labelledby="papers">
+      <h2 id="papers">{L.count('count.papers', list.length)}</h2>
+      <ul class="rows papers narrow">{list.slice(0, SHOWN).map((w) => <PaperRow work={w} />)}</ul>
+      {list.length > SHOWN && <p class="more"><a href={L.href(`papers/?inst=${i.id}`)}>{t('inst.all-papers', { n: list.length })}</a></p>}
+    </section>
+    <div class="stack side">
+      {own.length > 0 && <section class="block" aria-labelledby="labs"><h2 id="labs">{t('inst.own')}</h2>
+        <ul class="facts">{own.map((l) => <li><h3><a href={safe(l.url)} lang={L.as(l.name)}>{l.name}</a></h3><p class="quiet">{t(`lab.${l.kind}`)}. {t('page.read', { day: L.day(l.checked) })}</p>{l.about && <p class="quiet"><Term of={L.about(l)} /></p>}</li>)}</ul></section>}
+      {away.length > 0 && <section class="block" aria-labelledby="away"><h2 id="away">{t('inst.away')}</h2>
+        <ul class="facts">{away.map((p) => { const at = L.place(p); return <li><a href={L.href(`people/${p.id}/`)} lang={L.as(p.name)}>{p.name}</a><p class="quiet"><Term of={at.org} />{at.country && `, ${at.country}`}</p></li>; })}</ul></section>}
+      {here.length > 0 && <section class="block" aria-labelledby="here"><h2 id="here">{t('inst.people')}</h2>
+        <ul class="facts names">{here.slice(0, SHOWN).map((p) => <li><a href={L.href(`people/${p.id}/`)} lang={L.as(p.name)}>{p.name}</a><span class="num quiet">{L.count('count.papers', p.works.length)}</span></li>)}</ul>
+        {here.length > SHOWN && <p class="more"><a href={L.href(`people/?inst=${i.id}`)}>{t('inst.all-people', { n: here.length })}</a></p>}</section>}
+    </div>
+  </div>
+</Page>
+<style>
+  .place { grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: clamp(1rem, 2.5vw, 2rem); }
+  .place > div { display: grid; gap: 0.5rem; }
+  .side { align-content: start; }
+  .names li { display: flex; justify-content: space-between; gap: 1rem; }
+  .names .num { white-space: nowrap; }
+  .more { padding-top: 0.75rem; border-top: 1px solid var(--line); }
+  @media (max-width: 40rem) { .place { grid-template-columns: minmax(0, 1fr); row-gap: 1rem; } }
+</style>

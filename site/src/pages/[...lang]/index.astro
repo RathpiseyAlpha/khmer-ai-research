@@ -1,7 +1,12 @@
 ---
-import Page from '../layouts/Page.astro';
-import PaperRow from '../components/PaperRow.astro';
-import { href, meta, people, safe, works } from '../lib/data';
+import Page from '../../layouts/Page.astro';
+import PaperRow from '../../components/PaperRow.astro';
+import Term from '../../components/Term.astro';
+import { people, safe, works } from '../../lib/data';
+import { routes, tools } from '../../lib/lang';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
 
 const total = works.length;
 const khmer = works.filter((w) => w.khmer).length;
@@ -18,60 +23,60 @@ const years = [...byYear.entries()].sort((a, b) => b[0] - a[0])
   .map(([year, list]) => ({ year, list: [...list].sort((a, b) => Number(b.khmer ?? 0) - Number(a.khmer ?? 0)), khmer: list.filter((w) => w.khmer).length }));
 
 const tasks = new Map<string, number>();
-for (const w of works) for (const t of w.tasks ?? []) tasks.set(t, (tasks.get(t) ?? 0) + 1);
+for (const w of works) for (const task of w.tasks ?? []) tasks.set(task, (tasks.get(task) ?? 0) + 1);
 const taskList = [...tasks.entries()].sort((a, b) => b[1] - a[1]);
 const latest = works.filter((w) => w.khmer).slice(0, 8);
 ---
-<Page title="Khmer AI Research" here="home" description="Papers, theses and people in Khmer language technology, AI, machine learning and computer vision, in Cambodia and abroad.">
+<Page title={t('site.name')} here="home" description={t('home.desc')}>
   <div class="stack">
     <section class="intro">
-      <h1>Khmer language technology, AI and computer vision research, in Cambodia and abroad</h1>
-      <form class="find" action={href('papers/')} role="search">
-        <label for="q" class="visually-hidden">Search papers</label>
-        <input id="q" name="q" type="search" placeholder="Title, author or university" autocomplete="off" />
-        <button type="submit">Search papers</button>
+      <h1>{t('home.title')}</h1>
+      <form class="find" action={L.href('papers/')} role="search">
+        <label for="q" class="visually-hidden">{t('find.papers')}</label>
+        <input id="q" name="q" type="search" placeholder={t('hint.home')} autocomplete="off" />
+        <button type="submit">{t('find.papers')}</button>
       </form>
     </section>
 
     <section aria-labelledby="plot-title">
       <div class="plot-head">
-        <h2 id="plot-title">Every paper, one mark each</h2>
-        <p class="quiet"><span class="is-khmer" aria-hidden="true"></span>{khmer} about the Khmer language</p>
-        <p class="quiet"><span class="is-khmer other" aria-hidden="true"></span>{total - khmer} other AI research</p>
+        <h2 id="plot-title">{t('plot.title')}</h2>
+        <p class="quiet"><span class="is-khmer" aria-hidden="true"></span>{t('plot.khmer', { n: khmer })}</p>
+        <p class="quiet"><span class="is-khmer other" aria-hidden="true"></span>{t('plot.other', { n: total - khmer })}</p>
       </div>
       <ol class="plot">
         {years.map(({ year, list, khmer: k }) => (
           <li>
             {year >= FIRST
-              ? <a class="num" href={href(`papers/?year=${year}`)} aria-label={`${year}: ${list.length} papers, ${k} about the Khmer language`}>{year}</a>
-              : <span class="num quiet">Before</span>}
+              ? <a class="num" href={L.href(`papers/?year=${year}`)} aria-label={t('plot.year', { year, n: list.length, k })}>{year}</a>
+              : <span class="num quiet">{t('plot.before')}</span>}
             <div aria-hidden="true">{list.map((w) => <b class={w.khmer ? 'k' : undefined} data-t={w.title} data-u={safe(w.url)}></b>)}</div>
           </li>
         ))}
       </ol>
-      <p class="readout quiet" data-readout>Point at a mark to read its title.</p>
+      <p class="readout quiet" data-readout>{t('plot.hint')}</p>
     </section>
 
     <div class="two">
       <section class="block" aria-labelledby="latest">
-        <h2 id="latest">Latest work on Khmer</h2>
+        <h2 id="latest">{t('home.latest')}</h2>
         <ul class="rows papers narrow">{latest.map((w) => <PaperRow work={w} />)}</ul>
-        <p class="more"><a href={href('papers/?khmer=1')}>All {khmer} papers on Khmer</a></p>
+        <p class="more"><a href={L.href('papers/?khmer=1')}>{t('home.all', { n: khmer })}</a></p>
       </section>
       <div class="stack side">
         <section class="block" aria-labelledby="tasks">
-          <h2 id="tasks">Khmer papers by task</h2>
+          <h2 id="tasks">{t('home.tasks')}</h2>
           <ul class="facts tasks">
-            {taskList.map(([t, n]) => <li><a href={href(`papers/?task=${encodeURIComponent(t.replaceAll(' ', '_'))}`)}>{t}</a><span class="num quiet">{n}</span></li>)}
+            {taskList.map(([task, n]) => <li><a href={L.href(`papers/?task=${encodeURIComponent(task.replaceAll(' ', '_'))}`)}><Term of={L.task(task)} /></a><span class="num quiet">{n}</span></li>)}
           </ul>
         </section>
         <section class="block" aria-labelledby="abroad">
-          <h2 id="abroad">People and degrees</h2>
+          <h2 id="abroad">{t('home.people')}</h2>
           <ul class="facts tasks">
-            <li><a href={href('people/?group=cambodia')}>Researchers in Cambodia</a><span class="num quiet">{people.filter((p) => p.group === 'cambodia').length}</span></li>
-            <li><a href={href('people/?group=abroad')}>Linked to Cambodia, now abroad</a><span class="num quiet">{abroad}</span></li>
-            <li><a href={href('theses/?level=phd')}>PhD theses</a><span class="num quiet">{works.filter((w) => w.level === 'phd').length}</span></li>
-            <li><a href={href('theses/?level=master')}>Master's theses</a><span class="num quiet">{works.filter((w) => w.level === 'master').length}</span></li>
+            <li><a href={L.href('people/?group=cambodia')}>{t('home.incambodia')}</a><span class="num quiet">{people.filter((p) => p.group === 'cambodia').length}</span></li>
+            <li><a href={L.href('people/?group=abroad')}>{t('pick.group.abroad')}</a><span class="num quiet">{abroad}</span></li>
+            <li><a href={L.href('theses/?level=phd')}>{t('home.phd')}</a><span class="num quiet">{works.filter((w) => w.level === 'phd').length}</span></li>
+            <li><a href={L.href('theses/?level=master')}>{t('home.master')}</a><span class="num quiet">{works.filter((w) => w.level === 'master').length}</span></li>
           </ul>
         </section>
       </div>
@@ -81,6 +86,7 @@ const latest = works.filter((w) => w.khmer).slice(0, 8);
 <style>
   .intro { display: grid; gap: 1.75rem; }
   .intro h1 { max-inline-size: 34ch; }
+  .intro h1:lang(km) { max-inline-size: 24em; }
   .find { display: flex; flex-wrap: wrap; gap: 0.75rem; }
   .find input { flex: 1 1 16rem; max-inline-size: 40rem; }
   .find button { min-height: 2.75rem; padding: 0.4rem 1.25rem; border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper); cursor: pointer; }

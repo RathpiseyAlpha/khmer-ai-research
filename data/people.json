@@ -1003,9 +1003,9 @@
   ],
   "pages": [],
   "works": [
-   "0ef583d0a3",
    "d2136c8239",
    "53087d42f1",
+   "0ef583d0a3",
    "c094b518d8",
    "01de071121",
    "93e25c26c7",
@@ -1683,8 +1683,8 @@
   "works": [
    "51d62dd3e4",
    "434720de0e",
-   "a875d10147",
    "c040d99c0b",
+   "a875d10147",
    "90feea1c24"
   ],
   "khmer_works": 5,
@@ -1894,8 +1894,8 @@
   "kh": [],
   "pages": [],
   "works": [
-   "a875d10147",
    "c040d99c0b",
+   "a875d10147",
    "90feea1c24",
    "61fc4c20a1"
   ],
@@ -1950,8 +1950,8 @@
   ],
   "pages": [],
   "works": [
-   "4434130b53",
    "2eb2a85b3a",
+   "4434130b53",
    "d2136c8239",
    "c094b518d8",
    "f86467519a",
@@ -1968,7 +1968,7 @@
   "areas": [
    "ml",
    "nlp",
-   "ai"
+   "vision"
   ],
   "years": [
    2017,
@@ -2009,66 +2009,6 @@
    2026
   ],
   "id": "wan-sup-cho"
- },
- {
-  "name": "Thon Ly",
-  "orcid": "0009-0009-4503-8575",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "HeartBank®",
-    "url": "https://orcid.org/0009-0009-4503-8575"
-   },
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2026,
-    "url": "https://doi.org/10.5281/zenodo.21947422"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "master",
-    "org": "California State University, Fullerton",
-    "country": "US",
-    "unit": "Computer Science",
-    "status": "completed"
-   },
-   {
-    "degree": "bachelor",
-    "org": "University of California, Los Angeles",
-    "country": "US",
-    "unit": "Economics",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "HeartBank®",
-   "country": "KH",
-   "role": "Founder",
-   "kh": "other-kh",
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "22d620316c",
-   "bbd0b7186f",
-   "6fa28ccf28",
-   "35a3aff729",
-   "9f447f6af9"
-  ],
-  "khmer_works": 3,
-  "areas": [
-   "ai",
-   "nlp"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "thon-ly"
  },
  {
   "name": "Ponleur Veng",
@@ -2370,31 +2310,6 @@
    2018
   ],
   "id": "vichet-chea"
- },
- {
-  "name": "Aquarius",
-  "orcid": "",
-  "evidence": [],
-  "degrees": [],
-  "now": {},
-  "group": "international",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "22d620316c",
-   "6fa28ccf28",
-   "35a3aff729"
-  ],
-  "khmer_works": 3,
-  "areas": [
-   "ai",
-   "nlp"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "aquarius"
  },
  {
   "name": "Bayram Annanurov",
@@ -3153,8 +3068,8 @@
    "2ea30d8625",
    "253f3c70a3",
    "fa991c9f5b",
-   "e7f24136a4",
    "4444272d6e",
+   "e7f24136a4",
    "b25ce2af66",
    "16bd0b01a1"
   ],
@@ -3272,9 +3187,9 @@
   "pages": [],
   "works": [
    "e801d0c1d7",
-   "39c834ee44",
-   "696085749b",
    "341bfbdd27",
+   "696085749b",
+   "39c834ee44",
    "1402376c2c",
    "5730bcf69f"
   ],
@@ -3458,6 +3373,65 @@
   "id": "sa-math"
  },
  {
+  "name": "Thon Ly",
+  "orcid": "0009-0009-4503-8575",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "HeartBank®",
+    "url": "https://orcid.org/0009-0009-4503-8575"
+   },
+   {
+    "type": "paper",
+    "kh": "other-kh",
+    "start": 2026,
+    "url": "https://doi.org/10.5281/zenodo.21947422"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "master",
+    "org": "California State University, Fullerton",
+    "country": "US",
+    "unit": "Computer Science",
+    "status": "completed"
+   },
+   {
+    "degree": "bachelor",
+    "org": "University of California, Los Angeles",
+    "country": "US",
+    "unit": "Economics",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "HeartBank®",
+   "country": "KH",
+   "role": "Founder",
+   "kh": "other-kh",
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [],
+  "pages": [],
+  "works": [
+   "22d620316c",
+   "bbd0b7186f",
+   "35a3aff729",
+   "9f447f6af9"
+  ],
+  "khmer_works": 2,
+  "areas": [
+   "ai",
+   "nlp"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "thon-ly"
+ },
+ {
   "name": "Chenhui Chu",
   "orcid": "0000-0001-9848-6384",
   "evidence": [],
@@ -3593,6 +3567,30 @@
    2018
   ],
   "id": "alexander-gutkin"
+ },
+ {
+  "name": "Aquarius",
+  "orcid": "",
+  "evidence": [],
+  "degrees": [],
+  "now": {},
+  "group": "international",
+  "kh": [],
+  "pages": [],
+  "works": [
+   "22d620316c",
+   "35a3aff729"
+  ],
+  "khmer_works": 2,
+  "areas": [
+   "nlp",
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "aquarius"
  },
  {
   "name": "Bamnang Yin",
@@ -9189,8 +9187,8 @@
   ],
   "pages": [],
   "works": [
-   "4434130b53",
    "2eb2a85b3a",
+   "4434130b53",
    "2322d7bce6",
    "6e88578565",
    "2d0df7d219"
@@ -9725,8 +9723,8 @@
   ],
   "pages": [],
   "works": [
-   "5f2259ad7b",
    "468706804c",
+   "5f2259ad7b",
    "328454aaec",
    "7367660004"
   ],
@@ -10579,8 +10577,8 @@
   ],
   "pages": [],
   "works": [
-   "2cae3187b5",
    "ca6482f0ab",
+   "2cae3187b5",
    "b166996fea"
   ],
   "khmer_works": 0,
@@ -10738,9 +10736,9 @@
   ],
   "pages": [],
   "works": [
-   "579002f3ee",
    "9f4015e0c7",
-   "0c8c527ddf"
+   "0c8c527ddf",
+   "579002f3ee"
   ],
   "khmer_works": 0,
   "areas": [

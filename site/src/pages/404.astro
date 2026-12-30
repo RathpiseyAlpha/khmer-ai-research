@@ -1,7 +1,13 @@
 ---
+// GitHub Pages serves this one page for every missing address, so it speaks both languages.
 import Page from '../layouts/Page.astro';
-import { href } from '../lib/data';
+import { STRINGS } from '../lib/strings';
+import { file } from '../lib/lang';
+const [title, titleKm] = STRINGS['lost.title'];
+const [text, textKm] = STRINGS['lost.text'];
+const [find, findKm] = STRINGS['find.papers'];
 ---
-<Page title="Page not found" description="This page does not exist.">
-  <header class="head"><h1>This page does not exist</h1><p>The person or paper may have been removed. <a href={href('papers/')}>Search the papers</a></p></header>
+<Page title={title} description={text} oneLanguage>
+  <header class="head"><h1>{title}</h1><p>{text} <a href={file('papers/')}>{find}</a></p></header>
+  <div class="head" lang="km"><h2>{titleKm}</h2><p>{textKm} <a href={file('km/papers/')}>{findKm}</a></p></div>
 </Page>

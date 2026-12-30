@@ -1,0 +1,56 @@
+---
+import Page from '../../layouts/Page.astro';
+import { meta, REPO } from '../../lib/data';
+import { file, routes, tools } from '../../lib/lang';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const SOURCES: Record<string, [string, string]> = {
+  openalex: ['OpenAlex', 'https://openalex.org'], openalex_people: ['OpenAlex', 'https://openalex.org'], arxiv: ['arXiv', 'https://arxiv.org'], hal: ['HAL', 'https://hal.science'],
+  theses_fr: ['theses.fr', 'https://theses.fr'], openaire: ['OpenAIRE', 'https://explore.openaire.eu'], cinii: ['CiNii', 'https://cir.nii.ac.jp'], orcid: ['ORCID', 'https://orcid.org'],
+  huggingface: ['Hugging Face', 'https://huggingface.co'], github: ['GitHub', 'https://github.com'],
+};
+const { works, khmer } = meta.counts;
+const issue = `${REPO}/issues/new`;
+---
+<Page title={t('about.title')} here="about/" description={t('about.desc')}>
+  <header class="head"><h1>{t('about.head')}</h1></header>
+  <div class="about">
+    <section>
+      <h2>{t('about.covers')}</h2>
+      <p>{t('about.covers.1', { works, khmer })}</p>
+      <p>{t('about.covers.2')}</p>
+      <ul class="dots">{[1, 2, 3, 4].map((n) => <li>{t(`about.rule.${n}`)}</li>)}</ul>
+    </section>
+    <section id="people">
+      <h2>{t('about.people')}</h2>
+      {[1, 2, 3].map((n) => <p>{t(`about.people.${n}`)}</p>)}
+    </section>
+    <section>
+      <h2>{t('about.missing')}</h2>
+      <ul class="dots">{[1, 2, 3, 4].map((n) => <li>{t(`about.missing.${n}`)}</li>)}</ul>
+      <p><a href={issue}>{t('about.tell')}</a></p>
+    </section>
+    <section>
+      <h2>{t('about.fix')}</h2>
+      <p set:html={t('about.fix.1', { issue })} />
+      <p set:html={t('about.fix.2', { repo: REPO, feed: file('feed.xml') })} />
+    </section>
+    <section class="wide">
+      <h2>{t('about.sources')}</h2>
+      <ul class="facts sources">
+        {Object.entries(meta.sources).filter(([k]) => SOURCES[k]).map(([k, s]) => (
+          <li><p><a href={SOURCES[k][1]}>{SOURCES[k][0]}</a></p><p class="quiet">{t(`src.${k}`)}</p><p class="quiet num">{s.updated ? t('about.records', { n: s.count ?? 0, day: L.day(s.updated.slice(0, 10)) }) : t('about.unread')}</p>{!s.ok && <p class="quiet">{t('about.stale')}</p>}</li>
+        ))}
+      </ul>
+    </section>
+  </div>
+</Page>
+<style>
+  .about { display: grid; gap: 2.5rem var(--gap); }
+  .about section { display: grid; gap: 0.75rem; align-content: start; min-width: 0; }
+  .dots { list-style: disc; padding-inline-start: 1.2rem; display: grid; gap: 0.35rem; }
+  .dots ::marker { color: var(--quiet); }
+  @media (min-width: 50rem) { .about { grid-template-columns: repeat(2, minmax(0, 1fr)); } .wide { grid-column: 1 / -1; } .sources { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); } }
+  @media (min-width: 100rem) { .about { grid-template-columns: repeat(4, minmax(0, 1fr)); } .sources { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+</style>

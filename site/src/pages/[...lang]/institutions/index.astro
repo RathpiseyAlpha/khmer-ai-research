@@ -1,0 +1,60 @@
+---
+import Page from '../../../layouts/Page.astro';
+import ListTools from '../../../components/ListTools.astro';
+import Logo from '../../../components/Logo.astro';
+import Pages from '../../../components/Pages.astro';
+import Pick from '../../../components/Pick.astro';
+import Term from '../../../components/Term.astro';
+import { institutions, instById, labs, safe } from '../../../lib/data';
+import { both, routes, seek, tools } from '../../../lib/lang';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const cities = [...new Set(institutions.map((i) => i.city))].map((c) => [c.replaceAll(' ', '_'), L.city(c)] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
+---
+<Page title={t('inst.title')} here="institutions/" description={t('inst.desc')}>
+  <header class="head">
+    <h1>{t('inst.head')}</h1>
+    <p>{t('inst.lead')}</p>
+  </header>
+  <form class="controls" data-list="#places" role="search">
+    <input type="search" name="q" aria-label={t('find.institutions')} placeholder={t('hint.institutions')} autocomplete="off" />
+    <Pick name="city" label={t('pick.city')} all={t('pick.city.all')} w={12} options={cities.map(([k, v]) => [k, v])} />
+    <Pick name="sort" label={t('sort')} w={11} options={[['works-down', t('sort.works')], ['khmerworks-down', t('sort.khmerworks')], ['people-down', t('sort.people')], ['name-up', t('sort.name')]]} />
+  </form>
+  <ListTools count={institutions.length} of="institutions" />
+  <div class="column-names for-places" aria-hidden="true"><span class="wide">{t('inst.col.name')}</span><span>{t('inst.col.city')}</span><span>{t('inst.col.papers')}</span><span>{t('inst.col.khmer')}</span><span>{t('inst.col.people')}</span><span>{t('inst.col.away')}</span></div>
+  <ul class="rows places" id="places">
+    {institutions.map((i) => {
+      const name = L.inst(i.id)!;
+      const second = L.lang === 'km' ? (i.km ? i.name : undefined) : i.km;
+      return (
+        <li data-words={seek([both.inst(i.id), both.city(i.city)])} data-city={i.city.replaceAll(' ', '_')} data-works={i.works} data-khmerworks={i.khmer_works} data-people={i.people} data-name={name.text}>
+          <Logo of={i} />
+          <div class="title"><h3><a href={L.href(`institutions/${i.id}/`)} lang={name.lang}>{name.text}</a></h3>{second && <p lang={L.as(second)} class="quiet">{second}</p>}</div>
+          <p class="cell quiet" data-label={t('inst.col.city')}><Term of={L.city(i.city)} /></p>
+          <p class="cell num" data-label={t('inst.col.papers')}>{i.works}</p>
+          <p class="cell num" data-label={t('inst.col.khmer')}>{i.khmer_works}</p>
+          <p class="cell num" data-label={t('inst.col.people')}>{i.people}</p>
+          <p class="cell num" data-label={t('inst.col.away')}>{i.alumni}</p>
+        </li>
+      );
+    })}
+  </ul>
+  <Pages />
+  <p class="quiet note">{t('inst.logo')}</p>
+  <section class="block labs" aria-labelledby="labs">
+    <h2 id="labs">{t('inst.labs')}</h2>
+    <ul class="facts">
+      {labs.filter((l) => l.kind === 'lab').map((l) => (
+        <li><h3><a href={safe(l.url)} lang={L.as(l.name)}>{l.name}</a></h3>{instById.has(l.inst) && <p><Term of={L.inst(l.inst)!} /></p>}<p class="quiet"><Term of={L.about(l)} /></p><p class="quiet">{t('page.read', { day: L.day(l.checked) })}</p></li>
+      ))}
+    </ul>
+  </section>
+</Page>
+<style>
+  .labs { margin-top: 4rem; }
+  .note { margin-top: 1rem; }
+  @media (min-width: 62rem) { .labs .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gap); } }
+</style>
+<script>import '../../../scripts/list';</script>

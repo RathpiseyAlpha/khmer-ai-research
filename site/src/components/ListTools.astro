@@ -1,10 +1,12 @@
 ---
 /** The tally, and what to do when nothing matches. */
-interface Props { count: number; noun: string }
-const { count, noun } = Astro.props;
+import { tools } from '../lib/lang';
+interface Props { count: number; of: 'papers' | 'theses' | 'people' | 'institutions' | 'resources' }
+const { count, of } = Astro.props;
+const L = tools(Astro.url);
 ---
-<p class="tally" role="status" data-tally>{count} {noun}</p>
+<p class="tally" role="status" tabindex="-1" data-tally data-all={L.t(`tally.${of}`, { n: '{n}' })} data-some={L.t(`tally.${of}.some`, { n: '{n}', all: '{all}' })}>{L.t(`tally.${of}`, { n: count })}</p>
 <div class="none" data-none hidden>
-  <p>No {noun} match these filters.</p>
-  <button type="button" class="plain" data-clear>Clear the filters</button>
+  <p>{L.t(`tally.${of}.none`)}</p>
+  <button type="button" class="plain" data-clear>{L.t('tally.clear')}</button>
 </div>

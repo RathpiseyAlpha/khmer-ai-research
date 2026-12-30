@@ -1,0 +1,7 @@
+---
+/** One dropdown. `w` is the width it asks for, so that its resting label is never cut. */
+import type { Words } from '../lib/lang';
+interface Props { name: string; label: string; all?: string; w: number; options: [string | number, string | Words][] }
+const { name, label, all, w, options } = Astro.props;
+---
+<select name={name} aria-label={label} style={`--w:${w}rem`}>{all && <option value="">{all}</option>}{options.map(([value, text]) => typeof text === 'string' ? <option value={value}>{text}</option> : <option value={value} lang={text.lang}>{text.text}</option>)}</select>

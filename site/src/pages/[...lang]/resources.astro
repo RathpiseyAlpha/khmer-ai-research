@@ -1,0 +1,39 @@
+---
+import Page from '../../layouts/Page.astro';
+import ListTools from '../../components/ListTools.astro';
+import Pages from '../../components/Pages.astro';
+import Pick from '../../components/Pick.astro';
+import Term from '../../components/Term.astro';
+import { resources, safe } from '../../lib/data';
+import { both, routes, seek, tools } from '../../lib/lang';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const tasks = [...new Set(resources.flatMap((r) => r.tasks))].map((x) => [x.replaceAll(' ', '_'), L.task(x)] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
+---
+<Page title={t('res.title')} here="resources/" description={t('res.desc')}>
+  <header class="head">
+    <h1>{t('res.head')}</h1>
+    <p>{t('res.lead')}</p>
+  </header>
+  <form class="controls" data-list="#things" role="search">
+    <input type="search" name="q" aria-label={t('find.resources')} placeholder={t('hint.resources')} autocomplete="off" />
+    <Pick name="kind" label={t('pick.type')} all={t('pick.type.all')} w={9} options={[['dataset', t('res.datasets')], ['model', t('res.models')], ['code', t('res.code')]]} />
+    <Pick name="task" label={t('pick.task')} all={t('pick.task.all')} w={12} options={tasks.map(([k, v]) => [k, v])} />
+    <Pick name="sort" label={t('sort')} w={11.5} options={[['stars-down', t('sort.stars')], ['downloads-down', t('sort.downloads')], ['date-down', t('sort.updated')]]} />
+  </form>
+  <ListTools count={resources.length} of="resources" />
+  <ul class="rows things" id="things">
+    {resources.map((r) => (
+      <li data-words={seek([r.name, r.owner, r.about, ...r.tasks.map(both.task)])} data-kind={r.kind} data-task={r.tasks.map((x) => x.replaceAll(' ', '_')).join(' ')} data-stars={r.stars ?? 0} data-downloads={r.downloads ?? 0} data-date={r.updated}>
+        <p class="quiet">{t(`res.${r.kind}`)}</p>
+        <div><h3 class="title"><a href={safe(r.url)} lang={L.as(r.name)}>{r.name}</a></h3><p class="by">{t('res.by', { owner: r.owner, host: r.host })}</p>{r.about && <p class="quiet" lang={L.as(r.about)}>{r.about}</p>}</div>
+        <p class="by">{r.tasks.map((x, i) => <>{i > 0 && ', '}<Term of={L.task(x)} /></>)}</p>
+        <p class="by num">{t(r.host === 'GitHub' ? 'res.stars' : 'res.likes', { n: L.n(r.stars ?? 0) })}{r.downloads ? <><br />{t('res.downloads', { n: L.n(r.downloads) })}</> : ''}</p>
+        <p class="by num">{L.day(r.updated)}<br />{r.licence ? <span lang={L.as(r.licence)}>{r.licence}</span> : t('res.nolicence')}</p>
+      </li>
+    ))}
+  </ul>
+  <Pages />
+</Page>
+<script>import '../../scripts/list';</script>
