@@ -93,7 +93,7 @@ Nothing has been measured yet. The first 20 papers are the test, and the summari
 | Same meaning in both languages | You compare the two texts | all 20 |
 | Speed of the site | The papers page is measured before and after, on a phone size | first text at most 10% later |
 
-**Which model.** Opus, Sonnet and Haiku write the same 20, and you judge them without seeing which is which. The cheapest one that passes wins. This comparison needs the API key and costs about $1.10.
+**Which model.** Opus, Sonnet and Haiku write the same 20, and you judge them without seeing which is which. Start with Opus, and change to a cheaper one only if it passes the same test. This comparison needs the API key and costs about $1.10 in all.
 
 We do not use automatic scores such as ROUGE. They count shared words with a model answer, which we do not have, and Khmer is written without spaces between words, so the count depends on how the words are cut.
 
@@ -109,7 +109,7 @@ Estimate for one paper: 1,500 tokens in and 1,500 out. The output is about 100 f
 | Claude Sonnet 5.6 | about $1.50 | about $5 | about $4 |
 | Claude Haiku 5.5 | about $0.10 | about $0.20 | about $0.20 |
 
-The first two columns use batch prices, which are half the normal price. The last one uses normal prices for 207 papers, as many as 2026 had with an abstract. I recommend Opus: the difference is a few dollars a year, and Khmer quality matters most here.
+The first two columns use batch prices, which are half the normal price. The last one uses normal prices for 207 papers, as many as 2026 had with an abstract. The difference is a few dollars a year, so Khmer quality decides, not the price.
 
 The first 159 need no API at all: I can write them in a session like this one. The real cost is your time to read the Khmer.
 

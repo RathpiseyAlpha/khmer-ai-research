@@ -73,6 +73,7 @@ Then run `python -m pipeline build`.
 - **Fonts** are free ones from Fontsource: Instrument Sans, Source Serif 4, and Inter Khmer Looped for Khmer.
 - **On a phone** the menu opens from a button in the header. It is a native popover, so it also works without JavaScript.
 - **For search engines,** every build writes `sitemap.xml` with all pages and their twins in the other language (`site/astro.config.mjs`). To have Google read it: add the site's address in [Search Console](https://search.google.com/search-console), prove it is yours, then submit `sitemap.xml` there. A `robots.txt` in this repository would do nothing, because search engines only read it at the root of the domain.
+- **Map of people.** `/people/map/` shows who wrote papers with whom. It is made from the same data at each build, so there is nothing to update by hand; `site/src/lib/network.ts` places the people and `site/src/scripts/map.ts` draws them.
 - **Blog.** An article is a folder in `site/src/blog/`. `khmer-ai-2026/article.ts` holds the text in both languages; `catalogue.json` holds the papers, datasets, models and code of 2026, frozen on 30 December 2026 and not touched by the weekly refresh. The numbers, credits and links in the article are made from that file. The build stops if a paper is credited nowhere, a link leads to something that is not in the file, or the two languages do not match.
 - **Asking questions about the research** is planned in `docs/ask-plan.md` and not built.
 

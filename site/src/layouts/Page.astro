@@ -7,8 +7,8 @@ import latin from '@fontsource-variable/instrument-sans/files/instrument-sans-la
 import khmer from '@fontsource-variable/inter-khmer-looped/files/inter-khmer-looped-khmer-wght-normal.woff2?url';
 import { meta, REPO } from '../lib/data';
 import { file, tools, twin } from '../lib/lang';
-interface Props { title: string; description: string; here?: string; oneLanguage?: boolean }
-const { title, description, here, oneLanguage } = Astro.props;
+interface Props { title: string; description: string; here?: string; oneLanguage?: boolean; /** One window, no scrolling: the page is a tool. */ fit?: boolean }
+const { title, description, here, oneLanguage, fit } = Astro.props;
 const L = tools(Astro.url);
 const nav = ['papers', 'theses', 'people', 'institutions', 'resources', 'blog', 'about'];
 const name = L.t('site.name');
@@ -40,7 +40,7 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
     <link rel="preload" href={latin} as="font" type="font/woff2" crossorigin />
     {L.lang === 'km' && <link rel="preload" href={khmer} as="font" type="font/woff2" crossorigin />}
   </head>
-  <body>
+  <body class:list={{ fit }}>
     <header class="top">
       <a class="skip" href="#main">{L.t('nav.skip')}</a>
       <a class="name" href={L.href('')}>{name}</a>
@@ -63,12 +63,12 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
       </div>
     </header>
     <main id="main"><slot /></main>
-    <a class="up" href="#top" data-up aria-label={L.t('top')} title={L.t('top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" /></svg></a>
+    {!fit && <Fragment><a class="up" href="#top" data-up aria-label={L.t('top')} title={L.t('top')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5" /></svg></a>
     <footer class="foot">
       <p>{L.t('foot.updated', { day: L.day(meta.built) })}</p>
       <p><a href={file('feed.xml')}>{L.t('foot.feed')}</a></p>
       <p><a href={`${REPO}/issues/new`}>{L.t('foot.report')}</a></p>
-    </footer>
+    </footer></Fragment>}
   </body>
 </html>
 <script>import '../scripts/switches';</script>

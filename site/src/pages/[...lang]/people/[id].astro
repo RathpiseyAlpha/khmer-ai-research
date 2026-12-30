@@ -4,6 +4,7 @@ import PaperRow from '../../../components/PaperRow.astro';
 import Term from '../../../components/Term.astro';
 import { instById, people, REPO, safe, workById, type Evidence, type Person } from '../../../lib/data';
 import { routes, tools } from '../../../lib/lang';
+import { onMap } from '../../../lib/network';
 export const getStaticPaths = () => routes().flatMap(({ params }) => people.map((person) => ({ params: { ...params, id: person.id }, props: { person } })));
 interface Props { person: Person }
 const { person: p } = Astro.props;
@@ -25,6 +26,7 @@ const says = p.evidence.map((e) => ({ e, org: orgOf(e), text: SAY[e.type] ? L.ar
     <p class="links">
       {p.orcid && <a href={`https://orcid.org/${p.orcid}`}>ORCID</a>}
       {p.pages.map((x) => <a href={safe(x.url)} lang={L.as(x.label)}>{x.label}</a>)}
+      {onMap(p.id) && <a href={L.href(`people/map/?who=${p.id}`)}>{t('view.on')}</a>}
       {site.map((i) => <a href={L.href(`institutions/${i}/`)}><Term of={L.inst(i)!} /></a>)}
     </p>
   </header>
