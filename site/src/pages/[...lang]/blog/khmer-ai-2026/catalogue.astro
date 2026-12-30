@@ -45,7 +45,7 @@ const rows = [
         <div><h3 class="title"><a href={safe(x.url)} lang={L.as(x.name)}>{x.name}</a></h3><p class="by">{t('res.by', { owner: x.by, host: hostOf(x) })}</p></div>
         <p class="by">{t(`topic.${x.topic}`)}</p>
         <p class="by num">{x.used ? <>{t('res.downloads', { n: L.n(x.used) })}<br /></> : ''}{x.likes ? t(x.kind === 'code' ? 'res.stars' : 'res.likes', { n: L.n(x.likes) }) : ''}</p>
-        <p class="by num">{L.day(x.date)}<br />{x.licence ? <span lang={L.as(x.licence)}>{x.licence}</span> : t('res.nolicence')}</p>
+        <p class="by num">{L.day(x.date)}<br />{x.licence ? <span lang={L.as(x.licence)}>{x.licence}</span> : t('res.nolicence')}{x.gated && <><br />{t('blog.gated')}</>}</p>
       </li>
     ))}
   </ul>

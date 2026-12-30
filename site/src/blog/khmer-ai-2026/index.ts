@@ -5,7 +5,7 @@ import { REPO, safe, workById } from '../../lib/data';
 import { whole, type Tools } from '../../lib/lang';
 
 export interface Credit { id: string; title: string; authors: string[]; date: string; kind: string; venue: string; url: string; topic: Topic; tier: 'khmer' | 'near' }
-export interface Thing { kind: 'dataset' | 'model' | 'code'; name: string; owner: string; by: string; url: string; date: string; topic: Topic; licence?: string; used?: number; likes?: number; copy?: boolean; tier?: 'wide' }
+export interface Thing { kind: 'dataset' | 'model' | 'code'; name: string; owner: string; by: string; url: string; date: string; topic: Topic; licence?: string; used?: number; likes?: number; gated?: boolean; copy?: boolean; tier?: 'wide' }
 export type Topic = 'speech' | 'reading' | 'language' | 'translation' | 'culture';
 
 export const PATH = 'blog/khmer-ai-2026/';
@@ -28,7 +28,7 @@ export const counts: Record<string, number> = {
   datasets: of('dataset').length, models: of('model').length, code: of('code').length,
   near: works.filter((w) => w.tier === 'near' && w.topic !== 'culture').length,
   reading: papers.filter((w) => w.topic === 'reading').length, copies: things.filter((t) => t.copy).length,
-  dnolicence: without('dataset'), mnolicence: without('model'),
+  gated: made.filter((t) => t.gated).length, dnolicence: without('dataset'), mnolicence: without('model'),
 };
 
 export const getWork = (id: string) => { const w = work.get(id); if (!w) throw new Error(`The 2026 catalogue has no paper "${id}"`); return w; };

@@ -25,7 +25,7 @@ const { t } = L;
     <li>
       <p class="what"><a href={safe(x.url)} lang={L.as(x.name)}>{x.name}</a></p>
       <p><Term of={L.words(x.by)} /></p>
-      <p class="quiet">{t(`res.${x.kind}`)}, <span lang={L.as('')}>{hostOf(x)}</span>, {L.day(x.date.slice(0, 7))}</p>
+      <p class="quiet">{t(`res.${x.kind}`)}, <span lang={L.as('')}>{hostOf(x)}</span>, {L.day(x.date.slice(0, 7))}{x.gated && `, ${t('blog.gated')}`}</p>
     </li>
   ))}</ul>
 </section>}

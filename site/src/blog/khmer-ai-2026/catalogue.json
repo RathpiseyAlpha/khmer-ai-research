@@ -776,21 +776,6 @@
 "tier":"khmer"
 },
 {
-"id":"890eec6e0a",
-"title":"Skeleton-Based Recognition of Khmer Traditional Dance Using Deep Temporal Sequence Models",
-"authors":[
-"Bao-An Nguyen",
-"Minh-Hai Le",
-"Kinh-Tam Huynh"
-],
-"date":"2026-11-13",
-"kind":"conference",
-"venue":"Communications in Computer and Information Science",
-"url":"https://doi.org/10.1007/978-981-92-7408-6_18",
-"topic":"culture",
-"tier":"khmer"
-},
-{
 "id":"bf5e875ac5",
 "title":"Algorithmic Khmer Epistemologies: Generative AI and Changing Knowledge Practices in Cambodia's Post-Digital Research Landscape",
 "authors":[
@@ -807,6 +792,21 @@
 "url":"https://doi.org/10.4018/979-8-3373-8342-2.ch006",
 "topic":"culture",
 "tier":"khmer"
+},
+{
+"id":"890eec6e0a",
+"title":"Skeleton-Based Recognition of Khmer Traditional Dance Using Deep Temporal Sequence Models",
+"authors":[
+"Bao-An Nguyen",
+"Minh-Hai Le",
+"Kinh-Tam Huynh"
+],
+"date":"2026-11-13",
+"kind":"conference",
+"venue":"Communications in Computer and Information Science",
+"url":"https://doi.org/10.1007/978-981-92-7408-6_18",
+"topic":"culture",
+"tier":"near"
 },
 {
 "id":"eb27a39ae2",
@@ -1337,7 +1337,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/datasets/phonsobon/khmer-plate-real-camera",
 "date":"2026-12-30",
-"topic":"reading"
+"topic":"reading",
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1346,7 +1347,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/datasets/phonsobon/khmer-plate-ocr",
 "date":"2026-12-29",
-"topic":"reading"
+"topic":"reading",
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1355,7 +1357,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/datasets/phonsobon/khmer-plate-ocr-test",
 "date":"2026-12-29",
-"topic":"reading"
+"topic":"reading",
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1377,7 +1380,8 @@
 "date":"2026-12-28",
 "topic":"reading",
 "used":35,
-"likes":1
+"likes":1,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1411,7 +1415,8 @@
 "date":"2026-12-26",
 "topic":"speech",
 "licence":"cc-by-nc-sa-4.0",
-"used":397
+"used":397,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1432,6 +1437,7 @@
 "date":"2026-12-24",
 "topic":"language",
 "used":30,
+"gated":true,
 "copy":true
 },
 {
@@ -1443,6 +1449,7 @@
 "date":"2026-12-24",
 "topic":"language",
 "used":29,
+"gated":true,
 "copy":true
 },
 {
@@ -1488,7 +1495,8 @@
 "date":"2026-12-21",
 "topic":"language",
 "licence":"other",
-"used":1065
+"used":1065,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1498,7 +1506,8 @@
 "url":"https://huggingface.co/datasets/somnangveth/Khmer-IPA",
 "date":"2026-12-21",
 "topic":"speech",
-"used":1170
+"used":1170,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1509,6 +1518,7 @@
 "date":"2026-12-19",
 "topic":"reading",
 "used":71,
+"gated":true,
 "copy":true
 },
 {
@@ -1519,7 +1529,8 @@
 "url":"https://huggingface.co/datasets/somnangveth/Khmer-Spell-Checker-V2",
 "date":"2026-12-19",
 "topic":"language",
-"used":2673
+"used":2673,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1530,7 +1541,8 @@
 "date":"2026-12-18",
 "topic":"speech",
 "licence":"other",
-"used":19337
+"used":19337,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1541,6 +1553,7 @@
 "date":"2026-12-16",
 "topic":"reading",
 "used":30,
+"gated":true,
 "copy":true
 },
 {
@@ -1577,6 +1590,7 @@
 "date":"2026-12-14",
 "topic":"speech",
 "used":17381,
+"gated":true,
 "copy":true
 },
 {
@@ -1588,6 +1602,7 @@
 "date":"2026-12-14",
 "topic":"speech",
 "used":28604,
+"gated":true,
 "copy":true
 },
 {
@@ -1608,7 +1623,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-spell-tagger-v2-data",
 "date":"2026-12-11",
 "topic":"language",
-"used":20
+"used":20,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1619,7 +1635,8 @@
 "date":"2026-12-10",
 "topic":"reading",
 "licence":"other",
-"used":118
+"used":118,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1629,7 +1646,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-spell-tagger-v1-data",
 "date":"2026-12-10",
 "topic":"language",
-"used":5829
+"used":5829,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1639,7 +1657,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_tts_sentences_name_gov",
 "date":"2026-12-09",
 "topic":"speech",
-"used":16271
+"used":16271,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1650,7 +1669,8 @@
 "date":"2026-12-09",
 "topic":"speech",
 "licence":"other",
-"used":88
+"used":88,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1692,7 +1712,8 @@
 "date":"2026-12-04",
 "topic":"language",
 "licence":"other",
-"used":734
+"used":734,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1703,7 +1724,8 @@
 "date":"2026-12-04",
 "topic":"language",
 "licence":"other",
-"used":1053
+"used":1053,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1714,7 +1736,8 @@
 "date":"2026-12-04",
 "topic":"speech",
 "licence":"other",
-"used":1059
+"used":1059,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1725,7 +1748,8 @@
 "date":"2026-12-04",
 "topic":"language",
 "licence":"other",
-"used":109
+"used":109,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1735,7 +1759,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-lexicon-word",
 "date":"2026-12-03",
 "topic":"language",
-"used":3776
+"used":3776,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1767,7 +1792,8 @@
 "url":"https://huggingface.co/datasets/dtwg-ai/khmer-speech-codeswitch-general",
 "date":"2026-12-02",
 "topic":"speech",
-"used":821
+"used":821,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1777,7 +1803,8 @@
 "url":"https://huggingface.co/datasets/dtwg-ai/khmer-speech-general",
 "date":"2026-12-02",
 "topic":"speech",
-"used":10670
+"used":10670,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1787,7 +1814,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-text",
 "date":"2026-12-01",
 "topic":"language",
-"used":3723
+"used":3723,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1797,7 +1825,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-document-parser",
 "date":"2026-12-01",
 "topic":"reading",
-"used":30005
+"used":30005,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1807,7 +1836,8 @@
 "url":"https://huggingface.co/datasets/dtwg-ai/khmer-speech-news",
 "date":"2026-12-01",
 "topic":"speech",
-"used":33508
+"used":33508,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1817,7 +1847,8 @@
 "url":"https://huggingface.co/datasets/dtwg-ai/khmer-speech-gov",
 "date":"2026-12-01",
 "topic":"speech",
-"used":30043
+"used":30043,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1827,7 +1858,8 @@
 "url":"https://huggingface.co/datasets/dtwg-ai/khmer-speech-codeswitch-gov",
 "date":"2026-12-01",
 "topic":"speech",
-"used":1458
+"used":1458,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1859,7 +1891,8 @@
 "date":"2026-11-29",
 "topic":"language",
 "licence":"other",
-"used":1277
+"used":1277,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1869,7 +1902,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_tts_gov",
 "date":"2026-11-29",
 "topic":"speech",
-"used":58946
+"used":58946,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1879,7 +1913,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-asr-text-clean",
 "date":"2026-11-29",
 "topic":"speech",
-"used":402
+"used":402,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1889,7 +1924,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-news-sentences",
 "date":"2026-11-27",
 "topic":"language",
-"used":406
+"used":406,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1899,7 +1935,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-news-articles",
 "date":"2026-11-27",
 "topic":"language",
-"used":1117
+"used":1117,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1909,7 +1946,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-news-corpus",
 "date":"2026-11-27",
 "topic":"language",
-"used":1075
+"used":1075,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1919,7 +1957,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-text-sentences",
 "date":"2026-11-26",
 "topic":"language",
-"used":566
+"used":566,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1929,7 +1968,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-text-articles",
 "date":"2026-11-26",
 "topic":"language",
-"used":580
+"used":580,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1940,7 +1980,8 @@
 "date":"2026-11-26",
 "topic":"translation",
 "used":45528,
-"likes":1
+"likes":1,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1950,7 +1991,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_gov_news_text_clean",
 "date":"2026-11-24",
 "topic":"speech",
-"used":34632
+"used":34632,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1961,7 +2003,8 @@
 "date":"2026-11-23",
 "topic":"language",
 "licence":"other",
-"used":178
+"used":178,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -1972,7 +2015,8 @@
 "date":"2026-11-22",
 "topic":"speech",
 "licence":"other",
-"used":102
+"used":102,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2005,7 +2049,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-text-cleaned-tts",
 "date":"2026-11-19",
 "topic":"speech",
-"used":12884
+"used":12884,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2015,7 +2060,8 @@
 "url":"https://huggingface.co/datasets/somnangveth/Khmer-Dictionary",
 "date":"2026-11-19",
 "topic":"language",
-"used":83
+"used":83,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2025,7 +2071,8 @@
 "url":"https://huggingface.co/datasets/somnangveth/Khmer-Dictionary-2026",
 "date":"2026-11-19",
 "topic":"language",
-"used":82
+"used":82,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2037,7 +2084,8 @@
 "topic":"speech",
 "licence":"cc-by-sa-4.0",
 "used":192,
-"likes":3
+"likes":3,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2060,7 +2108,8 @@
 "topic":"speech",
 "licence":"cc-by-sa-4.0",
 "used":189,
-"likes":2
+"likes":2,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2082,7 +2131,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-tts-500-dataset",
 "date":"2026-11-17",
 "topic":"speech",
-"used":11501
+"used":11501,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2093,7 +2143,8 @@
 "date":"2026-11-16",
 "topic":"language",
 "licence":"cc-by-4.0",
-"used":45
+"used":45,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2104,7 +2155,8 @@
 "date":"2026-11-16",
 "topic":"language",
 "licence":"mit",
-"used":31
+"used":31,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2115,7 +2167,8 @@
 "date":"2026-11-15",
 "topic":"reading",
 "licence":"cc-by-sa-4.0",
-"used":81
+"used":81,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2125,7 +2178,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-document-parser-1",
 "date":"2026-11-12",
 "topic":"reading",
-"used":29
+"used":29,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2135,7 +2189,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-document-parser-4",
 "date":"2026-11-12",
 "topic":"reading",
-"used":18
+"used":18,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2145,7 +2200,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-document-parser-3",
 "date":"2026-11-12",
 "topic":"reading",
-"used":26
+"used":26,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2155,7 +2211,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-document-parser-2",
 "date":"2026-11-12",
 "topic":"reading",
-"used":52
+"used":52,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2201,7 +2258,8 @@
 "url":"https://huggingface.co/datasets/somnangveth/khmer-ner-dataset",
 "date":"2026-11-09",
 "topic":"language",
-"used":52
+"used":52,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2212,7 +2270,8 @@
 "date":"2026-11-08",
 "topic":"speech",
 "licence":"other",
-"used":75
+"used":75,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2223,7 +2282,8 @@
 "date":"2026-11-07",
 "topic":"speech",
 "licence":"other",
-"used":101
+"used":101,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2256,7 +2316,8 @@
 "topic":"speech",
 "licence":"cc-by-sa-4.0",
 "used":139,
-"likes":3
+"likes":3,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2267,7 +2328,8 @@
 "date":"2026-11-04",
 "topic":"language",
 "licence":"cc-by-4.0",
-"used":54
+"used":54,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2278,7 +2340,8 @@
 "date":"2026-11-04",
 "topic":"language",
 "licence":"cc-by-4.0",
-"used":59
+"used":59,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2388,7 +2451,8 @@
 "date":"2026-10-27",
 "topic":"speech",
 "licence":"other",
-"used":258
+"used":258,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2400,7 +2464,8 @@
 "topic":"reading",
 "licence":"cc-by-nc-4.0",
 "used":176,
-"likes":4
+"likes":4,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2412,7 +2477,8 @@
 "topic":"reading",
 "licence":"cc-by-nc-4.0",
 "used":201,
-"likes":107
+"likes":107,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2433,7 +2499,8 @@
 "url":"https://huggingface.co/datasets/somnangveth/khmer-spell-work",
 "date":"2026-10-22",
 "topic":"language",
-"used":9
+"used":9,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2444,7 +2511,8 @@
 "date":"2026-10-21",
 "topic":"language",
 "licence":"mit",
-"used":16
+"used":16,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2454,7 +2522,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-gov-news",
 "date":"2026-10-21",
 "topic":"language",
-"used":623
+"used":623,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2464,7 +2533,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-pronunciation-dictionary",
 "date":"2026-10-21",
 "topic":"language",
-"used":36
+"used":36,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2475,7 +2545,8 @@
 "date":"2026-10-19",
 "topic":"language",
 "licence":"other",
-"used":45
+"used":45,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2486,7 +2557,8 @@
 "date":"2026-10-19",
 "topic":"speech",
 "licence":"other",
-"used":41
+"used":41,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2498,7 +2570,8 @@
 "topic":"language",
 "licence":"other",
 "used":41,
-"likes":2
+"likes":2,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2509,7 +2582,8 @@
 "date":"2026-10-19",
 "topic":"language",
 "licence":"other",
-"used":72
+"used":72,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2519,7 +2593,8 @@
 "url":"https://huggingface.co/datasets/somnangveth/khmer-spellcheck-work",
 "date":"2026-10-18",
 "topic":"language",
-"used":9
+"used":9,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2530,7 +2605,8 @@
 "date":"2026-10-17",
 "topic":"speech",
 "licence":"other",
-"used":975
+"used":975,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2595,7 +2671,8 @@
 "date":"2026-10-07",
 "topic":"language",
 "licence":"cc-by-4.0",
-"used":64
+"used":64,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2606,7 +2683,8 @@
 "date":"2026-10-07",
 "topic":"language",
 "used":68,
-"likes":2
+"likes":2,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2617,7 +2695,8 @@
 "date":"2026-10-07",
 "topic":"language",
 "licence":"cc-by-4.0",
-"used":49
+"used":49,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2627,7 +2706,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-ner-dataset-clean",
 "date":"2026-10-07",
 "topic":"language",
-"used":44
+"used":44,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2637,7 +2717,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-ner-dataset",
 "date":"2026-10-05",
 "topic":"language",
-"used":26
+"used":26,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2647,7 +2728,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-spellcheck",
 "date":"2026-10-02",
 "topic":"language",
-"used":35
+"used":35,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2657,7 +2739,8 @@
 "url":"https://huggingface.co/datasets/cheahour/khmer-struct-vl",
 "date":"2026-10-01",
 "topic":"reading",
-"used":58
+"used":58,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2667,7 +2750,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-asr-compare-eval",
 "date":"2026-09-28",
 "topic":"speech",
-"used":45
+"used":45,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2677,7 +2761,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-spellcheck-pairs-clean",
 "date":"2026-09-27",
 "topic":"language",
-"used":45
+"used":45,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2743,7 +2828,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-tts-merged",
 "date":"2026-09-14",
 "topic":"speech",
-"used":72
+"used":72,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2775,7 +2861,8 @@
 "url":"https://huggingface.co/datasets/sobonphon/khmer-ASR-word",
 "date":"2026-09-10",
 "topic":"speech",
-"used":10
+"used":10,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2795,7 +2882,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/datasets-ASR-khmer-english-v1",
 "date":"2026-08-29",
 "topic":"speech",
-"used":35
+"used":35,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2817,7 +2905,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/datasets-ASR-khmer-english",
 "date":"2026-08-28",
 "topic":"speech",
-"used":36
+"used":36,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2827,7 +2916,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-ASR-Datasets-v1",
 "date":"2026-08-27",
 "topic":"speech",
-"used":35
+"used":35,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -2861,6 +2951,7 @@
 "topic":"speech",
 "licence":"cc-by-sa-4.0",
 "used":62,
+"gated":true,
 "copy":true
 },
 {
@@ -3079,7 +3170,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-ASR-Datasets",
 "date":"2026-08-04",
 "topic":"speech",
-"used":31
+"used":31,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3113,6 +3205,7 @@
 "topic":"speech",
 "licence":"cc-by-sa-4.0",
 "used":645,
+"gated":true,
 "copy":true
 },
 {
@@ -3165,7 +3258,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_auto_complete_v4",
 "date":"2026-07-20",
 "topic":"language",
-"used":45
+"used":45,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3210,7 +3304,8 @@
 "date":"2026-07-13",
 "topic":"language",
 "licence":"apache-2.0",
-"used":27
+"used":27,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3253,7 +3348,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_tag_recommendations",
 "date":"2026-07-09",
 "topic":"language",
-"used":1009
+"used":1009,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3395,7 +3491,7 @@
 "kind":"dataset",
 "name":"fineweb-2-khmer-extended",
 "owner":"attentionlab",
-"by":"Bayon: AACL-IJCNLP 2026",
+"by":"Seng Sovannpanha",
 "url":"https://huggingface.co/datasets/attentionlab/fineweb-2-khmer-extended",
 "date":"2026-07-02",
 "topic":"language",
@@ -3450,7 +3546,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_images_captioning_v2",
 "date":"2026-06-28",
 "topic":"language",
-"used":42
+"used":42,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3460,7 +3557,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_Images_Captioning",
 "date":"2026-06-28",
 "topic":"language",
-"used":40
+"used":40,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3503,7 +3601,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/Images_captioning_Khmer_Tourism",
 "date":"2026-06-24",
 "topic":"language",
-"used":40
+"used":40,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3543,7 +3642,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_auto_complete_v3",
 "date":"2026-06-12",
 "topic":"language",
-"used":45
+"used":45,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3553,7 +3653,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_auto_complete_v2",
 "date":"2026-06-12",
 "topic":"language",
-"used":29
+"used":29,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3563,7 +3664,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_auto_complete",
 "date":"2026-06-12",
 "topic":"language",
-"used":50
+"used":50,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3574,7 +3676,8 @@
 "date":"2026-06-09",
 "topic":"language",
 "licence":"mit",
-"used":274
+"used":274,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3607,7 +3710,8 @@
 "date":"2026-05-29",
 "topic":"language",
 "licence":"cc-by-4.0",
-"used":269
+"used":269,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3617,7 +3721,8 @@
 "url":"https://huggingface.co/datasets/samanng23/khmer-tts-dataset",
 "date":"2026-05-27",
 "topic":"speech",
-"used":10
+"used":10,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3627,7 +3732,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-text-to-emoji",
 "date":"2026-05-27",
 "topic":"language",
-"used":34
+"used":34,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3638,7 +3744,8 @@
 "date":"2026-05-27",
 "topic":"translation",
 "used":30,
-"likes":1
+"likes":1,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3669,7 +3776,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-text-recongitin-v2",
 "date":"2026-05-17",
 "topic":"reading",
-"used":38
+"used":38,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3679,7 +3787,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/Text_recongition_khmer_datasets",
 "date":"2026-05-16",
 "topic":"reading",
-"used":41
+"used":41,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3700,7 +3809,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/Khmer-article-summarization",
 "date":"2026-05-12",
 "topic":"language",
-"used":26
+"used":26,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3742,7 +3852,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer_tag_recommedation-v3",
 "date":"2026-05-06",
 "topic":"language",
-"used":1310
+"used":1310,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3752,7 +3863,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-tag-recommendation-v2",
 "date":"2026-05-06",
 "topic":"language",
-"used":37
+"used":37,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3773,7 +3885,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-tag-suggestion",
 "date":"2026-05-04",
 "topic":"language",
-"used":987
+"used":987,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3783,7 +3896,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-word-segmentation",
 "date":"2026-04-28",
 "topic":"language",
-"used":56
+"used":56,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3881,7 +3995,8 @@
 "topic":"speech",
 "licence":"cc-by-sa-4.0",
 "used":1301,
-"likes":38
+"likes":38,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -3903,7 +4018,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/khmer-text-recognition",
 "date":"2026-04-08",
 "topic":"reading",
-"used":993
+"used":993,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4080,7 +4196,8 @@
 "topic":"speech",
 "licence":"cc-by-sa-4.0",
 "used":38,
-"likes":1
+"likes":1,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4102,6 +4219,7 @@
 "date":"2026-02-16",
 "topic":"reading",
 "used":12,
+"gated":true,
 "copy":true
 },
 {
@@ -4400,7 +4518,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/line-data-khmer-dense-3",
 "date":"2026-01-24",
 "topic":"reading",
-"used":12
+"used":12,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4410,7 +4529,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/layout-data-khmer-aug-1",
 "date":"2026-01-24",
 "topic":"reading",
-"used":8
+"used":8,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4420,7 +4540,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/line-data-khmer-dense-2",
 "date":"2026-01-22",
 "topic":"reading",
-"used":49
+"used":49,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4430,7 +4551,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/line-data-khmer-dense-1",
 "date":"2026-01-22",
 "topic":"reading",
-"used":18
+"used":18,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4486,7 +4608,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/layout-data-khmer-4",
 "date":"2026-01-21",
 "topic":"reading",
-"used":21
+"used":21,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4509,7 +4632,8 @@
 "topic":"reading",
 "licence":"cc-by-4.0",
 "used":254,
-"likes":4
+"likes":4,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4540,7 +4664,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/wild-khmer",
 "date":"2026-01-12",
 "topic":"reading",
-"used":14
+"used":14,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4583,7 +4708,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/khmer-newspaper-layout-dataset-large",
 "date":"2026-01-07",
 "topic":"reading",
-"used":14
+"used":14,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4614,7 +4740,8 @@
 "url":"https://huggingface.co/datasets/rinabuoy/khmer-newspaper-layout-dataset-masked-2",
 "date":"2026-01-02",
 "topic":"reading",
-"used":28
+"used":28,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4625,7 +4752,8 @@
 "date":"2026-12-04",
 "topic":"language",
 "licence":"other",
-"used":3164
+"used":3164,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4664,7 +4792,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/codeswitch",
 "date":"2026-12-20",
 "topic":"speech",
-"used":15179
+"used":15179,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4674,7 +4803,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/codeswitch-gov",
 "date":"2026-12-16",
 "topic":"speech",
-"used":17079
+"used":17079,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4685,6 +4815,7 @@
 "date":"2026-12-15",
 "topic":"speech",
 "used":23,
+"gated":true,
 "copy":true
 },
 {
@@ -4718,7 +4849,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/datasets-tiktok-raw",
 "date":"2026-11-28",
 "topic":"speech",
-"used":16339
+"used":16339,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4728,7 +4860,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/datasets-tiktok-clean",
 "date":"2026-11-28",
 "topic":"speech",
-"used":141
+"used":141,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4739,7 +4872,8 @@
 "date":"2026-11-26",
 "topic":"speech",
 "licence":"other",
-"used":33
+"used":33,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4749,7 +4883,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/Data-Labels-ASR",
 "date":"2026-11-19",
 "topic":"speech",
-"used":516
+"used":516,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4805,7 +4940,8 @@
 "topic":"language",
 "licence":"cc-by-4.0",
 "used":120,
-"likes":83
+"likes":83,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4815,7 +4951,8 @@
 "url":"https://huggingface.co/datasets/chantysothy/hkh-book-align",
 "date":"2026-11-11",
 "topic":"speech",
-"used":67
+"used":67,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4953,7 +5090,8 @@
 "date":"2026-10-16",
 "topic":"speech",
 "licence":"other",
-"used":114
+"used":114,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -4970,7 +5108,7 @@
 "kind":"dataset",
 "name":"qa",
 "owner":"attentionlab",
-"by":"Bayon: AACL-IJCNLP 2026",
+"by":"Seng Sovannpanha",
 "url":"https://huggingface.co/datasets/attentionlab/qa",
 "date":"2026-10-04",
 "topic":"language",
@@ -4981,7 +5119,7 @@
 "kind":"dataset",
 "name":"bayon-sft",
 "owner":"attentionlab",
-"by":"Bayon: AACL-IJCNLP 2026",
+"by":"Seng Sovannpanha",
 "url":"https://huggingface.co/datasets/attentionlab/bayon-sft",
 "date":"2026-10-04",
 "topic":"language",
@@ -5011,6 +5149,7 @@
 "licence":"cc-by-4.0",
 "used":98,
 "likes":1,
+"gated":true,
 "copy":true
 },
 {
@@ -5034,7 +5173,8 @@
 "topic":"speech",
 "licence":"cc-by-4.0",
 "used":1622,
-"likes":3
+"likes":3,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -5076,7 +5216,8 @@
 "url":"https://huggingface.co/datasets/phonsobon/datasets-asr-generate",
 "date":"2026-08-12",
 "topic":"speech",
-"used":108
+"used":108,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -5186,7 +5327,8 @@
 "date":"2026-07-11",
 "topic":"language",
 "licence":"apache-2.0",
-"used":53
+"used":53,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -5287,7 +5429,8 @@
 "date":"2026-04-21",
 "topic":"reading",
 "licence":"cc-by-4.0",
-"used":37
+"used":37,
+"gated":true
 },
 {
 "kind":"dataset",
@@ -5387,7 +5530,8 @@
 "topic":"reading",
 "licence":"cc-by-4.0",
 "used":96,
-"likes":1
+"likes":1,
+"gated":true
 },
 {
 "kind":"model",
@@ -5448,7 +5592,8 @@
 "by":"Veth Somnang",
 "url":"https://huggingface.co/somnangveth/Khmer-G2P-ByT5-Small",
 "date":"2026-12-26",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -5529,7 +5674,8 @@
 "by":"Veth Somnang",
 "url":"https://huggingface.co/somnangveth/Khmer-G2P-IPA-ByT5-Small-V2",
 "date":"2026-12-23",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -5619,7 +5765,8 @@
 "by":"Veth Somnang",
 "url":"https://huggingface.co/somnangveth/Khmer-G2P-IPA-ByT5-Small",
 "date":"2026-12-21",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -5727,7 +5874,8 @@
 "by":"Veth Somnang",
 "url":"https://huggingface.co/somnangveth/Khmer-SpellCheck-MT5-Small-V5",
 "date":"2026-12-19",
-"topic":"language"
+"topic":"language",
+"gated":true
 },
 {
 "kind":"model",
@@ -5888,7 +6036,8 @@
 "date":"2026-12-13",
 "topic":"speech",
 "licence":"cc-by-nc-sa-4.0",
-"used":6
+"used":6,
+"gated":true
 },
 {
 "kind":"model",
@@ -5897,7 +6046,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer-spell-tagger-v2",
 "date":"2026-12-13",
-"topic":"language"
+"topic":"language",
+"gated":true
 },
 {
 "kind":"model",
@@ -6034,7 +6184,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer-spell-tagger-v1",
 "date":"2026-12-10",
-"topic":"language"
+"topic":"language",
+"gated":true
 },
 {
 "kind":"model",
@@ -6052,7 +6203,8 @@
 "by":"Rith Sila",
 "url":"https://huggingface.co/rithsila/indextts-2.5-khmer",
 "date":"2026-12-09",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -6085,6 +6237,7 @@
 "topic":"language",
 "licence":"apache-2.0",
 "likes":1,
+"gated":true,
 "copy":true
 },
 {
@@ -6118,7 +6271,8 @@
 "topic":"speech",
 "licence":"apache-2.0",
 "used":61,
-"likes":1
+"likes":1,
+"gated":true
 },
 {
 "kind":"model",
@@ -6185,7 +6339,8 @@
 "url":"https://huggingface.co/DGC-AI/Hy-MT3-30B-A3B-khmer-tokext",
 "date":"2026-11-27",
 "topic":"translation",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -6196,7 +6351,8 @@
 "date":"2026-11-27",
 "topic":"translation",
 "licence":"apache-2.0",
-"likes":2
+"likes":2,
+"gated":true
 },
 {
 "kind":"model",
@@ -6313,7 +6469,8 @@
 "by":"Menghour CHEA",
 "url":"https://huggingface.co/cheahour/khmer-translation-v2.2",
 "date":"2026-11-13",
-"topic":"translation"
+"topic":"translation",
+"gated":true
 },
 {
 "kind":"model",
@@ -6446,7 +6603,8 @@
 "topic":"speech",
 "licence":"other",
 "used":14,
-"likes":7
+"likes":7,
+"gated":true
 },
 {
 "kind":"model",
@@ -6458,6 +6616,7 @@
 "topic":"speech",
 "licence":"other",
 "likes":14,
+"gated":true,
 "copy":true
 },
 {
@@ -6490,7 +6649,8 @@
 "url":"https://huggingface.co/somnangveth/Khmer-NER-Classification",
 "date":"2026-11-09",
 "topic":"language",
-"used":11
+"used":11,
+"gated":true
 },
 {
 "kind":"model",
@@ -6590,7 +6750,8 @@
 "url":"https://huggingface.co/cheahour/khmer-vlm",
 "date":"2026-10-29",
 "topic":"reading",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -6613,7 +6774,8 @@
 "topic":"speech",
 "licence":"apache-2.0",
 "used":16,
-"likes":1
+"likes":1,
+"gated":true
 },
 {
 "kind":"model",
@@ -6624,7 +6786,8 @@
 "date":"2026-10-27",
 "topic":"speech",
 "licence":"apache-2.0",
-"used":26
+"used":26,
+"gated":true
 },
 {
 "kind":"model",
@@ -6643,7 +6806,8 @@
 "by":"Veth Somnang",
 "url":"https://huggingface.co/somnangveth/Khmer-Grapheme-Phoneme-ByT5-small",
 "date":"2026-10-26",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -6652,7 +6816,8 @@
 "by":"Veth Somnang",
 "url":"https://huggingface.co/somnangveth/Khmer-Grapheme-Phoneme-MT5-Small",
 "date":"2026-10-25",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -6841,7 +7006,8 @@
 "url":"https://huggingface.co/LT-2026/Qwen3-4B-Khmer-Text-Summarizer",
 "date":"2026-10-12",
 "topic":"language",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -6907,7 +7073,8 @@
 "url":"https://huggingface.co/somnangveth/Khmer-NER-Model",
 "date":"2026-10-04",
 "topic":"language",
-"licence":"mit"
+"licence":"mit",
+"gated":true
 },
 {
 "kind":"model",
@@ -6917,7 +7084,8 @@
 "url":"https://huggingface.co/somnangveth/Khmer-Grapheme-Phoneme-Seq2Seq",
 "date":"2026-10-04",
 "topic":"speech",
-"licence":"mit"
+"licence":"mit",
+"gated":true
 },
 {
 "kind":"model",
@@ -7015,7 +7183,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-v4-ckpt3200",
 "date":"2026-09-26",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7034,7 +7203,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-Final-v4",
 "date":"2026-09-21",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7054,7 +7224,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/wav2vec2-xls-r-300m-khmer-finetuned",
 "date":"2026-09-14",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7063,7 +7234,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-Final-v3-2000",
 "date":"2026-09-14",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7082,7 +7254,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-Final-v3",
 "date":"2026-09-08",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7113,7 +7286,8 @@
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-Final-3000",
 "date":"2026-09-04",
 "topic":"speech",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -7123,7 +7297,8 @@
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-Final-1500",
 "date":"2026-09-04",
 "topic":"speech",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -7142,7 +7317,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-Final-v2",
 "date":"2026-09-03",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7160,7 +7336,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer-ASR-v3-80000",
 "date":"2026-08-30",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7169,7 +7346,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer-ASR-v3-60000",
 "date":"2026-08-29",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7178,7 +7356,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer-ASR-v3-40000",
 "date":"2026-08-29",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7187,7 +7366,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer-ASR-v2-70000",
 "date":"2026-08-28",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7196,7 +7376,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer-ASR-v2-60000",
 "date":"2026-08-28",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7215,7 +7396,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-v2",
 "date":"2026-08-25",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7225,7 +7407,8 @@
 "url":"https://huggingface.co/phonsobon/Whisper-Small-Khmer-continued",
 "date":"2026-08-24",
 "topic":"speech",
-"licence":"mit"
+"licence":"mit",
+"gated":true
 },
 {
 "kind":"model",
@@ -7295,7 +7478,8 @@
 "url":"https://huggingface.co/rinabuoy/gemma_4_lora_alpaca_khmer_instruct_v1",
 "date":"2026-08-09",
 "topic":"language",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -7315,7 +7499,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer_ASR_v4",
 "date":"2026-08-04",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7335,7 +7520,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer_ASR_v3",
 "date":"2026-08-03",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7365,7 +7551,8 @@
 "by":"phon sobon",
 "url":"https://huggingface.co/phonsobon/khmer_ASR_v2",
 "date":"2026-07-29",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -7595,7 +7782,8 @@
 "topic":"speech",
 "licence":"apache-2.0",
 "used":14,
-"likes":5
+"likes":5,
+"gated":true
 },
 {
 "kind":"model",
@@ -7689,7 +7877,8 @@
 "date":"2026-07-04",
 "topic":"speech",
 "licence":"apache-2.0",
-"likes":7
+"likes":7,
+"gated":true
 },
 {
 "kind":"model",
@@ -7838,7 +8027,8 @@
 "url":"https://huggingface.co/phonsobon/khmer_prediction_sentence",
 "date":"2026-06-25",
 "topic":"language",
-"licence":"mit"
+"licence":"mit",
+"gated":true
 },
 {
 "kind":"model",
@@ -8410,7 +8600,8 @@
 "date":"2026-04-26",
 "topic":"language",
 "licence":"mit",
-"used":1
+"used":1,
+"gated":true
 },
 {
 "kind":"model",
@@ -8577,7 +8768,8 @@
 "url":"https://huggingface.co/rinabuoy/lora_qwen35_dual_9b_khmer",
 "date":"2026-03-25",
 "topic":"language",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -8656,7 +8848,8 @@
 "url":"https://huggingface.co/vichetkao/qwen_khmer_translation",
 "date":"2026-02-25",
 "topic":"translation",
-"licence":"apache-2.0"
+"licence":"apache-2.0",
+"gated":true
 },
 {
 "kind":"model",
@@ -8835,7 +9028,8 @@
 "by":"Dai An",
 "url":"https://huggingface.co/Darejkal/mms-khmer-20260110",
 "date":"2026-01-09",
-"topic":"speech"
+"topic":"speech",
+"gated":true
 },
 {
 "kind":"model",
@@ -9203,7 +9397,8 @@
 "date":"2026-11-30",
 "topic":"speech",
 "licence":"apache-2.0",
-"used":22
+"used":22,
+"gated":true
 },
 {
 "kind":"model",
@@ -9226,7 +9421,8 @@
 "topic":"speech",
 "licence":"apache-2.0",
 "used":1199,
-"likes":19
+"likes":19,
+"gated":true
 },
 {
 "kind":"model",
@@ -9237,7 +9433,8 @@
 "date":"2026-11-21",
 "topic":"speech",
 "licence":"other",
-"used":17
+"used":17,
+"gated":true
 },
 {
 "kind":"model",
@@ -9630,7 +9827,8 @@
 "date":"2026-10-23",
 "topic":"speech",
 "licence":"apache-2.0",
-"used":2
+"used":2,
+"gated":true
 },
 {
 "kind":"model",
@@ -9668,7 +9866,7 @@
 "kind":"model",
 "name":"bayon-it-onnx",
 "owner":"attentionlab",
-"by":"Bayon: AACL-IJCNLP 2026",
+"by":"Seng Sovannpanha",
 "url":"https://huggingface.co/attentionlab/bayon-it-onnx",
 "date":"2026-10-17",
 "topic":"language",
@@ -9703,7 +9901,7 @@
 "kind":"model",
 "name":"bayon-it-ggufs",
 "owner":"attentionlab",
-"by":"Bayon: AACL-IJCNLP 2026",
+"by":"Seng Sovannpanha",
 "url":"https://huggingface.co/attentionlab/bayon-it-ggufs",
 "date":"2026-10-17",
 "topic":"language",
@@ -9860,7 +10058,7 @@
 "kind":"model",
 "name":"bayon-it",
 "owner":"attentionlab",
-"by":"Bayon: AACL-IJCNLP 2026",
+"by":"Seng Sovannpanha",
 "url":"https://huggingface.co/attentionlab/bayon-it",
 "date":"2026-07-24",
 "topic":"language",
@@ -9885,7 +10083,8 @@
 "url":"https://huggingface.co/kiritts/kiri-s2s",
 "date":"2026-07-22",
 "topic":"speech",
-"likes":5
+"likes":5,
+"gated":true
 },
 {
 "kind":"model",
@@ -9938,7 +10137,8 @@
 "url":"https://huggingface.co/rifailabs/km-tts-v2",
 "date":"2026-07-11",
 "topic":"speech",
-"used":10
+"used":10,
+"gated":true
 },
 {
 "kind":"model",
@@ -9976,7 +10176,7 @@
 "kind":"model",
 "name":"bayon",
 "owner":"attentionlab",
-"by":"Bayon: AACL-IJCNLP 2026",
+"by":"Seng Sovannpanha",
 "url":"https://huggingface.co/attentionlab/bayon",
 "date":"2026-07-02",
 "topic":"language",
@@ -11944,7 +12144,8 @@
 "by":"Anonymous",
 "url":"https://doi.org/10.5281/zenodo.18737416",
 "date":"2026-02-25",
-"topic":"speech"
+"topic":"speech",
+"licence":"cc-by-4.0"
 },
 {
 "kind":"dataset",
@@ -11953,7 +12154,8 @@
 "by":"Seha Thach",
 "url":"https://doi.org/10.5281/zenodo.20469792",
 "date":"2026-05-31",
-"topic":"reading"
+"topic":"reading",
+"licence":"cc-by-4.0"
 },
 {
 "kind":"dataset",
@@ -11962,7 +12164,8 @@
 "by":"Phearaneron Soeung",
 "url":"https://doi.org/10.5281/zenodo.22746199",
 "date":"2026-09-14",
-"topic":"language"
+"topic":"language",
+"licence":"cc-by-sa-4.0"
 }
 ]
 }
