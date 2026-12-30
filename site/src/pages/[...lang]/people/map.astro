@@ -1,8 +1,9 @@
 ---
 import Page from '../../../layouts/Page.astro';
+import MapBox from '../../../components/MapBox.astro';
 import Pick from '../../../components/Pick.astro';
 import Views from '../../../components/Views.astro';
-import { institutions } from '../../../lib/data';
+import { institutions, type Person } from '../../../lib/data';
 import { routes, tools } from '../../../lib/lang';
 import { links, nodes } from '../../../lib/network';
 export const getStaticPaths = () => routes();
@@ -10,49 +11,29 @@ const L = tools(Astro.url);
 const { t } = L;
 const here = new Set(nodes.flatMap((n) => n.person.kh));
 const places = institutions.filter((i) => here.has(i.id)).map((i) => [i.id, L.inst(i.id)!] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
-const where = (p: (typeof nodes)[number]['person']) => { const { org, country } = L.place(p); return [...new Set([org.text, country])].filter(Boolean).join(', '); };
+const where = (p: Person) => { const { org, country } = L.place(p); return [...new Set([org.text, country])].filter(Boolean).join(', '); };
 const keep = { n: '{n}' };
-const data = JSON.stringify({
-  // x, y, size, papers, papers on Khmer, id, name, institutions, place
-  nodes: nodes.map(({ person: p, x, y, r }) => [x, y, r, p.works.length, p.khmer_works, p.id, p.name, p.kh.join(' '), where(p)]),
+const data = {
+  nodes: nodes.map(({ person: p, x, y, z, r }) => [x, y, z, r, p.works.length, p.khmer_works, p.id, p.name, p.kh.join(' '), where(p)]),
   links: links.map((l) => [l.a, l.b, l.papers, l.khmer ? 1 : 0]),
   page: L.href('people/'),
   text: Object.fromEntries(['papers', 'papers.one', 'khmer', 'with', 'with.one', 'more', 'found'].map((k) => [k, t(`map.${k}`, keep)])),
-}).replaceAll('<', '\\u003c');
+};
 ---
 <Page title={t('map.title')} here="people/" description={t('map.desc')} fit>
-  <header class="head">
-    <h1>{t('map.title')}</h1>
-    <Views now="map" />
-  </header>
+  <header class="head"><h1>{t('map.title')}</h1><Views of="people" now="map" /></header>
   <form class="controls" id="map-tools" role="search">
     <input type="search" name="q" aria-label={t('map.find')} placeholder={t('map.find')} autocomplete="off" />
     <label class="check"><input type="checkbox" name="khmer" /> {t('pick.khmer')}</label>
     <Pick name="inst" label={t('pick.inst')} all={t('pick.inst.all')} w={12} options={places.map(([k, v]) => [k, v])} />
   </form>
-  <div class="map" id="map">
-    <canvas role="img" aria-label={t('map.alt', { n: L.n(nodes.length), m: L.n(links.length) })}></canvas>
-    <noscript><p>{t('map.noscript')} <a href={L.href('people/')}>{t('view.list')}</a></p></noscript>
-    <ul class="key">
+  <MapBox alt={t('map.alt', { n: L.n(nodes.length), m: L.n(links.length) })} data={data} list={L.href('people/')} found={t('map.found', { n: L.n(nodes.length) })}>
+    <Fragment slot="key">
       <li><i class="dot on"></i>{t('map.key.khmer')}</li>
       <li><i class="dot"></i>{t('map.key.other')}</li>
       <li><i class="line"></i>{t('map.key.line')}</li>
-      <li class="found" aria-live="polite">{t('map.found', { n: L.n(nodes.length) })}</li>
-    </ul>
-    <div class="zoom">
-      <button type="button" data-zoom="in" title={t('map.in')} aria-label={t('map.in')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg></button>
-      <button type="button" data-zoom="out" title={t('map.out')} aria-label={t('map.out')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg></button>
-      <button type="button" data-zoom="fit" title={t('map.fit')} aria-label={t('map.fit')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg></button>
-    </div>
-    <section class="who" aria-live="polite" hidden>
-      <button type="button" class="shut" title={t('map.close')} aria-label={t('map.close')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
-      <h2><a href={L.href('people/')} lang={L.lang === 'km' ? 'en' : undefined}></a></h2>
-      <p class="place"></p>
-      <p class="sum"></p>
-      <p class="with"></p>
-      <ul class="mates"></ul>
-    </section>
-  </div>
-  <script type="application/json" id="map-data" set:html={data} />
+      <li class="depth">{t('map.key.depth')}</li>
+    </Fragment>
+  </MapBox>
 </Page>
-<script>import '../../../scripts/map';</script>
+<script>import '../../../scripts/map-people';</script>

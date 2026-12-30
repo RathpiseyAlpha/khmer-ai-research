@@ -96,6 +96,7 @@
   .fit h1 { font-size: clamp(1.375rem, 1.1rem + 1.2vw, 2rem); }
   .fit .controls { margin-bottom: 0.75rem; }
   .map { position: relative; flex: 1; min-block-size: 0; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; }
+  .map canvas.deep { pointer-events: none; }
   .map canvas { display: block; position: absolute; inset: 0; inline-size: 100%; block-size: 100%; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
   .map canvas.over { cursor: pointer; }
   .map canvas.held { cursor: grabbing; }
@@ -104,17 +105,26 @@
   .map .key li { display: flex; align-items: center; gap: 0.45rem; }
   .map .dot { inline-size: 0.65rem; block-size: 0.65rem; border-radius: 50%; background: var(--edge); }
   .map .dot.on { background: var(--lotus); }
+  .map .dot.box { border-radius: 2px; }
+  .map .key li[hidden] { display: none; }
+  .map:has([data-zoom='deep'][aria-pressed='false']) .key .depth { display: none; }
+  .map .hint { position: absolute; inset: 0.35rem auto auto 0.35rem; max-inline-size: calc(100% - 0.7rem); padding: 0.15rem 0.5rem; border-radius: 4px; background: color-mix(in srgb, var(--paper) 82%, transparent); color: var(--quiet); font-size: 0.875rem; pointer-events: none; }
+  .map .hint[hidden], .map .hint .touch { display: none; }
+  @media (pointer: coarse) { .map .hint .mouse { display: none; } .map .hint .touch { display: inline; } }
   .map .line { inline-size: 1.4rem; block-size: 0; border-block-start: 2px solid var(--mark); }
   .map .found { font-variant-numeric: tabular-nums; }
   .map .zoom { position: absolute; inset: auto 0.6rem 0.6rem auto; display: grid; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
   .map button { display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--quiet); cursor: pointer; }
   .map button:hover { color: var(--ink); background: var(--wash); }
   .map button svg { inline-size: 1.2rem; block-size: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-  .map .who { position: absolute; inset: 0.6rem 0.6rem auto auto; inline-size: min(20rem, calc(100% - 1.2rem)); max-block-size: calc(100% - 10.5rem); overflow: auto; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
+  .map .who { position: absolute; inset: 0.6rem 0.6rem auto auto; inline-size: min(20rem, calc(100% - 1.2rem)); max-block-size: calc(100% - 1.2rem); overflow: auto; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
   .map .who[hidden] { display: none; }
+  .map:has(.who:not([hidden])) { .hint { display: none; } .zoom { inset-inline-end: 21.2rem; } .key { max-inline-size: calc(100% - 25rem); } }      /* they step aside for the card */
   .map .who h2 { padding-inline-end: 2.25rem; }
   .map .who p { color: var(--quiet); }
   .map .who .with { margin-top: 0.5rem; }
+  .map [data-zoom='deep'] { font-size: 0.875rem; font-weight: 600; }
+  .map [data-zoom='deep'][aria-pressed='true'] { background: var(--ink); color: var(--paper); border-radius: 3px 3px 0 0; }
   .map .shut { position: absolute; inset: 0.25rem 0.25rem auto auto; }
   .map .mates { display: flex; flex-wrap: wrap; gap: 0 0.9rem; }
   .map .mates button { inline-size: auto; block-size: auto; min-block-size: 1.9rem; color: var(--ink); text-align: start; text-decoration: underline; text-decoration-color: var(--mark); text-underline-offset: 0.22em; }
@@ -124,7 +134,10 @@
     .fit .head { margin-bottom: 0.75rem; }
     /* The card takes the place of the key, and the chosen person stays in sight above it. */
     .map .who { inset: auto 0 0; inline-size: auto; max-block-size: 48%; padding-block: 0.6rem; border-width: 1px 0 0; border-radius: 0; }
-    .map:has(.who:not([hidden])) { .key { display: none; } .zoom { inset: 0.5rem 0.5rem auto auto; } }
+    .map:has(.who:not([hidden])) { .key { display: none; } .zoom { inset: 0.5rem 0.5rem auto auto; grid-auto-flow: column; } }
+    @media (max-height: 40rem) { .map .hint { display: none; } }
+    .map .key { font-size: 0.8125rem; gap: 0 0.9rem; }
+    .map .key .depth { display: none; }
   }
   /* A phone held sideways: the switch and the controls share one row, the title is only read aloud. */
   @media (max-height: 34rem) and (min-width: 36rem) {
@@ -146,8 +159,18 @@
     .map .zoom { inset: 0.5rem auto auto 0.5rem; }
     .map .who { inset: 0.5rem 0.5rem auto auto; inline-size: min(20rem, 50%); max-block-size: calc(100% - 1rem); border-width: 1px; border-radius: 4px; }
     .map:has(.who:not([hidden])) { .key { display: none; } .zoom { inset: 0.5rem auto auto 0.5rem; } }
+    .map .hint { display: none; }
+    .map .zoom { grid-auto-flow: column; }
+    .map [data-zoom='deep'][aria-pressed='true'] { border-radius: 3px 0 0 3px; }
   }
-  .map .mates li:last-child:not(:has(button)) { align-self: center; color: var(--quiet); }
+  .map .mates a { color: var(--ink); }
+  .map .mates li:last-child:not(:has(button, a)) { align-self: center; color: var(--quiet); }
+  .map .mates.long { display: grid; gap: 0.25rem; }
+  .map .mates.long button { line-height: 1.35; padding-block: 0.15rem; }
+  .map .who .by { margin-top: 0.35rem; }
+  .map .who .more { margin-top: 0.5rem; }
+  .map .who .more + .more { margin-top: 0; }
+  .map .who .more a { color: var(--ink); }
 
   /* One row of controls. They wrap; the page never scrolls sideways. */
   .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }

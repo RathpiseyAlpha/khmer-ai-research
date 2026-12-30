@@ -1,0 +1,58 @@
+---
+import Page from '../../../layouts/Page.astro';
+import MapBox from '../../../components/MapBox.astro';
+import Pick from '../../../components/Pick.astro';
+import Views from '../../../components/Views.astro';
+import { institutions, safe } from '../../../lib/data';
+import { routes, tools } from '../../../lib/lang';
+import { knots, lines, places as spots } from '../../../lib/topics';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const papers = knots.flatMap((k) => ('work' in k ? [k.work] : [])), things = knots.filter((k) => 'thing' in k).length;
+const hubs = knots.flatMap((k) => ('hub' in k ? [k.hub] : []));
+const here = new Set(papers.flatMap((w) => w.authors.flatMap((a) => a.kh ?? [])));
+const insts = institutions.filter((i) => here.has(i.id)).map((i) => [i.id, L.inst(i.id)!] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
+const fieldAt = (area: string) => knots.findIndex((k) => 'hub' in k && k.hub.kind === 'area' && k.hub.key === area);
+const word = (s: string) => encodeURIComponent(s.replaceAll(' ', '_'));
+const card = (k: (typeof knots)[number]) => {
+  if ('hub' in k) {
+    const { kind, key, works, things, people } = k.hub, filter = kind === 'area' ? `area=${key}` : `task=${word(key)}`;
+    return [kind === 'area' ? L.area(key) : L.task(key).text, {
+      k: kind, label: t(kind === 'area' ? 'pick.area' : 'pick.task'), papers: works.length, khmer: kind === 'area' ? works.filter((w) => w.khmer).length : 0, things: things.length,
+      people: people.map((p) => [p.id, p.name, p.n]), all: L.href(`papers/?${filter}`), data: L.href(`resources/?${filter}`),
+    }];
+  }
+  if ('work' in k) {
+    const w = k.work, by = w.authors.slice(0, 6);
+    return [w.title, { y: w.year, kh: w.khmer ? 1 : 0, v: w.venue ?? '', by: by.map((a) => (a.person ? [a.name, a.person] : [a.name])), more: w.authors.length - by.length,
+      u: safe(w.url) ?? L.href('papers/'), in: w.areas.map(fieldAt), at: [...new Set(w.authors.flatMap((a) => a.kh ?? []))].join(' ') }];
+  }
+  return [k.thing.name, { t: t(`res.${k.thing.kind}`), o: t('res.by', { owner: k.thing.owner, host: k.thing.host }), u: safe(k.thing.url) ?? L.href('resources/') }];
+};
+const keep = { n: '{n}', m: '{m}' };
+const data = {
+  nodes: knots.map((k, i) => [spots[i].x, spots[i].y, k.z, k.r, k.id, ...card(k)]),
+  links: lines.map((l) => [l.a, l.b, l.khmer ? 1 : 0, l.strong ? 1 : 0]),
+  people: L.href('people/'),
+  text: Object.fromEntries([...['papers', 'papers.one', 'khmer', 'more'].map((k) => [k, t(`map.${k}`, keep)]), ...['found', 'people', 'new', 'all', 'all.one', 'data', 'data.one', 'on'].map((k) => [k, t(`topics.${k}`, keep)])]),
+};
+---
+<Page title={t('topics.title')} here="papers/" description={t('topics.desc')} fit>
+  <header class="head"><h1>{t('topics.title')}</h1><Views of="papers" now="map" /></header>
+  <form class="controls" id="map-tools" role="search">
+    <input type="search" name="q" aria-label={t('topics.find')} placeholder={t('topics.hint')} autocomplete="off" />
+    <label class="check"><input type="checkbox" name="khmer" /> {t('pick.khmer')}</label>
+    <Pick name="inst" label={t('pick.inst')} all={t('pick.inst.all')} w={12} options={insts.map(([k, v]) => [k, v])} />
+  </form>
+  <MapBox alt={t('topics.alt', { n: L.n(papers.length), m: L.n(hubs.length), k: L.n(things) })} data={data} list={L.href('papers/')} found={t('topics.found', { n: L.n(papers.length), m: L.n(things) })}>
+    <Fragment slot="key">
+      <li><i class="dot on"></i>{t('topics.key.khmer')}</li>
+      <li><i class="dot"></i>{t('map.key.other')}</li>
+      <li><i class="dot on box"></i>{t('topics.key.thing')}</li>
+      <li hidden><i class="line"></i></li>
+      <li class="depth">{t('topics.key.depth')}</li>
+    </Fragment>
+  </MapBox>
+</Page>
+<script>import '../../../scripts/map-topics';</script>

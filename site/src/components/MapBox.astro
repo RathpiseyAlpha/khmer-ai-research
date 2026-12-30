@@ -1,0 +1,27 @@
+---
+/** The frame of a map: two canvases (three.js below, names on top), the key, the buttons and the card. */
+import { tools } from '../lib/lang';
+interface Props { alt: string; data: unknown; list: string; found: string }
+const { alt, data, list, found } = Astro.props;
+const L = tools(Astro.url);
+const { t } = L;
+---
+<div class="map" id="map">
+  <canvas class="deep" aria-hidden="true"></canvas>
+  <canvas class="flat" role="img" aria-label={alt}></canvas>
+  <noscript><p>{t('map.noscript')} <a href={list}>{t('view.list')}</a></p></noscript>
+  <p class="hint" hidden><span class="mouse">{t('map.hint.mouse')}</span><span class="touch">{t('map.hint.touch')}</span></p>
+  <ul class="key"><slot name="key" /><li class="found" aria-live="polite">{found}</li></ul>
+  <div class="zoom">
+    <button type="button" data-zoom="deep" title={t('map.deep')} aria-label={t('map.deep')} aria-pressed="false">3D</button>
+    <button type="button" data-zoom="in" title={t('map.in')} aria-label={t('map.in')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg></button>
+    <button type="button" data-zoom="out" title={t('map.out')} aria-label={t('map.out')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg></button>
+    <button type="button" data-zoom="fit" title={t('map.fit')} aria-label={t('map.fit')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg></button>
+  </div>
+  <section class="who" aria-live="polite" hidden>
+    <button type="button" class="shut" title={t('map.close')} aria-label={t('map.close')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+    <h2><a href={list}></a></h2>
+    <div class="body"></div>
+  </section>
+</div>
+<script type="application/json" id="map-data" set:html={JSON.stringify(data).replaceAll('<', '\\u003c')} />

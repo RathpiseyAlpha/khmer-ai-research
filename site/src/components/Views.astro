@@ -1,11 +1,11 @@
 ---
-/** The two ways to look at people: the list and the map. */
+/** The two ways to look at people and at papers: the list and the map. */
 import { tools } from '../lib/lang';
-interface Props { now: 'list' | 'map' }
-const { now } = Astro.props;
+interface Props { of: 'people' | 'papers'; now: 'list' | 'map' }
+const { of, now } = Astro.props;
 const L = tools(Astro.url);
 ---
 <nav class="views" aria-label={L.t('view.label')}>
-  <a href={L.href('people/')} aria-current={now === 'list' ? 'page' : undefined}>{L.t('view.list')}</a>
-  <a href={L.href('people/map/')} aria-current={now === 'map' ? 'page' : undefined}>{L.t('view.map')}</a>
+  <a href={L.href(`${of}/`)} aria-current={now === 'list' ? 'page' : undefined}>{L.t('view.list')}</a>
+  <a href={L.href(`${of}/map/`)} aria-current={now === 'map' ? 'page' : undefined}>{L.t('view.map')}</a>
 </nav>

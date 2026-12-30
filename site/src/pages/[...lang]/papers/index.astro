@@ -1,11 +1,12 @@
 ---
-import Page from '../../layouts/Page.astro';
-import PaperRow from '../../components/PaperRow.astro';
-import ListTools from '../../components/ListTools.astro';
-import Pages from '../../components/Pages.astro';
-import Pick from '../../components/Pick.astro';
-import { institutions, works } from '../../lib/data';
-import { routes, tools } from '../../lib/lang';
+import Page from '../../../layouts/Page.astro';
+import PaperRow from '../../../components/PaperRow.astro';
+import ListTools from '../../../components/ListTools.astro';
+import Pages from '../../../components/Pages.astro';
+import Pick from '../../../components/Pick.astro';
+import Views from '../../../components/Views.astro';
+import { institutions, works } from '../../../lib/data';
+import { routes, tools } from '../../../lib/lang';
 export const getStaticPaths = () => routes();
 const L = tools(Astro.url);
 const { t } = L;
@@ -15,7 +16,7 @@ const places = institutions.map((i) => [i.id, L.inst(i.id)!] as const).sort((a, 
 ---
 <Page title={t('papers.title')} here="papers/" description={t('papers.desc')}>
   <header class="head">
-    <h1>{t('papers.title')}</h1>
+    <div class="with-views"><h1>{t('papers.title')}</h1><Views of="papers" now="list" /></div>
     <p><span class="is-khmer" aria-hidden="true"></span>{t('papers.note')}</p>
   </header>
   <form class="controls" data-list="#papers" role="search">
@@ -31,4 +32,4 @@ const places = institutions.map((i) => [i.id, L.inst(i.id)!] as const).sort((a, 
   <ul class="rows papers" id="papers">{works.map((w) => <PaperRow work={w} />)}</ul>
   <Pages />
 </Page>
-<script>import '../../scripts/list';</script>
+<script>import '../../../scripts/list';</script>
