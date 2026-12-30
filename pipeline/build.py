@@ -9,6 +9,7 @@ from datetime import date
 import yaml
 
 from . import affiliations, validate
+from .affiliations import UNNAMED, vouches
 from .fetch import DATA, load, write_json
 from .merge import cluster, combine
 from .people import assign_slugs, describe, group_mentions
@@ -143,8 +144,8 @@ def run() -> int:
         for n in group["mentions"]:
             w = works[n["work"]]
             a = n["author"]
-            # Signed from Cambodia alone, or by someone we can tie to Cambodia.
-            if not w["basis"] and a.get("kh") and (person["linked"] or not a.get("abroad")) and not _self_published(w, a):
+            # Signed from an institution in Cambodia alone, or by someone we can tie to Cambodia.
+            if not w["basis"] and a.get("kh") and a["kh"] != ["no-institution"] and (person["linked"] or vouches(a["kh"]) and not a.get("abroad")) and not _self_published(w, a):
                 w["basis"] = "affiliation"
             # A thesis record seldom gives an address, so its author's own link decides.
             if not w["basis"] and w["kind"] == "thesis" and person["from_cambodia"]:
@@ -205,7 +206,7 @@ def run() -> int:
 def _public(w: dict) -> dict:
     authors = []
     for a in w["authors"]:
-        row = {"name": a["name"], "person": a.get("person"), "kh": [i for i in a.get("kh") or [] if i != "other-kh"],
+        row = {"name": a["name"], "person": a.get("person"), "kh": [i for i in a.get("kh") or [] if i not in UNNAMED],
                "abroad": sorted({o["country"] for o in a.get("abroad") or []})}
         authors.append({k: v for k, v in row.items() if v})
     out = {"id": w["key"], "title": w["title"], "title_original": w.get("title_original"), "year": w["year"], "date": w["date"], "kind": w["kind"],

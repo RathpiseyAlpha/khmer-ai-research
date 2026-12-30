@@ -38,19 +38,6 @@
   "alumni": 2
  },
  {
-  "id": "iic",
-  "name": "IIC University of Technology",
-  "short": "IIC",
-  "km": "សាកលវិទ្យាល័យអាយអាយស៊ីនៃបច្ចេកវិទ្យា",
-  "kind": "university",
-  "city": "Phnom Penh",
-  "url": "https://iic.edu.kh",
-  "works": 36,
-  "khmer_works": 0,
-  "people": 10,
-  "alumni": 0
- },
- {
   "id": "rupp",
   "name": "Royal University of Phnom Penh",
   "short": "RUPP",
@@ -70,7 +57,7 @@
   "kind": "university",
   "city": "Phnom Penh",
   "url": "https://www.puthisastra.edu.kh",
-  "works": 34,
+  "works": 35,
   "khmer_works": 0,
   "people": 20,
   "alumni": 1
@@ -146,7 +133,7 @@
   "kind": "university",
   "city": "Phnom Penh",
   "url": "https://npic.edu.kh",
-  "works": 13,
+  "works": 14,
   "khmer_works": 1,
   "people": 14,
   "alumni": 1

@@ -1,0 +1,15 @@
+# Addresses that say Cambodia but do not get a paper listed. Patterns are compared
+# without accents or capitals, against one address at a time.
+#   not_found:      never counted at all
+#   no_institution: shows that the author is in Cambodia, but About says "signed from a
+#                   Cambodian institution", so it counts only for papers about Khmer
+not_found:
+  - match: "angkor mekong technical university|phnom penh school of management sciences|tonle sap institute of engineering and commerce"
+    reason: On 30 December 2026 none of the three was found on the web or in the registry of research organisations (ror.org), while each name stood on 35 to 40 papers in the same few journals.
+  - match: "albania ?, ?algeria"
+    reason: A list of country names that a source took for an address (paper on name bias, 2025).
+no_institution:
+  - match: "independent researcher|private academic( and editorial)? consultant"
+    reason: The author names no institution.
+  - match: "^(phnom[- ]?penh|siem ?reap|battambang|kampot)?[ ,.]*(kingdom of )?cambodia[ .]*$"
+    reason: Only a place.

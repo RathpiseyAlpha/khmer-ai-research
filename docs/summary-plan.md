@@ -33,7 +33,7 @@ There is no new menu item.
 | Engine | Khmer | What we found | Verdict |
 |---|---|---|---|
 | **Claude**, ahead of time | Yes | Reads an English abstract and writes both languages | Use this |
-| Semantic Scholar's free one-line summaries | No | They exist for 288 of our 671 papers, and only 79 of the 211 Khmer ones. The terms for showing them are unclear | No |
+| Semantic Scholar's free one-line summaries | No | They exist for 258 of our 615 papers, and only 79 of the 211 Khmer ones. The terms for showing them are unclear | No |
 | The summariser built into Chrome | Not listed | Chrome lists English, Spanish, Japanese, German and French. It needs a strong computer and does not run on phones | No |
 | Open Khmer summary models | Yes | The one whose card we could read was trained on about 6,500 Khmer **news** articles. Our texts are mostly English abstracts. The other cards were missing or closed | Not for this job |
 
@@ -42,7 +42,7 @@ There is no new menu item.
 | | Papers | With an abstract |
 |---|---|---|
 | About Khmer | 211 | 159 |
-| All | 671 | 558 |
+| All | 615 | 509 |
 
 Start with the 159. A paper without an abstract gets no summary: we never guess from a title.
 
@@ -53,7 +53,7 @@ Start with the 159. A paper without an abstract gets no summary: we never guess 
 - Under it: "Written by AI from the abstract. It can be wrong. Open the paper before you use a number."
 - The summaries are part of the page, so search engines can read them in both languages.
 
-The Khmer papers page is 937 KB today (168 KB as sent). The first 159 summaries add about 140 KB before compression, all 558 about 490 KB. If the page gets slow on a phone, the text is loaded when a summary is opened.
+The Khmer papers page is 864 KB today (149 KB as sent). The first 159 summaries add about 140 KB before compression, all 509 about 450 KB. If the page gets slow on a phone, the text is loaded when a summary is opened.
 
 ## How it works
 
@@ -81,17 +81,35 @@ collect papers -> abstract (private, never saved in the repository)
 
 These checks catch wrong numbers and copying. They do not catch a wrong meaning or stiff Khmer. That needs a person, so you read a sample.
 
+## How we know it is good enough
+
+Nothing has been measured yet. The first 20 papers are the test, and the summaries go online only if they pass.
+
+| What we measure | How | Needed |
+|---|---|---|
+| Numbers | A program compares them with the abstract | all correct |
+| Truth | Every sentence is read against the abstract | all 20 supported |
+| Khmer | You mark each one: good, needs a change, or wrong | 18 of 20 good, none wrong |
+| Same meaning in both languages | You compare the two texts | all 20 |
+| Speed of the site | The papers page is measured before and after, on a phone size | first text at most 10% later |
+
+**Which model.** Opus, Sonnet and Haiku write the same 20, and you judge them without seeing which is which. The cheapest one that passes wins. This comparison needs the API key and costs about $1.10.
+
+We do not use automatic scores such as ROUGE. They count shared words with a model answer, which we do not have, and Khmer is written without spaces between words, so the count depends on how the words are cut.
+
+The same 20 run again whenever the model or the instructions change.
+
 ## Cost
 
 Estimate for one paper: 1,500 tokens in and 1,500 out. The output is about 100 for English, 500 for Khmer and 900 for the model's thinking, which cannot be turned off on Opus and Sonnet. The first 20 papers will show the real numbers.
 
-| Model | First 159 | All 558 | New papers, one year |
+| Model | First 159 | All 509 | New papers, one year |
 |---|---|---|---|
-| Claude Opus 5.6 | about $3 | about $10 | about $8 |
+| Claude Opus 5.6 | about $3 | about $9 | about $7 |
 | Claude Sonnet 5.6 | about $1.50 | about $5 | about $4 |
-| Claude Haiku 5.5 | about $0.10 | about $0.25 | about $0.20 |
+| Claude Haiku 5.5 | about $0.10 | about $0.20 | about $0.20 |
 
-The first two columns use batch prices, which are half the normal price. The last one uses normal prices for 216 papers, as many as 2026 had with an abstract. I recommend Opus: the difference is a few dollars a year, and Khmer quality matters most here.
+The first two columns use batch prices, which are half the normal price. The last one uses normal prices for 207 papers, as many as 2026 had with an abstract. I recommend Opus: the difference is a few dollars a year, and Khmer quality matters most here.
 
 The first 159 need no API at all: I can write them in a session like this one. The real cost is your time to read the Khmer.
 
@@ -100,7 +118,7 @@ The first 159 need no API at all: I can write them in a session like this one. T
 1. **Pilot.** I write 20 summaries here and put them in a preview. You read the Khmer and tell me what sounds wrong. No account needed.
 2. **The 159 Khmer papers.** With your corrections as rules, plus the checks and the Summary button. You read 20 to 30 of them.
 3. **Every Monday, by itself.** Needs an API key. Only after the first automatic refresh on 4 January 2027 has worked.
-4. **Topic overviews**, then "New this month", then the other 399 papers.
+4. **Topic overviews**, then "New this month", then the other 350 papers.
 
 The summaries also help question answering later: they are short, checked texts in both languages, which makes a Khmer question easier to match with an English paper.
 

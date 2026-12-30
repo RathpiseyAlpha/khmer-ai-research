@@ -3,14 +3,17 @@
 #   generic: true when other countries have an institution of the same name;
 #            the affiliation must then also say Cambodia or a Cambodian city
 #   here:    extra patterns, such as initials, that count only next to Cambodia
+#   second_sign: the reason, from our own data, why an address here is not enough by
+#            itself. Such a paper is listed only when it is about Khmer, or when its
+#            author has another link to Cambodia (a degree, another Cambodian address).
 - {id: itc, name: Institute of Technology of Cambodia, short: ITC, km: វិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជា, kind: university, city: Phnom Penh, url: "https://itc.edu.kh", match: ["institute of technology of cambodia", "institut de technologie du cambodge", "cambodia institute of technology"], here: ["\\bitc\\b"]}
 - {id: rupp, name: Royal University of Phnom Penh, short: RUPP, km: សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ, kind: university, city: Phnom Penh, url: "https://www.rupp.edu.kh", match: ["royal university of phnom[- ]?penh", "universite royale de phnom[- ]?penh", "\\brupp\\b"]}
 - {id: cadt, name: Cambodia Academy of Digital Technology, short: CADT, km: បណ្ឌិត្យសភាបច្ចេកវិទ្យាឌីជីថលកម្ពុជា, kind: university, city: Phnom Penh, url: "https://www.cadt.edu.kh", match: ["cambodia academy of digital technology", "\\bcadt\\b", "national institute of posts,? telecom[a-z]*(,| and|,? &)", "\\bniptict\\b", "institute of digital research (and|&) innovation"]}
-- {id: npic, name: National Polytechnic Institute of Cambodia, short: NPIC, km: វិទ្យាស្ថានជាតិពហុបច្ចេកទេសកម្ពុជា, kind: university, city: Phnom Penh, url: "https://npic.edu.kh", match: ["national polytech?nic institute of cambodia", "\\bnpic\\b"]}
+- {id: npic, name: National Polytechnic Institute of Cambodia, short: NPIC, km: វិទ្យាស្ថានជាតិពហុបច្ចេកទេសកម្ពុជា, kind: university, city: Phnom Penh, url: "https://npic.edu.kh", match: ["national polytech?nic (institute )?of cambodia", "\\bnpic\\b"]}
 - {id: paragon, name: Paragon International University, short: Paragon.U, kind: university, city: Phnom Penh, url: "https://paragoniu.edu.kh", match: ["paragon international university", "zaman university"]}
 - {id: aupp, name: American University of Phnom Penh, short: AUPP, kind: university, city: Phnom Penh, url: "https://www.aupp.edu.kh", match: ["american university of phnom[- ]?penh"]}
-- {id: iic, name: IIC University of Technology, short: IIC, km: សាកលវិទ្យាល័យអាយអាយស៊ីនៃបច្ចេកវិទ្យា, kind: university, city: Phnom Penh, url: "https://iic.edu.kh", match: ["iic university of technology", "iic university"]}
-- {id: up, name: University of Puthisastra, short: UP, kind: university, city: Phnom Penh, url: "https://www.puthisastra.edu.kh", match: ["university of puthisastra", "puthisastra university"]}
+- {id: iic, name: IIC University of Technology, short: IIC, km: សាកលវិទ្យាល័យអាយអាយស៊ីនៃបច្ចេកវិទ្យា, kind: university, city: Phnom Penh, url: "https://iic.edu.kh", match: ["iic university of technology", "iic university"], second_sign: "On 30 December 2026 none of its 36 papers was about Khmer or had a co-author at another Cambodian institution, and none of its 10 authors had a degree or a job in Cambodia on record."}
+- {id: up, name: University of Puthisastra, short: UP, kind: university, city: Phnom Penh, url: "https://www.puthisastra.edu.kh", match: ["university of puthisas?tra", "puthisas?tra university"]}
 - {id: num, name: National University of Management, short: NUM, km: សាកលវិទ្យាល័យជាតិគ្រប់គ្រង, kind: university, city: Phnom Penh, url: "https://num.edu.kh", generic: true, match: ["national university of management"]}
 - {id: ppiu, name: Phnom Penh International University, short: PPIU, kind: university, city: Phnom Penh, url: "https://www.ppiu.edu.kh", match: ["phnom[- ]?penh international university"]}
 - {id: camed, name: CamEd Business School, short: CamEd, kind: university, city: Phnom Penh, url: "https://cam-ed.edu.kh", match: ["camed business school"]}

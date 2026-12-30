@@ -3375,65 +3375,6 @@
   "id": "sa-math"
  },
  {
-  "name": "Thon Ly",
-  "orcid": "0009-0009-4503-8575",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "HeartBank®",
-    "url": "https://orcid.org/0009-0009-4503-8575"
-   },
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2026,
-    "url": "https://doi.org/10.5281/zenodo.21947422"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "master",
-    "org": "California State University, Fullerton",
-    "country": "US",
-    "unit": "Computer Science",
-    "status": "completed"
-   },
-   {
-    "degree": "bachelor",
-    "org": "University of California, Los Angeles",
-    "country": "US",
-    "unit": "Economics",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "HeartBank®",
-   "country": "KH",
-   "role": "Founder",
-   "kh": "other-kh",
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "22d620316c",
-   "bbd0b7186f",
-   "35a3aff729",
-   "9f447f6af9"
-  ],
-  "khmer_works": 2,
-  "areas": [
-   "ai",
-   "nlp"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "thon-ly"
- },
- {
   "name": "Chenhui Chu",
   "orcid": "0000-0001-9848-6384",
   "evidence": [],
@@ -4572,6 +4513,63 @@
    2024
   ],
   "id": "tak-kean"
+ },
+ {
+  "name": "Thon Ly",
+  "orcid": "0009-0009-4503-8575",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "HeartBank®",
+    "url": "https://orcid.org/0009-0009-4503-8575"
+   },
+   {
+    "type": "paper",
+    "kh": "no-institution",
+    "start": 2026,
+    "url": "https://doi.org/10.5281/zenodo.21947422"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "master",
+    "org": "California State University, Fullerton",
+    "country": "US",
+    "unit": "Computer Science",
+    "status": "completed"
+   },
+   {
+    "degree": "bachelor",
+    "org": "University of California, Los Angeles",
+    "country": "US",
+    "unit": "Economics",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "HeartBank®",
+   "country": "KH",
+   "role": "Founder",
+   "kh": "other-kh",
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [],
+  "pages": [],
+  "works": [
+   "22d620316c",
+   "35a3aff729"
+  ],
+  "khmer_works": 2,
+  "areas": [
+   "nlp",
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "thon-ly"
  },
  {
   "name": "Trong Huy Nguyen",
@@ -8848,91 +8846,6 @@
   "id": "prohim-tam"
  },
  {
-  "name": "Ruvan Abeysekara",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2021,
-    "url": "https://doi.org/10.5120/ijca2021921305"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2024,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "99ba466a90",
-   "a183dd30e8",
-   "d2b08d359a",
-   "def51c5c7a",
-   "825e7d32e8",
-   "32b4198715"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "nlp",
-   "ai"
-  ],
-  "years": [
-   2021,
-   2025
-  ],
-  "id": "ruvan-abeysekara"
- },
- {
-  "name": "Ruvan Abeysekera",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2020,
-    "url": "https://doi.org/10.33564/ijeast.2020.v04i12.004"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2024,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "dc9e18bee9",
-   "f4ca0bcc69",
-   "ba40f1c668",
-   "68cfe3c4c2",
-   "23d86039dc",
-   "71c5a7f73f"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "ai"
-  ],
-  "years": [
-   2020,
-   2024
-  ],
-  "id": "ruvan-abeysekera"
- },
- {
   "name": "Sarin Sok",
   "orcid": "0009-0000-0595-5998",
   "evidence": [
@@ -9276,48 +9189,6 @@
   "id": "mengkorn-pum"
  },
  {
-  "name": "NW Chanaka Lasantha",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2024,
-    "url": "https://doi.org/10.1109/ieacon61321.2024.10797246"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "881aee6169",
-   "99ba466a90",
-   "a183dd30e8",
-   "d2b08d359a",
-   "def51c5c7a"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "nlp",
-   "ai"
-  ],
-  "years": [
-   2024,
-   2026
-  ],
-  "id": "nw-chanaka-lasantha"
- },
- {
   "name": "Siphat Lim",
   "orcid": "0000-0002-9256-5572",
   "evidence": [
@@ -9463,45 +9334,6 @@
    2026
   ],
   "id": "vasily-kashkin"
- },
- {
-  "name": "Amnuay Klebayoon",
-  "orcid": "0000-0002-1976-2393",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2024,
-    "url": "https://doi.org/10.1002/ijgo.15742"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "e68f904989",
-   "560564cba6",
-   "c52752a8f9",
-   "cbd6849d34"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2024,
-   2025
-  ],
-  "id": "amnuay-klebayoon"
  },
  {
   "name": "Bora Ly",
@@ -10091,46 +9923,6 @@
    2026
   ],
   "id": "no-sinath"
- },
- {
-  "name": "Razia Manan",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2025,
-    "url": "https://doi.org/10.1109/iswta68114.2025.11330087"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "b821e79e1d",
-   "63c3222e62",
-   "dee0acc366",
-   "e7a825f786"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "nlp"
-  ],
-  "years": [
-   2025,
-   2026
-  ],
-  "id": "razia-manan"
  },
  {
   "name": "Sakirin Tam",
@@ -10891,17 +10683,11 @@
     "kh": "npic",
     "start": 2024,
     "url": "https://doi.org/10.47738/jads.v5i3.285"
-   },
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2026,
-    "url": "https://doi.org/10.52465/joscex.v7i3.50"
    }
   ],
   "degrees": [],
   "now": {
-   "kh": "other-kh",
+   "kh": "npic",
    "country": "KH",
    "since": 2026,
    "basis": "paper"
@@ -12689,45 +12475,6 @@
   "id": "sarith-chiv"
  },
  {
-  "name": "Saumendra Mohanty",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2024,
-    "url": "https://nano-ntp.com/index.php/nano/article/view/3866"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2024,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "4968581ddc",
-   "c7dabcc7bb"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2024,
-   2024
-  ],
-  "id": "saumendra-mohanty"
- },
- {
   "name": "Sek Socheat",
   "orcid": "",
   "evidence": [
@@ -13798,45 +13545,6 @@
    2026
   ],
   "id": "vesal-khean"
- },
- {
-  "name": "Visakh Chandran Melveetil",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2024,
-    "url": "https://ijisae.org/index.php/IJISAE/article/view/5319"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2024,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "4968581ddc",
-   "c7dabcc7bb"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2024,
-   2024
-  ],
-  "id": "visakh-chandran-melveetil"
  },
  {
   "name": "Voithna Nhean",
@@ -15206,42 +14914,6 @@
   "id": "davuth-dy"
  },
  {
-  "name": "Dietmar Pfaff",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2026,
-    "url": "https://doi.org/10.61030/tpix9191"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "9453a496cf"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "dietmar-pfaff"
- },
- {
   "name": "Dorinn Bun",
   "orcid": "",
   "evidence": [
@@ -15350,75 +15022,6 @@
   "id": "eav-sarin"
  },
  {
-  "name": "Edvinas Yaprakli",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2024,
-    "url": "https://doi.org/10.65521/intjournalrecadvengtech.v13i1.2223"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2024,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "d37c71c650"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2024,
-   2024
-  ],
-  "id": "edvinas-yaprakli"
- },
- {
-  "name": "Eirini Belhocine",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2025,
-    "url": "https://doi.org/10.65521/mjret.v12i2.2729"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "f825893c5c"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "id": "eirini-belhocine"
- },
- {
   "name": "El Kriyar",
   "orcid": "",
   "evidence": [
@@ -15491,40 +15094,6 @@
   "id": "elen-ly"
  },
  {
-  "name": "Fawzia Attapong",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2026,
-    "url": "https://doi.org/10.65521/ijacte.v15i2.3325"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "be036ca560"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "fawzia-attapong"
- },
- {
   "name": "Giorgio Gonnella",
   "orcid": "0000-0003-3900-5397",
   "evidence": [
@@ -15566,41 +15135,6 @@
    2026
   ],
   "id": "giorgio-gonnella"
- },
- {
-  "name": "Graziano Pichlerová",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2025,
-    "url": "https://doi.org/10.65521/ijacect.v14i2.2712"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "e9ac173c4c"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "ai"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "id": "graziano-pichlerova"
  },
  {
   "name": "Hak Yoeng",
@@ -15669,42 +15203,6 @@
    2025
   ],
   "id": "hak-yoeng"
- },
- {
-  "name": "Hansa Edirisinghe",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2021,
-    "url": "https://doi.org/10.30560/sdr.v3n3p39"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2021,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "68cfe3c4c2"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2021,
-   2021
-  ],
-  "id": "hansa-edirisinghe"
  },
  {
   "name": "Helen Chhit",
@@ -16245,40 +15743,6 @@
   "id": "keovichear-ouk"
  },
  {
-  "name": "Khaldun Jadoonwala",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2016,
-    "url": "https://doi.org/10.65521/ijaeee.v5i1.4584"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2016,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "9160bc680c"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2016,
-   2016
-  ],
-  "id": "khaldun-jadoonwala"
- },
- {
   "name": "Khoun Khak",
   "orcid": "",
   "evidence": [
@@ -16765,41 +16229,6 @@
   "id": "leo-fernandez-amaladoss"
  },
  {
-  "name": "Leocadia Jeongmin",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2024,
-    "url": "https://doi.org/10.65521/ijacte.v13i2.3787"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2024,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "8578089237"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "ai"
-  ],
-  "years": [
-   2024,
-   2024
-  ],
-  "id": "leocadia-jeongmin"
- },
- {
   "name": "Lida Vann",
   "orcid": "0009-0000-7429-8653",
   "evidence": [
@@ -16876,40 +16305,6 @@
    2022
   ],
   "id": "linda-ng"
- },
- {
-  "name": "Liron Ramasubbu",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2025,
-    "url": "https://doi.org/10.65521/mjret.v12i2.2795"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "825c907d87"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "id": "liron-ramasubbu"
  },
  {
   "name": "Long Bun",
@@ -17201,42 +16596,6 @@
    2022
   ],
   "id": "m-a-hossain"
- },
- {
-  "name": "M. W. P. Maduraga",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2021,
-    "url": "https://doi.org/10.1109/scse53661.2021.9568311"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2021,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "825e7d32e8"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2021,
-   2021
-  ],
-  "id": "m-w-p-maduraga"
  },
  {
   "name": "Malai Nhim",
@@ -17652,40 +17011,6 @@
   "id": "mina-pich"
  },
  {
-  "name": "Mitsuko Zuberiwala",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2025,
-    "url": "https://doi.org/10.65521/ijaeee.v14i2.1939"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "ec89ca64ff"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "id": "mitsuko-zuberiwala"
- },
- {
   "name": "Mong Mara",
   "orcid": "0009-0007-4237-451X",
   "evidence": [
@@ -18034,40 +17359,6 @@
   "id": "ngorntheng-thol"
  },
  {
-  "name": "Nguyen Danh",
-  "orcid": "0000-0002-9498-2767",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2022,
-    "url": "https://doi.org/10.1155/2022/9162352"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2022,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "0e22a697ca"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2022,
-   2022
-  ],
-  "id": "nguyen-danh"
- },
- {
   "name": "Nita Chek",
   "orcid": "",
   "evidence": [
@@ -18369,40 +17660,6 @@
    2026
   ],
   "id": "panha-lim"
- },
- {
-  "name": "Pannaga Shivaswamy",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2025,
-    "url": "https://doi.org/10.18653/v1/2025.findings-acl.914"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "ebd2095ca9"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "nlp"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "id": "pannaga-shivaswamy"
  },
  {
   "name": "Pham Quangu Donga",
@@ -19346,41 +18603,6 @@
   "id": "por-vutha"
  },
  {
-  "name": "Qudsia Leroux- Martin",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2019,
-    "url": "https://doi.org/10.65521/ijacect.v8i1.4171"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2019,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "789965be2c"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2019,
-   2019
-  ],
-  "id": "qudsia-leroux-martin"
- },
- {
   "name": "RY Hour",
   "orcid": "0009-0002-6488-4370",
   "evidence": [
@@ -19921,40 +19143,6 @@
    2026
   ],
   "id": "saban"
- },
- {
-  "name": "Sahil Manchanda",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2025,
-    "url": "https://doi.org/10.18653/v1/2025.findings-acl.914"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "ebd2095ca9"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "nlp"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "id": "sahil-manchanda"
  },
  {
   "name": "Sam Ang Keo",
@@ -20742,42 +19930,6 @@
    2024
   ],
   "id": "sean-sreyka"
- },
- {
-  "name": "Sebastian Wenning",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "iic",
-    "start": 2023,
-    "url": "https://doi.org/10.14738/assrj.104.14416"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "iic",
-   "country": "KH",
-   "since": 2023,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "iic"
-  ],
-  "pages": [],
-  "works": [
-   "628daf6b27"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2023,
-   2023
-  ],
-  "id": "sebastian-wenning"
  },
  {
   "name": "Sei Hak Nou",
@@ -22629,7 +21781,7 @@
   "evidence": [
    {
     "type": "paper",
-    "kh": "other-kh",
+    "kh": "no-institution",
     "start": 2025,
     "url": "https://doi.org/10.3390/rs17091551"
    }
@@ -23402,40 +22554,6 @@
   "id": "thura-peou"
  },
  {
-  "name": "Tirgani Navaratnam",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2024,
-    "url": "https://doi.org/10.65521/ijaece.v13i1.2887"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2024,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "9694fa3a00"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2024,
-   2024
-  ],
-  "id": "tirgani-navaratnam"
- },
- {
   "name": "Titya Eng",
   "orcid": "",
   "evidence": [
@@ -23507,40 +22625,6 @@
    2025
   ],
   "id": "ty-sok"
- },
- {
-  "name": "Vasudha Jadoonwala",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2015,
-    "url": "https://doi.org/10.65521/ijaeee.v4i1.4564"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2015,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "693c4e82ae"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2015,
-   2015
-  ],
-  "id": "vasudha-jadoonwala"
  },
  {
   "name": "Vathanak Seng",

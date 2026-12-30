@@ -1,6 +1,7 @@
 import pytest
 
-from pipeline.affiliations import in_cambodia, match
+from pipeline.affiliations import in_cambodia, match, vouches
+from pipeline.record import author
 
 
 @pytest.mark.parametrize("raw, expected", [
@@ -32,3 +33,27 @@ def test_country_code_from_orcid_settles_generic_names():
 def test_kh_is_a_whole_word():
     assert in_cambodia("Phnom Penh 12156, KH")
     assert not in_cambodia("Sheikh Zayed Road, Dubai")
+
+
+def test_an_address_that_needs_a_second_sign_does_not_vouch():
+    assert vouches(["itc"]) and vouches(["other-kh"]) and vouches(["iic", "rupp"])
+    assert not vouches(["iic"]) and not vouches([])
+
+
+@pytest.mark.parametrize("raw, expected", [
+    ("Institute of Technology of Cambodia", ["itc"]),
+    ("Takeo Provincial Hospital, Doun Kaev, Cambodia", ["other-kh"]),
+    ("Department of Computer Science, National Polytechnic of Cambodia, Cambodia", ["npic"]),
+    ("University of Puthisatra, Phnom Enh, Cambodia", ["up"]),
+    ("Independent Researcher, Pailin, Cambodia", ["no-institution"]),
+    ("Private Academic and Editorial Consultant, Samraong, Cambodia", ["no-institution"]),
+    ("Siem Reap, Cambodia", ["no-institution"]),
+    ("Professor, Tonle Sap Institute of Engineering and Commerce, Cambodia", None),
+    ("Saanvi , Drishti Country Names Afghanistan , Albania , Algeria , Andorra, Cambodia", None),
+])
+def test_what_an_address_is_worth(raw, expected):
+    assert author("Dara Sok", raw=[raw]).get("kh") == expected
+
+
+def test_a_named_institution_beats_a_bare_place():
+    assert author("Dara Sok", raw=["Siem Reap, Cambodia", "Takeo Provincial Hospital, Cambodia"])["kh"] == ["other-kh"]

@@ -1,4 +1,4 @@
-from pipeline.people import describe, group_mentions
+from pipeline.people import assign_slugs, describe, group_mentions
 from pipeline.text import name_key, tidy_name
 
 FR = {"name": "La Rochelle", "country": "FR"}
@@ -76,3 +76,34 @@ def test_titles_are_not_part_of_a_name():
 def test_eng_is_a_family_name():
     assert tidy_name("Eng Sokha") == "Eng Sokha"
     assert tidy_name("ENG, Sokha") == "Sokha Eng"
+
+
+def test_address_of_a_university_that_needs_a_second_sign():
+    works = [work(str(i), khmer=False, authors=[{**ME, "kh": ["iic"]}]) for i in range(4)]
+    who = person(works)
+    assert who["group"] == "international" and not who["linked"] and not who["evidence"]
+
+
+def test_that_address_counts_with_another_sign():
+    signed = work("Signed", khmer=False, authors=[{**ME, "kh": ["iic"]}])
+    assert person([signed], profile([row("RUPP", "KH", "bachelor", 2010, 2014, "rupp")]))["linked"]
+    assert person([signed, work("Other", khmer=False, authors=[{**ME, "kh": ["itc"]}])])["linked"]
+    assert person([signed], profile([row("IIC", "KH", "bachelor", 2010, 2014, "iic")]))["linked"]
+
+
+def test_two_people_with_one_name_keep_their_addresses():
+    history, seen = {}, []
+    for _ in range(3):
+        two = [{"name": "Dara Sok", "orcid": ""}, {"name": "Dara Sok", "orcid": ""}]
+        assign_slugs(two, history)
+        seen.append([p["id"] for p in two])
+    assert seen == [["dara-sok", "dara-sok-2"]] * 3
+
+
+def test_work_on_khmer_is_a_second_sign():
+    assert person([work(khmer=True, authors=[{**ME, "kh": ["iic"]}])])["group"] == "cambodia"
+
+
+def test_someone_without_an_institution_is_still_in_cambodia():
+    who = person([work(khmer=False, authors=[{**ME, "kh": ["no-institution"]}])])
+    assert who["group"] == "cambodia" and who["now"]["kh"] == "other-kh"

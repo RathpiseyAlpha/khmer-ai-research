@@ -267,7 +267,7 @@ export const STRINGS: Record<string, [string, string]> = {
   'about.covers.1': ['{works} papers and theses in natural language processing, speech, computer vision, machine learning and AI. {khmer} of them are about the Khmer language. A program collects them every week from open databases, and rules decide what to keep.', 'អត្ថបទ និងនិក្ខេបបទ {works} អំពីការដំណើរការភាសាធម្មជាតិ សំឡេងនិយាយ ចក្ខុវិស័យកុំព្យូទ័រ ការរៀនរបស់ម៉ាស៊ីន និង AI ក្នុងនោះ {khmer} អំពីភាសាខ្មែរ។ កម្មវិធីកុំព្យូទ័រប្រមូលទិន្នន័យទាំងនេះរៀងរាល់សប្តាហ៍ពីមូលដ្ឋានទិន្នន័យបើកចំហ ហើយជ្រើសរើសតាមច្បាប់ដែលបានកំណត់។'],
   'about.covers.2': ['A paper is included when one of these is true:', 'អត្ថបទមួយត្រូវបានដាក់ចូល ពេលត្រូវនឹងលក្ខខណ្ឌណាមួយខាងក្រោម៖'],
   'about.rule.1': ['It is about Khmer text, speech or script, wherever it was written.', 'និយាយអំពីអត្ថបទ សំឡេងនិយាយ ឬអក្សរខ្មែរ ទោះសរសេរនៅទីណាក៏ដោយ។'],
-  'about.rule.2': ['It is AI research signed from a Cambodian institution.', 'ជាការស្រាវជ្រាវ AI ដែលអ្នកនិពន្ធដាក់ឈ្មោះគ្រឹះស្ថាននៅកម្ពុជា។'],
+  'about.rule.2': ['It is AI research signed from a Cambodian institution. This address is not enough by itself for a university whose papers show no other link to Cambodia.', 'ជាការស្រាវជ្រាវ AI ដែលអ្នកនិពន្ធដាក់ឈ្មោះគ្រឹះស្ថាននៅកម្ពុជា។ អាសយដ្ឋាននេះតែមួយមុខមិនគ្រប់គ្រាន់ទេ សម្រាប់សាកលវិទ្យាល័យដែលអត្ថបទរបស់ខ្លួនមិនបង្ហាញទំនាក់ទំនងផ្សេងទៀតនឹងកម្ពុជា។'],
   'about.rule.3': ['It is AI research by someone who studied in Cambodia, or who works there now.', 'ជាការស្រាវជ្រាវ AI របស់អ្នកដែលធ្លាប់រៀននៅកម្ពុជា ឬកំពុងធ្វើការនៅកម្ពុជា។'],
   'about.rule.4': ['It uses AI to study Khmer temples, sculpture or archaeology.', 'ប្រើ AI ដើម្បីសិក្សាប្រាសាទ ចម្លាក់ ឬបុរាណវិទ្យាខ្មែរ។'],
   'about.people': ['How people are chosen', 'របៀបជ្រើសរើសអ្នកស្រាវជ្រាវ'],

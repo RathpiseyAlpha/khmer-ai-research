@@ -60,6 +60,7 @@ Everything a person decides is in `curated/`, and it wins over the sources.
 | `labs.yml` | Add a lab or graduate programme, with the date its page was read |
 | `excludes.yml` | Leave out a work, with the reason |
 | `schools.yml` | Give the country of a foreign university |
+| `addresses.yml` | Addresses in Cambodia that do not count, with the reason |
 | `checks.yml` | Known answers the build must reproduce |
 
 Then run `python -m pipeline build`.

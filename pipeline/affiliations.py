@@ -31,6 +31,38 @@ def institutions() -> list[dict]:
     return sorted(items, key=lambda i: (bool(i.get("generic")), -i["_len"]))
 
 
+# A Cambodian address that names no institution we list, and one that names none at all.
+UNNAMED = {"other-kh", "no-institution"}
+
+
+def strongest(ids: list[str]) -> list[str]:
+    """Known institutions if there are any, else an unlisted one, else a bare place."""
+    return [i for i in ids if i not in UNNAMED] or [i for i in ("other-kh", "no-institution") if i in ids][:1]
+
+
+@lru_cache(maxsize=1)
+def _weak() -> dict[str, re.Pattern]:
+    rules = yaml.safe_load((CURATED / "addresses.yml").read_text(encoding="utf-8"))
+    return {kind: re.compile("|".join(f"(?:{r['match']})" for r in rows)) for kind, rows in rules.items()}
+
+
+def places(raw: str, country: str = "") -> list[str]:
+    """What one address is worth: institution ids, or one of UNNAMED, or nothing."""
+    text, weak = fold(raw), _weak()
+    if weak["not_found"].search(text):
+        return []
+    return match(raw, country) or ([] if not in_cambodia(raw) else ["no-institution" if weak["no_institution"].search(text) else "other-kh"])
+
+
+def vouches(ids: list[str]) -> bool:
+    """Do these addresses show, by themselves, that the author is in Cambodia?
+
+    Not when the only one is a university marked `second_sign`.
+    """
+    weak = {i["id"] for i in institutions() if i.get("second_sign")}
+    return any(i not in weak for i in ids)
+
+
 def in_cambodia(raw: str) -> bool:
     return bool(_PLACE.search(fold(raw)) or _KH.search(raw or ""))
 

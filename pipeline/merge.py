@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from collections import defaultdict
 
+from .affiliations import strongest
 from .text import name_key, name_tokens, title_key
 
 RANK = {"article": 0, "conference": 0, "chapter": 1, "book": 1, "thesis": 2, "preprint": 3, "dataset": 4}
@@ -130,5 +131,4 @@ def _enrich(authors: list[dict], others: list[dict]) -> None:
             if other.get(key) and not mine.get(key):
                 mine[key] = other[key]
         if other.get("kh"):
-            both = list(dict.fromkeys((mine.get("kh") or []) + other["kh"]))
-            mine["kh"] = [i for i in both if i != "other-kh"] or both
+            mine["kh"] = strongest(list(dict.fromkeys((mine.get("kh") or []) + other["kh"])))

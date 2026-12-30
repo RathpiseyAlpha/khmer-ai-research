@@ -33,7 +33,7 @@ RAG means: find the best few texts, then let a model answer from them. That fail
 - `open(id)`: one paper, person or institution in full
 
 **3. No vector database.**
-The whole index is small: 667 works (555 with an abstract), 526 people, 45 institutions and 187 datasets and tools. That is about 1,400 entries, or 1.5 MB of vectors. Comparing a question with all of them is fast enough in memory.
+The whole index is small: 615 works (509 with an abstract), 502 people, 44 institutions and 187 datasets and tools. That is about 1,400 entries, or 1.5 MB of vectors. Comparing a question with all of them is fast enough in memory.
 
 **4. Search by words and by meaning, together.**
 Papers in our own index disagree about what works best for Khmer:

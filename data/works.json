@@ -4199,30 +4199,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "bbd0b7186f",
-  "title": "A Vow You Could Have Refused",
-  "year": 2026,
-  "date": "2026-08-22",
-  "kind": "article",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Thon Ly",
-    "person": "thon-ly"
-   }
-  ],
-  "url": "https://doi.org/10.5281/zenodo.23084922",
-  "doi": "10.5281/zenodo.23084922",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "5bc8ff6714",
   "title": "Xvins: Boosting State Estimation Robustness via Hybrid Temporal Tracking and Efficient Deep Feature Extraction",
   "year": 2026,
@@ -4558,7 +4534,10 @@
    },
    {
     "name": "Khoem Sambath",
-    "person": "sambath-khoem"
+    "person": "sambath-khoem",
+    "kh": [
+     "npic"
+    ]
    }
   ],
   "url": "https://doi.org/10.52465/joscex.v7i3.50",
@@ -4706,82 +4685,6 @@
   "url": "https://doi.org/10.55982/openpraxis.18.3.1047",
   "doi": "10.55982/openpraxis.18.3.1047",
   "pdf": "https://openpraxis.org/articles/1047/files/6a71c351a5a75.pdf",
-  "cited": 3,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "508d787c78",
-  "title": "TrustLLM-IoMT: An LLM-based trust model for Byzantine-resilient federated learning in internet of medical things",
-  "year": 2026,
-  "date": "2026-08-03",
-  "kind": "article",
-  "venue": "Internet of Things",
-  "areas": [
-   "nlp",
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Ruzat Ullah",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Altaf Hussain",
-    "abroad": [
-     "CN"
-    ]
-   },
-   {
-    "name": "Wajahat Akbar",
-    "abroad": [
-     "CN"
-    ]
-   },
-   {
-    "name": "Shuguang Li",
-    "abroad": [
-     "CN"
-    ]
-   },
-   {
-    "name": "Nazar Waheed",
-    "abroad": [
-     "AE"
-    ]
-   },
-   {
-    "name": "Khalid Mahmood",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Mahmood ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Weiwei Jiang",
-    "abroad": [
-     "CN"
-    ]
-   },
-   {
-    "name": "Afef Dhahbi",
-    "abroad": [
-     "SA"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1016/j.iot.2026.102047",
-  "doi": "10.1016/j.iot.2026.102047",
   "cited": 3,
   "sources": [
    "openalex"
@@ -5738,42 +5641,6 @@
   "doi": "10.1038/s41598-026-62147-5",
   "pdf": "https://www.nature.com/articles/s41598-026-62147-5_reference.pdf",
   "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "9453a496cf",
-  "title": "AI-based competitor dossiers as a strategic competitive advantage in the insurance industry",
-  "year": 2026,
-  "date": "2026-07-20",
-  "kind": "article",
-  "venue": "International Journal of Psychology and Strategic Communication",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Melvin Meister"
-   },
-   {
-    "name": "Patrick Hedfeld",
-    "abroad": [
-     "DE"
-    ]
-   },
-   {
-    "name": "Dietmar Pfaff",
-    "person": "dietmar-pfaff",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.61030/tpix9191",
-  "doi": "10.61030/tpix9191",
   "sources": [
    "openalex"
   ],
@@ -7517,58 +7384,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "b821e79e1d",
-  "title": "Multi-Attention and Ensemble Learning for Precise Dermoscopic Diagnosis",
-  "year": 2026,
-  "date": "2026-06-06",
-  "kind": "article",
-  "venue": "Engineering, Technology & Applied Science Research",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Razia Manan",
-    "person": "razia-manan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ali Khalid",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Mohammad Shahid",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Umar Farooq Khattak",
-    "abroad": [
-     "MY"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.48084/etasr.15635",
-  "doi": "10.48084/etasr.15635",
-  "pdf": "https://etasr.com/index.php/ETASR/article/download/15635/6709",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "6ef2546e43",
   "title": "Safeguarding Digital Classrooms: Cybersecurity Implications of AI-Driven Tools in Cambodian Education",
   "year": 2026,
@@ -7715,31 +7530,6 @@
   "url": "https://doi.org/10.1108/fs-09-2025-0192",
   "doi": "10.1108/fs-09-2025-0192",
   "cited": 12,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "be036ca560",
-  "title": "Hybrid Quantum Deep Learning for Smart Renewable Energy Scheduling",
-  "year": 2026,
-  "date": "2026-06-02",
-  "kind": "article",
-  "venue": "International Journal on Advanced Computer Theory and Engineering",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Fawzia Attapong",
-    "person": "fawzia-attapong"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijacte.v15i2.3325",
-  "doi": "10.65521/ijacte.v15i2.3325",
-  "pdf": "https://journals.mriindia.com/index.php/ijacte/article/download/3325/3150",
   "sources": [
    "openalex"
   ],
@@ -8305,78 +8095,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "3cce7e8dff",
-  "title": "Data ethics in training large language models: A systematic review of machine-learning strategies and AI governance frameworks",
-  "year": 2026,
-  "date": "2026-05-19",
-  "kind": "article",
-  "venue": "Information Processing & Management",
-  "areas": [
-   "nlp",
-   "ml",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Ghadah Aldehim",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Syed Faisal Abbas Shah",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Tehseen Mazhar",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Wasim Ahmad",
-    "abroad": [
-     "GB"
-    ]
-   },
-   {
-    "name": "Abdul Khader Jilani Saudagar",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Mohammad Shahid",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Habib Hamam",
-    "abroad": [
-     "CA",
-     "ZA"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1016/j.ipm.2026.104844",
-  "doi": "10.1016/j.ipm.2026.104844",
-  "cited": 5,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "3c31c0498f",
   "title": "AI-driven healthcare: a trend toward better healthcare or the emergence of public health burden",
   "year": 2026,
@@ -8620,31 +8338,6 @@
   ],
   "url": "https://doi.org/10.4018/979-8-3373-7297-6.ch004",
   "doi": "10.4018/979-8-3373-7297-6.ch004",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "9f447f6af9",
-  "title": "Two Singularities",
-  "year": 2026,
-  "date": "2026-05-02",
-  "kind": "article",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Thon Ly",
-    "person": "thon-ly"
-   }
-  ],
-  "url": "https://doi.org/10.5281/zenodo.22735470",
-  "doi": "10.5281/zenodo.22735470",
-  "pdf": "https://zenodo.org/records/23969087/files/two-singularities.pdf",
   "sources": [
    "openalex"
   ],
@@ -9412,118 +9105,6 @@
   ],
   "url": "https://doi.org/10.1177/03611981261430737",
   "doi": "10.1177/03611981261430737",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "dee0acc366",
-  "title": "Modified Federated Learning for Parkinson's Disease Prediction",
-  "year": 2026,
-  "date": "2026-04-04",
-  "kind": "article",
-  "venue": "Engineering, Technology & Applied Science Research",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Sonia Ghazal",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Razia Manan",
-    "person": "razia-manan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ali Khalid",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Mohammad Shahid",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Umar Farooq Khattak",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.48084/etasr.15839",
-  "doi": "10.48084/etasr.15839",
-  "pdf": "https://etasr.com/index.php/ETASR/article/download/15839/6501",
-  "cited": 2,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "63c3222e62",
-  "title": "An EfficientNetB4-Based CNN Model for Skin Lesion Classification",
-  "year": 2026,
-  "date": "2026-04-04",
-  "kind": "article",
-  "venue": "Engineering, Technology & Applied Science Research",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Ali Khalid",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Razia Manan",
-    "person": "razia-manan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Mohammad Shahid",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Umar Farooq Khattak",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.48084/etasr.15419",
-  "doi": "10.48084/etasr.15419",
-  "pdf": "https://etasr.com/index.php/ETASR/article/download/15419/6413",
-  "cited": 2,
   "sources": [
    "openalex"
   ],
@@ -11343,45 +10924,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "1bd96b1ef7",
-  "title": "An Unsupervised Machine Learning Approach for Dynamic Anomaly Detection and Risk Defense in Cloud Servers",
-  "year": 2026,
-  "date": "2026-01-14",
-  "kind": "article",
-  "venue": "International Journal of Research in Computing",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Chanaka Lasantha",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Mwp Maduranga",
-    "abroad": [
-     "LK"
-    ]
-   },
-   {
-    "name": "Abesekara"
-   },
-   {
-    "name": "Bhattacharyya"
-   }
-  ],
-  "url": "https://doi.org/10.64701/ijrc/345/9116",
-  "doi": "10.64701/ijrc/345/9116",
-  "cited": 2,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "72b2c5b83e",
   "title": "Artificial Intelligence and Human Rights in Cambodia: Pathways to Social Justice and Positive Developmental Progress",
   "year": 2026,
@@ -12294,34 +11836,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "881aee6169",
-  "title": "Dynamic Threat Prevention in Cloud Firewalls Using Hybrid Machine Learning for IP Reputation Intelligence",
-  "year": 2026,
-  "date": "2026-01-01",
-  "kind": "article",
-  "venue": "Journal of Communications",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "NW Chanaka Lasantha",
-    "person": "nw-chanaka-lasantha",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.12720/jcm.21.3.372-388",
-  "doi": "10.12720/jcm.21.3.372-388",
-  "pdf": "https://www.jocm.us/2026/JCM-V21N3-372.pdf",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "8471a390e7",
   "title": "Deep learning-based automated per-tooth detection and segmentation from unretracted smile photographs.",
   "year": 2026,
@@ -12773,86 +12287,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "8aadcdf0aa",
-  "title": "Empowering Consumer Electronics With Lightweight AI Application for Early Alzheimer’s Detection Assisted by Acoustic Signals",
-  "year": 2025,
-  "date": "2025-12-26",
-  "kind": "article",
-  "venue": "IEEE Transactions on Consumer Electronics",
-  "areas": [
-   "ml",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "M. Umar Khan",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Mahmood Ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Warda Noor"
-   },
-   {
-    "name": "Maleeha Azam",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Shahid Anwar",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Sushil Kumar Singh",
-    "abroad": [
-     "IN"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/tce.2025.3648406",
-  "doi": "10.1109/tce.2025.3648406",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "e9ac173c4c",
-  "title": "Reinforcement Learning-Driven Autonomous Navigation for Mobile Robots in Unstructured and Dynamic Environments",
-  "year": 2025,
-  "date": "2025-12-24",
-  "kind": "article",
-  "venue": "International Journal on Advanced Computer Engineering and Communication Technology",
-  "areas": [
-   "ml",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Graziano Pichlerová",
-    "person": "graziano-pichlerova"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijacect.v14i2.2712",
-  "doi": "10.65521/ijacect.v14i2.2712",
-  "pdf": "https://journals.mriindia.com/index.php/ijacect/article/download/2712/2597",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "00da86916f",
   "title": "Optimization of Software Effort Estimation Using Hybrid Consistent Fuzzy Preference Relation and Least Squares Support Vector Machine",
   "year": 2025,
@@ -13284,64 +12718,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "e7a825f786",
-  "title": "Roman Urdu Sentiment Analysis: Traditional Approaches vs LLMs",
-  "year": 2025,
-  "date": "2025-12-12",
-  "kind": "conference",
-  "venue": "IEEE Symposium on Wireless Technology & Applications (ISWTA)",
-  "areas": [
-   "nlp",
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Muhammad Ismail",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Mateen Yaqoob",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Ali Khalid",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Razia Manan",
-    "person": "razia-manan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Umar Farooq Khattak",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/iswta68114.2025.11330087",
-  "doi": "10.1109/iswta68114.2025.11330087",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "6447c2328c",
   "title": "AI-Driven Cybersecurity Threat Detection: A Hybrid CNN-LSTM Deep Learning Approach",
   "year": 2025,
@@ -13477,31 +12853,6 @@
    "openaire",
    "openalex",
    "theses.fr"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "922cae7ec6",
-  "title": "The Missing Key to True LLM Intelligence 3.0: An Operational Roadmap for the S Vector",
-  "year": 2025,
-  "date": "2025-12-05",
-  "kind": "article",
-  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
-  "areas": [
-   "nlp"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Jennifer Evans"
-   }
-  ],
-  "url": "https://doi.org/10.5281/zenodo.17831839",
-  "doi": "10.5281/zenodo.17831839",
-  "pdf": "https://zenodo.org/records/17878026/files/The%20Missing%20Key%20to%20LLM%20Intelligence,%20S%20Vector%203.0%20.pdf",
-  "cited": 4,
-  "sources": [
-   "openalex"
   ],
   "seen": "2026-12-30"
  },
@@ -13802,64 +13153,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "a055421cbc",
-  "title": "An Advanced Approach to Emotion Detection for Enhancing Online Learning Environments",
-  "year": 2025,
-  "date": "2025-11-24",
-  "kind": "preprint",
-  "venue": "Research Square",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mahira Ali",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Poma Panezai",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Mahmood ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Khalid Mahmood",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Abdul Qadeer",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Wasim Javed",
-    "abroad": [
-     "SA"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.21203/rs.3.rs-7441997/v1",
-  "doi": "10.21203/rs.3.rs-7441997/v1",
-  "pdf": "https://www.researchsquare.com/article/rs-7441997/latest.pdf",
-  "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "239dd2bc86",
   "title": "Adaptive Hybrid Anomaly Detection for IoT Systems: Combining Isolation Forest and Neural Network Fusion for Sustainable Smart Cities",
   "year": 2025,
@@ -13952,32 +13245,6 @@
   "url": "https://doi.org/10.1109/gcaiot68269.2025.11275538",
   "doi": "10.1109/gcaiot68269.2025.11275538",
   "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "f825893c5c",
-  "title": "Attention-Enhanced Deep Convolutional Neural Networks for Multi-Scale Feature Representation in Complex Image Classification",
-  "year": 2025,
-  "date": "2025-11-20",
-  "kind": "article",
-  "venue": "Multidisciplinary Journal of Research in Engineering and Technology",
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Eirini Belhocine",
-    "person": "eirini-belhocine"
-   }
-  ],
-  "url": "https://doi.org/10.65521/mjret.v12i2.2729",
-  "doi": "10.65521/mjret.v12i2.2729",
-  "pdf": "https://journals.mriindia.com/index.php/mjret/article/download/2729/2615",
   "sources": [
    "openalex"
   ],
@@ -14505,31 +13772,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "ec89ca64ff",
-  "title": "Recent Advances in Deep Learning with Optimization-Based Task Scheduling and Computing Resource Allocation for VR Video Services in Advanced 6G Networks: A Systematic Review",
-  "year": 2025,
-  "date": "2025-11-12",
-  "kind": "article",
-  "venue": "International Journal of Advanced Electrical and Electronics Engineering",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mitsuko Zuberiwala",
-    "person": "mitsuko-zuberiwala"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijaeee.v14i2.1939",
-  "doi": "10.65521/ijaeee.v14i2.1939",
-  "pdf": "https://journals.mriindia.com/index.php/ijaeee/article/download/1939/1866",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "dba3858254",
   "title": "Khmer Spellchecking: A Holistic Approach",
   "year": 2025,
@@ -14719,32 +13961,6 @@
   ],
   "url": "https://doi.org/10.1007/978-3-032-03072-6_6",
   "doi": "10.1007/978-3-032-03072-6_6",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "825c907d87",
-  "title": "Deep Learning and Optimization Approaches in an Efficient Cascaded Deep Capsule Cell Attention Network Model for Breast Cancer Molecular Subtypes Prediction Using Mammogram Images: A Review",
-  "year": 2025,
-  "date": "2025-11-04",
-  "kind": "article",
-  "venue": "Multidisciplinary Journal of Research in Engineering and Technology",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Liron Ramasubbu",
-    "person": "liron-ramasubbu"
-   }
-  ],
-  "url": "https://doi.org/10.65521/mjret.v12i2.2795",
-  "doi": "10.65521/mjret.v12i2.2795",
-  "pdf": "https://journals.mriindia.com/index.php/mjret/article/download/2795/2679",
-  "cited": 1,
   "sources": [
    "openalex"
   ],
@@ -14972,73 +14188,6 @@
   "sources": [
    "arxiv",
    "hal",
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "d039d63cfc",
-  "title": "Adaptive resource aware and privacy preserving federated edge learning framework for real time internet of medical things applications",
-  "year": 2025,
-  "date": "2025-10-20",
-  "kind": "article",
-  "venue": "Scientific Reports",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Khalid Mahmood",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Sonia Khan"
-   },
-   {
-    "name": "Maha Abdelhaq",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Mahmood ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Mueen Uddin",
-    "abroad": [
-     "QA"
-    ]
-   },
-   {
-    "name": "Raed Ali Alsaqour",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Kamran Ahmad Awan",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muaadh A. Alsoufi",
-    "abroad": [
-     "YE"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1038/s41598-025-23398-w",
-  "doi": "10.1038/s41598-025-23398-w",
-  "pdf": "https://www.nature.com/articles/s41598-025-23398-w.pdf",
-  "cited": 37,
-  "sources": [
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -15867,63 +15016,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "959eb15658",
-  "title": "Optimized Federated Learning for Trustworthy Edge Decision-Making in IoT Consumer Electronics",
-  "year": 2025,
-  "date": "2025-08-29",
-  "kind": "article",
-  "venue": "IEEE Transactions on Consumer Electronics",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Abdul Rehman",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Mahmood ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Khalid Mahmood",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Kamran Ahmad Awan",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Niyaz Ahmad Wani",
-    "abroad": [
-     "IN"
-    ]
-   },
-   {
-    "name": "Muhammad Shahid Anwar",
-    "abroad": [
-     "SA"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/tce.2025.3604254",
-  "doi": "10.1109/tce.2025.3604254",
-  "cited": 13,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "328454aaec",
   "title": "RGB-D camera and graph neural network-based SLAM for dynamic and low-texture environments",
   "year": 2025,
@@ -16248,37 +15340,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "e68f904989",
-  "title": "Letter to the Editor regarding EXPRESS: Large language model content detectors: Effects of human editing and ChatGPT mimicking individual style: A preliminary study",
-  "year": 2025,
-  "date": "2025-07-19",
-  "kind": "article",
-  "venue": "Journal of Investigative Medicine",
-  "areas": [
-   "nlp",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Amnuay Kleebayoon",
-    "person": "amnuay-klebayoon"
-   },
-   {
-    "name": "Viroj Wiwanitkit",
-    "abroad": [
-     "IN"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1177/10815589251360324",
-  "doi": "10.1177/10815589251360324",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "6906d73e12",
   "title": "Improving Optical Character Recognition on Partially Broken Khmer Characters in Printed Documents",
   "year": 2025,
@@ -16479,120 +15540,6 @@
   "url": "https://doi.org/10.1117/12.3065908",
   "doi": "10.1117/12.3065908",
   "cited": 5,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "1f03e23e1f",
-  "title": "The Role of AI in Facilitating Supplier Collaboration and Enhancing Supply Chain Performance",
-  "year": 2025,
-  "date": "2025-07-02",
-  "kind": "article",
-  "venue": "Perspectives on Global Development and Technology",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "David King Boison",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ahmed Antwi-Boampong",
-    "abroad": [
-     "GH"
-    ]
-   },
-   {
-    "name": "Umar Farouk Aliu Mahama",
-    "abroad": [
-     "MX"
-    ]
-   },
-   {
-    "name": "Musah Osumanu Doumbia",
-    "abroad": [
-     "GH"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1163/15691497-12341726",
-  "doi": "10.1163/15691497-12341726",
-  "cited": 4,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "6199a572af",
-  "title": "Classifying kidney disease using a dense layers deep learning model",
-  "year": 2025,
-  "date": "2025-07-01",
-  "kind": "article",
-  "venue": "SLAS Technology",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Amal Al‐Rasheed",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Sheikh Muhammad Saqib",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Zubair Asghar",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Tehseen Mazhar",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Asim Seedahmed Ali Osman",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Mohammad Shahid",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Muhammad Iqbal",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1016/j.slast.2025.100324",
-  "doi": "10.1016/j.slast.2025.100324",
-  "cited": 11,
   "sources": [
    "openalex"
   ],
@@ -17727,127 +16674,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "1ca251d642",
-  "title": "LEMS: Optimized Large Model Framework for Edge-AI in Consumer Internet of Things Devices",
-  "year": 2025,
-  "date": "2025-03-18",
-  "kind": "article",
-  "venue": "IEEE Transactions on Consumer Electronics",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Abdul Rehman",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Khalid Mahmood",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Mahmood ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Muhammad Wasim Javed",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Khursheed Aurangzeb",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Muhammad Shahid Anwar",
-    "abroad": [
-     "KR"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/tce.2025.3552533",
-  "doi": "10.1109/tce.2025.3552533",
-  "cited": 7,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "f38acde4b9",
-  "title": "An Advanced Deep Learning Framework for Skin Cancer Classification",
-  "year": 2025,
-  "date": "2025-03-13",
-  "kind": "article",
-  "venue": "The Review of Socionetwork Strategies",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Muhammad Danish Ali",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Tehseen Mazhar",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Tariq Shahzad",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Waheed Ur Rehman",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Mohammad Shahid",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Habib Hamam",
-    "abroad": [
-     "CA",
-     "ZA"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1007/s12626-025-00181-x",
-  "doi": "10.1007/s12626-025-00181-x",
-  "cited": 23,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "145cac33a8",
   "title": "Application of Deep Learning in Khmer Invoice Document Image Analysis: A Comparative Study of CNN, CNN-RNN Hybrid, and Transformer Models",
   "year": 2025,
@@ -18350,62 +17176,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "99ba466a90",
-  "title": "Hybrid Machine Learning Approach for Enhanced Vulnerability Detection in Cloud Environments Using NIST and MITRE Frameworks",
-  "year": 2025,
-  "date": "2025-02-19",
-  "kind": "conference",
-  "venue": "International Conference on Advanced Research in Computing (ICARC)",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "NW Chanaka Lasantha",
-    "person": "nw-chanaka-lasantha",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Mwp Maduranga",
-    "abroad": [
-     "LK"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekara",
-    "person": "ruvan-abeysekara"
-   },
-   {
-    "name": "Valmik Tilwari",
-    "abroad": [
-     "IN"
-    ]
-   },
-   {
-    "name": "Nilotpal Chakraborty",
-    "abroad": [
-     "IN"
-    ]
-   },
-   {
-    "name": "Debashree Sharma",
-    "abroad": [
-     "IN"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/icarc64760.2025.10962945",
-  "doi": "10.1109/icarc64760.2025.10962945",
-  "cited": 5,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "842b79ae60",
   "title": "Application of Deep Learning and Transfer Learning Techniques for Medical Image Classification",
   "year": 2025,
@@ -18436,40 +17206,6 @@
   "doi": "10.70470/edraak/2025/006",
   "pdf": "https://peninsula-press.ae/Journals/index.php/EDRAAK/article/download/175/266",
   "cited": 44,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "560564cba6",
-  "title": "Is Artificial Intelligence ageist? Correspondence",
-  "year": 2025,
-  "date": "2025-02-11",
-  "kind": "article",
-  "venue": "European Geriatric Medicine",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Amnuay Kleebayoon",
-    "person": "amnuay-klebayoon"
-   },
-   {
-    "name": "Hinpetch Daungsupawong"
-   },
-   {
-    "name": "Viroj Wiwanitkit",
-    "abroad": [
-     "IN"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1007/s41999-024-01116-5",
-  "doi": "10.1007/s41999-024-01116-5",
-  "pdf": "https://link.springer.com/content/pdf/10.1007/s41999-024-01116-5.pdf",
   "sources": [
    "openalex"
   ],
@@ -18520,36 +17256,6 @@
   "url": "https://doi.org/10.1007/978-981-97-8702-9_23",
   "doi": "10.1007/978-981-97-8702-9_23",
   "cited": 5,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "c52752a8f9",
-  "title": "Implications of Artificial Intelligence for Colorectal Cancer: Correspondence",
-  "year": 2025,
-  "date": "2025-02-04",
-  "kind": "article",
-  "venue": "Journal of Surgical Oncology",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Amnuay Kleebayoon",
-    "person": "amnuay-klebayoon"
-   },
-   {
-    "name": "Viroj Wiwanitkit",
-    "abroad": [
-     "IN"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1002/jso.28062",
-  "doi": "10.1002/jso.28062",
   "sources": [
    "openalex"
   ],
@@ -18620,36 +17326,6 @@
   "url": "https://doi.org/10.1080/17457300.2025.2485032",
   "doi": "10.1080/17457300.2025.2485032",
   "cited": 5,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "ebd2095ca9",
-  "title": "What is in a name? Mitigating Name Bias in Text Embedding Similarity via Anonymization",
-  "year": 2025,
-  "date": "2025-01-01",
-  "kind": "conference",
-  "venue": "Findings of the Association for Computational Linguistics: ACL (Findings of ACL)",
-  "areas": [
-   "nlp"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Sahil Manchanda",
-    "person": "sahil-manchanda"
-   },
-   {
-    "name": "Pannaga Shivaswamy",
-    "person": "pannaga-shivaswamy"
-   }
-  ],
-  "url": "https://doi.org/10.18653/v1/2025.findings-acl.914",
-  "doi": "10.18653/v1/2025.findings-acl.914",
-  "pdf": "https://aclanthology.org/2025.findings-acl.914.pdf",
-  "cited": 6,
   "sources": [
    "openalex"
   ],
@@ -18989,52 +17665,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "4b0633a78a",
-  "title": "A Machine Learning Approach for Secure Communication Using Blockchain for IoT‐Based VANETs",
-  "year": 2025,
-  "date": "2025-01-01",
-  "kind": "article",
-  "venue": "IET Communications",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Jarallah Alqahtani",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Mahmood ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Abid Ali",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Imran Akram",
-    "abroad": [
-     "SA"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1049/cmu2.70113",
-  "doi": "10.1049/cmu2.70113",
-  "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cmu2.70113",
-  "cited": 4,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "08f4fcecbb",
   "title": "SHAP-based convolutional neural network modeling for intersection crash severity on Thailand's highways",
   "year": 2024,
@@ -19249,47 +17879,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "a183dd30e8",
-  "title": "Hybrid Supervised Machine Learning Driven Novel IP Reputation Validating Techniques for Cloud Firewalls",
-  "year": 2024,
-  "date": "2024-12-19",
-  "kind": "conference",
-  "venue": "International Conference on Advances in Technology and Computing (ICATC)",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "NW Chanaka Lasantha",
-    "person": "nw-chanaka-lasantha",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Mwp Maduranga",
-    "abroad": [
-     "LK"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekara",
-    "person": "ruvan-abeysekara",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/icatc64549.2024.11025257",
-  "doi": "10.1109/icatc64549.2024.11025257",
-  "cited": 2,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "767ed29248",
   "title": "Does AI adoption redefine financial reporting accuracy, auditing efficiency, and information asymmetry? An integrated model of TOE-TAM-RDT and big data governance",
   "year": 2024,
@@ -19449,34 +18038,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "24dd3184b8",
-  "title": "Liability Issues in the Context of Artificial Intelligence: Legal Challenges and Solutions for AI-Supported Decisions",
-  "year": 2024,
-  "date": "2024-12-13",
-  "kind": "article",
-  "venue": "East African Journal of Law and Ethics",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Enrico Moch",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.37284/eajle.7.1.2518",
-  "doi": "10.37284/eajle.7.1.2518",
-  "pdf": "https://journals.eanso.org/index.php/eajle/article/download/2518/3179",
-  "cited": 20,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "674326c37d",
   "title": "UnifiedCut: A Simple and Efficient Neural Model for Thai, Burmese and Khmer Word Segmentation",
   "year": 2024,
@@ -19591,66 +18152,6 @@
   "sources": [
    "arxiv",
    "hal",
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "4968581ddc",
-  "title": "A REVIEW OF EXPLAINABLE ARTIFICIAL INTELLIGENCE (XAI): TOWARDS FINANCE",
-  "year": 2024,
-  "date": "2024-12-07",
-  "kind": "article",
-  "venue": "Nanotechnology Perceptions",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Visakh Chandran Melveetil",
-    "person": "visakh-chandran-melveetil",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Saumendra Mohanty",
-    "person": "saumendra-mohanty",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://nano-ntp.com/index.php/nano/article/view/3866",
-  "pdf": "https://nano-ntp.com/index.php/nano/article/download/3866/2923",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "8578089237",
-  "title": "A Survey of Methods and Architectures for Secure AI for 6G Mobile Devices: Deep Kronecker Neural Network Optimized with Hybrid Cat Hunting Optimization to Combat Side-Channel Attacks",
-  "year": 2024,
-  "date": "2024-12-04",
-  "kind": "article",
-  "venue": "International Journal on Advanced Computer Theory and Engineering",
-  "areas": [
-   "ml",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Leocadia Jeongmin",
-    "person": "leocadia-jeongmin"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijacte.v13i2.3787",
-  "doi": "10.65521/ijacte.v13i2.3787",
-  "pdf": "https://journals.mriindia.com/index.php/ijacte/article/download/3787/3595",
-  "sources": [
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -20260,135 +18761,6 @@
   "url": "https://doi.org/10.1109/icisct64202.2024.10956585",
   "doi": "10.1109/icisct64202.2024.10956585",
   "cited": 3,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "d2b08d359a",
-  "title": "Validating IP Reputation in Cloud Firewall Systems Using Machine Learning Driven Signature Generation and Detection Techniques",
-  "year": 2024,
-  "date": "2024-11-04",
-  "kind": "conference",
-  "venue": "IEEE Industrial Electronics and Applications Conference (IEACon)",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "NW Chanaka Lasantha",
-    "person": "nw-chanaka-lasantha",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Valmik Tilwari",
-    "abroad": [
-     "IN"
-    ]
-   },
-   {
-    "name": "Mwp Maduranga",
-    "abroad": [
-     "LK"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekara",
-    "person": "ruvan-abeysekara",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Nilotpal Chakraborty",
-    "abroad": [
-     "IN"
-    ]
-   },
-   {
-    "name": "Debashree Sharma",
-    "abroad": [
-     "IN"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/ieacon61321.2024.10797246",
-  "doi": "10.1109/ieacon61321.2024.10797246",
-  "cited": 6,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "f7d23f0fbc",
-  "title": "Optimal feature selection for heart disease prediction using modified Artificial Bee colony (M-ABC) and K-nearest neighbors (KNN)",
-  "year": 2024,
-  "date": "2024-10-31",
-  "kind": "article",
-  "venue": "Scientific Reports",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Muhammad Amir Khan",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Tehseen Mazhar",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Mateen Yaqoob",
-    "abroad": [
-     "PK"
-    ]
-   },
-   {
-    "name": "Muhammad Badruddin Khan",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Abdul Khader Jilani Saudagar",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Yazeed Yasin Ghadi",
-    "abroad": [
-     "AE"
-    ]
-   },
-   {
-    "name": "Umar Farooq Khattak",
-    "abroad": [
-     "MY"
-    ]
-   },
-   {
-    "name": "Mohammad Shahid",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1038/s41598-024-78021-1",
-  "doi": "10.1038/s41598-024-78021-1",
-  "pdf": "https://www.nature.com/articles/s41598-024-78021-1.pdf",
-  "cited": 60,
   "sources": [
    "openalex"
   ],
@@ -21431,38 +19803,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "cbd6849d34",
-  "title": "It takes one to know one—Machine learning for identifying OBGYN abstracts written by ChatGPT",
-  "year": 2024,
-  "date": "2024-06-19",
-  "kind": "article",
-  "venue": "International Journal of Gynecology & Obstetrics",
-  "areas": [
-   "ml",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Amnuay Kleebayoon",
-    "person": "amnuay-klebayoon"
-   },
-   {
-    "name": "Viroj Wiwanitkit",
-    "abroad": [
-     "IN"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1002/ijgo.15742",
-  "doi": "10.1002/ijgo.15742",
-  "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "7aa7861ceb",
   "title": "XGBoost-SHAP and Unobserved Heterogeneity Modelling of Temporal Multivehicle Truck-Involved Crash Severity Patterns",
   "year": 2024,
@@ -21739,52 +20079,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "def51c5c7a",
-  "title": "A Novel Framework for Real-Time IP Reputation Validation Using Artificial Intelligence",
-  "year": 2024,
-  "date": "2024-04-01",
-  "kind": "article",
-  "venue": "International Journal of Wireless and Microwave Technologies",
-  "areas": [
-   "nlp",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "NW Chanaka Lasantha",
-    "person": "nw-chanaka-lasantha"
-   },
-   {
-    "name": "Ruvan Abeysekara",
-    "person": "ruvan-abeysekara",
-    "kh": [
-     "iic"
-    ],
-    "abroad": [
-     "LK"
-    ]
-   },
-   {
-    "name": "Mwp Maduranga",
-    "kh": [
-     "iic"
-    ],
-    "abroad": [
-     "LK"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.5815/ijwmt.2024.02.01",
-  "doi": "10.5815/ijwmt.2024.02.01",
-  "pdf": "https://www.mecs-press.org/ijwmt/ijwmt-v14-n2/IJWMT-V14-N2-1.pdf",
-  "cited": 9,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "09d0edf716",
   "title": "Identifying High-Frequency Words in Khmer Texts: A Corpus Linguistics Analysis",
   "year": 2024,
@@ -21810,31 +20104,6 @@
   "doi": "10.62219/cjes.2024214",
   "pdf": "https://cjes.drimoeys.com/api/files/eb5a3f3c-8ff3-47dd-aa85-7c03b5cd9f21/download",
   "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "9694fa3a00",
-  "title": "Recent Advances in Segmentation and Classification of Renal Tumors Using EfficientNet-Based U-Net and Epistemic Neural Networks: A Systematic Review",
-  "year": 2024,
-  "date": "2024-03-27",
-  "kind": "article",
-  "venue": "International Journal on Advanced Electrical and Computer Engineering",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Tirgani Navaratnam",
-    "person": "tirgani-navaratnam"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijaece.v13i1.2887",
-  "doi": "10.65521/ijaece.v13i1.2887",
-  "pdf": "https://journals.mriindia.com/index.php/ijaece/article/download/2887/2766",
   "sources": [
    "openalex"
   ],
@@ -21883,39 +20152,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "c7dabcc7bb",
-  "title": "A Systematic Review of Recent Advances on Stock Markets Predictions Using Deep Learning Approach",
-  "year": 2024,
-  "date": "2024-03-24",
-  "kind": "article",
-  "venue": "International Journal of Intelligent Systems and Applications in Engineering",
-  "areas": [
-   "nlp",
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Visakh Chandran Melveetil",
-    "person": "visakh-chandran-melveetil",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Saumendra Mohanty",
-    "person": "saumendra-mohanty"
-   }
-  ],
-  "url": "https://ijisae.org/index.php/IJISAE/article/view/5319",
-  "pdf": "https://ijisae.org/index.php/IJISAE/article/download/5319/4045",
-  "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "0f26432b36",
   "title": "Natural Language Processing for Construction Management: A Literature Review",
   "year": 2024,
@@ -21956,31 +20192,6 @@
   "url": "https://doi.org/10.1061/9780784485262.062",
   "doi": "10.1061/9780784485262.062",
   "cited": 7,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "d37c71c650",
-  "title": "A Survey of Methods and Architectures for A Parallel Convolutional Neural Network-Based Human Resources Recruitment System for Business Process Management Using Human Evolutionary Optimization Algorithm",
-  "year": 2024,
-  "date": "2024-03-15",
-  "kind": "article",
-  "venue": "International Journal Of Recent Advances in Engineering & Technology",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Edvinas Yaprakli",
-    "person": "edvinas-yaprakli"
-   }
-  ],
-  "url": "https://doi.org/10.65521/intjournalrecadvengtech.v13i1.2223",
-  "doi": "10.65521/intjournalrecadvengtech.v13i1.2223",
-  "pdf": "https://journals.mriindia.com/index.php/ijraet/article/download/2223/2133",
   "sources": [
    "openalex"
   ],
@@ -22105,47 +20316,6 @@
   "doi": "10.1101/2024.03.07.24303787",
   "pdf": "https://www.medrxiv.org/content/medrxiv/early/2024/03/09/2024.03.07.24303787.full.pdf",
   "cited": 3,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "dc9e18bee9",
-  "title": "Improved-RSSI-based indoor localization by using pseudo-linear solution with machine learning algorithms",
-  "year": 2024,
-  "date": "2024-02-17",
-  "kind": "article",
-  "venue": "Journal of Electrical Systems and Information Technology",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mwp Maduranga",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Valmik Tilwari",
-    "abroad": [
-     "KR"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekera",
-    "person": "ruvan-abeysekera",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1186/s43067-024-00138-0",
-  "doi": "10.1186/s43067-024-00138-0",
-  "pdf": "https://jesit.springeropen.com/counter/pdf/10.1186/s43067-024-00138-0",
-  "cited": 23,
   "sources": [
    "openalex"
   ],
@@ -23270,47 +21440,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "f4ca0bcc69",
-  "title": "Improved RSSI Indoor Localization in IoT Systems with Machine Learning Algorithms",
-  "year": 2023,
-  "date": "2023-09-25",
-  "kind": "article",
-  "venue": "Signals",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mwp Maduranga",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Valmik Tilwari",
-    "abroad": [
-     "KR"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekera",
-    "person": "ruvan-abeysekera",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.3390/signals4040036",
-  "doi": "10.3390/signals4040036",
-  "pdf": "https://www.mdpi.com/2624-6120/4/4/36/pdf?version=1695624251",
-  "cited": 37,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "ea944c4d80",
   "title": "Implementation of Synchronous Bidirectional Converter Using a Fuzzy Logic Controller",
   "year": 2023,
@@ -23694,35 +21823,6 @@
   "doi": "10.58346/jowua.2023.i1.002",
   "pdf": "https://doi.org/10.58346/jowua.2023.i1.002",
   "cited": 15,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "628daf6b27",
-  "title": "What Influence Does the AI Strategy Have on Possible Outcomes of Chinese Foreign Policy and Economic Development?",
-  "year": 2023,
-  "date": "2023-04-13",
-  "kind": "article",
-  "venue": "Advances in Social Sciences Research Journal",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Sebastian Wenning",
-    "person": "sebastian-wenning",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.14738/assrj.104.14416",
-  "doi": "10.14738/assrj.104.14416",
-  "pdf": "https://scholarpublishing.org/journals/index.php/ASSRJ/article/download/5586/5714",
-  "cited": 4,
   "sources": [
    "openalex"
   ],
@@ -25473,75 +23573,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "0e22a697ca",
-  "title": "Neural Networks Application for the Data of PID Controller for Acrobot",
-  "year": 2022,
-  "date": "2022-04-14",
-  "kind": "article",
-  "venue": "The Scientific World JOURNAL",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Nguyen Cong Danh",
-    "person": "nguyen-danh"
-   }
-  ],
-  "url": "https://doi.org/10.1155/2022/9162352",
-  "doi": "10.1155/2022/9162352",
-  "pdf": "https://downloads.hindawi.com/journals/tswj/2022/9162352.pdf",
-  "cited": 4,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "ba40f1c668",
-  "title": "Bluetooth Low Energy (BLE) and Feed Forward Neural Network (FFNN) Based Indoor Positioning for Location-based IoT Applications",
-  "year": 2022,
-  "date": "2022-04-08",
-  "kind": "article",
-  "venue": "International Journal of Wireless and Microwave Technologies",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mwp Maduranga",
-    "kh": [
-     "iic"
-    ],
-    "abroad": [
-     "CN",
-     "LK"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekera",
-    "person": "ruvan-abeysekera",
-    "kh": [
-     "iic"
-    ],
-    "abroad": [
-     "CN",
-     "LK"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.5815/ijwmt.2022.02.03",
-  "doi": "10.5815/ijwmt.2022.02.03",
-  "pdf": "https://www.mecs-press.org/ijwmt/ijwmt-v12-n2/IJWMT-V12-N2-3.pdf",
-  "cited": 19,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "19f554e53e",
   "title": "Towards Morphological And Syntactic Analyses For The Khmer Language",
   "year": 2022,
@@ -25802,42 +23833,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "68cfe3c4c2",
-  "title": "Strategic Unification of Artificial Intelligence in Foreign Direct Investment Application Forms",
-  "year": 2021,
-  "date": "2021-12-08",
-  "kind": "article",
-  "venue": "Sustainable Development Research",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Hansa Edirisinghe",
-    "person": "hansa-edirisinghe",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekera",
-    "person": "ruvan-abeysekera",
-    "abroad": [
-     "LK"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.30560/sdr.v3n3p39",
-  "doi": "10.30560/sdr.v3n3p39",
-  "pdf": "https://j.ideasspread.org/index.php/sdr/article/download/1004/865",
-  "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "2446ab3e12",
   "title": "Incorporating Transformer Models for Sentiment Analysis and News Classification in Khmer",
   "year": 2021,
@@ -26032,76 +24027,6 @@
   "url": "https://doi.org/10.62458/021024-02",
   "doi": "10.62458/021024-02",
   "pdf": "https://cam-ed.edu.kh/wp-content/uploads/2025/02/Machine-Learning-and-Deep-Learning-approaches.pdf",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "23d86039dc",
-  "title": "TreeLoc: An Ensemble Learning-based Approach for Range Based Indoor Localization",
-  "year": 2021,
-  "date": "2021-10-08",
-  "kind": "article",
-  "venue": "International Journal of Wireless and Microwave Technologies",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mwp Maduranga",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekera",
-    "person": "ruvan-abeysekera",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.5815/ijwmt.2021.05.03",
-  "doi": "10.5815/ijwmt.2021.05.03",
-  "pdf": "https://www.mecs-press.org/ijwmt/ijwmt-v11-n5/IJWMT-V11-N5-3.pdf",
-  "cited": 22,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "825e7d32e8",
-  "title": "Comparison of supervised learning-based indoor localization techniques for smart building applications",
-  "year": 2021,
-  "date": "2021-09-16",
-  "kind": "conference",
-  "venue": "International Research Conference on Smart Computing and Systems Engineering (SCSE)",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "M. W. P. Maduraga",
-    "person": "m-w-p-maduraga",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekara",
-    "person": "ruvan-abeysekara",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/scse53661.2021.9568311",
-  "doi": "10.1109/scse53661.2021.9568311",
-  "cited": 23,
   "sources": [
    "openalex"
   ],
@@ -26451,41 +24376,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "32b4198715",
-  "title": "Supervised Machine Learning for RSSI based Indoor Localization in IoT Applications",
-  "year": 2021,
-  "date": "2021-05-19",
-  "kind": "article",
-  "venue": "International Journal of Computer Applications",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mwp Maduranga",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekara",
-    "person": "ruvan-abeysekara",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.5120/ijca2021921305",
-  "doi": "10.5120/ijca2021921305",
-  "pdf": "https://doi.org/10.5120/ijca2021921305",
-  "cited": 35,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "e5b55b410f",
   "title": "An artificial intelligence based referral application to optimize orthodontic referrals in a public oral healthcare system",
   "year": 2021,
@@ -26510,7 +24400,10 @@
     ]
    },
    {
-    "name": "Adith Venugopal"
+    "name": "Adith Venugopal",
+    "kh": [
+     "up"
+    ]
    },
    {
     "name": "Mohammad Khursheed Alam",
@@ -27149,41 +25042,6 @@
   ],
   "url": "https://www.ijert.org/research/traffic-sign-detection-and-recognition-using-image-processing-IJERTCONV8IS08019.pdf",
   "cited": 15,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "71c5a7f73f",
-  "title": "MACHINE LEARNING APPLICATIONS IN IOT BASED AGRICULTURE AND SMART FARMING: A REVIEW",
-  "year": 2020,
-  "date": "2020-05-10",
-  "kind": "article",
-  "venue": "International Journal of Engineering Applied Sciences and Technology",
-  "areas": [
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mwp Maduranga",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Ruvan Abeysekera",
-    "person": "ruvan-abeysekera",
-    "kh": [
-     "iic"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.33564/ijeast.2020.v04i12.004",
-  "doi": "10.33564/ijeast.2020.v04i12.004",
-  "pdf": "https://doi.org/10.33564/ijeast.2020.v04i12.004",
-  "cited": 79,
   "sources": [
    "openalex"
   ],
@@ -28434,70 +26292,6 @@
   "url": "https://doi.org/10.1109/cifer.2019.8759128",
   "doi": "10.1109/cifer.2019.8759128",
   "cited": 1,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "789965be2c",
-  "title": "Real-Time Facial Recognition System Using Convolutional Neural Networks",
-  "year": 2019,
-  "date": "2019-04-11",
-  "kind": "article",
-  "venue": "International Journal on Advanced Computer Engineering and Communication Technology",
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Qudsia Leroux- Martin",
-    "person": "qudsia-leroux-martin"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijacect.v8i1.4171",
-  "doi": "10.65521/ijacect.v8i1.4171",
-  "pdf": "https://journals.mriindia.com/index.php/ijacect/article/download/4171/3945",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "d2d6c4076d",
-  "title": "Genetic Algorithm VS Simulated Evolution: A Comparative Study of Evolutionary Optimization Techniques for Object Recognition",
-  "year": 2019,
-  "date": "2019-04-01",
-  "kind": "conference",
-  "areas": [
-   "vision",
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Mahmood ul Hassan",
-    "kh": [
-     "iic"
-    ]
-   },
-   {
-    "name": "Shahzad Ali",
-    "abroad": [
-     "SA"
-    ]
-   },
-   {
-    "name": "Khalid Mahmood",
-    "abroad": [
-     "SA"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.1109/iccisci.2019.8716445",
-  "doi": "10.1109/iccisci.2019.8716445",
   "sources": [
    "openalex"
   ],
@@ -30829,31 +28623,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "9160bc680c",
-  "title": "Comparative Performance Analysis of PID and Fuzzy Logic Controllers for DC Motor Speed Regulation",
-  "year": 2016,
-  "date": "2016-04-11",
-  "kind": "article",
-  "venue": "International Journal of Advanced Electrical and Electronics Engineering",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Khaldun Jadoonwala",
-    "person": "khaldun-jadoonwala"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijaeee.v5i1.4584",
-  "doi": "10.65521/ijaeee.v5i1.4584",
-  "pdf": "https://journals.mriindia.com/index.php/ijaeee/article/download/4584/4345",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "d4fee659e7",
   "title": "Improvement of feature preservation in high efficiency video coding",
   "year": 2016,
@@ -31063,31 +28832,6 @@
   "url": "https://waseda.repo.nii.ac.jp/?action=repository_uri&item_id=42265",
   "pdf": "https://waseda.repo.nii.ac.jp/record/42265/files/PACLIC_29_1_30.pdf",
   "cited": 16,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "693c4e82ae",
-  "title": "Comparative Study of PID and Fuzzy Logic Controllers for DC Motor Speed Control",
-  "year": 2015,
-  "date": "2015-04-23",
-  "kind": "article",
-  "venue": "International Journal of Advanced Electrical and Electronics Engineering",
-  "areas": [
-   "ai"
-  ],
-  "basis": "affiliation",
-  "authors": [
-   {
-    "name": "Vasudha Jadoonwala",
-    "person": "vasudha-jadoonwala"
-   }
-  ],
-  "url": "https://doi.org/10.65521/ijaeee.v4i1.4564",
-  "doi": "10.65521/ijaeee.v4i1.4564",
-  "pdf": "https://journals.mriindia.com/index.php/ijaeee/article/download/4564/4325",
   "sources": [
    "openalex"
   ],

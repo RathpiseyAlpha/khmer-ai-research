@@ -12,12 +12,7 @@ def author(name: str, *, orcid: str = "", openalex: str = "", raw: list[str] | N
            foreign: list[dict] | None = None, country: str = "") -> dict:
     """raw: affiliation strings. foreign: [{name, country}] outside Cambodia."""
     raw = [clean(r) for r in raw or [] if r]
-    here, unknown = [], False
-    for text in raw:
-        ids = affiliations.match(text, country)
-        here += [i for i in ids if i not in here]
-        if not ids and affiliations.in_cambodia(text):
-            unknown = True
+    here = affiliations.strongest(list(dict.fromkeys(i for text in raw for i in affiliations.places(text, country))))
     person = {"name": tidy_name(name)}
     if orcid:
         person["orcid"] = orcid.rsplit("/", 1)[-1]
@@ -25,8 +20,6 @@ def author(name: str, *, orcid: str = "", openalex: str = "", raw: list[str] | N
         person["openalex"] = openalex.rsplit("/", 1)[-1]
     if here:
         person["kh"] = here
-    elif unknown:
-        person["kh"] = ["other-kh"]
     if foreign:
         person["abroad"] = foreign
     return person

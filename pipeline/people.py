@@ -9,6 +9,7 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 from datetime import date
 
+from .affiliations import UNNAMED, vouches
 from .merge import Groups
 from .text import name_key, slug, tidy_name
 
@@ -31,7 +32,7 @@ def group_mentions(works: list[dict], profiles: dict[str, dict], curated: list[d
         keys = [alias.get(name_key(a["name"]), name_key(a["name"])) for a in work["authors"]]
         for a, key in zip(work["authors"], keys):
             orgs = set(a.get("kh") or []) | {o["name"] for o in a.get("abroad") or []}
-            nodes.append({"work": w, "author": a, "key": key, "orgs": orgs - {"other-kh"}, "with": set(keys) - {key}, "orcid": a.get("orcid", "")})
+            nodes.append({"work": w, "author": a, "key": key, "orgs": orgs - UNNAMED, "with": set(keys) - {key}, "orcid": a.get("orcid", "")})
     groups = Groups(len(nodes))
     first: dict[str, int] = {}
     for i, node in enumerate(nodes):
@@ -136,16 +137,18 @@ def describe(person: dict, works: list[dict], profiles: dict[str, dict], curated
     # A Cambodian address counts when the person signs from there alone. Beside a
     # foreign one it may only be a visiting title, so it counts when the person also
     # has a thesis on record (joint PhDs look like this) or works on Khmer.
-    alone = [n for n in mentions if n["author"].get("kh") and not n["author"].get("abroad")]
+    # Where the address is weak evidence, work on Khmer is the second sign.
+    signed = [n for n in mentions if n["author"].get("kh") and (vouches(n["author"]["kh"]) or works[n["work"]]["khmer"])]
+    alone = [n for n in signed if not n["author"].get("abroad")]
     foreign_only = [n for n in mentions if n["author"].get("abroad") and not n["author"].get("kh")]
     if not alone and any(works[n["work"]]["kind"] == "thesis" or works[n["work"]]["khmer"] for n in mentions):
-        alone = [n for n in mentions if n["author"].get("kh")]
+        alone = signed
     paper_link = bool(alone) and not (len(foreign_only) >= 5 and len(alone) == 1)
 
     evidence = []
     for kind in ("education", "employment"):
         for row in profile[kind]:
-            if row.get("kh"):
+            if row.get("kh") and (vouches([row["kh"]]) or row.get("degree") == "bachelor"):
                 evidence.append({"type": kind, "org": row["org"], "start": row.get("start"), "end": row.get("end"),
                                  "url": f"https://orcid.org/{person['orcid']}"})
     if paper_link:
@@ -190,8 +193,8 @@ def describe(person: dict, works: list[dict], profiles: dict[str, dict], curated
     out["now"], out["group"] = _where(profile, mentions, works, degrees, out["linked"], note)
     if out["group"] == "abroad" and not out["from_cambodia"]:
         out["group"], out["linked"] = "international", False
-    out["kh"] = list(dict.fromkeys([r["kh"] for r in profile["education"] + profile["employment"] if r.get("kh") and r["kh"] != "other-kh"]
-                                   + [o for n in alone for o in n["author"]["kh"] if o != "other-kh"] + (note.get("kh") or [])))
+    out["kh"] = list(dict.fromkeys([r["kh"] for r in profile["education"] + profile["employment"] if r.get("kh") and r["kh"] not in UNNAMED]
+                                   + [o for n in alone for o in n["author"]["kh"] if o not in UNNAMED] + (note.get("kh") or [])))
     out["pages"] = note.get("pages") or []
     return out
 
@@ -214,7 +217,7 @@ def _where(profile, mentions, works, degrees, linked, note) -> tuple[dict, str]:
             a = n["author"]
             year = works[n["work"]].get("year")
             if a.get("kh"):
-                now = {"kh": a["kh"][0], "country": "KH", "since": year, "basis": "paper"}
+                now = {"kh": "other-kh" if a["kh"][0] in UNNAMED else a["kh"][0], "country": "KH", "since": year, "basis": "paper"}
                 break
             if a.get("abroad"):
                 now = {"org": a["abroad"][0]["name"], "country": a["abroad"][0]["country"], "since": year, "basis": "paper"}
@@ -227,10 +230,12 @@ def _where(profile, mentions, works, degrees, linked, note) -> tuple[dict, str]:
 
 def assign_slugs(people: list[dict], history: dict[str, str]) -> None:
     """Keep each person's web address stable between runs."""
-    taken = set()
+    taken, same_name = set(), Counter()
     for person in people:
         tags = [f"orcid:{person['orcid']}"] if person["orcid"] else []
-        tags.append(f"name:{name_key(person['name'])}")
+        key = name_key(person["name"])
+        same_name[key] += 1                      # the second person of one name has a tag of their own
+        tags.append(f"name:{key}" + (f"#{same_name[key]}" if same_name[key] > 1 else ""))
         name = next((history[t] for t in tags if t in history and history[t] not in taken and history[t] != "item"), "")
         if not name:
             base = slug(person["name"])

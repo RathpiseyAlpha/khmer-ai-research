@@ -3,72 +3,72 @@
  "started": "2026-12-30",
  "sources": {
   "arxiv": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 45,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   },
   "cinii": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 2,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   },
   "github": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 25,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   },
   "hal": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 59,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   },
   "huggingface": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 162,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   },
   "openaire": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 14,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   },
   "openalex": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 750,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   },
   "openalex_people": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:39Z",
    "ok": true,
    "count": 361,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:39Z"
   },
   "orcid": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:39Z",
    "ok": true,
    "count": 439,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:39Z"
   },
   "theses_fr": {
-   "checked": "2026-12-30T14:41Z",
+   "checked": "2026-12-30T15:38Z",
    "ok": true,
    "count": 11,
-   "updated": "2026-12-30T14:41Z"
+   "updated": "2026-12-30T15:38Z"
   }
  },
  "counts": {
-  "works": 671,
+  "works": 615,
   "khmer": 211,
   "theses": 30,
-  "people": 527,
+  "people": 502,
   "abroad": 28,
-  "institutions": 45
+  "institutions": 44
  }
 }
