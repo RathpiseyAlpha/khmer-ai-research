@@ -10,6 +10,7 @@ export interface Link { a: number; b: number; papers: number; khmer: boolean }
 
 const shared = new Map<string, { a: string; b: string; papers: number; khmer: boolean }>();
 for (const w of works) {
+  if (w.kind === 'thesis') continue;      // a thesis has one author; anyone else named on it may be a supervisor
   const ids = [...new Set(w.authors.flatMap((a) => a.person ?? []))].sort();
   ids.forEach((a, i) => ids.slice(i + 1).forEach((b) => {
     const link = shared.get(`${a} ${b}`) ?? { a, b, papers: 0, khmer: false };

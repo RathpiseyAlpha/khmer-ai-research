@@ -90,7 +90,7 @@
   .with-views, .fit .head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.5rem; }
 
   /* A page that is a tool fills the window and does not scroll. */
-  .fit { block-size: 100dvh; min-block-size: 34rem; grid-template-rows: auto minmax(0, 1fr); }
+  .fit { block-size: 100dvh; min-block-size: 30rem; grid-template-rows: auto minmax(0, 1fr); }
   .fit main { display: flex; flex-direction: column; padding-block: 0.5rem 1rem; }
   .fit .head { margin-bottom: 1rem; }
   .fit h1 { font-size: clamp(1.375rem, 1.1rem + 1.2vw, 2rem); }

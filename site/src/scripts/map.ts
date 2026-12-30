@@ -186,9 +186,15 @@ function choose(i: number, go = false) {
     }));
     if (n.mates.length > 8) { const li = document.createElement('li'); li.textContent = say('more', n.mates.length - 8); who.mates.append(li); }
     card.scrollTop = 0;
-    if (go) centre(i);
+    if (go || hidden(i)) centre(i);
   }
   fire(i);
+}
+/** Is this dot under the card, the buttons or the edge? */
+function hidden(i: number) {
+  const x = X(i), y = Y(i), near = size(i) + 6;
+  return x < near || y < near || x > wide - near || y > high - near || [card, find('.zoom')].some((el) => el.offsetWidth &&
+    x > el.offsetLeft - near && x < el.offsetLeft + el.offsetWidth + near && y > el.offsetTop - near && y < el.offsetTop + el.offsetHeight + near);
 }
 /** Bring a person and their co-authors into view, beside the card. */
 function centre(i: number) {

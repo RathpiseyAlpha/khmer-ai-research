@@ -10,7 +10,7 @@ const L = tools(Astro.url);
 const { t } = L;
 const here = new Set(nodes.flatMap((n) => n.person.kh));
 const places = institutions.filter((i) => here.has(i.id)).map((i) => [i.id, L.inst(i.id)!] as const).sort((a, b) => L.byText(a[1].text, b[1].text));
-const where = (p: (typeof nodes)[number]['person']) => { const { org, country } = L.place(p); return [org.text, country].filter(Boolean).join(', '); };
+const where = (p: (typeof nodes)[number]['person']) => { const { org, country } = L.place(p); return [...new Set([org.text, country])].filter(Boolean).join(', '); };
 const keep = { n: '{n}' };
 const data = JSON.stringify({
   // x, y, size, papers, papers on Khmer, id, name, institutions, place
