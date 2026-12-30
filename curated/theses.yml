@@ -48,3 +48,20 @@
   topic: machine translation
   school: {name: Peter the Great St. Petersburg Polytechnic University, country: RU}
   url: "https://doi.org/10.18720/spbpu/3/2026/vr/vr26-5575"
+# On theses.fr, but the register's own search words do not reach them. Each supervisor also wrote papers with the same person.
+- title: Towards autonomous adaptation of multilingual acoustic models for automatic speech processing
+  author: Sethserey Sam
+  level: phd
+  year: 2011
+  date: "2011-06-07"
+  topic: speech recognition
+  school: {name: Université de Grenoble, country: FR}
+  url: "https://theses.fr/2011GRENM017"
+- title: On the use of a discriminant approach for handwritten word recognition based on bi-character models
+  author: Sophea Prum
+  level: phd
+  year: 2013
+  date: "2013-11-08"
+  topic: handwriting recognition
+  school: {name: La Rochelle Université, country: FR}
+  url: "https://theses.fr/2013LAROS418"

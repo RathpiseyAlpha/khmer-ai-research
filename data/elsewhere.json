@@ -249,6 +249,56 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "52f74b7c91",
+  "title": "Role of artificial intelligence in healthcare",
+  "year": 2026,
+  "date": "2026-01-01",
+  "kind": "chapter",
+  "venue": "Elsevier eBooks",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Dhanushka Leuke Bandara",
+    "abroad": [
+     "LK"
+    ]
+   },
+   {
+    "name": "Isuru B. Nawinne",
+    "abroad": [
+     "LK"
+    ]
+   },
+   {
+    "name": "Ajith Manjula Attygalla",
+    "abroad": [
+     "LK"
+    ]
+   },
+   {
+    "name": "Kehinde Kazeem Kanmodi",
+    "person": "kehinde-kanmodi",
+    "abroad": [
+     "NG"
+    ]
+   },
+   {
+    "name": "Ruwan Duminda Jayasinghe",
+    "abroad": [
+     "LK"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/b978-0-443-34423-7.00004-3",
+  "doi": "10.1016/b978-0-443-34423-7.00004-3",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "e16fa12811",
   "title": "ExCAM: Explainable Cultural Awareness Metrics",
   "year": 2026,
@@ -569,6 +619,76 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "3f85ca24d1",
+  "title": "Rethinking Machine-Learning Metrics in Schistosomiasis Control: Toward Predictive Equity, Field Readiness, and Biological Foresight",
+  "year": 2025,
+  "date": "2025-09-30",
+  "kind": "article",
+  "venue": "American Journal of Tropical Medicine and Hygiene",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Nathkapach Kaewpitoon Rattanapitoon"
+   },
+   {
+    "name": "Phatsakul Thitimahatthanukusol",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Thirayu Meererksom",
+    "person": "thirayu-meererksom"
+   },
+   {
+    "name": "Schawanya Kaewpitoon Rattanapitoon"
+   }
+  ],
+  "url": "https://doi.org/10.4269/ajtmh.25-0470a",
+  "doi": "10.4269/ajtmh.25-0470a",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "a1a5b897aa",
+  "title": "Balancing innovation and interpretation: evaluating artificial intelligence in adenoma detection",
+  "year": 2025,
+  "date": "2025-08-20",
+  "kind": "article",
+  "venue": "Wiener klinische Wochenschrift",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Nathkapach Kaewpitoon Rattanapitoon"
+   },
+   {
+    "name": "Phatsakul Thitimahatthanakusol",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Thirayu Meererksom",
+    "person": "thirayu-meererksom"
+   },
+   {
+    "name": "Schawanya Kaewpitoon Rattanapitoon"
+   }
+  ],
+  "url": "https://doi.org/10.1007/s00508-025-02599-3",
+  "doi": "10.1007/s00508-025-02599-3",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "d76936ec98",
   "title": "When Alignment Hurts: Decoupling Representational Spaces in Multilingual Models",
   "year": 2025,
@@ -632,6 +752,57 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "b0fa452aee",
+  "title": "Revolutionizing Agriculture: Harnessing High-Performance Computing and Artificial Intelligence for Innovative Farming Practices",
+  "year": 2025,
+  "date": "2025-06-18",
+  "kind": "chapter",
+  "venue": "Industrial Ecology",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Bhanupriya Khatri",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Henry Jonathan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Arshi Naim",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Shaina Arora",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/978-981-96-5650-9_11",
+  "doi": "10.1007/978-981-96-5650-9_11",
+  "cited": 4,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "4fed0de3cf",
@@ -1201,6 +1372,114 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "f6b203f282",
+  "title": "Predicting response to neoadjuvant chemotherapy for colorectal liver metastasis using deep learning on prechemotherapy cross‐sectional imaging",
+  "year": 2024,
+  "date": "2024-05-07",
+  "kind": "article",
+  "venue": "Journal of Surgical Oncology",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Joshua M. K. Davis",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Muhammad Khalid Khan Niazi",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Ansley Beth Ricker",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Thomas Erol Tavolara",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Jordan N. Robinson",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Bayram Annanurov",
+    "person": "bayram-annanurov",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Kaylee Smith",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Rohit Mantha",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Jimmy J. Hwang",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Ruchi Shrestha"
+   },
+   {
+    "name": "David A. Iannitti",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "John B. Martinie",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Erin H. Baker",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Metin Nafi Gurcan",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Dionisios V. Vrochides",
+    "abroad": [
+     "US"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1002/jso.27673",
+  "doi": "10.1002/jso.27673",
+  "cited": 6,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "105d5aa843",
   "title": "Artificial Intelligence and Augmented Reality: A Business Fortune to Sustainability in the Digital Age",
   "year": 2024,
@@ -1339,6 +1618,81 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "e549367a10",
+  "title": "Impact of AI on Knowledge-based Marketing: A Study of B2B Markets",
+  "year": 2024,
+  "date": "2024-04-05",
+  "kind": "chapter",
+  "venue": "Emerald Group Publishing Limited eBooks",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Kaneez Masoom"
+   },
+   {
+    "name": "Anchal Rastogi"
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan"
+   }
+  ],
+  "url": "https://doi.org/10.1108/978-1-80455-342-820241009",
+  "doi": "10.1108/978-1-80455-342-820241009",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "afba9b9abc",
+  "title": "Applications of High Performance Computing and AI in Green Digital Marketing",
+  "year": 2024,
+  "date": "2024-03-07",
+  "kind": "chapter",
+  "venue": "Advances in computational intelligence and robotics book series",
+  "areas": [
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Arshi Naim",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Shad Ahmad Khan",
+    "person": "shad-khan",
+    "abroad": [
+     "OM"
+    ]
+   },
+   {
+    "name": "Arshiya Begum Mohammed",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Praveen Kumar Malik",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.4018/979-8-3693-5266-3.ch003",
+  "doi": "10.4018/979-8-3693-5266-3.ch003",
+  "cited": 24,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "a40f129110",
@@ -1903,6 +2257,58 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "3b778a5016",
+  "title": "COVID-19: Symptoms Clustering and Severity Classification Using Machine Learning Approach",
+  "year": 2023,
+  "date": "2023-07-31",
+  "kind": "article",
+  "venue": "International Journal of Integrated Engineering",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Nurul Fathia Mohamand Noor",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Herold Sylvestro Sipail",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Norulhusna Binti Ahmad",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Bayram Annanurov",
+    "person": "bayram-annanurov",
+    "abroad": [
+     "US"
+    ]
+   },
+   {
+    "name": "Norliza Mohd Noor",
+    "abroad": [
+     "MY"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.30880/ijie.2023.15.03.001",
+  "doi": "10.30880/ijie.2023.15.03.001",
+  "pdf": "https://publisher.uthm.edu.my/ojs/index.php/ijie/article/download/12809/5811/64465",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "46e37c3a39",
   "title": "Privacy-Aware Intelligent Healthcare Services with Federated Learning Architecture and Reinforcement Learning Agent",
   "year": 2023,
@@ -2361,6 +2767,119 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "d22e78b5af",
+  "title": "Clinical Applications of Artificial Intelligence and Machine Learning in Children with Cleft Lip and Palate—A Systematic Review",
+  "year": 2022,
+  "date": "2022-08-31",
+  "kind": "article",
+  "venue": "International Journal of Environmental Research and Public Health",
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Mohamed Zahoor Ul Huqh",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Johari Yap Abdullah",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Ling Shing Wong",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Nafij Bin Jamayet",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Mohammad Khursheed Alam",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Farah Rashid",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Adam Husein",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Wan Muhamad Amir W Ahmad",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Sumaiya Zabin Eusufzai",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Somasundaram Prasadh",
+    "abroad": [
+     "SG"
+    ]
+   },
+   {
+    "name": "Vetriselvan Subramaniyan",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Neeraj Kumar Fuloria",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Shivkanya Fuloria",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Mahendran Sekar",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Siddharthan Selvaraj",
+    "person": "siddharthan-selvaraj",
+    "abroad": [
+     "MY"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3390/ijerph191710860",
+  "doi": "10.3390/ijerph191710860",
+  "pdf": "https://www.mdpi.com/1660-4601/19/17/10860/pdf?version=1661940377",
+  "cited": 78,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "8e7de7257e",
   "title": "Energy-efficient full-duplex D2D for SWIPT-empowered underlay cellular networks using a deep neural network",
   "year": 2022,
@@ -2432,6 +2951,121 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "337a186cda",
+  "title": "Exploring pitch-angle diffusion during high speed streams with neural networks",
+  "year": 2022,
+  "date": "2022-05-29",
+  "kind": "conference",
+  "venue": "URSI Atlantic Radio Science Conference",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Jean‐François Ripoll",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Gilles Kluth",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sothea Has",
+    "person": "sothea-has",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Aurélie Fischer",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Mathilde Mougeot",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Enrico Camporeale",
+    "abroad": [
+     "US"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.23919/at-ap-rasc54737.2022.9814235",
+  "doi": "10.23919/at-ap-rasc54737.2022.9814235",
+  "cited": 9,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "b16af881a9",
+  "title": "Machine Learning Methods Applied to the Global Modeling of Event-Driven Pitch Angle Diffusion Coefficients During High Speed Streams",
+  "year": 2022,
+  "date": "2022-05-05",
+  "kind": "article",
+  "venue": "Frontiers in Physics",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Gilles Kluth",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Jean‐François Ripoll",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Sothea Has",
+    "person": "sothea-has",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Aurélie Fischer",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Mathilde Mougeot",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Enrico Camporeale",
+    "abroad": [
+     "US"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3389/fphy.2022.786639",
+  "doi": "10.3389/fphy.2022.786639",
+  "pdf": "https://www.frontiersin.org/articles/10.3389/fphy.2022.786639/pdf",
+  "cited": 10,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "686d9980f9",
@@ -3498,34 +4132,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "b341a4d00e",
-  "title": "On the use of a discriminant approach for handwritten word recognition based on bi-character models",
-  "year": 2013,
-  "date": "2013-11-08",
-  "kind": "thesis",
-  "venue": "theses.fr (ABES)",
-  "areas": [
-   "vision"
-  ],
-  "authors": [
-   {
-    "name": "Sophea Prum",
-    "person": "sophea-prum",
-    "abroad": [
-     "FR"
-    ]
-   }
-  ],
-  "url": "https://doi.org/10.70675/2e34b78bza1bez4025z8d94zda6c61adce88",
-  "doi": "10.70675/2e34b78bza1bez4025z8d94zda6c61adce88",
-  "pdf": "https://theses.hal.science/tel-01140132v1/document",
-  "cited": 3,
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "b8cf63856c",
   "title": "A Discriminative Approach to On-Line Handwriting Recognition Using Bi-character Models",
   "year": 2013,
@@ -3648,6 +4254,39 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "cdfd141808",
+  "title": "Applications of Neural Networks in Modeling and Forecasting Volatility of Crude Oil Markets: Evidences from US and China",
+  "year": 2011,
+  "date": "2011-05-01",
+  "kind": "article",
+  "venue": "Advanced materials research",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Phichhang Ou",
+    "person": "phichhang-ou",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Heng Shan Wang",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.4028/www.scientific.net/amr.230-232.953",
+  "doi": "10.4028/www.scientific.net/amr.230-232.953",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "1d14fb272b",
@@ -3792,6 +4431,40 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "909e01da78",
+  "title": "Predict GARCH Based Volatility of Shanghai Composite Index by Recurrent Relevant Vector Machines and Recurrent Least Square Support Vector Machines",
+  "year": 2010,
+  "date": "2010-04-20",
+  "kind": "article",
+  "venue": "Journal of Mathematics Research",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Phichhang Ou",
+    "person": "phichhang-ou",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Hengshan Wang",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.5539/jmr.v2n2p11",
+  "doi": "10.5539/jmr.v2n2p11",
+  "pdf": "https://ccsenet.org/journal/index.php/jmr/article/download/5942/4721",
+  "cited": 9,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "c4211bf17e",
   "title": "Boosting N-gram Coverage for Unsegmented Languages Using Multiple Text Segmentation Approach",
   "year": 2010,
@@ -3850,6 +4523,40 @@
   ],
   "url": "https://hal.science/hal-00959190",
   "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "35049a6906",
+  "title": "Prediction of Stock Market Index Movement by Ten Data Mining Techniques",
+  "year": 2009,
+  "date": "2009-11-18",
+  "kind": "article",
+  "venue": "Modern Applied Science",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Phichhang Ou",
+    "person": "phichhang-ou",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Hengshan Wang",
+    "abroad": [
+     "CN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.5539/mas.v3n12p28",
+  "doi": "10.5539/mas.v3n12p28",
+  "pdf": "https://ccsenet.org/journal/index.php/mas/article/download/4586/3925",
+  "cited": 201,
   "sources": [
    "openalex"
   ],

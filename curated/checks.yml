@@ -5,12 +5,21 @@ works_present:
   - Document image analysis and text recognition on Khmer historical manuscripts
   - Khmer Text Tokenization for Text Retrieval System
   # PhD theses abroad whose records give no Cambodian address
+  - Towards autonomous adaptation of multilingual acoustic models
+  - On the use of a discriminant approach for handwritten word recognition
   - Incorporating Meta Information for Speech Recognition of Low-resource Language
   - Predicting student performance through cross-institutional learning analytics
   - Toward a multi-level statistical language modeling for under-resourced language
   - "Efficient scene-text recognition: Application to low-resourced scripts"
   - Data Anonymization on Video (Multi-Person) While Preserving Emotional Information
+  # Found by author number, by somebody who studied in Cambodia
+  - Preparing Cambodian Teachers and Students for an AI-Augmented
 works_absent:
   - Khmer Rouge Ideology
   - Survival During and After Khmer Rouge
   - Combining aesthetics and perception for display retargeting
+# On the author's own page only: written abroad, before they came to ITC. The site's owner reported these missing.
+elsewhere_present:
+  - The improvement of ground truth annotation in public datasets for human detection
+  - Human pose feature enhancement for human anomaly detection and tracking
+  - Vehicle classification using neural network

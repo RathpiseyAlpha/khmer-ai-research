@@ -373,6 +373,18 @@
   "alumni": 2
  },
  {
+  "id": "ute",
+  "name": "University of Technology and Entrepreneurship",
+  "short": "UTE",
+  "kind": "university",
+  "city": "Phnom Penh",
+  "url": "https://ute.edu.kh",
+  "works": 3,
+  "khmer_works": 0,
+  "people": 2,
+  "alumni": 0
+ },
+ {
   "id": "pasteur",
   "name": "Institut Pasteur du Cambodge",
   "short": "IPC",
@@ -447,18 +459,6 @@
   "works": 2,
   "khmer_works": 0,
   "people": 3,
-  "alumni": 0
- },
- {
-  "id": "ute",
-  "name": "University of Technology and Entrepreneurship",
-  "short": "UTE",
-  "kind": "university",
-  "city": "Phnom Penh",
-  "url": "https://ute.edu.kh",
-  "works": 2,
-  "khmer_works": 0,
-  "people": 2,
   "alumni": 0
  },
  {

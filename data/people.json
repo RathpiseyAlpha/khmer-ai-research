@@ -29,6 +29,16 @@
    "techo"
   ],
   "pages": [],
+  "khmer_works": 18,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2012,
+   2026
+  ],
   "works": [
    "9c86287585",
    "0b5e2b9606",
@@ -48,16 +58,6 @@
    "b8c502fb85",
    "00e5486957",
    "b154d9a278"
-  ],
-  "khmer_works": 18,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2012,
-   2026
   ],
   "id": "nguonly-taing"
  },
@@ -93,6 +93,16 @@
    "itc"
   ],
   "pages": [],
+  "khmer_works": 17,
+  "areas": [
+   "vision",
+   "ml",
+   "nlp"
+  ],
+  "years": [
+   2015,
+   2026
+  ],
   "works": [
    "69480ebd7e",
    "53087d42f1",
@@ -125,16 +135,6 @@
    "ea1804919a",
    "3a2f0c88d6",
    "09d63efaa1"
-  ],
-  "khmer_works": 17,
-  "areas": [
-   "vision",
-   "ml",
-   "nlp"
-  ],
-  "years": [
-   2015,
-   2026
   ],
   "id": "dona-valy"
  },
@@ -212,6 +212,16 @@
    "techo"
   ],
   "pages": [],
+  "khmer_works": 17,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2021,
+   2026
+  ],
   "works": [
    "9c86287585",
    "0b5e2b9606",
@@ -235,16 +245,6 @@
    "71f903dcb7",
    "22e120c11d",
    "6d9ed73e47"
-  ],
-  "khmer_works": 17,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2021,
-   2026
   ],
   "id": "rina-buoy"
  },
@@ -271,6 +271,16 @@
    "techo"
   ],
   "pages": [],
+  "khmer_works": 13,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2021,
+   2026
+  ],
   "works": [
    "9c86287585",
    "0b5e2b9606",
@@ -285,16 +295,6 @@
    "a567b4eed6",
    "68df57dfab",
    "71f903dcb7"
-  ],
-  "khmer_works": 13,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2021,
-   2026
   ],
   "id": "sovisal-chenda"
  },
@@ -312,6 +312,15 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 13,
+  "areas": [
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2014,
+   2023
+  ],
   "works": [
    "454a69c237",
    "70bafc966f",
@@ -326,15 +335,6 @@
    "d14f7cdf98",
    "4e26eb4aeb",
    "9eaef31f20"
-  ],
-  "khmer_works": 13,
-  "areas": [
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2014,
-   2023
   ],
   "id": "xin-yan"
  },
@@ -352,6 +352,16 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 10,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2023,
+   2026
+  ],
   "works": [
    "9c86287585",
    "0b5e2b9606",
@@ -367,16 +377,6 @@
    "7af89aed87",
    "09f7594c66",
    "4e36c45978"
-  ],
-  "khmer_works": 10,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2023,
-   2026
   ],
   "id": "koichi-kise"
  },
@@ -394,6 +394,16 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 10,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2023,
+   2026
+  ],
   "works": [
    "9c86287585",
    "0b5e2b9606",
@@ -409,16 +419,6 @@
    "7af89aed87",
    "09f7594c66",
    "4e36c45978"
-  ],
-  "khmer_works": 10,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2023,
-   2026
   ],
   "id": "masakazu-iwamura"
  },
@@ -445,6 +445,16 @@
    "techo"
   ],
   "pages": [],
+  "khmer_works": 10,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2025,
+   2026
+  ],
   "works": [
    "9c86287585",
    "0b5e2b9606",
@@ -456,16 +466,6 @@
    "6c740e0067",
    "dba3858254",
    "6d84d7b0e3"
-  ],
-  "khmer_works": 10,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2025,
-   2026
   ],
   "id": "marry-kong"
  },
@@ -482,6 +482,16 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 10,
+  "areas": [
+   "nlp",
+   "ai",
+   "vision"
+  ],
+  "years": [
+   2007,
+   2014
+  ],
   "works": [
    "b261c2a0ab",
    "a5e52e9826",
@@ -493,16 +503,6 @@
    "ca8ddb1d91",
    "841ab2bdea",
    "47f9bcdb1e"
-  ],
-  "khmer_works": 10,
-  "areas": [
-   "nlp",
-   "ai",
-   "vision"
-  ],
-  "years": [
-   2007,
-   2014
   ],
   "id": "wataru-kameyama"
  },
@@ -517,7 +517,16 @@
     "url": "https://doi.org/10.1109/icsda.2016.7918974"
    }
   ],
-  "degrees": [],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Université de Grenoble",
+    "country": "FR",
+    "end": 2011,
+    "status": "completed",
+    "thesis": "433803191c"
+   }
+  ],
   "now": {
    "kh": "cadt",
    "country": "KH",
@@ -529,6 +538,16 @@
    "cadt"
   ],
   "pages": [],
+  "khmer_works": 9,
+  "areas": [
+   "speech",
+   "ml",
+   "nlp"
+  ],
+  "years": [
+   2008,
+   2025
+  ],
   "works": [
    "a712a899e1",
    "195f325e0b",
@@ -542,19 +561,10 @@
    "dc6bf6a2a9",
    "4cea2708e5",
    "a0c0bc5cfb",
+   "433803191c",
    "434720de0e",
    "c040d99c0b",
    "a875d10147"
-  ],
-  "khmer_works": 9,
-  "areas": [
-   "speech",
-   "ml",
-   "nlp"
-  ],
-  "years": [
-   2008,
-   2025
   ],
   "id": "sethserey-sam",
   "elsewhere": [
@@ -587,6 +597,16 @@
    "itc"
   ],
   "pages": [],
+  "khmer_works": 8,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2018,
+   2026
+  ],
   "works": [
    "cb2dc318e5",
    "eb27a39ae2",
@@ -599,16 +619,6 @@
    "e69e3d3b3d",
    "06ca581d7c",
    "1fef082a63"
-  ],
-  "khmer_works": 8,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2018,
-   2026
   ],
   "id": "thuon-nimol",
   "elsewhere": [
@@ -661,16 +671,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "494e17c74b",
-   "ba5460267c",
-   "fc94e12358",
-   "68bac21b75",
-   "a3c8647653",
-   "2715d3a40b",
-   "a2c47415a0",
-   "9decf98570"
-  ],
   "khmer_works": 8,
   "areas": [
    "vision",
@@ -680,6 +680,16 @@
   "years": [
    2023,
    2026
+  ],
+  "works": [
+   "494e17c74b",
+   "ba5460267c",
+   "fc94e12358",
+   "68bac21b75",
+   "a3c8647653",
+   "2715d3a40b",
+   "a2c47415a0",
+   "9decf98570"
   ],
   "id": "vannkinh-nom"
  },
@@ -748,6 +758,16 @@
    "itc"
   ],
   "pages": [],
+  "khmer_works": 7,
+  "areas": [
+   "ml",
+   "vision",
+   "nlp"
+  ],
+  "years": [
+   2019,
+   2026
+  ],
   "works": [
    "2ea30d8625",
    "253f3c70a3",
@@ -770,16 +790,6 @@
    "2ade19fde8",
    "a48ec745ec"
   ],
-  "khmer_works": 7,
-  "areas": [
-   "ml",
-   "vision",
-   "nlp"
-  ],
-  "years": [
-   2019,
-   2026
-  ],
   "id": "sokkhey-phauk"
  },
  {
@@ -797,6 +807,15 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 7,
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "years": [
+   2016,
+   2026
+  ],
   "works": [
    "494e17c74b",
    "ba5460267c",
@@ -806,15 +825,6 @@
    "450900db21",
    "2715d3a40b",
    "ea1804919a"
-  ],
-  "khmer_works": 7,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2016,
-   2026
   ],
   "id": "mickael-coustaty"
  },
@@ -833,15 +843,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "494e17c74b",
-   "ba5460267c",
-   "fc94e12358",
-   "68bac21b75",
-   "a3c8647653",
-   "450900db21",
-   "2715d3a40b"
-  ],
   "khmer_works": 7,
   "areas": [
    "vision",
@@ -850,6 +851,15 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "494e17c74b",
+   "ba5460267c",
+   "fc94e12358",
+   "68bac21b75",
+   "a3c8647653",
+   "450900db21",
+   "2715d3a40b"
   ],
   "id": "souhail-bakkali"
  },
@@ -867,6 +877,14 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 7,
+  "areas": [
+   "nlp"
+  ],
+  "years": [
+   2014,
+   2024
+  ],
   "works": [
    "674326c37d",
    "ec8d6d1c1c",
@@ -875,14 +893,6 @@
    "d14f7cdf98",
    "4e26eb4aeb",
    "9eaef31f20"
-  ],
-  "khmer_works": 7,
-  "areas": [
-   "nlp"
-  ],
-  "years": [
-   2014,
-   2024
   ],
   "id": "zhengtao-yu"
  },
@@ -918,6 +928,16 @@
    "cadt"
   ],
   "pages": [],
+  "khmer_works": 6,
+  "areas": [
+   "ml",
+   "vision",
+   "nlp"
+  ],
+  "years": [
+   2022,
+   2026
+  ],
   "works": [
    "48f3b701f8",
    "62cdffbc9c",
@@ -930,16 +950,6 @@
    "4f39a80816",
    "9403dc9dbd",
    "4b302d1d53"
-  ],
-  "khmer_works": 6,
-  "areas": [
-   "ml",
-   "vision",
-   "nlp"
-  ],
-  "years": [
-   2022,
-   2026
   ],
   "id": "rottana-ly"
  },
@@ -957,6 +967,15 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 6,
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "years": [
+   2016,
+   2026
+  ],
   "works": [
    "494e17c74b",
    "ba5460267c",
@@ -968,15 +987,6 @@
    "28d3649734",
    "3708dc5adc",
    "ea1804919a"
-  ],
-  "khmer_works": 6,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2016,
-   2026
   ],
   "id": "jean-marc-ogier"
  },
@@ -1018,6 +1028,15 @@
    "itc"
   ],
   "pages": [],
+  "khmer_works": 6,
+  "areas": [
+   "ml",
+   "vision"
+  ],
+  "years": [
+   2024,
+   2026
+  ],
   "works": [
    "0ef583d0a3",
    "d2136c8239",
@@ -1029,15 +1048,6 @@
    "1402376c2c",
    "c7e57f9e2e",
    "0b14ceae44"
-  ],
-  "khmer_works": 6,
-  "areas": [
-   "ml",
-   "vision"
-  ],
-  "years": [
-   2024,
-   2026
   ],
   "id": "kimlong-ngin"
  },
@@ -1055,6 +1065,15 @@
   "group": "international",
   "kh": [],
   "pages": [],
+  "khmer_works": 6,
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "years": [
+   2015,
+   2020
+  ],
   "works": [
    "c7fd4e1ec3",
    "38c1ba3153",
@@ -1065,15 +1084,6 @@
    "58ba57af5a",
    "3a2f0c88d6",
    "09d63efaa1"
-  ],
-  "khmer_works": 6,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2015,
-   2020
   ],
   "id": "michel-verleysen"
  },
@@ -1109,16 +1119,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "31b9bd73a6",
-   "e00fade92d",
-   "4cea2708e5",
-   "a0c0bc5cfb",
-   "5a82290d50",
-   "434720de0e",
-   "c040d99c0b",
-   "a875d10147"
-  ],
   "khmer_works": 6,
   "areas": [
    "speech",
@@ -1128,6 +1128,16 @@
   "years": [
    2008,
    2021
+  ],
+  "works": [
+   "31b9bd73a6",
+   "e00fade92d",
+   "4cea2708e5",
+   "a0c0bc5cfb",
+   "5a82290d50",
+   "434720de0e",
+   "c040d99c0b",
+   "a875d10147"
   ],
   "id": "sopheap-seng",
   "elsewhere": [
@@ -1151,15 +1161,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "db79337467",
-   "31b9bd73a6",
-   "dc6bf6a2a9",
-   "5748053127",
-   "4cea2708e5",
-   "4479484065",
-   "a0c0bc5cfb"
-  ],
   "khmer_works": 6,
   "areas": [
    "nlp",
@@ -1169,6 +1170,15 @@
   "years": [
    2016,
    2021
+  ],
+  "works": [
+   "db79337467",
+   "31b9bd73a6",
+   "dc6bf6a2a9",
+   "5748053127",
+   "4cea2708e5",
+   "4479484065",
+   "a0c0bc5cfb"
   ],
   "id": "jin-tei"
  },
@@ -1186,15 +1196,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "0641a8ee78",
-   "31b9bd73a6",
-   "5748053127",
-   "4cea2708e5",
-   "4479484065",
-   "a0c0bc5cfb",
-   "483d7d80bc"
-  ],
   "khmer_works": 6,
   "areas": [
    "nlp",
@@ -1203,6 +1204,15 @@
   "years": [
    2015,
    2025
+  ],
+  "works": [
+   "0641a8ee78",
+   "31b9bd73a6",
+   "5748053127",
+   "4cea2708e5",
+   "4479484065",
+   "a0c0bc5cfb",
+   "483d7d80bc"
   ],
   "id": "masao-utiyama"
  },
@@ -1239,15 +1249,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "494e17c74b",
-   "ba5460267c",
-   "fc94e12358",
-   "68bac21b75",
-   "450900db21",
-   "85762ad67d",
-   "1c5a2eef24"
-  ],
   "khmer_works": 6,
   "areas": [
    "vision",
@@ -1257,6 +1258,15 @@
   "years": [
    2019,
    2026
+  ],
+  "works": [
+   "494e17c74b",
+   "ba5460267c",
+   "fc94e12358",
+   "68bac21b75",
+   "450900db21",
+   "85762ad67d",
+   "1c5a2eef24"
   ],
   "id": "saly-keo"
  },
@@ -1283,14 +1293,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "25f65dce49",
-   "b261c2a0ab",
-   "a5e52e9826",
-   "53de2bbee0",
-   "0148ec85e3",
-   "1bfd5f1c01"
-  ],
   "khmer_works": 6,
   "areas": [
    "nlp",
@@ -1299,6 +1301,14 @@
   "years": [
    2010,
    2015
+  ],
+  "works": [
+   "25f65dce49",
+   "b261c2a0ab",
+   "a5e52e9826",
+   "53de2bbee0",
+   "0148ec85e3",
+   "1bfd5f1c01"
   ],
   "id": "channa-van"
  },
@@ -1316,14 +1326,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "494e17c74b",
-   "ba5460267c",
-   "fc94e12358",
-   "68bac21b75",
-   "a3c8647653",
-   "2715d3a40b"
-  ],
   "khmer_works": 6,
   "areas": [
    "vision",
@@ -1332,6 +1334,14 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "494e17c74b",
+   "ba5460267c",
+   "fc94e12358",
+   "68bac21b75",
+   "a3c8647653",
+   "2715d3a40b"
   ],
   "id": "muhammad-muzzamil-luqman"
  },
@@ -1422,14 +1432,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "23df58894e",
-   "bf200be142",
-   "a011e37faa",
-   "54cf50b533",
-   "e2e20b9501",
-   "c3218b43f2"
-  ],
   "khmer_works": 6,
   "areas": [
    "nlp",
@@ -1439,6 +1441,14 @@
   "years": [
    2022,
    2026
+  ],
+  "works": [
+   "23df58894e",
+   "bf200be142",
+   "a011e37faa",
+   "54cf50b533",
+   "e2e20b9501",
+   "c3218b43f2"
   ],
   "id": "seanghort-born"
  },
@@ -1466,14 +1476,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "39399ea0b1",
-   "94acf19630",
-   "7c5f6b8d8f",
-   "483d7d80bc",
-   "2b427f2bb6",
-   "eebf88bb11"
-  ],
   "khmer_works": 6,
   "areas": [
    "nlp",
@@ -1483,6 +1485,14 @@
   "years": [
    2009,
    2024
+  ],
+  "works": [
+   "39399ea0b1",
+   "94acf19630",
+   "7c5f6b8d8f",
+   "483d7d80bc",
+   "2b427f2bb6",
+   "eebf88bb11"
   ],
   "id": "ye-kyaw-thu"
  },
@@ -1509,6 +1519,16 @@
    "rupp"
   ],
   "pages": [],
+  "khmer_works": 5,
+  "areas": [
+   "vision",
+   "ml",
+   "nlp"
+  ],
+  "years": [
+   2023,
+   2026
+  ],
   "works": [
    "6450dd1924",
    "92f1ae49f6",
@@ -1522,16 +1542,6 @@
    "7af89aed87",
    "09f7594c66",
    "4e36c45978"
-  ],
-  "khmer_works": 5,
-  "areas": [
-   "vision",
-   "ml",
-   "nlp"
-  ],
-  "years": [
-   2023,
-   2026
   ],
   "id": "sovila-srun"
  },
@@ -1567,15 +1577,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "472a2f2059",
-   "ab23877356",
-   "6b61be555f",
-   "db79337467",
-   "dc6bf6a2a9",
-   "e00fade92d",
-   "1c5a2eef24"
-  ],
   "khmer_works": 5,
   "areas": [
    "speech",
@@ -1584,6 +1585,15 @@
   "years": [
    2019,
    2025
+  ],
+  "works": [
+   "472a2f2059",
+   "ab23877356",
+   "6b61be555f",
+   "db79337467",
+   "dc6bf6a2a9",
+   "e00fade92d",
+   "1c5a2eef24"
   ],
   "id": "kak-soky",
   "elsewhere": [
@@ -1606,13 +1616,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "31b9bd73a6",
-   "5748053127",
-   "4cea2708e5",
-   "4479484065",
-   "483d7d80bc"
-  ],
   "khmer_works": 5,
   "areas": [
    "nlp",
@@ -1621,6 +1624,13 @@
   "years": [
    2015,
    2021
+  ],
+  "works": [
+   "31b9bd73a6",
+   "5748053127",
+   "4cea2708e5",
+   "4479484065",
+   "483d7d80bc"
   ],
   "id": "eiichiro-sumita"
  },
@@ -1637,13 +1647,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "70bafc966f",
-   "d100463cbf",
-   "8b56ebb109",
-   "dfd8b9fe97",
-   "8cde742564"
-  ],
   "khmer_works": 5,
   "areas": [
    "nlp",
@@ -1652,6 +1655,13 @@
   "years": [
    2018,
    2021
+  ],
+  "works": [
+   "70bafc966f",
+   "d100463cbf",
+   "8b56ebb109",
+   "dfd8b9fe97",
+   "8cde742564"
   ],
   "id": "feng-zhou"
  },
@@ -1690,13 +1700,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "0641a8ee78",
-   "19f554e53e",
-   "31b9bd73a6",
-   "6563bdc9d9",
-   "5748053127"
-  ],
   "khmer_works": 5,
   "areas": [
    "nlp",
@@ -1706,11 +1709,18 @@
    2019,
    2025
   ],
+  "works": [
+   "0641a8ee78",
+   "19f554e53e",
+   "31b9bd73a6",
+   "6563bdc9d9",
+   "5748053127"
+  ],
   "id": "hour-kaing",
   "elsewhere": [
    "e16fa12811",
-   "dc4b0bf8ff",
    "7d6746c44c",
+   "dc4b0bf8ff",
    "d76936ec98",
    "513f8c257a",
    "54a466ae4d",
@@ -1734,13 +1744,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "51d62dd3e4",
-   "434720de0e",
-   "c040d99c0b",
-   "a875d10147",
-   "90feea1c24"
-  ],
   "khmer_works": 5,
   "areas": [
    "speech"
@@ -1748,6 +1751,13 @@
   "years": [
    2006,
    2010
+  ],
+  "works": [
+   "51d62dd3e4",
+   "434720de0e",
+   "c040d99c0b",
+   "a875d10147",
+   "90feea1c24"
   ],
   "id": "laurent-besacier"
  },
@@ -1774,14 +1784,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "c7fd4e1ec3",
-   "38c1ba3153",
-   "79ada34e66",
-   "f5f715618d",
-   "28d3649734",
-   "cf407b32ad"
-  ],
   "khmer_works": 4,
   "areas": [
    "vision",
@@ -1790,6 +1792,14 @@
   "years": [
    2017,
    2020
+  ],
+  "works": [
+   "c7fd4e1ec3",
+   "38c1ba3153",
+   "79ada34e66",
+   "f5f715618d",
+   "28d3649734",
+   "cf407b32ad"
   ],
   "id": "sophea-chhun"
  },
@@ -1806,13 +1816,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "bf200be142",
-   "a011e37faa",
-   "54cf50b533",
-   "e2e20b9501",
-   "eae5d88214"
-  ],
   "khmer_works": 4,
   "areas": [
    "nlp",
@@ -1821,6 +1824,13 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "bf200be142",
+   "a011e37faa",
+   "54cf50b533",
+   "e2e20b9501",
+   "eae5d88214"
   ],
   "id": "may-madeth"
  },
@@ -1847,12 +1857,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "bf200be142",
-   "a011e37faa",
-   "54cf50b533",
-   "e2e20b9501"
-  ],
   "khmer_works": 4,
   "areas": [
    "nlp",
@@ -1861,6 +1865,12 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "bf200be142",
+   "a011e37faa",
+   "54cf50b533",
+   "e2e20b9501"
   ],
   "id": "claudine-piau-toffolon"
  },
@@ -1878,12 +1888,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "1ea1942215",
-   "24c23f6243",
-   "b68105f7c7",
-   "06ca581d7c"
-  ],
   "khmer_works": 4,
   "areas": [
    "vision",
@@ -1892,6 +1896,12 @@
   "years": [
    2022,
    2026
+  ],
+  "works": [
+   "1ea1942215",
+   "24c23f6243",
+   "b68105f7c7",
+   "06ca581d7c"
   ],
   "id": "jun-du"
  },
@@ -1938,12 +1948,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "bf200be142",
-   "a011e37faa",
-   "54cf50b533",
-   "e2e20b9501"
-  ],
   "khmer_works": 4,
   "areas": [
    "nlp",
@@ -1952,6 +1956,12 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "bf200be142",
+   "a011e37faa",
+   "54cf50b533",
+   "e2e20b9501"
   ],
   "id": "sebastien-iksal"
  },
@@ -1978,12 +1988,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "a875d10147",
-   "c040d99c0b",
-   "90feea1c24",
-   "61fc4c20a1"
-  ],
   "khmer_works": 4,
   "areas": [
    "speech",
@@ -1992,6 +1996,12 @@
   "years": [
    2006,
    2008
+  ],
+  "works": [
+   "a875d10147",
+   "c040d99c0b",
+   "90feea1c24",
+   "61fc4c20a1"
   ],
   "id": "viet-bac-le"
  },
@@ -2034,6 +2044,16 @@
    "itc"
   ],
   "pages": [],
+  "khmer_works": 3,
+  "areas": [
+   "ml",
+   "nlp",
+   "vision"
+  ],
+  "years": [
+   2017,
+   2026
+  ],
   "works": [
    "2eb2a85b3a",
    "4434130b53",
@@ -2048,16 +2068,6 @@
    "0b14ceae44",
    "8f0e28e8d1",
    "62be718074"
-  ],
-  "khmer_works": 3,
-  "areas": [
-   "ml",
-   "nlp",
-   "vision"
-  ],
-  "years": [
-   2017,
-   2026
   ],
   "id": "pakrigna-long"
  },
@@ -2075,14 +2085,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "4179d2fdb3",
-   "b25aa012a4",
-   "2144f93fcd",
-   "4c79b94a10",
-   "3cb2c33ce6",
-   "3c8d056a7f"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2092,6 +2094,14 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "4179d2fdb3",
+   "b25aa012a4",
+   "2144f93fcd",
+   "4c79b94a10",
+   "3cb2c33ce6",
+   "3c8d056a7f"
   ],
   "id": "wan-sup-cho"
  },
@@ -2118,12 +2128,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "b7679c2397",
-   "9d169677a7",
-   "9f6958a296",
-   "39399ea0b1"
-  ],
   "khmer_works": 3,
   "areas": [
    "vision",
@@ -2133,6 +2137,12 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "b7679c2397",
+   "9d169677a7",
+   "9f6958a296",
+   "39399ea0b1"
   ],
   "id": "ponleur-veng"
  },
@@ -2168,12 +2178,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "ab23877356",
-   "db79337467",
-   "dc6bf6a2a9",
-   "e00fade92d"
-  ],
   "khmer_works": 3,
   "areas": [
    "speech",
@@ -2182,6 +2186,12 @@
   "years": [
    2019,
    2023
+  ],
+  "works": [
+   "ab23877356",
+   "db79337467",
+   "dc6bf6a2a9",
+   "e00fade92d"
   ],
   "id": "sheng-li"
  },
@@ -2208,12 +2218,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "1c67a72f05",
-   "a9b5e68ed9",
-   "5057030f7e",
-   "145cac33a8"
-  ],
   "khmer_works": 3,
   "areas": [
    "vision",
@@ -2223,6 +2227,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "1c67a72f05",
+   "a9b5e68ed9",
+   "5057030f7e",
+   "145cac33a8"
   ],
   "id": "sidavid-sin"
  },
@@ -2256,12 +2266,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "92f1ae49f6",
-   "a567b4eed6",
-   "22e120c11d",
-   "6d9ed73e47"
-  ],
   "khmer_works": 3,
   "areas": [
    "ml",
@@ -2271,6 +2275,12 @@
   "years": [
    2021,
    2026
+  ],
+  "works": [
+   "92f1ae49f6",
+   "a567b4eed6",
+   "22e120c11d",
+   "6d9ed73e47"
   ],
   "id": "sokchea-kor"
  },
@@ -2299,12 +2309,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "ab23877356",
-   "db79337467",
-   "dc6bf6a2a9",
-   "e00fade92d"
-  ],
   "khmer_works": 3,
   "areas": [
    "speech",
@@ -2313,6 +2317,12 @@
   "years": [
    2019,
    2023
+  ],
+  "works": [
+   "ab23877356",
+   "db79337467",
+   "dc6bf6a2a9",
+   "e00fade92d"
   ],
   "id": "tatsuya-kawahara"
  },
@@ -2339,12 +2349,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c",
-   "472a2f2059",
-   "58fe03a678",
-   "5482601fc9"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2353,6 +2357,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "62cdffbc9c",
+   "472a2f2059",
+   "58fe03a678",
+   "5482601fc9"
   ],
   "id": "vathna-lay"
  },
@@ -2379,12 +2389,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "4cea2708e5",
-   "4479484065",
-   "a0c0bc5cfb",
-   "483d7d80bc"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2393,6 +2397,12 @@
   "years": [
    2015,
    2018
+  ],
+  "works": [
+   "4cea2708e5",
+   "4479484065",
+   "a0c0bc5cfb",
+   "483d7d80bc"
   ],
   "id": "vichet-chea"
  },
@@ -2419,11 +2429,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "e5491c44b9",
-   "1e9d983a1f",
-   "19132e0d27"
-  ],
   "khmer_works": 3,
   "areas": [
    "vision",
@@ -2433,7 +2438,16 @@
    2016,
    2021
   ],
-  "id": "bayram-annanurov"
+  "works": [
+   "e5491c44b9",
+   "1e9d983a1f",
+   "19132e0d27"
+  ],
+  "id": "bayram-annanurov",
+  "elsewhere": [
+   "f6b203f282",
+   "3b778a5016"
+  ]
  },
  {
   "name": "Brigitte Bigi",
@@ -2457,11 +2471,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "434720de0e",
-   "c040d99c0b",
-   "a875d10147"
-  ],
   "khmer_works": 3,
   "areas": [
    "speech"
@@ -2469,6 +2478,11 @@
   "years": [
    2008,
    2008
+  ],
+  "works": [
+   "434720de0e",
+   "c040d99c0b",
+   "a875d10147"
   ],
   "id": "brigitte-bigi"
  },
@@ -2486,11 +2500,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "ca8ddb1d91",
-   "841ab2bdea",
-   "47f9bcdb1e"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp"
@@ -2498,6 +2507,11 @@
   "years": [
    2007,
    2007
+  ],
+  "works": [
+   "ca8ddb1d91",
+   "841ab2bdea",
+   "47f9bcdb1e"
   ],
   "id": "chenda-nou"
  },
@@ -2510,11 +2524,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "70bafc966f",
-   "8b56ebb109",
-   "8cde742564"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2523,6 +2532,11 @@
   "years": [
    2018,
    2021
+  ],
+  "works": [
+   "70bafc966f",
+   "8b56ebb109",
+   "8cde742564"
   ],
   "id": "guangyi-xu"
  },
@@ -2540,11 +2554,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "bffde222a4",
-   "d665754542",
-   "dababaa4a9"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp"
@@ -2552,6 +2561,11 @@
   "years": [
    2023,
    2026
+  ],
+  "works": [
+   "bffde222a4",
+   "d665754542",
+   "dababaa4a9"
   ],
   "id": "huong-thanh-le"
  },
@@ -2564,11 +2578,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "19b2f4cde6",
-   "5abd21fe54",
-   "c212244741"
-  ],
   "khmer_works": 3,
   "areas": [
    "speech",
@@ -2577,6 +2586,11 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "19b2f4cde6",
+   "5abd21fe54",
+   "c212244741"
   ],
   "id": "keshan-sodimana"
  },
@@ -2603,11 +2617,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "9d169677a7",
-   "9f6958a296",
-   "39399ea0b1"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2617,6 +2626,11 @@
   "years": [
    2024,
    2025
+  ],
+  "works": [
+   "9d169677a7",
+   "9f6958a296",
+   "39399ea0b1"
   ],
   "id": "kimhuoy-yann"
  },
@@ -2629,11 +2643,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "19b2f4cde6",
-   "5abd21fe54",
-   "c212244741"
-  ],
   "khmer_works": 3,
   "areas": [
    "speech",
@@ -2642,6 +2651,11 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "19b2f4cde6",
+   "5abd21fe54",
+   "c212244741"
   ],
   "id": "knot-pipatsrisawat"
  },
@@ -2682,11 +2696,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "472a2f2059",
-   "58fe03a678",
-   "5482601fc9"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp"
@@ -2694,6 +2703,11 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "472a2f2059",
+   "58fe03a678",
+   "5482601fc9"
   ],
   "id": "natt-korat"
  },
@@ -2712,11 +2726,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "c17a46f41b",
-   "142947fcb9",
-   "04f9123574"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2725,6 +2734,11 @@
   "years": [
    2017,
    2018
+  ],
+  "works": [
+   "c17a46f41b",
+   "142947fcb9",
+   "04f9123574"
   ],
   "id": "nguyen-thi-hue"
  },
@@ -2770,11 +2784,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "e5491c44b9",
-   "1e9d983a1f",
-   "19132e0d27"
-  ],
   "khmer_works": 3,
   "areas": [
    "vision",
@@ -2783,6 +2792,11 @@
   "years": [
    2016,
    2021
+  ],
+  "works": [
+   "e5491c44b9",
+   "1e9d983a1f",
+   "19132e0d27"
   ],
   "id": "norliza-noor"
  },
@@ -2795,11 +2809,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "19b2f4cde6",
-   "5abd21fe54",
-   "c212244741"
-  ],
   "khmer_works": 3,
   "areas": [
    "speech",
@@ -2808,6 +2817,11 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "19b2f4cde6",
+   "5abd21fe54",
+   "c212244741"
   ],
   "id": "pasindu-de-silva"
  },
@@ -2825,11 +2839,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "c17a46f41b",
-   "142947fcb9",
-   "04f9123574"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2838,6 +2847,11 @@
   "years": [
    2017,
    2018
+  ],
+  "works": [
+   "c17a46f41b",
+   "142947fcb9",
+   "04f9123574"
   ],
   "id": "phan-huy-khanh"
  },
@@ -2855,11 +2869,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "8cde742564",
-   "c9626976e5",
-   "d14f7cdf98"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp"
@@ -2867,6 +2876,11 @@
   "years": [
    2016,
    2018
+  ],
+  "works": [
+   "8cde742564",
+   "c9626976e5",
+   "d14f7cdf98"
   ],
   "id": "qingling-lei"
  },
@@ -2884,11 +2898,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "4179d2fdb3",
-   "b25aa012a4",
-   "2144f93fcd"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2897,6 +2906,11 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4179d2fdb3",
+   "b25aa012a4",
+   "2144f93fcd"
   ],
   "id": "saksonita-khoeurn"
  },
@@ -2914,11 +2928,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "c17a46f41b",
-   "142947fcb9",
-   "04f9123574"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2927,6 +2936,11 @@
   "years": [
    2017,
    2018
+  ],
+  "works": [
+   "c17a46f41b",
+   "142947fcb9",
+   "04f9123574"
   ],
   "id": "tran-van-nam"
  },
@@ -2944,11 +2958,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "dfd8b9fe97",
-   "8cde742564",
-   "fc0ecd75fd"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp"
@@ -2956,6 +2965,11 @@
   "years": [
    2017,
    2020
+  ],
+  "works": [
+   "dfd8b9fe97",
+   "8cde742564",
+   "fc0ecd75fd"
   ],
   "id": "yu-nuo"
  },
@@ -2968,11 +2982,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "454a69c237",
-   "70bafc966f",
-   "aa7eb56659"
-  ],
   "khmer_works": 3,
   "areas": [
    "nlp",
@@ -2981,6 +2990,11 @@
   "years": [
    2016,
    2023
+  ],
+  "works": [
+   "454a69c237",
+   "70bafc966f",
+   "aa7eb56659"
   ],
   "id": "yuanyuan-mo"
  },
@@ -3012,17 +3026,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "88c89dbea4",
-   "bf5e875ac5",
-   "8ead192ed2",
-   "cf958ad266",
-   "53593821c6",
-   "99fabe27cc",
-   "32bc61f7f8",
-   "9dce36439f",
-   "f2cf13e576"
-  ],
   "khmer_works": 2,
   "areas": [
    "ai",
@@ -3032,60 +3035,19 @@
    2026,
    2026
   ],
-  "id": "chheangkhy-hok"
- },
- {
-  "name": "Phutphalla Kong",
-  "orcid": "0000-0003-1659-6745",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2018,
-    "url": "https://orbi.umons.ac.be/handle/20.500.12907/42100"
-   },
-   {
-    "type": "paper",
-    "kh": "cadt",
-    "start": 2025,
-    "url": "https://doi.org/10.1109/isai-nlp66160.2025.11320739"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "cadt",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc",
-   "cadt"
-  ],
-  "pages": [],
   "works": [
-   "b7679c2397",
-   "c8a5f406fb",
-   "536be526af",
-   "ba32e9bf0c",
-   "c3218b43f2",
-   "f3e023e348",
-   "9b9d4135b1",
-   "1fef082a63",
-   "cfc8c89c34"
+   "88c89dbea4",
+   "bf5e875ac5",
+   "8ead192ed2",
+   "cf958ad266",
+   "07fc5f7ebf",
+   "53593821c6",
+   "99fabe27cc",
+   "32bc61f7f8",
+   "9dce36439f",
+   "f2cf13e576"
   ],
-  "khmer_works": 2,
-  "areas": [
-   "ml",
-   "vision",
-   "nlp"
-  ],
-  "years": [
-   2018,
-   2026
-  ],
-  "id": "phutphalla-kong"
+  "id": "chheangkhy-hok"
  },
  {
   "name": "Sothea Has",
@@ -3118,6 +3080,16 @@
    "itc"
   ],
   "pages": [],
+  "khmer_works": 2,
+  "areas": [
+   "ml",
+   "nlp",
+   "ai"
+  ],
+  "years": [
+   2024,
+   2026
+  ],
   "works": [
    "a712c928fd",
    "2ea30d8625",
@@ -3126,23 +3098,70 @@
    "e7f24136a4",
    "4444272d6e",
    "b25ce2af66",
-   "16bd0b01a1"
-  ],
-  "khmer_works": 2,
-  "areas": [
-   "ml",
-   "nlp",
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
+   "16bd0b01a1",
+   "c9b861f2f9",
+   "6c4f7679a0"
   ],
   "id": "sothea-has",
   "elsewhere": [
+   "337a186cda",
+   "b16af881a9",
    "2f57961337",
    "f81ec1f7f3"
   ]
+ },
+ {
+  "name": "Phutphalla Kong",
+  "orcid": "0000-0003-1659-6745",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2018,
+    "url": "https://orbi.umons.ac.be/handle/20.500.12907/42100"
+   },
+   {
+    "type": "paper",
+    "kh": "cadt",
+    "start": 2025,
+    "url": "https://doi.org/10.1109/isai-nlp66160.2025.11320739"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "cadt",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc",
+   "cadt"
+  ],
+  "pages": [],
+  "khmer_works": 2,
+  "areas": [
+   "ml",
+   "vision",
+   "nlp"
+  ],
+  "years": [
+   2018,
+   2026
+  ],
+  "works": [
+   "b7679c2397",
+   "c8a5f406fb",
+   "536be526af",
+   "ba32e9bf0c",
+   "c3218b43f2",
+   "f3e023e348",
+   "9b9d4135b1",
+   "1fef082a63",
+   "cfc8c89c34"
+  ],
+  "id": "phutphalla-kong"
  },
  {
   "name": "Eric Castelli",
@@ -3158,15 +3177,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "a712a899e1",
-   "195f325e0b",
-   "4f39a80816",
-   "4b302d1d53",
-   "7f4193d898",
-   "51d62dd3e4",
-   "434720de0e"
-  ],
   "khmer_works": 2,
   "areas": [
    "speech",
@@ -3176,6 +3186,15 @@
   "years": [
    2008,
    2025
+  ],
+  "works": [
+   "a712a899e1",
+   "195f325e0b",
+   "4f39a80816",
+   "4b302d1d53",
+   "7f4193d898",
+   "51d62dd3e4",
+   "434720de0e"
   ],
   "id": "eric-castelli"
  },
@@ -3194,14 +3213,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "79ada34e66",
-   "f5f715618d",
-   "28d3649734",
-   "cf407b32ad",
-   "3708dc5adc",
-   "ea1804919a"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -3210,6 +3221,14 @@
   "years": [
    2016,
    2018
+  ],
+  "works": [
+   "79ada34e66",
+   "f5f715618d",
+   "28d3649734",
+   "cf407b32ad",
+   "3708dc5adc",
+   "ea1804919a"
   ],
   "id": "jean-christophe-burie"
  },
@@ -3244,14 +3263,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "e801d0c1d7",
-   "696085749b",
-   "341bfbdd27",
-   "39c834ee44",
-   "1402376c2c",
-   "5730bcf69f"
-  ],
   "khmer_works": 2,
   "areas": [
    "ml",
@@ -3261,6 +3272,14 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "e801d0c1d7",
+   "341bfbdd27",
+   "696085749b",
+   "39c834ee44",
+   "1402376c2c",
+   "5730bcf69f"
   ],
   "id": "sokroeurn-ang"
  },
@@ -3303,13 +3322,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "97607b7ae5",
-   "a712a899e1",
-   "195f325e0b",
-   "7f4193d898",
-   "7c5f6b8d8f"
-  ],
   "khmer_works": 2,
   "areas": [
    "speech",
@@ -3319,6 +3331,13 @@
   "years": [
    2022,
    2025
+  ],
+  "works": [
+   "97607b7ae5",
+   "a712a899e1",
+   "195f325e0b",
+   "7f4193d898",
+   "7c5f6b8d8f"
   ],
   "id": "sotheara-leang"
  },
@@ -3366,12 +3385,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "6450dd1924",
-   "3dec4da42f",
-   "416ad365a7",
-   "c97708b2be"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -3380,6 +3393,12 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "6450dd1924",
+   "3dec4da42f",
+   "416ad365a7",
+   "c97708b2be"
   ],
   "id": "bunchhun-chhim"
  },
@@ -3413,12 +3432,6 @@
    "mptc"
   ],
   "pages": [],
-  "works": [
-   "386792cce3",
-   "6906d73e12",
-   "660fbb1429",
-   "9128664570"
-  ],
   "khmer_works": 2,
   "areas": [
    "ml",
@@ -3429,14 +3442,20 @@
    2023,
    2026
   ],
+  "works": [
+   "386792cce3",
+   "6906d73e12",
+   "660fbb1429",
+   "9128664570"
+  ],
   "id": "sa-math",
   "elsewhere": [
    "62ee51e381",
    "e3df5cd904",
    "54566e5d52",
+   "4c178b45d9",
    "a06efe91e9",
-   "385847adcb",
-   "4c178b45d9"
+   "385847adcb"
   ]
  },
  {
@@ -3452,11 +3471,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "ab23877356",
-   "db79337467",
-   "dc6bf6a2a9"
-  ],
   "khmer_works": 2,
   "areas": [
    "speech",
@@ -3465,6 +3479,11 @@
   "years": [
    2021,
    2023
+  ],
+  "works": [
+   "ab23877356",
+   "db79337467",
+   "dc6bf6a2a9"
   ],
   "id": "chenhui-chu"
  },
@@ -3491,11 +3510,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "6587ce2495",
-   "3dec4da42f",
-   "c97708b2be"
-  ],
   "khmer_works": 2,
   "areas": [
    "ml",
@@ -3505,6 +3519,11 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "6587ce2495",
+   "3dec4da42f",
+   "c97708b2be"
   ],
   "id": "darayut-nhem"
  },
@@ -3529,11 +3548,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "cb2dc318e5",
-   "eb27a39ae2",
-   "1ea1942215"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -3543,6 +3557,11 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "cb2dc318e5",
+   "eb27a39ae2",
+   "1ea1942215"
   ],
   "id": "panhapin-theang"
  },
@@ -3569,11 +3588,6 @@
    "mptc"
   ],
   "pages": [],
-  "works": [
-   "386792cce3",
-   "6906d73e12",
-   "660fbb1429"
-  ],
   "khmer_works": 2,
   "areas": [
    "ml",
@@ -3583,6 +3597,11 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "386792cce3",
+   "6906d73e12",
+   "660fbb1429"
   ],
   "id": "tharoeun-thap"
  },
@@ -3599,10 +3618,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "19b2f4cde6",
-   "c212244741"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -3611,6 +3626,10 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "19b2f4cde6",
+   "c212244741"
   ],
   "id": "alexander-gutkin"
  },
@@ -3637,10 +3656,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "53087d42f1",
-   "696085749b"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -3649,6 +3664,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "53087d42f1",
+   "696085749b"
   ],
   "id": "bamnang-yin"
  },
@@ -3666,10 +3685,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "d100463cbf",
-   "8cde742564"
-  ],
   "khmer_works": 2,
   "areas": [
    "ml",
@@ -3678,6 +3693,10 @@
   "years": [
    2018,
    2020
+  ],
+  "works": [
+   "d100463cbf",
+   "8cde742564"
   ],
   "id": "bingbing-yu"
  },
@@ -3704,10 +3723,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "2ea30d8625",
-   "253f3c70a3"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -3716,6 +3731,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "2ea30d8625",
+   "253f3c70a3"
   ],
   "id": "bunheng-un"
  },
@@ -3811,10 +3830,6 @@
    "nie"
   ],
   "pages": [],
-  "works": [
-   "5a8f2f3abb",
-   "63156ed671"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision"
@@ -3822,6 +3837,10 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "5a8f2f3abb",
+   "63156ed671"
   ],
   "id": "chanarin-heng"
  },
@@ -3839,10 +3858,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "f201361c43",
-   "21e0655fd7"
-  ],
   "khmer_works": 2,
   "areas": [
    "ai",
@@ -3851,6 +3866,10 @@
   "years": [
    2018,
    2020
+  ],
+  "works": [
+   "f201361c43",
+   "21e0655fd7"
   ],
   "id": "charnyote-pluempitiwiriyawej"
  },
@@ -3863,10 +3882,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "454a69c237",
-   "d100463cbf"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -3875,6 +3890,10 @@
   "years": [
    2020,
    2023
+  ],
+  "works": [
+   "454a69c237",
+   "d100463cbf"
   ],
   "id": "guangyi-xu-2"
  },
@@ -3892,10 +3911,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "dababaa4a9",
-   "3c4eaf0e24"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -3903,6 +3918,10 @@
   "years": [
    2022,
    2023
+  ],
+  "works": [
+   "dababaa4a9",
+   "3c4eaf0e24"
   ],
   "id": "hanh-pham-van"
  },
@@ -3915,10 +3934,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "2b427f2bb6",
-   "eebf88bb11"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -3927,6 +3942,10 @@
   "years": [
    2009,
    2009
+  ],
+  "works": [
+   "2b427f2bb6",
+   "eebf88bb11"
   ],
   "id": "huotely-yin"
  },
@@ -3944,10 +3963,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "fc0ecd75fd",
-   "9eaef31f20"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -3955,6 +3970,10 @@
   "years": [
    2014,
    2017
+  ],
+  "works": [
+   "fc0ecd75fd",
+   "9eaef31f20"
   ],
   "id": "jianyi-guo"
  },
@@ -3981,10 +4000,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "032a2f4081",
-   "ba32e9bf0c"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -3992,6 +4007,10 @@
   "years": [
    2024,
    2025
+  ],
+  "works": [
+   "032a2f4081",
+   "ba32e9bf0c"
   ],
   "id": "kimleang-ly-2"
  },
@@ -4009,10 +4028,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "db79337467",
-   "dc6bf6a2a9"
-  ],
   "khmer_works": 2,
   "areas": [
    "speech",
@@ -4021,6 +4036,10 @@
   "years": [
    2021,
    2021
+  ],
+  "works": [
+   "db79337467",
+   "dc6bf6a2a9"
   ],
   "id": "masato-mimura"
  },
@@ -4047,10 +4066,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "9977a95933",
-   "9d169677a7"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -4059,6 +4074,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "9977a95933",
+   "9d169677a7"
   ],
   "id": "nab-mat"
  },
@@ -4085,10 +4104,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "6906d73e12",
-   "660fbb1429"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -4098,6 +4113,10 @@
   "years": [
    2024,
    2025
+  ],
+  "works": [
+   "6906d73e12",
+   "660fbb1429"
   ],
   "id": "neil-ian-cadungog-uy"
  },
@@ -4114,10 +4133,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "402b430d02",
-   "cc8ead7dcc"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision"
@@ -4125,6 +4140,10 @@
   "years": [
    2019,
    2020
+  ],
+  "works": [
+   "402b430d02",
+   "cc8ead7dcc"
   ],
   "id": "norphealey-eang"
  },
@@ -4142,10 +4161,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "4179d2fdb3",
-   "b25aa012a4"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -4154,6 +4169,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4179d2fdb3",
+   "b25aa012a4"
   ],
   "id": "phannet-pov-2"
  },
@@ -4180,10 +4199,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "2ea30d8625",
-   "253f3c70a3"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -4192,6 +4207,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "2ea30d8625",
+   "253f3c70a3"
   ],
   "id": "pov-sorn"
  },
@@ -4209,10 +4228,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "772c47601d",
-   "b3e93e8af0"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -4221,6 +4236,10 @@
   "years": [
    2023,
    2025
+  ],
+  "works": [
+   "772c47601d",
+   "b3e93e8af0"
   ],
   "id": "pusadee-seresangtakul"
  },
@@ -4257,10 +4276,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "19b2f4cde6",
-   "c212244741"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -4269,6 +4284,10 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "19b2f4cde6",
+   "c212244741"
   ],
   "id": "richard-sproat"
  },
@@ -4295,10 +4314,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "53087d42f1",
-   "1402376c2c"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -4307,6 +4322,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "53087d42f1",
+   "1402376c2c"
   ],
   "id": "seangleng-ny"
  },
@@ -4324,10 +4343,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "b25aa012a4",
-   "2144f93fcd"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -4335,6 +4350,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "b25aa012a4",
+   "2144f93fcd"
   ],
   "id": "sereiwathna-ros"
  },
@@ -4353,10 +4372,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "fc0ecd75fd",
-   "c9626976e5"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -4364,6 +4379,10 @@
   "years": [
    2016,
    2017
+  ],
+  "works": [
+   "fc0ecd75fd",
+   "c9626976e5"
   ],
   "id": "shu-hui-huang"
  },
@@ -4390,10 +4409,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "9977a95933",
-   "9d169677a7"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -4402,6 +4417,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "9977a95933",
+   "9d169677a7"
   ],
   "id": "sokleap-som"
  },
@@ -4419,10 +4438,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "4179d2fdb3",
-   "2144f93fcd"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -4431,6 +4446,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4179d2fdb3",
+   "2144f93fcd"
   ],
   "id": "sovandara-chhoun"
  },
@@ -4443,10 +4462,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "5abd21fe54",
-   "c212244741"
-  ],
   "khmer_works": 2,
   "areas": [
    "speech",
@@ -4455,6 +4470,10 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "5abd21fe54",
+   "c212244741"
   ],
   "id": "supheakmungkol-sarin"
  },
@@ -4564,10 +4583,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "f4caee66ff",
-   "2a02dead8c"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -4576,6 +4591,10 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "f4caee66ff",
+   "2a02dead8c"
   ],
   "id": "tak-kean"
  },
@@ -4621,10 +4640,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "22d620316c",
-   "35a3aff729"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp",
@@ -4633,6 +4648,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "22d620316c",
+   "35a3aff729"
   ],
   "id": "thon-ly"
  },
@@ -4650,10 +4669,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "bffde222a4",
-   "d665754542"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -4661,6 +4676,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "bffde222a4",
+   "d665754542"
   ],
   "id": "trong-huy-nguyen"
  },
@@ -4673,10 +4692,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "83cd6ec1ca",
-   "3c86fd4fdd"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision"
@@ -4684,6 +4699,10 @@
   "years": [
    2010,
    2011
+  ],
+  "works": [
+   "83cd6ec1ca",
+   "3c86fd4fdd"
   ],
   "id": "vanna-kruy"
  },
@@ -4710,10 +4729,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "53087d42f1",
-   "696085749b"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -4722,6 +4737,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "53087d42f1",
+   "696085749b"
   ],
   "id": "vannaro-pin"
  },
@@ -4738,10 +4757,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "5a8f2f3abb",
-   "63156ed671"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision"
@@ -4749,6 +4764,10 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "5a8f2f3abb",
+   "63156ed671"
   ],
   "id": "worasait-suwannik"
  },
@@ -4766,10 +4785,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "ec8d6d1c1c",
-   "aa7eb56659"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -4777,6 +4792,10 @@
   "years": [
    2016,
    2019
+  ],
+  "works": [
+   "ec8d6d1c1c",
+   "aa7eb56659"
   ],
   "id": "xiaohui-liu"
  },
@@ -4794,10 +4813,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "674326c37d",
-   "d14f7cdf98"
-  ],
   "khmer_works": 2,
   "areas": [
    "nlp"
@@ -4805,6 +4820,10 @@
   "years": [
    2016,
    2024
+  ],
+  "works": [
+   "674326c37d",
+   "d14f7cdf98"
   ],
   "id": "yonghua-wen"
  },
@@ -4817,10 +4836,6 @@
   "group": "international",
   "kh": [],
   "pages": [],
-  "works": [
-   "6b11022524",
-   "eebf88bb11"
-  ],
   "khmer_works": 2,
   "areas": [
    "vision",
@@ -4829,6 +4844,10 @@
   "years": [
    2009,
    2009
+  ],
+  "works": [
+   "6b11022524",
+   "eebf88bb11"
   ],
   "id": "yoshiyori-urano"
  },
@@ -5013,6 +5032,14 @@
    "western"
   ],
   "pages": [],
+  "khmer_works": 1,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2025,
+   2026
+  ],
   "works": [
    "88c89dbea4",
    "9f0bfe1567",
@@ -5028,6 +5055,7 @@
    "1e662ae9db",
    "6ef2546e43",
    "6078806d6f",
+   "07fc5f7ebf",
    "53593821c6",
    "9f6a5653e6",
    "99fabe27cc",
@@ -5038,15 +5066,11 @@
    "72b2c5b83e",
    "70939fb360",
    "4a37fb0709",
+   "fc7bb715b3",
+   "df5a0f6e68",
+   "7263d8f677",
+   "22d8041670",
    "b006b4530a"
-  ],
-  "khmer_works": 1,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2025,
-   2026
   ],
   "id": "sovanna-huot"
  },
@@ -5111,6 +5135,14 @@
    "bbu"
   ],
   "pages": [],
+  "khmer_works": 1,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
   "works": [
    "15ae564d76",
    "bf5e875ac5",
@@ -5125,14 +5157,6 @@
    "9dce36439f",
    "09d294192f",
    "72b2c5b83e"
-  ],
-  "khmer_works": 1,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
   ],
   "id": "sovannaroth-chheang"
  },
@@ -5247,17 +5271,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "88c89dbea4",
-   "bf5e875ac5",
-   "c2fa86c84d",
-   "02716287ec",
-   "1e662ae9db",
-   "53593821c6",
-   "99fabe27cc",
-   "32bc61f7f8",
-   "8d3468e476"
-  ],
   "khmer_works": 1,
   "areas": [
    "ai"
@@ -5265,6 +5278,18 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "88c89dbea4",
+   "bf5e875ac5",
+   "c2fa86c84d",
+   "02716287ec",
+   "1e662ae9db",
+   "07fc5f7ebf",
+   "53593821c6",
+   "99fabe27cc",
+   "32bc61f7f8",
+   "8d3468e476"
   ],
   "id": "kimyut-phin"
  },
@@ -5299,14 +5324,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "c7ec93ce50",
-   "bed78cb4a1",
-   "6be721fae1",
-   "04280c905c",
-   "5015a7f5fc",
-   "ea944c4d80"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5316,6 +5333,14 @@
   "years": [
    2023,
    2026
+  ],
+  "works": [
+   "c7ec93ce50",
+   "bed78cb4a1",
+   "6be721fae1",
+   "04280c905c",
+   "5015a7f5fc",
+   "ea944c4d80"
   ],
   "id": "channareth-srun"
  },
@@ -5350,14 +5375,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "6450dd1924",
-   "13ddc833fb",
-   "80cec940be",
-   "438a6ad05b",
-   "0a3af5e6a3",
-   "0e236553fd"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -5366,6 +5383,14 @@
   "years": [
    2022,
    2026
+  ],
+  "works": [
+   "6450dd1924",
+   "13ddc833fb",
+   "80cec940be",
+   "438a6ad05b",
+   "0a3af5e6a3",
+   "0e236553fd"
   ],
   "id": "makara-mao",
   "elsewhere": [
@@ -5408,13 +5433,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "5bc8ff6714",
-   "2f3e0d12c7",
-   "484dc458fc",
-   "a023f2c9f4",
-   "5ead428d05"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5424,6 +5442,13 @@
   "years": [
    2022,
    2026
+  ],
+  "works": [
+   "5bc8ff6714",
+   "2f3e0d12c7",
+   "484dc458fc",
+   "a023f2c9f4",
+   "5ead428d05"
   ],
   "id": "sarot-srang"
  },
@@ -5458,12 +5483,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "58ba57af5a",
-   "3708dc5adc",
-   "ea1804919a",
-   "3a2f0c88d6"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -5471,6 +5490,12 @@
   "years": [
    2016,
    2017
+  ],
+  "works": [
+   "58ba57af5a",
+   "3708dc5adc",
+   "ea1804919a",
+   "3a2f0c88d6"
   ],
   "id": "kimheng-sok"
  },
@@ -5497,11 +5522,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "b997bb9a1f",
-   "b3e93e8af0",
-   "242404eba2"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5511,6 +5531,11 @@
   "years": [
    2023,
    2024
+  ],
+  "works": [
+   "b997bb9a1f",
+   "b3e93e8af0",
+   "242404eba2"
   ],
   "id": "raksmey-phann",
   "elsewhere": [
@@ -5540,11 +5565,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "bed78cb4a1",
-   "5015a7f5fc",
-   "ea944c4d80"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5554,6 +5574,11 @@
   "years": [
    2023,
    2025
+  ],
+  "works": [
+   "bed78cb4a1",
+   "5015a7f5fc",
+   "ea944c4d80"
   ],
   "id": "virbora-ny"
  },
@@ -5589,10 +5614,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "1d87a20af8",
-   "dfaca7414e"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -5601,6 +5622,10 @@
   "years": [
    2016,
    2025
+  ],
+  "works": [
+   "1d87a20af8",
+   "dfaca7414e"
   ],
   "id": "chamroeun-khim"
  },
@@ -5634,10 +5659,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c",
-   "58fe03a678"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -5646,6 +5667,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "62cdffbc9c",
+   "58fe03a678"
   ],
   "id": "cheaminh-chiep"
  },
@@ -5679,10 +5704,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "4b394a99c1",
-   "985a449639"
-  ],
   "khmer_works": 1,
   "areas": [
    "ai",
@@ -5692,6 +5713,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4b394a99c1",
+   "985a449639"
   ],
   "id": "heang-piseth"
  },
@@ -5725,10 +5750,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "033a6f74c7",
-   "6906d73e12"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -5738,6 +5759,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "033a6f74c7",
+   "6906d73e12"
   ],
   "id": "hongly-va",
   "elsewhere": [
@@ -5769,10 +5794,6 @@
    "num"
   ],
   "pages": [],
-  "works": [
-   "2f3e0d12c7",
-   "04280c905c"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5782,6 +5803,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "2f3e0d12c7",
+   "04280c905c"
   ],
   "id": "phang-chhay"
  },
@@ -5808,10 +5833,6 @@
    "num"
   ],
   "pages": [],
-  "works": [
-   "2f3e0d12c7",
-   "04280c905c"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5821,6 +5842,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "2f3e0d12c7",
+   "04280c905c"
   ],
   "id": "sokhunraksmey-thuol"
  },
@@ -5847,10 +5872,6 @@
    "num"
   ],
   "pages": [],
-  "works": [
-   "2f3e0d12c7",
-   "04280c905c"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5860,6 +5881,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "2f3e0d12c7",
+   "04280c905c"
   ],
   "id": "sophannet-phan"
  },
@@ -5886,10 +5911,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "c094b518d8",
-   "4b394a99c1"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -5899,6 +5920,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "c094b518d8",
+   "4b394a99c1"
   ],
   "id": "sothy-vandeth"
  },
@@ -5974,10 +5999,6 @@
    "rac"
   ],
   "pages": [],
-  "works": [
-   "806cedbbb3",
-   "bad28e44e2"
-  ],
   "khmer_works": 1,
   "areas": [
    "speech",
@@ -5987,6 +6008,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "806cedbbb3",
+   "bad28e44e2"
   ],
   "id": "vatho-chem"
  },
@@ -6019,10 +6044,6 @@
    "num"
   ],
   "pages": [],
-  "works": [
-   "2f3e0d12c7",
-   "04280c905c"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml",
@@ -6032,6 +6053,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "2f3e0d12c7",
+   "04280c905c"
   ],
   "id": "vichet-sreng"
  },
@@ -6058,9 +6083,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "37901eb38b"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6068,6 +6090,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "37901eb38b"
   ],
   "id": "amrudee-sukpan-nguyen"
  },
@@ -6094,9 +6119,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "286ee83565"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml"
@@ -6104,6 +6126,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "286ee83565"
   ],
   "id": "both-chan"
  },
@@ -6130,9 +6155,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "0ef583d0a3"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6141,6 +6163,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0ef583d0a3"
   ],
   "id": "bunkhloem-pel"
  },
@@ -6185,9 +6210,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "09d0edf716"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6195,6 +6217,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "09d0edf716"
   ],
   "id": "bunlot-khoy"
  },
@@ -6221,9 +6246,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "507436d41e"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6232,6 +6254,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "507436d41e"
   ],
   "id": "chanchen-pork"
  },
@@ -6258,9 +6283,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "5015a7f5fc"
-  ],
   "khmer_works": 1,
   "areas": [
    "speech"
@@ -6268,6 +6290,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "5015a7f5fc"
   ],
   "id": "chea-cheat"
  },
@@ -6294,9 +6319,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "48f3b701f8"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6305,6 +6327,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "48f3b701f8"
   ],
   "id": "hangcheav-chhi"
  },
@@ -6340,9 +6365,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "c08aa7c538"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6351,6 +6373,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "c08aa7c538"
   ],
   "id": "heng-ham"
  },
@@ -6377,9 +6402,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "2ea30d8625"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -6388,6 +6410,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "2ea30d8625"
   ],
   "id": "hengborann-moul"
  },
@@ -6414,9 +6439,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "7fc27204d7"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -6424,6 +6446,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "7fc27204d7"
   ],
   "id": "hengly-em"
  },
@@ -6450,9 +6475,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "48f3b701f8"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6461,6 +6483,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "48f3b701f8"
   ],
   "id": "hengsreng-toek"
  },
@@ -6487,9 +6512,6 @@
    "open-institute"
   ],
   "pages": [],
-  "works": [
-   "5e3d36c70b"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6497,6 +6519,9 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "5e3d36c70b"
   ],
   "id": "javier-sola"
  },
@@ -6523,9 +6548,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "0ef583d0a3"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6534,6 +6556,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0ef583d0a3"
   ],
   "id": "kana-ty"
  },
@@ -6560,9 +6585,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "6906d73e12"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -6570,6 +6592,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "6906d73e12"
   ],
   "id": "khem-raksa-peou"
  },
@@ -6596,9 +6621,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "2a02dead8c"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6606,6 +6628,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "2a02dead8c"
   ],
   "id": "khim-chamroen"
  },
@@ -6632,9 +6657,6 @@
    "open-institute"
   ],
   "pages": [],
-  "works": [
-   "5e3d36c70b"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6642,6 +6664,9 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "5e3d36c70b"
   ],
   "id": "kim-sokphyrum"
  },
@@ -6668,9 +6693,6 @@
    "techo"
   ],
   "pages": [],
-  "works": [
-   "9c86287585"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -6678,6 +6700,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "9c86287585"
   ],
   "id": "kimchheang-chhea",
   "elsewhere": [
@@ -6713,9 +6738,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "60ad11a92d"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6723,6 +6745,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "60ad11a92d"
   ],
   "id": "kimhak-dy"
  },
@@ -6749,9 +6774,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "0ef583d0a3"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6760,6 +6782,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0ef583d0a3"
   ],
   "id": "kimhor-phoeurn"
  },
@@ -6786,9 +6811,6 @@
    "mptc"
   ],
   "pages": [],
-  "works": [
-   "b25aa012a4"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6796,6 +6818,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "b25aa012a4"
   ],
   "id": "kimleang-ly"
  },
@@ -6822,9 +6847,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "60ad11a92d"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -6832,6 +6854,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "60ad11a92d"
   ],
   "id": "kimseng-lor"
  },
@@ -6858,9 +6883,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "1c67a72f05"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -6870,6 +6892,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1c67a72f05"
   ],
   "id": "kolbot-pen"
  },
@@ -6896,9 +6921,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "f4caee66ff"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -6906,6 +6928,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "f4caee66ff"
   ],
   "id": "leap-bun"
  },
@@ -6938,9 +6963,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "a9b5e68ed9"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6949,6 +6971,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "a9b5e68ed9"
   ],
   "id": "lykuoyhay-sout"
  },
@@ -6975,9 +7000,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "48f3b701f8"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -6986,6 +7008,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "48f3b701f8"
   ],
   "id": "meakputsoktheara-mony"
  },
@@ -7012,9 +7037,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "6906d73e12"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -7022,6 +7044,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "6906d73e12"
   ],
   "id": "menghang-hean"
  },
@@ -7048,9 +7073,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "4b394a99c1"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -7060,6 +7082,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4b394a99c1"
   ],
   "id": "muykhorng-hang"
  },
@@ -7086,9 +7111,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "7c5f6b8d8f"
-  ],
   "khmer_works": 1,
   "areas": [
    "speech",
@@ -7097,6 +7119,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "7c5f6b8d8f"
   ],
   "id": "nalin-srun"
  },
@@ -7123,9 +7148,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "b8c502fb85"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -7133,6 +7155,9 @@
   "years": [
    2014,
    2014
+  ],
+  "works": [
+   "b8c502fb85"
   ],
   "id": "narin-bi"
  },
@@ -7159,9 +7184,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "48f3b701f8"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -7170,6 +7192,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "48f3b701f8"
   ],
   "id": "panhaprasith-chim"
  },
@@ -7196,9 +7221,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "660fbb1429"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -7207,6 +7229,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "660fbb1429"
   ],
   "id": "panharith-sun"
  },
@@ -7238,9 +7263,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "a9b5e68ed9"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -7249,6 +7271,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "a9b5e68ed9"
   ],
   "id": "phearamoneath-phan"
  },
@@ -7275,9 +7300,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "2ea30d8625"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -7286,6 +7308,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "2ea30d8625"
   ],
   "id": "phivath-sopheak"
  },
@@ -7310,9 +7335,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "09d0edf716"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -7320,6 +7342,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "09d0edf716"
   ],
   "id": "piseth-an"
  },
@@ -7346,9 +7371,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "5015a7f5fc"
-  ],
   "khmer_works": 1,
   "areas": [
    "speech"
@@ -7356,6 +7378,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "5015a7f5fc"
   ],
   "id": "piseth-ny"
  },
@@ -7398,9 +7423,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "00e5486957"
-  ],
   "khmer_works": 1,
   "areas": [
    "ml"
@@ -7408,6 +7430,9 @@
   "years": [
    2014,
    2014
+  ],
+  "works": [
+   "00e5486957"
   ],
   "id": "pongsametrey-sok"
  },
@@ -7434,9 +7459,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "1ea1942215"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -7444,6 +7466,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1ea1942215"
   ],
   "id": "ranysakol-thuon",
   "elsewhere": [
@@ -7473,9 +7498,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "0ef583d0a3"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -7484,6 +7506,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0ef583d0a3"
   ],
   "id": "rotha-pho"
  },
@@ -7510,9 +7535,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "0ef583d0a3"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -7521,6 +7543,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0ef583d0a3"
   ],
   "id": "sambat-yin"
  },
@@ -7547,9 +7572,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "53087d42f1"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -7557,6 +7579,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "53087d42f1"
   ],
   "id": "saron-pen"
  },
@@ -7581,9 +7606,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "074133efd8"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -7592,6 +7614,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "074133efd8"
   ],
   "id": "seanghay-yath"
  },
@@ -7618,9 +7643,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "a2c47415a0"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -7629,6 +7651,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "a2c47415a0"
   ],
   "id": "seng-hak-leng"
  },
@@ -7655,9 +7680,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "0ef583d0a3"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -7666,6 +7688,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0ef583d0a3"
   ],
   "id": "seyha-va"
  },
@@ -7692,9 +7717,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "5015a7f5fc"
-  ],
   "khmer_works": 1,
   "areas": [
    "speech"
@@ -7702,6 +7724,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "5015a7f5fc"
   ],
   "id": "sokheang-ching"
  },
@@ -7728,9 +7753,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "94acf19630"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -7739,6 +7761,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "94acf19630"
   ],
   "id": "sokheng-khim"
  },
@@ -7765,9 +7790,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "660fbb1429"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -7776,6 +7798,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "660fbb1429"
   ],
   "id": "sokleng-prom"
  },
@@ -7802,9 +7827,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "5482601fc9"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -7812,6 +7834,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "5482601fc9"
   ],
   "id": "sopagna-heang"
  },
@@ -7838,9 +7863,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "4b394a99c1"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -7850,6 +7872,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4b394a99c1"
   ],
   "id": "sopanha-huon"
  },
@@ -7876,9 +7901,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "48f3b701f8"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -7887,6 +7909,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "48f3b701f8"
   ],
   "id": "sovandy-phal"
  },
@@ -7913,9 +7938,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "416ad365a7"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision"
@@ -7923,6 +7945,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "416ad365a7"
   ],
   "id": "sovanndara-var"
  },
@@ -7949,9 +7974,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "37901eb38b"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -7959,6 +7981,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "37901eb38b"
   ],
   "id": "sreyteav-sry"
  },
@@ -7985,9 +8010,6 @@
    "open-institute"
   ],
   "pages": [],
-  "works": [
-   "5e3d36c70b"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -7995,6 +8017,9 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "5e3d36c70b"
   ],
   "id": "suos-samak"
  },
@@ -8021,9 +8046,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "48f3b701f8"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -8032,6 +8054,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "48f3b701f8"
   ],
   "id": "vat-vann"
  },
@@ -8058,9 +8083,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "18cade8813"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -8069,6 +8091,9 @@
   "years": [
    2019,
    2019
+  ],
+  "works": [
+   "18cade8813"
   ],
   "id": "vathnak-sar"
  },
@@ -8177,9 +8202,6 @@
    "chenla"
   ],
   "pages": [],
-  "works": [
-   "f21b6e9e0a"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp"
@@ -8187,6 +8209,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "f21b6e9e0a"
   ],
   "id": "vichara-lay"
  },
@@ -8213,9 +8238,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "9d169677a7"
-  ],
   "khmer_works": 1,
   "areas": [
    "vision",
@@ -8224,6 +8246,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "9d169677a7"
   ],
   "id": "vichhika-sina"
  },
@@ -8250,9 +8275,6 @@
    "camtech"
   ],
   "pages": [],
-  "works": [
-   "4179d2fdb3"
-  ],
   "khmer_works": 1,
   "areas": [
    "nlp",
@@ -8261,6 +8283,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4179d2fdb3"
   ],
   "id": "voneat-pen"
  },
@@ -8312,6 +8337,14 @@
    "paragon"
   ],
   "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml"
+  ],
+  "years": [
+   2022,
+   2026
+  ],
   "works": [
    "3e1eb42d35",
    "b022449792",
@@ -8324,14 +8357,6 @@
    "7aa7861ceb",
    "8722a71f50",
    "c49cc38449"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2022,
-   2026
   ],
   "id": "chamroeun-se"
  },
@@ -8394,6 +8419,16 @@
    "kit"
   ],
   "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "nlp",
+   "vision"
+  ],
+  "years": [
+   2020,
+   2026
+  ],
   "works": [
    "32af8b18e0",
    "e199d2f9bc",
@@ -8406,20 +8441,90 @@
    "2c94b6cb28",
    "2d00dbc706"
   ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "nlp",
-   "vision"
-  ],
-  "years": [
-   2020,
-   2026
-  ],
   "id": "dinesh-kumar-karthikeyan",
   "elsewhere": [
    "6fad579eff"
   ]
+ },
+ {
+  "name": "Kimkong Heng",
+  "orcid": "0000-0003-0884-4788",
+  "evidence": [
+   {
+    "type": "education",
+    "org": "Royal University of Phnom Penh",
+    "url": "https://orcid.org/0000-0003-0884-4788"
+   },
+   {
+    "type": "employment",
+    "org": "Department of Scientific Research (MoEYS Cambodia)",
+    "url": "https://orcid.org/0000-0003-0884-4788"
+   },
+   {
+    "type": "employment",
+    "org": "Cambodian Institute for Cooperation and Peace",
+    "url": "https://orcid.org/0000-0003-0884-4788"
+   },
+   {
+    "type": "employment",
+    "org": "University of Cambodia",
+    "url": "https://orcid.org/0000-0003-0884-4788"
+   },
+   {
+    "type": "employment",
+    "org": "University of Cambodia",
+    "url": "https://orcid.org/0000-0003-0884-4788"
+   },
+   {
+    "type": "paper",
+    "kh": "puc",
+    "start": 2023,
+    "url": "https://doi.org/10.62037/cjer.2023.03.01.06"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "master",
+    "org": "Royal University of Phnom Penh",
+    "country": "KH",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "The University of Queensland",
+   "country": "AU",
+   "role": "Casual Academic",
+   "since": 2025,
+   "basis": "orcid"
+  },
+  "group": "abroad",
+  "kh": [
+   "rupp",
+   "uc",
+   "puc"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2023,
+   2026
+  ],
+  "works": [
+   "9411cd7e5a",
+   "32eec2e995",
+   "c2cb3f38ba",
+   "2abfb7d74c",
+   "cd3ea23da6",
+   "0e4ab7012d",
+   "12611fbf5e",
+   "35cb04f7ca",
+   "260b56cf9b",
+   "abdacb3c78"
+  ],
+  "id": "kimkong-heng"
  },
  {
   "name": "Rany Sam",
@@ -8515,6 +8620,15 @@
    "nubb"
   ],
   "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ai",
+   "nlp"
+  ],
+  "years": [
+   2024,
+   2026
+  ],
   "works": [
    "716ce351f6",
    "d6f7d7aef5",
@@ -8526,94 +8640,7 @@
    "381ed47030",
    "c08ef65fa7"
   ],
-  "khmer_works": 0,
-  "areas": [
-   "ai",
-   "nlp"
-  ],
-  "years": [
-   2024,
-   2026
-  ],
   "id": "rany-sam"
- },
- {
-  "name": "Kimkong Heng",
-  "orcid": "0000-0003-0884-4788",
-  "evidence": [
-   {
-    "type": "education",
-    "org": "Royal University of Phnom Penh",
-    "url": "https://orcid.org/0000-0003-0884-4788"
-   },
-   {
-    "type": "employment",
-    "org": "Department of Scientific Research (MoEYS Cambodia)",
-    "url": "https://orcid.org/0000-0003-0884-4788"
-   },
-   {
-    "type": "employment",
-    "org": "Cambodian Institute for Cooperation and Peace",
-    "url": "https://orcid.org/0000-0003-0884-4788"
-   },
-   {
-    "type": "employment",
-    "org": "University of Cambodia",
-    "url": "https://orcid.org/0000-0003-0884-4788"
-   },
-   {
-    "type": "employment",
-    "org": "University of Cambodia",
-    "url": "https://orcid.org/0000-0003-0884-4788"
-   },
-   {
-    "type": "paper",
-    "kh": "puc",
-    "start": 2023,
-    "url": "https://doi.org/10.62037/cjer.2023.03.01.06"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "master",
-    "org": "Royal University of Phnom Penh",
-    "country": "KH",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "The University of Queensland",
-   "country": "AU",
-   "role": "Casual Academic",
-   "since": 2025,
-   "basis": "orcid"
-  },
-  "group": "abroad",
-  "kh": [
-   "rupp",
-   "uc",
-   "puc"
-  ],
-  "pages": [],
-  "works": [
-   "9411cd7e5a",
-   "32eec2e995",
-   "2abfb7d74c",
-   "0e4ab7012d",
-   "12611fbf5e",
-   "35cb04f7ca",
-   "260b56cf9b",
-   "abdacb3c78"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2023,
-   2026
-  ],
-  "id": "kimkong-heng"
  },
  {
   "name": "Mey Sok",
@@ -8638,16 +8665,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "ff7d5028a3",
-   "a5a748feae",
-   "d8260d95d3",
-   "514c59c8f6",
-   "291c6b4657",
-   "6447c2328c",
-   "239dd2bc86",
-   "6307b9134b"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -8658,88 +8675,144 @@
    2025,
    2026
   ],
+  "works": [
+   "ff7d5028a3",
+   "a5a748feae",
+   "d8260d95d3",
+   "514c59c8f6",
+   "291c6b4657",
+   "6447c2328c",
+   "239dd2bc86",
+   "6307b9134b"
+  ],
   "id": "mey-sok"
  },
  {
-  "name": "Vungsovanreach Kong",
-  "orcid": "0000-0003-2222-4112",
+  "name": "Sarin Sok",
+  "orcid": "0009-0000-0595-5998",
   "evidence": [
    {
     "type": "education",
     "org": "The University of Cambodia",
-    "start": 2015,
-    "end": 2019,
-    "url": "https://orcid.org/0000-0003-2222-4112"
+    "start": 2018,
+    "end": 2021,
+    "url": "https://orcid.org/0009-0000-0595-5998"
+   },
+   {
+    "type": "education",
+    "org": "Cambodian Mekong University",
+    "start": 2012,
+    "end": 2016,
+    "url": "https://orcid.org/0009-0000-0595-5998"
    },
    {
     "type": "employment",
-    "org": "Korea Software HRD Center",
+    "org": "University of Technology and Entrepreneurship",
+    "start": 2026,
+    "url": "https://orcid.org/0009-0000-0595-5998"
+   },
+   {
+    "type": "employment",
+    "org": "University of Puthisastra",
+    "start": 2025,
+    "end": 2026,
+    "url": "https://orcid.org/0009-0000-0595-5998"
+   },
+   {
+    "type": "employment",
+    "org": "University of Puthisastra",
+    "start": 2023,
+    "end": 2025,
+    "url": "https://orcid.org/0009-0000-0595-5998"
+   },
+   {
+    "type": "employment",
+    "org": "PSE Institute (Pour un Sourire d'Enfant - PSE)",
+    "start": 2020,
+    "end": 2022,
+    "url": "https://orcid.org/0009-0000-0595-5998"
+   },
+   {
+    "type": "employment",
+    "org": "PSE Institute (Pour un Sourire d'Enfant - PSE)",
     "start": 2019,
     "end": 2020,
-    "url": "https://orcid.org/0000-0003-2222-4112"
+    "url": "https://orcid.org/0009-0000-0595-5998"
+   },
+   {
+    "type": "paper",
+    "kh": "up",
+    "start": 2023,
+    "url": "https://doi.org/10.30935/jdet/14027"
+   },
+   {
+    "type": "paper",
+    "kh": "ute",
+    "start": 2026,
+    "url": "https://doi.org/10.29333/jdet/20107"
    }
   ],
   "degrees": [
    {
-    "degree": "phd",
-    "org": "Chungbuk National University",
-    "country": "KR",
+    "degree": "master",
+    "org": "The University of Huddersfield",
+    "country": "GB",
     "start": 2022,
-    "unit": "Big Data Department",
-    "status": "ongoing"
+    "end": 2023,
+    "status": "completed"
    },
    {
     "degree": "master",
-    "org": "Chungbuk National University",
-    "country": "KR",
-    "start": 2020,
-    "end": 2022,
-    "unit": "Big Data Department",
+    "org": "The University of Cambodia",
+    "country": "KH",
+    "start": 2018,
+    "end": 2021,
     "status": "completed"
    },
    {
     "degree": "bachelor",
-    "org": "The University of Cambodia",
+    "org": "Cambodian Mekong University",
     "country": "KH",
-    "start": 2015,
-    "end": 2019,
-    "unit": "Science and Technology",
+    "start": 2012,
+    "end": 2016,
     "status": "completed"
    }
   ],
   "now": {
-   "org": "Chungbuk National University",
-   "country": "KR",
-   "role": "PhD student",
-   "since": 2022,
+   "org": "University of Technology and Entrepreneurship",
+   "country": "KH",
+   "role": "Quality Assurance and Research Manager",
+   "kh": "ute",
+   "since": 2026,
    "basis": "orcid"
   },
-  "group": "abroad",
+  "group": "cambodia",
   "kh": [
-   "uc"
+   "uc",
+   "cmu-kh",
+   "ute",
+   "up"
   ],
   "pages": [],
-  "works": [
-   "e88f3925fd",
-   "ebb0ae8a34",
-   "db6fc1c637",
-   "14cbd470e2",
-   "011ff44c45",
-   "4c79b94a10",
-   "3cb2c33ce6",
-   "3c8d056a7f"
-  ],
   "khmer_works": 0,
   "areas": [
-   "vision",
-   "nlp",
-   "ml"
+   "ai"
   ],
   "years": [
-   2024,
+   2023,
    2026
   ],
-  "id": "vungsovanreach-kong"
+  "works": [
+   "949d27e8d1",
+   "9411cd7e5a",
+   "c2cb3f38ba",
+   "2abfb7d74c",
+   "53d448319a",
+   "35cb04f7ca",
+   "260b56cf9b",
+   "abdacb3c78"
+  ],
+  "id": "sarin-sok"
  },
  {
   "name": "Sereyrath Em",
@@ -8869,15 +8942,6 @@
    "csuk"
   ],
   "pages": [],
-  "works": [
-   "0a96df4e48",
-   "492904e2f8",
-   "26b1d54ad0",
-   "bbdc4e6e3e",
-   "d6cf774dd6",
-   "340daf20b3",
-   "1f34664456"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -8887,281 +8951,98 @@
    2025,
    2026
   ],
+  "works": [
+   "0a96df4e48",
+   "492904e2f8",
+   "26b1d54ad0",
+   "bbdc4e6e3e",
+   "d6cf774dd6",
+   "340daf20b3",
+   "1f34664456",
+   "a83e23c2b5"
+  ],
   "id": "sereyrath-em"
  },
  {
-  "name": "Prohim Tam",
-  "orcid": "0000-0002-3842-7689",
+  "name": "Vungsovanreach Kong",
+  "orcid": "0000-0003-2222-4112",
   "evidence": [
    {
-    "type": "paper",
-    "kh": "aupp",
-    "start": 2024,
-    "url": "https://doi.org/10.1109/tnse.2024.3495583"
+    "type": "education",
+    "org": "The University of Cambodia",
+    "start": 2015,
+    "end": 2019,
+    "url": "https://orcid.org/0000-0003-2222-4112"
+   },
+   {
+    "type": "employment",
+    "org": "Korea Software HRD Center",
+    "start": 2019,
+    "end": 2020,
+    "url": "https://orcid.org/0000-0003-2222-4112"
    }
   ],
   "degrees": [
    {
     "degree": "phd",
-    "org": "Soonchunhyang University",
+    "org": "Chungbuk National University",
     "country": "KR",
-    "end": 2024,
-    "unit": "Software Convergence",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "kh": "aupp",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "aupp"
-  ],
-  "pages": [],
-  "works": [
-   "9c18645266",
-   "f8b678b091",
-   "f7f6595636",
-   "2e546eae45",
-   "412e33e1d2",
-   "9128664570"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "nlp",
-   "ai"
-  ],
-  "years": [
-   2023,
-   2025
-  ],
-  "id": "prohim-tam",
-  "elsewhere": [
-   "4d56091104",
-   "4c235cf614",
-   "92ba9fccac",
-   "04633b1f61",
-   "46e37c3a39",
-   "90e648c7ad",
-   "7fd38a66b4",
-   "62ee51e381",
-   "e3df5cd904",
-   "54566e5d52",
-   "a06efe91e9",
-   "385847adcb",
-   "4c178b45d9"
-  ]
- },
- {
-  "name": "Sarin Sok",
-  "orcid": "0009-0000-0595-5998",
-  "evidence": [
-   {
-    "type": "education",
-    "org": "The University of Cambodia",
-    "start": 2018,
-    "end": 2021,
-    "url": "https://orcid.org/0009-0000-0595-5998"
-   },
-   {
-    "type": "education",
-    "org": "Cambodian Mekong University",
-    "start": 2012,
-    "end": 2016,
-    "url": "https://orcid.org/0009-0000-0595-5998"
-   },
-   {
-    "type": "employment",
-    "org": "University of Technology and Entrepreneurship",
-    "start": 2026,
-    "url": "https://orcid.org/0009-0000-0595-5998"
-   },
-   {
-    "type": "employment",
-    "org": "University of Puthisastra",
-    "start": 2025,
-    "end": 2026,
-    "url": "https://orcid.org/0009-0000-0595-5998"
-   },
-   {
-    "type": "employment",
-    "org": "University of Puthisastra",
-    "start": 2023,
-    "end": 2025,
-    "url": "https://orcid.org/0009-0000-0595-5998"
-   },
-   {
-    "type": "employment",
-    "org": "PSE Institute (Pour un Sourire d'Enfant - PSE)",
-    "start": 2020,
-    "end": 2022,
-    "url": "https://orcid.org/0009-0000-0595-5998"
-   },
-   {
-    "type": "employment",
-    "org": "PSE Institute (Pour un Sourire d'Enfant - PSE)",
-    "start": 2019,
-    "end": 2020,
-    "url": "https://orcid.org/0009-0000-0595-5998"
-   },
-   {
-    "type": "paper",
-    "kh": "up",
-    "start": 2023,
-    "url": "https://doi.org/10.30935/jdet/14027"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "master",
-    "org": "The University of Huddersfield",
-    "country": "GB",
     "start": 2022,
-    "end": 2023,
-    "status": "completed"
-   },
-   {
-    "degree": "master",
-    "org": "The University of Cambodia",
-    "country": "KH",
-    "start": 2018,
-    "end": 2021,
-    "status": "completed"
-   },
-   {
-    "degree": "bachelor",
-    "org": "Cambodian Mekong University",
-    "country": "KH",
-    "start": 2012,
-    "end": 2016,
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "University of Technology and Entrepreneurship",
-   "country": "KH",
-   "role": "Quality Assurance and Research Manager",
-   "kh": "ute",
-   "since": 2026,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "uc",
-   "cmu-kh",
-   "ute",
-   "up"
-  ],
-  "pages": [],
-  "works": [
-   "9411cd7e5a",
-   "2abfb7d74c",
-   "53d448319a",
-   "35cb04f7ca",
-   "260b56cf9b",
-   "abdacb3c78"
-  ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2023,
-   2026
-  ],
-  "id": "sarin-sok"
- },
- {
-  "name": "Ensophea Toch",
-  "orcid": "0009-0000-7249-882X",
-  "evidence": [
-   {
-    "type": "education",
-    "org": "Paragon International University",
-    "start": 2025,
-    "url": "https://orcid.org/0009-0000-7249-882X"
-   },
-   {
-    "type": "education",
-    "org": "ACLEDA University of Business",
-    "start": 2022,
-    "end": 2025,
-    "url": "https://orcid.org/0009-0000-7249-882X"
-   },
-   {
-    "type": "employment",
-    "org": "ECI Distribution Co., Ltd.",
-    "start": 2024,
-    "url": "https://orcid.org/0009-0000-7249-882X"
-   },
-   {
-    "type": "paper",
-    "kh": "aub",
-    "start": 2025,
-    "url": "https://doi.org/10.1088/1755-1315/1511/1/012016"
-   },
-   {
-    "type": "paper",
-    "kh": "paragon",
-    "start": 2026,
-    "url": "https://doi.org/10.1109/aiotc71250.2026.11688964"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "master",
-    "org": "Paragon International University",
-    "country": "KH",
-    "start": 2025,
-    "unit": "School of Graduate Studies",
+    "unit": "Big Data Department",
     "status": "ongoing"
    },
    {
+    "degree": "master",
+    "org": "Chungbuk National University",
+    "country": "KR",
+    "start": 2020,
+    "end": 2022,
+    "unit": "Big Data Department",
+    "status": "completed"
+   },
+   {
     "degree": "bachelor",
-    "org": "ACLEDA University of Business",
+    "org": "The University of Cambodia",
     "country": "KH",
-    "start": 2022,
-    "end": 2025,
-    "unit": "Faculty of Science and Technology",
+    "start": 2015,
+    "end": 2019,
+    "unit": "Science and Technology",
     "status": "completed"
    }
   ],
   "now": {
-   "org": "ECI Distribution Co., Ltd.",
-   "country": "KH",
-   "role": "Lead Data Scientist",
-   "kh": "other-kh",
-   "since": 2024,
+   "org": "Chungbuk National University",
+   "country": "KR",
+   "role": "PhD student",
+   "since": 2022,
    "basis": "orcid"
   },
-  "group": "cambodia",
+  "group": "abroad",
   "kh": [
-   "paragon",
-   "aub"
+   "uc"
   ],
   "pages": [],
-  "works": [
-   "2eb2a85b3a",
-   "4434130b53",
-   "2322d7bce6",
-   "6e88578565",
-   "2d0df7d219"
-  ],
   "khmer_works": 0,
   "areas": [
-   "ml",
    "vision",
-   "ai"
+   "nlp",
+   "ml"
   ],
   "years": [
-   2025,
+   2024,
    2026
   ],
-  "id": "ensophea-toch"
+  "works": [
+   "e88f3925fd",
+   "ebb0ae8a34",
+   "db6fc1c637",
+   "14cbd470e2",
+   "011ff44c45",
+   "4c79b94a10",
+   "3cb2c33ce6",
+   "3c8d056a7f"
+  ],
+  "id": "vungsovanreach-kong"
  },
  {
   "name": "Mengkorn Pum",
@@ -9282,13 +9163,6 @@
    "ume"
   ],
   "pages": [],
-  "works": [
-   "9411cd7e5a",
-   "acb71c3779",
-   "98c26ef65c",
-   "2abfb7d74c",
-   "53d448319a"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -9297,7 +9171,224 @@
    2024,
    2026
   ],
+  "works": [
+   "15212a3b0a",
+   "9411cd7e5a",
+   "acb71c3779",
+   "98c26ef65c",
+   "4e40008b6a",
+   "2abfb7d74c",
+   "53d448319a"
+  ],
   "id": "mengkorn-pum"
+ },
+ {
+  "name": "Prohim Tam",
+  "orcid": "0000-0002-3842-7689",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "aupp",
+    "start": 2024,
+    "url": "https://doi.org/10.1109/tnse.2024.3495583"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Soonchunhyang University",
+    "country": "KR",
+    "end": 2024,
+    "unit": "Software Convergence",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "kh": "aupp",
+   "country": "KH",
+   "since": 2025,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "aupp"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "nlp",
+   "ai"
+  ],
+  "years": [
+   2023,
+   2025
+  ],
+  "works": [
+   "9c18645266",
+   "f8b678b091",
+   "f7f6595636",
+   "2e546eae45",
+   "412e33e1d2",
+   "9128664570"
+  ],
+  "id": "prohim-tam",
+  "elsewhere": [
+   "4d56091104",
+   "4c235cf614",
+   "92ba9fccac",
+   "04633b1f61",
+   "46e37c3a39",
+   "90e648c7ad",
+   "7fd38a66b4",
+   "62ee51e381",
+   "e3df5cd904",
+   "54566e5d52",
+   "4c178b45d9",
+   "a06efe91e9",
+   "385847adcb"
+  ]
+ },
+ {
+  "name": "Ensophea Toch",
+  "orcid": "0009-0000-7249-882X",
+  "evidence": [
+   {
+    "type": "education",
+    "org": "Paragon International University",
+    "start": 2025,
+    "url": "https://orcid.org/0009-0000-7249-882X"
+   },
+   {
+    "type": "education",
+    "org": "ACLEDA University of Business",
+    "start": 2022,
+    "end": 2025,
+    "url": "https://orcid.org/0009-0000-7249-882X"
+   },
+   {
+    "type": "employment",
+    "org": "ECI Distribution Co., Ltd.",
+    "start": 2024,
+    "url": "https://orcid.org/0009-0000-7249-882X"
+   },
+   {
+    "type": "paper",
+    "kh": "aub",
+    "start": 2025,
+    "url": "https://doi.org/10.1088/1755-1315/1511/1/012016"
+   },
+   {
+    "type": "paper",
+    "kh": "paragon",
+    "start": 2026,
+    "url": "https://doi.org/10.1109/aiotc71250.2026.11688964"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "master",
+    "org": "Paragon International University",
+    "country": "KH",
+    "start": 2025,
+    "unit": "School of Graduate Studies",
+    "status": "ongoing"
+   },
+   {
+    "degree": "bachelor",
+    "org": "ACLEDA University of Business",
+    "country": "KH",
+    "start": 2022,
+    "end": 2025,
+    "unit": "Faculty of Science and Technology",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "ECI Distribution Co., Ltd.",
+   "country": "KH",
+   "role": "Lead Data Scientist",
+   "kh": "other-kh",
+   "since": 2024,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "paragon",
+   "aub"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "vision",
+   "ai"
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "works": [
+   "2eb2a85b3a",
+   "4434130b53",
+   "2322d7bce6",
+   "6e88578565",
+   "2d0df7d219"
+  ],
+  "id": "ensophea-toch"
+ },
+ {
+  "name": "Haksrun Lao",
+  "orcid": "0000-0002-0018-4335",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "Chhong Cheng Chinese School",
+    "start": 2020,
+    "url": "https://orcid.org/0000-0002-0018-4335"
+   },
+   {
+    "type": "paper",
+    "kh": "other-kh",
+    "start": 2022,
+    "url": "https://doi.org/10.1186/s13677-022-00348-9"
+   },
+   {
+    "type": "paper",
+    "kh": "paragon",
+    "start": 2025,
+    "url": "https://doi.org/10.1038/s41598-025-12978-5"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "org": "Chhong Cheng Chinese School",
+   "country": "KH",
+   "kh": "other-kh",
+   "since": 2020,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "paragon"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml"
+  ],
+  "years": [
+   2022,
+   2026
+  ],
+  "works": [
+   "5f2259ad7b",
+   "468706804c",
+   "328454aaec",
+   "6886409c75",
+   "7367660004"
+  ],
+  "id": "haksrun-lao"
  },
  {
   "name": "Siphat Lim",
@@ -9386,13 +9477,6 @@
    "camed"
   ],
   "pages": [],
-  "works": [
-   "ffd6ad4a1e",
-   "7d0348a1b4",
-   "cb51e8e860",
-   "0c2192314d",
-   "7166cef341"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -9402,7 +9486,77 @@
    2024,
    2026
   ],
+  "works": [
+   "ffd6ad4a1e",
+   "7d0348a1b4",
+   "cb51e8e860",
+   "0c2192314d",
+   "7166cef341"
+  ],
   "id": "siphat-lim"
+ },
+ {
+  "name": "Sophea Prum",
+  "orcid": "0000-0002-4171-2595",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "camtech",
+    "start": 2023,
+    "url": "https://doi.org/10.1109/skima59232.2023.10387355"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "La Rochelle Université",
+    "country": "FR",
+    "end": 2013,
+    "status": "completed",
+    "thesis": "b341a4d00e"
+   }
+  ],
+  "now": {
+   "kh": "camtech",
+   "country": "KH",
+   "since": 2025,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "camtech"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "vision"
+  ],
+  "years": [
+   2013,
+   2025
+  ],
+  "works": [
+   "8ad466bee8",
+   "6e63c2ea3b",
+   "ec65ecb85d",
+   "d8e69b1476",
+   "b341a4d00e"
+  ],
+  "id": "sophea-prum",
+  "elsewhere": [
+   "cb177776ad",
+   "c8e75145fc",
+   "a7f70ecc7a",
+   "03ab35eb13",
+   "f28b2f7bef",
+   "93506259c0",
+   "2cff361f60",
+   "b8cf63856c",
+   "052db1ba47",
+   "4bd4eb4738",
+   "3d9e4048be"
+  ]
  },
  {
   "name": "Vasily Kashkin",
@@ -9427,13 +9581,6 @@
    "aupp"
   ],
   "pages": [],
-  "works": [
-   "711391a6e5",
-   "0be239a343",
-   "dc0d8d4750",
-   "9b3e76d792",
-   "5a7feafaf8"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -9443,6 +9590,13 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "711391a6e5",
+   "0be239a343",
+   "dc0d8d4750",
+   "9b3e76d792",
+   "5a7feafaf8"
   ],
   "id": "vasily-kashkin"
  },
@@ -9476,12 +9630,6 @@
    "rpitssr"
   ],
   "pages": [],
-  "works": [
-   "c9ab213966",
-   "6b20fe72ec",
-   "7790e7778d",
-   "eb46af7e2a"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -9489,6 +9637,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "c9ab213966",
+   "6b20fe72ec",
+   "7790e7778d",
+   "eb46af7e2a"
   ],
   "id": "bora-ly"
  },
@@ -9545,12 +9699,6 @@
    "sru"
   ],
   "pages": [],
-  "works": [
-   "f4a9850548",
-   "b76a3d9953",
-   "d6cf774dd6",
-   "1f34664456"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -9561,59 +9709,13 @@
    2025,
    2026
   ],
-  "id": "dina-pen"
- },
- {
-  "name": "Haksrun Lao",
-  "orcid": "0000-0002-0018-4335",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "Chhong Cheng Chinese School",
-    "start": 2020,
-    "url": "https://orcid.org/0000-0002-0018-4335"
-   },
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2022,
-    "url": "https://doi.org/10.1186/s13677-022-00348-9"
-   },
-   {
-    "type": "paper",
-    "kh": "paragon",
-    "start": 2025,
-    "url": "https://doi.org/10.1038/s41598-025-12978-5"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "org": "Chhong Cheng Chinese School",
-   "country": "KH",
-   "kh": "other-kh",
-   "since": 2020,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "paragon"
-  ],
-  "pages": [],
   "works": [
-   "5f2259ad7b",
-   "468706804c",
-   "328454aaec",
-   "7367660004"
+   "f4a9850548",
+   "b76a3d9953",
+   "d6cf774dd6",
+   "1f34664456"
   ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2022,
-   2026
-  ],
-  "id": "haksrun-lao"
+  "id": "dina-pen"
  },
  {
   "name": "Mardy Serey",
@@ -9657,12 +9759,6 @@
    "sru"
   ],
   "pages": [],
-  "works": [
-   "492904e2f8",
-   "5f32788db8",
-   "d6cf774dd6",
-   "1f34664456"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -9671,6 +9767,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "492904e2f8",
+   "5f32788db8",
+   "d6cf774dd6",
+   "1f34664456"
   ],
   "id": "mardy-serey"
  },
@@ -9697,12 +9799,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "c7ec93ce50",
-   "bed78cb4a1",
-   "6be721fae1",
-   "04280c905c"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -9711,6 +9807,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "c7ec93ce50",
+   "bed78cb4a1",
+   "6be721fae1",
+   "04280c905c"
   ],
   "id": "mengseu-pheng"
  },
@@ -9787,12 +9889,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "ae7fb58c78",
-   "343c9f251b",
-   "71a574a019",
-   "0f26432b36"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -9802,6 +9898,12 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "ae7fb58c78",
+   "343c9f251b",
+   "71a574a019",
+   "0f26432b36"
   ],
   "id": "meta-soy"
  },
@@ -9888,12 +9990,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "e801d0c1d7",
-   "341bfbdd27",
-   "39c834ee44",
-   "5730bcf69f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -9903,6 +9999,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "e801d0c1d7",
+   "341bfbdd27",
+   "39c834ee44",
+   "5730bcf69f"
   ],
   "id": "mony-ho"
  },
@@ -9946,12 +10048,6 @@
    "camed"
   ],
   "pages": [],
-  "works": [
-   "77189db00c",
-   "ab1bd08cca",
-   "cb4e111d3a",
-   "767ed29248"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -9959,6 +10055,12 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "77189db00c",
+   "ab1bd08cca",
+   "cb4e111d3a",
+   "767ed29248"
   ],
   "id": "muhammad-m-ma-aji"
  },
@@ -10019,12 +10121,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "d6f7d7aef5",
-   "bbdc4e6e3e",
-   "340daf20b3",
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -10032,6 +10128,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "d6f7d7aef5",
+   "bbdc4e6e3e",
+   "340daf20b3",
+   "381ed47030"
   ],
   "id": "no-sinath"
  },
@@ -10091,12 +10193,6 @@
    "iu"
   ],
   "pages": [],
-  "works": [
-   "2cae3187b5",
-   "842b79ae60",
-   "4400b431a0",
-   "348dc0c146"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -10107,63 +10203,77 @@
    2023,
    2026
   ],
+  "works": [
+   "2cae3187b5",
+   "842b79ae60",
+   "4400b431a0",
+   "348dc0c146"
+  ],
   "id": "sakirin-tam",
   "elsewhere": [
    "568a6d9229"
   ]
  },
  {
-  "name": "Sophea Prum",
-  "orcid": "0000-0002-4171-2595",
+  "name": "Siddharthan Selvaraj",
+  "orcid": "0000-0002-7776-3335",
   "evidence": [
    {
+    "type": "employment",
+    "org": "University of Puthisastra",
+    "start": 2025,
+    "url": "https://orcid.org/0000-0002-7776-3335"
+   },
+   {
     "type": "paper",
-    "kh": "camtech",
-    "start": 2023,
-    "url": "https://doi.org/10.1109/skima59232.2023.10387355"
+    "kh": "up",
+    "start": 2026,
+    "url": "https://doi.org/10.3389/feduc.2026.1853688"
    }
   ],
-  "degrees": [],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Universiti Sultan Zainal Abidin",
+    "country": "MY",
+    "start": 2019,
+    "end": 2023,
+    "unit": "Faculty of Medicine",
+    "status": "completed"
+   }
+  ],
   "now": {
-   "kh": "camtech",
+   "org": "University of Puthisastra",
    "country": "KH",
+   "role": "Deputy Dean of Dentistry",
+   "kh": "up",
    "since": 2025,
-   "basis": "paper"
+   "basis": "orcid"
   },
   "group": "cambodia",
   "kh": [
-   "camtech"
+   "up"
   ],
   "pages": [],
-  "works": [
-   "8ad466bee8",
-   "6e63c2ea3b",
-   "ec65ecb85d",
-   "d8e69b1476"
-  ],
   "khmer_works": 0,
   "areas": [
-   "ml",
-   "vision"
+   "ai",
+   "nlp",
+   "ml"
   ],
   "years": [
-   2023,
-   2025
+   2025,
+   2026
   ],
-  "id": "sophea-prum",
+  "works": [
+   "ed9a33afcf",
+   "632755ac82",
+   "ea494b06ce",
+   "8e193df5d7"
+  ],
+  "id": "siddharthan-selvaraj",
   "elsewhere": [
-   "cb177776ad",
-   "c8e75145fc",
-   "a7f70ecc7a",
-   "03ab35eb13",
-   "f28b2f7bef",
-   "93506259c0",
-   "2cff361f60",
-   "b341a4d00e",
-   "b8cf63856c",
-   "052db1ba47",
-   "4bd4eb4738",
-   "3d9e4048be"
+   "d22e78b5af"
   ]
  },
  {
@@ -10197,12 +10307,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "69480ebd7e",
-   "1f323a27b6",
-   "ec3df00541",
-   "97316735ce"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -10212,6 +10316,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "69480ebd7e",
+   "1f323a27b6",
+   "ec3df00541",
+   "97316735ce"
   ],
   "id": "sotheany-nou",
   "elsewhere": [
@@ -10272,12 +10382,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "de0a06b62e",
-   "2c15b0ac6a",
-   "0edc134d28",
-   "2623e70bc2"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -10285,6 +10389,12 @@
   "years": [
    2021,
    2023
+  ],
+  "works": [
+   "de0a06b62e",
+   "2c15b0ac6a",
+   "0edc134d28",
+   "2623e70bc2"
   ],
   "id": "vantha-chhoeum"
  },
@@ -10362,12 +10472,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "a1e29917c3",
-   "3c31c0498f",
-   "e1930c3762",
-   "c366ac6f6d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -10377,6 +10481,12 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "a1e29917c3",
+   "3c31c0498f",
+   "e1930c3762",
+   "c366ac6f6d"
   ],
   "id": "virak-sorn"
  },
@@ -10429,11 +10539,6 @@
    "csuk"
   ],
   "pages": [],
-  "works": [
-   "65e05d337c",
-   "67a9228eb3",
-   "830a40c731"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -10441,6 +10546,11 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "65e05d337c",
+   "67a9228eb3",
+   "830a40c731"
   ],
   "id": "bora-phan"
  },
@@ -10475,11 +10585,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "ca6482f0ab",
-   "2cae3187b5",
-   "b166996fea"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -10488,6 +10593,11 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "ca6482f0ab",
+   "2cae3187b5",
+   "b166996fea"
   ],
   "id": "chem-sokea"
  },
@@ -10528,11 +10638,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "c7ec93ce50",
-   "8464cade18",
-   "bed78cb4a1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -10542,6 +10647,11 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "c7ec93ce50",
+   "8464cade18",
+   "bed78cb4a1"
   ],
   "id": "chivon-choeung"
  },
@@ -10595,11 +10705,6 @@
    "aupp"
   ],
   "pages": [],
-  "works": [
-   "f8b678b091",
-   "0b44bc85e5",
-   "a3a20df497"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -10609,7 +10714,93 @@
    2024,
    2025
   ],
+  "works": [
+   "f8b678b091",
+   "0b44bc85e5",
+   "a3a20df497"
+  ],
   "id": "dinesh-elango"
+ },
+ {
+  "name": "Engheang Nol",
+  "orcid": "0000-0002-7789-6461",
+  "evidence": [
+   {
+    "type": "education",
+    "org": "Royal University of Phnom Penh",
+    "start": 2018,
+    "end": 2022,
+    "url": "https://orcid.org/0000-0002-7789-6461"
+   },
+   {
+    "type": "employment",
+    "org": "Australian Centre for Education (ACE)",
+    "start": 2022,
+    "end": 2023,
+    "url": "https://orcid.org/0000-0002-7789-6461"
+   },
+   {
+    "type": "employment",
+    "org": "PUC-Institute of Foreign Languages",
+    "start": 2022,
+    "end": 2022,
+    "url": "https://orcid.org/0000-0002-7789-6461"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Purdue University",
+    "country": "US",
+    "start": 2024,
+    "unit": "Educational Studies",
+    "status": "ongoing"
+   },
+   {
+    "degree": "master",
+    "org": "Purdue University",
+    "country": "US",
+    "start": 2024,
+    "end": 2025,
+    "unit": "Educational Studies",
+    "status": "completed"
+   },
+   {
+    "degree": "bachelor",
+    "org": "Royal University of Phnom Penh",
+    "country": "KH",
+    "start": 2018,
+    "end": 2022,
+    "unit": "Department of English",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "Purdue University",
+   "country": "US",
+   "role": "PhD student",
+   "since": 2024,
+   "basis": "orcid"
+  },
+  "group": "abroad",
+  "kh": [
+   "rupp"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2024,
+   2025
+  ],
+  "works": [
+   "cd3ea23da6",
+   "0e4ab7012d",
+   "12611fbf5e"
+  ],
+  "id": "engheang-nol"
  },
  {
   "name": "Kehinde Kanmodi",
@@ -10634,11 +10825,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "9f4015e0c7",
-   "0c8c527ddf",
-   "579002f3ee"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -10647,7 +10833,75 @@
    2026,
    2026
   ],
-  "id": "kehinde-kanmodi"
+  "works": [
+   "9f4015e0c7",
+   "0c8c527ddf",
+   "579002f3ee"
+  ],
+  "id": "kehinde-kanmodi",
+  "elsewhere": [
+   "52f74b7c91"
+  ]
+ },
+ {
+  "name": "Muhammad Kashif Shahid",
+  "orcid": "0000-0002-8038-8193",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "Institute of Technology of Cambodia",
+    "start": 2024,
+    "url": "https://orcid.org/0000-0002-8038-8193"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Daegu University",
+    "country": "KR",
+    "start": 2016,
+    "end": 2019,
+    "unit": "Environmental & Chemical Convergence Engineering",
+    "status": "completed"
+   },
+   {
+    "degree": "master",
+    "org": "Hazara University",
+    "country": "PK",
+    "start": 2005,
+    "end": 2007,
+    "unit": "Chemistry",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "Institute of Technology of Cambodia",
+   "country": "KH",
+   "role": "Professor",
+   "kh": "itc",
+   "since": 2024,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "years": [
+   2024,
+   2026
+  ],
+  "works": [
+   "8f8f4be4c0",
+   "4a07d2f507",
+   "caf18c8257"
+  ],
+  "id": "muhammad-kashif-shahid"
  },
  {
   "name": "Norith Chealy",
@@ -10672,11 +10926,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "c7ec93ce50",
-   "bed78cb4a1",
-   "6be721fae1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -10685,6 +10934,11 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "c7ec93ce50",
+   "bed78cb4a1",
+   "6be721fae1"
   ],
   "id": "norith-chealy"
  },
@@ -10711,11 +10965,6 @@
    "beltei"
   ],
   "pages": [],
-  "works": [
-   "ba340f1e10",
-   "98fdb4c5fb",
-   "64f95a8e32"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -10723,6 +10972,11 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "ba340f1e10",
+   "98fdb4c5fb",
+   "64f95a8e32"
   ],
   "id": "paradise-ros"
  },
@@ -10831,11 +11085,6 @@
    "mptc"
   ],
   "pages": [],
-  "works": [
-   "9c18645266",
-   "f8b678b091",
-   "412e33e1d2"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -10844,6 +11093,11 @@
   "years": [
    2023,
    2025
+  ],
+  "works": [
+   "9c18645266",
+   "f8b678b091",
+   "412e33e1d2"
   ],
   "id": "riccardo-corrado"
  },
@@ -10870,11 +11124,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "13402c92f8",
-   "00da86916f",
-   "b32aac1cbc"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -10882,6 +11131,11 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "13402c92f8",
+   "00da86916f",
+   "b32aac1cbc"
   ],
   "id": "sambath-khoem"
  },
@@ -10917,11 +11171,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "1a9d80ef42",
-   "6a49ef3eec",
-   "9e0459bd9e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -10929,6 +11178,11 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42",
+   "6a49ef3eec",
+   "9e0459bd9e"
   ],
   "id": "sarom-mok"
  },
@@ -10974,11 +11228,6 @@
    "norton"
   ],
   "pages": [],
-  "works": [
-   "4d1b4622bc",
-   "cc77839a09",
-   "3b98219bda"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -10988,64 +11237,12 @@
    2026,
    2026
   ],
-  "id": "senghuy-chea"
- },
- {
-  "name": "Siddharthan Selvaraj",
-  "orcid": "0000-0002-7776-3335",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "University of Puthisastra",
-    "start": 2025,
-    "url": "https://orcid.org/0000-0002-7776-3335"
-   },
-   {
-    "type": "paper",
-    "kh": "up",
-    "start": 2026,
-    "url": "https://doi.org/10.3389/feduc.2026.1853688"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "phd",
-    "org": "Universiti Sultan Zainal Abidin",
-    "country": "MY",
-    "start": 2019,
-    "end": 2023,
-    "unit": "Faculty of Medicine",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "University of Puthisastra",
-   "country": "KH",
-   "role": "Deputy Dean of Dentistry",
-   "kh": "up",
-   "since": 2025,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "up"
-  ],
-  "pages": [],
   "works": [
-   "ed9a33afcf",
-   "632755ac82",
-   "ea494b06ce"
+   "4d1b4622bc",
+   "cc77839a09",
+   "3b98219bda"
   ],
-  "khmer_works": 0,
-  "areas": [
-   "ai",
-   "nlp"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "siddharthan-selvaraj"
+  "id": "senghuy-chea"
  },
  {
   "name": "Soriya Aok",
@@ -11070,11 +11267,6 @@
    "angkor-u"
   ],
   "pages": [],
-  "works": [
-   "bc4c42919d",
-   "360e55857d",
-   "b3108b3d0f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -11083,6 +11275,11 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "bc4c42919d",
+   "360e55857d",
+   "b3108b3d0f"
   ],
   "id": "soriya-aok"
  },
@@ -11109,11 +11306,6 @@
    "puc"
   ],
   "pages": [],
-  "works": [
-   "bdca55ab60",
-   "bcf4b27097",
-   "6209c7341a"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -11122,6 +11314,11 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "bdca55ab60",
+   "bcf4b27097",
+   "6209c7341a"
   ],
   "id": "vann-sok"
  },
@@ -11170,10 +11367,6 @@
    "camed"
   ],
   "pages": [],
-  "works": [
-   "81f478a7be",
-   "a0a2420b16"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -11181,6 +11374,10 @@
   "years": [
    2020,
    2021
+  ],
+  "works": [
+   "81f478a7be",
+   "a0a2420b16"
   ],
   "id": "anil-makhija"
  },
@@ -11222,10 +11419,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "491185cc41",
-   "3392832e10"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -11233,6 +11426,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "491185cc41",
+   "3392832e10"
   ],
   "id": "borey-be"
  },
@@ -11290,10 +11487,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "342b70ff7d",
-   "bbdc4e6e3e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -11301,6 +11494,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "342b70ff7d",
+   "bbdc4e6e3e"
   ],
   "id": "bunrosy-lan"
  },
@@ -11335,10 +11532,6 @@
    "beltei"
   ],
   "pages": [],
-  "works": [
-   "98fdb4c5fb",
-   "64f95a8e32"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -11346,6 +11539,10 @@
   "years": [
    2024,
    2025
+  ],
+  "works": [
+   "98fdb4c5fb",
+   "64f95a8e32"
   ],
   "id": "by-loeung"
  },
@@ -11380,10 +11577,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "4a0a8f73f5",
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -11392,6 +11585,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "4a0a8f73f5",
+   "381ed47030"
   ],
   "id": "chenda-soeurn"
  },
@@ -11439,10 +11636,6 @@
    "beltei"
   ],
   "pages": [],
-  "works": [
-   "c0dd6cbeaa",
-   "8ac76a1482"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -11451,6 +11644,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "c0dd6cbeaa",
+   "8ac76a1482"
   ],
   "id": "chhayna-cheng"
  },
@@ -11517,10 +11714,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "716ce351f6",
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -11528,6 +11721,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "716ce351f6",
+   "381ed47030"
   ],
   "id": "chhoeurm-vicheka"
  },
@@ -11612,10 +11809,6 @@
    "nmu"
   ],
   "pages": [],
-  "works": [
-   "342b70ff7d",
-   "340daf20b3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -11623,6 +11816,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "342b70ff7d",
+   "340daf20b3"
   ],
   "id": "da-vuthea"
  },
@@ -11658,10 +11855,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "123a2b899c",
-   "eae5d88214"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -11671,87 +11864,11 @@
    2024,
    2025
   ],
-  "id": "duch-dynil"
- },
- {
-  "name": "Engheang Nol",
-  "orcid": "0000-0002-7789-6461",
-  "evidence": [
-   {
-    "type": "education",
-    "org": "Royal University of Phnom Penh",
-    "start": 2018,
-    "end": 2022,
-    "url": "https://orcid.org/0000-0002-7789-6461"
-   },
-   {
-    "type": "employment",
-    "org": "Australian Centre for Education (ACE)",
-    "start": 2022,
-    "end": 2023,
-    "url": "https://orcid.org/0000-0002-7789-6461"
-   },
-   {
-    "type": "employment",
-    "org": "PUC-Institute of Foreign Languages",
-    "start": 2022,
-    "end": 2022,
-    "url": "https://orcid.org/0000-0002-7789-6461"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "phd",
-    "org": "Purdue University",
-    "country": "US",
-    "start": 2024,
-    "unit": "Educational Studies",
-    "status": "ongoing"
-   },
-   {
-    "degree": "master",
-    "org": "Purdue University",
-    "country": "US",
-    "start": 2024,
-    "end": 2025,
-    "unit": "Educational Studies",
-    "status": "completed"
-   },
-   {
-    "degree": "bachelor",
-    "org": "Royal University of Phnom Penh",
-    "country": "KH",
-    "start": 2018,
-    "end": 2022,
-    "unit": "Department of English",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "Purdue University",
-   "country": "US",
-   "role": "PhD student",
-   "since": 2024,
-   "basis": "orcid"
-  },
-  "group": "abroad",
-  "kh": [
-   "rupp"
-  ],
-  "pages": [],
   "works": [
-   "0e4ab7012d",
-   "12611fbf5e"
+   "123a2b899c",
+   "eae5d88214"
   ],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2024,
-   2025
-  ],
-  "id": "engheang-nol"
+  "id": "duch-dynil"
  },
  {
   "name": "Flordeliza P Poncio",
@@ -11776,10 +11893,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "276c75a738",
-   "306a5da13f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -11789,6 +11902,10 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "276c75a738",
+   "306a5da13f"
   ],
   "id": "flordeliza-p-poncio"
  },
@@ -11820,10 +11937,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "bbdc4e6e3e",
-   "c08ef65fa7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -11831,6 +11944,10 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "bbdc4e6e3e",
+   "c08ef65fa7"
   ],
   "id": "heak-hoeurng"
  },
@@ -11857,10 +11974,6 @@
    "ute"
   ],
   "pages": [],
-  "works": [
-   "6af7ee4c4e",
-   "57bde58278"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -11869,6 +11982,10 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "6af7ee4c4e",
+   "57bde58278"
   ],
   "id": "hun-le"
  },
@@ -11895,10 +12012,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "a023f2c9f4",
-   "5ead428d05"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -11906,6 +12019,10 @@
   "years": [
    2022,
    2023
+  ],
+  "works": [
+   "a023f2c9f4",
+   "5ead428d05"
   ],
   "id": "k-dinesh-kumar"
  },
@@ -11973,10 +12090,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "342b70ff7d",
-   "bbdc4e6e3e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -11984,6 +12097,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "342b70ff7d",
+   "bbdc4e6e3e"
   ],
   "id": "keo-vireak"
  },
@@ -12010,10 +12127,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "1fef082a63",
-   "cfc8c89c34"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -12022,6 +12135,10 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "1fef082a63",
+   "cfc8c89c34"
   ],
   "id": "kheang-seng"
  },
@@ -12048,10 +12165,6 @@
    "camtech"
   ],
   "pages": [],
-  "works": [
-   "8ad466bee8",
-   "6e63c2ea3b"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -12059,6 +12172,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "8ad466bee8",
+   "6e63c2ea3b"
   ],
   "id": "kimsreng-lim"
  },
@@ -12085,10 +12202,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "92f1ae49f6",
-   "f3e023e348"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -12096,6 +12209,10 @@
   "years": [
    2022,
    2026
+  ],
+  "works": [
+   "92f1ae49f6",
+   "f3e023e348"
   ],
   "id": "kimtho-po"
  },
@@ -12142,10 +12259,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "079a9b98eb",
-   "7dd4691c8c"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -12154,6 +12267,10 @@
   "years": [
    2021,
    2022
+  ],
+  "works": [
+   "079a9b98eb",
+   "7dd4691c8c"
   ],
   "id": "leang-sim-nguon"
  },
@@ -12182,10 +12299,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "331df16284",
-   "9552db0695"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -12194,6 +12307,10 @@
   "years": [
    2023,
    2026
+  ],
+  "works": [
+   "331df16284",
+   "9552db0695"
   ],
   "id": "lihour-nov",
   "elsewhere": [
@@ -12232,10 +12349,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "b25ce2af66",
-   "6ab79b9782"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -12243,6 +12356,10 @@
   "years": [
    2020,
    2026
+  ],
+  "works": [
+   "b25ce2af66",
+   "6ab79b9782"
   ],
   "id": "ly-tong"
  },
@@ -12290,10 +12407,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "a5ad8c3946",
-   "aaa36ff9cb"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -12302,65 +12415,11 @@
    2023,
    2026
   ],
-  "id": "menghay-phoeuk"
- },
- {
-  "name": "Muhammad Kashif Shahid",
-  "orcid": "0000-0002-8038-8193",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "Institute of Technology of Cambodia",
-    "start": 2024,
-    "url": "https://orcid.org/0000-0002-8038-8193"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "phd",
-    "org": "Daegu University",
-    "country": "KR",
-    "start": 2016,
-    "end": 2019,
-    "unit": "Environmental & Chemical Convergence Engineering",
-    "status": "completed"
-   },
-   {
-    "degree": "master",
-    "org": "Hazara University",
-    "country": "PK",
-    "start": 2005,
-    "end": 2007,
-    "unit": "Chemistry",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "Institute of Technology of Cambodia",
-   "country": "KH",
-   "role": "Professor",
-   "kh": "itc",
-   "since": 2024,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
   "works": [
-   "8f8f4be4c0",
-   "caf18c8257"
+   "a5ad8c3946",
+   "aaa36ff9cb"
   ],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2024,
-   2026
-  ],
-  "id": "muhammad-kashif-shahid"
+  "id": "menghay-phoeuk"
  },
  {
   "name": "Nary Tao",
@@ -12390,10 +12449,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "1cf6245c5c",
-   "006596fed4"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -12401,6 +12456,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1cf6245c5c",
+   "006596fed4"
   ],
   "id": "nary-tao"
  },
@@ -12433,10 +12492,6 @@
    "rule"
   ],
   "pages": [],
-  "works": [
-   "1807d308b0",
-   "38cfd5d35e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -12444,6 +12499,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1807d308b0",
+   "38cfd5d35e"
   ],
   "id": "putheara-dy"
  },
@@ -12468,10 +12527,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "1a9d80ef42",
-   "9e0459bd9e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -12479,6 +12534,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42",
+   "9e0459bd9e"
   ],
   "id": "ramy-chhun"
  },
@@ -12503,10 +12562,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "33ae32fcec",
-   "05dd5c9ecf"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -12514,6 +12569,10 @@
   "years": [
    2019,
    2025
+  ],
+  "works": [
+   "33ae32fcec",
+   "05dd5c9ecf"
   ],
   "id": "sakada-sakhoeun"
  },
@@ -12630,10 +12689,6 @@
    "bbu"
   ],
   "pages": [],
-  "works": [
-   "492904e2f8",
-   "5f32788db8"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -12641,6 +12696,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "492904e2f8",
+   "5f32788db8"
   ],
   "id": "sam-ean-lay"
  },
@@ -12667,10 +12726,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "669892cbac",
-   "060785bca9"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -12678,6 +12733,10 @@
   "years": [
    2012,
    2018
+  ],
+  "works": [
+   "669892cbac",
+   "060785bca9"
   ],
   "id": "sarin-sereyvatha"
  },
@@ -12712,10 +12771,6 @@
    "nmu"
   ],
   "pages": [],
-  "works": [
-   "340daf20b3",
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -12723,6 +12778,10 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "340daf20b3",
+   "381ed47030"
   ],
   "id": "sarith-chiv"
  },
@@ -12749,10 +12808,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "ca6482f0ab",
-   "a3d60b014d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -12761,6 +12816,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ca6482f0ab",
+   "a3d60b014d"
   ],
   "id": "sek-socheat"
  },
@@ -12793,10 +12852,6 @@
    "uhs"
   ],
   "pages": [],
-  "works": [
-   "1a1356d8be",
-   "a6ce8d2b16"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -12806,6 +12861,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a1356d8be",
+   "a6ce8d2b16"
   ],
   "id": "serey-vathana-chhut"
  },
@@ -12832,10 +12891,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "c7ec93ce50",
-   "6be721fae1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -12844,6 +12899,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "c7ec93ce50",
+   "6be721fae1"
   ],
   "id": "seven-siren"
  },
@@ -12878,10 +12937,6 @@
    "aupp"
   ],
   "pages": [],
-  "works": [
-   "7999aa8e56",
-   "adfbaeaa58"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -12890,9 +12945,16 @@
    2026,
    2026
   ],
+  "works": [
+   "7999aa8e56",
+   "adfbaeaa58"
+  ],
   "id": "shad-khan",
   "elsewhere": [
+   "b0fa452aee",
    "105d5aa843",
+   "e549367a10",
+   "afba9b9abc",
    "a40f129110",
    "1dbdbb33f2",
    "bb8d11e1a7",
@@ -12954,10 +13016,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "ee1beac93b",
-   "fcaf274d80"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -12967,6 +13025,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "ee1beac93b",
+   "fcaf274d80"
   ],
   "id": "sieb-chanchamnan"
  },
@@ -13056,10 +13118,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "bbdc4e6e3e",
-   "340daf20b3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -13067,6 +13125,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "bbdc4e6e3e",
+   "340daf20b3"
   ],
   "id": "sinoeurn-kheuy"
  },
@@ -13093,10 +13155,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "a1e29917c3",
-   "3c31c0498f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -13105,6 +13163,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "a1e29917c3",
+   "3c31c0498f"
   ],
   "id": "sokchan-lorn"
  },
@@ -13156,10 +13218,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "311c2bc450",
-   "9a14c0850d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -13168,6 +13226,10 @@
   "years": [
    2022,
    2023
+  ],
+  "works": [
+   "311c2bc450",
+   "9a14c0850d"
   ],
   "id": "sokchenda-sreng"
  },
@@ -13194,10 +13256,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "c9ab213966",
-   "7790e7778d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -13205,6 +13263,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "c9ab213966",
+   "7790e7778d"
   ],
   "id": "sokhom-ma"
  },
@@ -13239,10 +13301,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "bbdc4e6e3e",
-   "c08ef65fa7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -13250,6 +13308,10 @@
   "years": [
    2024,
    2026
+  ],
+  "works": [
+   "bbdc4e6e3e",
+   "c08ef65fa7"
   ],
   "id": "sopharath-kheav"
  },
@@ -13329,10 +13391,6 @@
    "rac"
   ],
   "pages": [],
-  "works": [
-   "492904e2f8",
-   "5f32788db8"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -13340,6 +13398,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "492904e2f8",
+   "5f32788db8"
   ],
   "id": "sophat-phon"
  },
@@ -13376,10 +13438,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "c09475b94f",
-   "96cac0db49"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -13387,6 +13445,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "c09475b94f",
+   "96cac0db49"
   ],
   "id": "sophin-chheng"
  },
@@ -13465,10 +13527,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "4a0a8f73f5",
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -13477,6 +13535,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "4a0a8f73f5",
+   "381ed47030"
   ],
   "id": "sovann-ly"
  },
@@ -13561,10 +13623,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "a9b1a6f341",
-   "f95d4efc24"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -13573,6 +13631,10 @@
   "years": [
    2020,
    2023
+  ],
+  "works": [
+   "a9b1a6f341",
+   "f95d4efc24"
   ],
   "id": "sovannarith-heng"
  },
@@ -13599,10 +13661,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "ca6482f0ab",
-   "a3d60b014d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -13611,6 +13669,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ca6482f0ab",
+   "a3d60b014d"
   ],
   "id": "tam-sakarin"
  },
@@ -13637,10 +13699,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "a1e29917c3",
-   "3c31c0498f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -13649,6 +13707,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "a1e29917c3",
+   "3c31c0498f"
   ],
   "id": "techly-san"
  },
@@ -13675,10 +13737,6 @@
    "camed"
   ],
   "pages": [],
-  "works": [
-   "ffd6ad4a1e",
-   "7d0348a1b4"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -13686,6 +13744,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ffd6ad4a1e",
+   "7d0348a1b4"
   ],
   "id": "tepwinuth-chhim"
  },
@@ -13718,10 +13780,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "716ce351f6",
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -13729,6 +13787,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "716ce351f6",
+   "381ed47030"
   ],
   "id": "tieng-morin"
  },
@@ -13755,10 +13817,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "77dc07e970",
-   "6e88578565"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -13766,6 +13824,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "77dc07e970",
+   "6e88578565"
   ],
   "id": "vesal-khean"
  },
@@ -13800,10 +13862,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "4a0a8f73f5",
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai",
@@ -13812,6 +13870,10 @@
   "years": [
    2025,
    2026
+  ],
+  "works": [
+   "4a0a8f73f5",
+   "381ed47030"
   ],
   "id": "voithna-nhean"
  },
@@ -13838,10 +13900,6 @@
    "uhs"
   ],
   "pages": [],
-  "works": [
-   "6e1ba257c1",
-   "f648f41680"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -13849,6 +13907,10 @@
   "years": [
    2019,
    2019
+  ],
+  "works": [
+   "6e1ba257c1",
+   "f648f41680"
   ],
   "id": "vonthanak-saphonn"
  },
@@ -13907,10 +13969,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "f423e3eaa6",
-   "911d5ed54b"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -13918,6 +13976,10 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "f423e3eaa6",
+   "911d5ed54b"
   ],
   "id": "yem-sokha"
  },
@@ -13944,9 +14006,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "e0101d43ea"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -13954,6 +14013,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "e0101d43ea"
   ],
   "id": "a-akandewa"
  },
@@ -13980,9 +14042,6 @@
    "puc"
   ],
   "pages": [],
-  "works": [
-   "9531c63132"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -13990,6 +14049,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "9531c63132"
   ],
   "id": "amara-achariya"
  },
@@ -14016,9 +14078,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "e8b71ae924"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -14026,6 +14085,9 @@
   "years": [
    2017,
    2017
+  ],
+  "works": [
+   "e8b71ae924"
   ],
   "id": "anang-tjahjono"
  },
@@ -14052,9 +14114,6 @@
    "aupp"
   ],
   "pages": [],
-  "works": [
-   "6b9649146c"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14062,6 +14121,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6b9649146c"
   ],
   "id": "andrew-tattersall"
  },
@@ -14088,9 +14150,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "d9954c66b7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -14098,6 +14157,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "d9954c66b7"
   ],
   "id": "ang-mengchhuong"
  },
@@ -14124,9 +14186,6 @@
    "camed"
   ],
   "pages": [],
-  "works": [
-   "9dd2f1cfb9"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14134,6 +14193,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "9dd2f1cfb9"
   ],
   "id": "anselmus-antonius-maria-vermeulen"
  },
@@ -14160,9 +14222,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "94b3e496dd"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -14170,6 +14229,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "94b3e496dd"
   ],
   "id": "assemgul-baieshova"
  },
@@ -14196,9 +14258,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "01de071121"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -14206,6 +14265,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "01de071121"
   ],
   "id": "botumraksa-choub"
  },
@@ -14230,9 +14292,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "05dd5c9ecf"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -14240,6 +14299,9 @@
   "years": [
    2019,
    2019
+  ],
+  "works": [
+   "05dd5c9ecf"
   ],
   "id": "boun-suy-tan"
  },
@@ -14266,9 +14328,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "5057030f7e"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -14277,6 +14336,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "5057030f7e"
   ],
   "id": "bunheang-kem"
  },
@@ -14303,9 +14365,6 @@
    "camtech"
   ],
   "pages": [],
-  "works": [
-   "d8e69b1476"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -14314,6 +14373,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "d8e69b1476"
   ],
   "id": "bunnarath-saroeun"
  },
@@ -14340,9 +14402,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -14351,6 +14410,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "candy-nago"
  },
@@ -14385,9 +14447,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "32eec2e995"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14395,6 +14454,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "32eec2e995"
   ],
   "id": "cedy-vutha"
  },
@@ -14421,9 +14483,6 @@
    "psbu"
   ],
   "pages": [],
-  "works": [
-   "1a9d80ef42"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14431,6 +14490,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42"
   ],
   "id": "chamnan-sok"
  },
@@ -14466,9 +14528,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "b2b13dad2b"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -14476,6 +14535,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "b2b13dad2b"
   ],
   "id": "chan-daraly-chin"
  },
@@ -14507,9 +14569,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "53eac9577c"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14517,6 +14576,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "53eac9577c"
   ],
   "id": "chanleap"
  },
@@ -14551,9 +14613,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "552f387daa"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -14561,6 +14620,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "552f387daa"
   ],
   "id": "chanmoly-or"
  },
@@ -14587,9 +14649,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "ae6960d4ff"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -14597,6 +14656,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ae6960d4ff"
   ],
   "id": "chantara-tann"
  },
@@ -14623,9 +14685,6 @@
    "psbu"
   ],
   "pages": [],
-  "works": [
-   "6a49ef3eec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14633,6 +14692,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6a49ef3eec"
   ],
   "id": "chanvuthy-bun"
  },
@@ -14659,9 +14721,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "4444272d6e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -14670,6 +14729,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4444272d6e"
   ],
   "id": "chentra-pen"
  },
@@ -14760,9 +14822,6 @@
    "csuk"
   ],
   "pages": [],
-  "works": [
-   "a1e29917c3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -14771,6 +14830,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "a1e29917c3"
   ],
   "id": "chhon-yanvary"
  },
@@ -14797,9 +14859,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "cf141d182f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -14808,6 +14867,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "cf141d182f"
   ],
   "id": "chhunheng-seirey"
  },
@@ -14834,9 +14896,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "34c21ebe33"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14844,6 +14903,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "34c21ebe33"
   ],
   "id": "chimeng-ly"
  },
@@ -14870,9 +14932,6 @@
    "camtech"
   ],
   "pages": [],
-  "works": [
-   "d8e69b1476"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -14881,6 +14940,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "d8e69b1476"
   ],
   "id": "cholsa-kosal"
  },
@@ -14907,9 +14969,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "9e0459bd9e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -14917,6 +14976,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "9e0459bd9e"
   ],
   "id": "chorvy-vong"
  },
@@ -14970,9 +15032,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -14981,6 +15040,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "claude-flamand"
  },
@@ -15007,9 +15069,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "41e20fdfca"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15017,6 +15076,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "41e20fdfca"
   ],
   "id": "daniiar-satybaldiev"
  },
@@ -15043,9 +15105,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "066e9ec179"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15053,6 +15112,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "066e9ec179"
   ],
   "id": "davann-theng"
  },
@@ -15123,9 +15185,6 @@
    "bbu"
   ],
   "pages": [],
-  "works": [
-   "045e0154dc"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15133,6 +15192,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "045e0154dc"
   ],
   "id": "davuth-dy"
  },
@@ -15159,9 +15221,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "54321f9f53"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15169,6 +15228,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "54321f9f53"
   ],
   "id": "dorinn-bun"
  },
@@ -15195,9 +15257,6 @@
    "bbu"
   ],
   "pages": [],
-  "works": [
-   "045e0154dc"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15205,6 +15264,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "045e0154dc"
   ],
   "id": "dy-davidseihakbot"
  },
@@ -15231,9 +15293,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "d9954c66b7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15241,6 +15300,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "d9954c66b7"
   ],
   "id": "eav-sarin"
  },
@@ -15267,9 +15329,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "41e20fdfca"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15277,6 +15336,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "41e20fdfca"
   ],
   "id": "el-kriyar"
  },
@@ -15303,9 +15365,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "716ce351f6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15313,6 +15372,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "716ce351f6"
   ],
   "id": "elen-ly"
  },
@@ -15345,9 +15407,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -15356,6 +15415,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "giorgio-gonnella"
  },
@@ -15414,9 +15476,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "340daf20b3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15424,6 +15483,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "340daf20b3"
   ],
   "id": "hak-yoeng"
  },
@@ -15450,9 +15512,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "2d0df7d219"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15460,6 +15519,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "2d0df7d219"
   ],
   "id": "helen-chhit"
  },
@@ -15486,9 +15548,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "985a449639"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15496,6 +15555,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "985a449639"
   ],
   "id": "heng-daravathanak"
  },
@@ -15522,9 +15584,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "97316735ce"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15532,6 +15591,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "97316735ce"
   ],
   "id": "heng-lay"
  },
@@ -15556,9 +15618,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "e7873ed946"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15566,6 +15625,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "e7873ed946"
   ],
   "id": "honglong-chen"
  },
@@ -15592,9 +15654,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "985a449639"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15602,6 +15661,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "985a449639"
   ],
   "id": "hour-virakpanharotanak"
  },
@@ -15628,9 +15690,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "77dc07e970"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15638,6 +15697,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "77dc07e970"
   ],
   "id": "hourpheng-hort"
  },
@@ -15664,9 +15726,6 @@
    "norton"
   ],
   "pages": [],
-  "works": [
-   "93c31c80ec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15674,6 +15733,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "93c31c80ec"
   ],
   "id": "hun-si"
  },
@@ -15698,9 +15760,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "fc2b526fef"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15708,6 +15767,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "fc2b526fef"
   ],
   "id": "huoy-sivilai"
  },
@@ -15734,9 +15796,6 @@
    "cityu"
   ],
   "pages": [],
-  "works": [
-   "e7e2953ea6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15744,6 +15803,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "e7e2953ea6"
   ],
   "id": "inyang-godwin-john"
  },
@@ -15768,9 +15830,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "193ae56edd"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15778,6 +15837,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "193ae56edd"
   ],
   "id": "judith-norman"
  },
@@ -15802,9 +15864,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "193ae56edd"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15812,6 +15871,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "193ae56edd"
   ],
   "id": "judy-norman"
  },
@@ -15882,9 +15944,6 @@
    "csuk"
   ],
   "pages": [],
-  "works": [
-   "340daf20b3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15892,6 +15951,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "340daf20b3"
   ],
   "id": "kamrang-tith"
  },
@@ -15916,9 +15978,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "f648f41680"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -15926,6 +15985,9 @@
   "years": [
    2019,
    2019
+  ],
+  "works": [
+   "f648f41680"
   ],
   "id": "kea-chettra"
  },
@@ -15952,9 +16014,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "6450dd1924"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -15962,6 +16021,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6450dd1924"
   ],
   "id": "keovichear-ouk"
  },
@@ -15988,9 +16050,6 @@
    "psbu"
   ],
   "pages": [],
-  "works": [
-   "1a9d80ef42"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -15998,6 +16057,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42"
   ],
   "id": "khoun-khak"
  },
@@ -16024,9 +16086,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "c97708b2be"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16034,6 +16093,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "c97708b2be"
   ],
   "id": "kim-sveng"
  },
@@ -16066,9 +16128,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "716ce351f6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -16076,6 +16135,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "716ce351f6"
   ],
   "id": "kimhour-thai"
  },
@@ -16109,9 +16171,6 @@
    "rule"
   ],
   "pages": [],
-  "works": [
-   "4a47dd088e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -16119,6 +16178,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4a47dd088e"
   ],
   "id": "kimleng-hing"
  },
@@ -16145,9 +16207,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "09c8270824"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -16155,6 +16214,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "09c8270824"
   ],
   "id": "koksal-chou",
   "elsewhere": [
@@ -16184,9 +16246,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "2c118c65f3"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -16194,6 +16253,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "2c118c65f3"
   ],
   "id": "kosal-dharany"
  },
@@ -16227,9 +16289,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "09c8270824"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -16237,6 +16296,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "09c8270824"
   ],
   "id": "kosorl-thourn",
   "elsewhere": [
@@ -16264,9 +16326,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "0e4494f25c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp"
@@ -16274,6 +16333,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "0e4494f25c"
   ],
   "id": "kristin-schuster"
  },
@@ -16298,9 +16360,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "9af7cf2bd5"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -16309,6 +16368,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "9af7cf2bd5"
   ],
   "id": "kuok-fidero"
  },
@@ -16335,9 +16397,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "0a96df4e48"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -16345,6 +16404,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0a96df4e48"
   ],
   "id": "la-lang"
  },
@@ -16371,9 +16433,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "066e9ec179"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16381,6 +16440,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "066e9ec179"
   ],
   "id": "laisoeung-ean"
  },
@@ -16407,9 +16469,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "70576e3744"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16417,6 +16476,9 @@
   "years": [
    2019,
    2019
+  ],
+  "works": [
+   "70576e3744"
   ],
   "id": "lalin-heng"
  },
@@ -16443,9 +16505,6 @@
    "aupp"
   ],
   "pages": [],
-  "works": [
-   "41bfed4861"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -16454,6 +16513,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "41bfed4861"
   ],
   "id": "leo-fernandez-amaladoss"
  },
@@ -16486,9 +16548,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "f423e3eaa6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -16496,6 +16555,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "f423e3eaa6"
   ],
   "id": "lida-vann"
  },
@@ -16522,9 +16584,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "e0101d43ea"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16532,6 +16591,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "e0101d43ea"
   ],
   "id": "linda-ng"
  },
@@ -16558,9 +16620,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "16bd0b01a1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16568,6 +16627,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "16bd0b01a1"
   ],
   "id": "long-bun"
  },
@@ -16594,9 +16656,6 @@
    "camtech"
   ],
   "pages": [],
-  "works": [
-   "ec65ecb85d"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -16604,6 +16663,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "ec65ecb85d"
   ],
   "id": "long-mengthong"
  },
@@ -16628,9 +16690,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "08770ce0ec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16638,6 +16697,9 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "08770ce0ec"
   ],
   "id": "lorn-loeuk"
  },
@@ -16664,9 +16726,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "5bc8ff6714"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16674,6 +16733,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "5bc8ff6714"
   ],
   "id": "lychek-keo"
  },
@@ -16700,9 +16762,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "386792cce3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16710,6 +16769,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "386792cce3"
   ],
   "id": "lyheang-ky"
  },
@@ -16736,9 +16798,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "463216539d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16746,6 +16805,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "463216539d"
   ],
   "id": "lyheng-sam"
  },
@@ -16777,9 +16839,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "69480ebd7e"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -16787,6 +16846,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "69480ebd7e"
   ],
   "id": "lymonyratanak-hiek"
  },
@@ -16813,9 +16875,6 @@
    "camtech"
   ],
   "pages": [],
-  "works": [
-   "ab6d75b064"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp"
@@ -16823,6 +16882,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "ab6d75b064"
   ],
   "id": "m-a-hossain"
  },
@@ -16849,9 +16911,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "ae6960d4ff"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16859,6 +16918,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ae6960d4ff"
   ],
   "id": "malai-nhim"
  },
@@ -16937,9 +16999,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "ea233f6b46"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -16947,6 +17006,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ea233f6b46"
   ],
   "id": "malyna-suong"
  },
@@ -16973,9 +17035,6 @@
    "rule"
   ],
   "pages": [],
-  "works": [
-   "1a9d80ef42"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -16983,6 +17042,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42"
   ],
   "id": "mardy-un"
  },
@@ -17009,9 +17071,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "2c118c65f3"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -17019,6 +17078,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "2c118c65f3"
   ],
   "id": "mariam-trinita"
  },
@@ -17070,9 +17132,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "b166996fea"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -17081,6 +17140,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "b166996fea"
   ],
   "id": "marina-soun"
  },
@@ -17107,9 +17169,6 @@
    "cityu"
   ],
   "pages": [],
-  "works": [
-   "e7e2953ea6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17117,6 +17176,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "e7e2953ea6"
   ],
   "id": "maryjane-y-oghogho"
  },
@@ -17151,9 +17213,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "985c25322b"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp"
@@ -17161,6 +17220,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "985c25322b"
   ],
   "id": "meirambek-zhaparov"
  },
@@ -17190,9 +17252,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "08770ce0ec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17200,6 +17259,9 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "08770ce0ec"
   ],
   "id": "miliya-thyl"
  },
@@ -17226,9 +17288,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17236,6 +17295,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "381ed47030"
   ],
   "id": "mina-pich"
  },
@@ -17270,9 +17332,6 @@
    "camed"
   ],
   "pages": [],
-  "works": [
-   "cb51e8e860"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17280,6 +17339,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "cb51e8e860"
   ],
   "id": "mong-mara"
  },
@@ -17304,9 +17366,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "9af7cf2bd5"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -17315,6 +17374,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "9af7cf2bd5"
   ],
   "id": "monyrath-buntoun"
  },
@@ -17341,9 +17403,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "12f80f378a"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17351,6 +17410,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "12f80f378a"
   ],
   "id": "muy-sengly"
  },
@@ -17423,9 +17485,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "a3d30e1176"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17433,6 +17492,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "a3d30e1176"
   ],
   "id": "narith-saum"
  },
@@ -17466,9 +17528,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "491185cc41"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17476,6 +17535,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "491185cc41"
   ],
   "id": "nayheak-khun"
  },
@@ -17502,9 +17564,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "03782387c8"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp"
@@ -17512,6 +17571,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "03782387c8"
   ],
   "id": "neugon-semogu"
  },
@@ -17538,9 +17600,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "1f323a27b6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17548,6 +17607,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1f323a27b6"
   ],
   "id": "ngeth-rithea"
  },
@@ -17574,9 +17636,6 @@
    "csuk"
   ],
   "pages": [],
-  "works": [
-   "340daf20b3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17584,6 +17643,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "340daf20b3"
   ],
   "id": "ngorntheng-thol"
  },
@@ -17610,9 +17672,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "8426bad82d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17620,6 +17679,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "8426bad82d"
   ],
   "id": "nita-chek"
  },
@@ -17644,9 +17706,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "6a73ca26af"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17654,6 +17713,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "6a73ca26af"
   ],
   "id": "noha-elfliky"
  },
@@ -17680,9 +17742,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "16bd0b01a1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17690,6 +17749,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "16bd0b01a1"
   ],
   "id": "nop-phorn-nara"
  },
@@ -17716,9 +17778,6 @@
    "rua"
   ],
   "pages": [],
-  "works": [
-   "4a8e7db6ac"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17726,6 +17785,9 @@
   "years": [
    2021,
    2021
+  ],
+  "works": [
+   "4a8e7db6ac"
   ],
   "id": "ok-savin"
  },
@@ -17752,9 +17814,6 @@
    "cityu"
   ],
   "pages": [],
-  "works": [
-   "e7e2953ea6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17762,6 +17821,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "e7e2953ea6"
   ],
   "id": "osazuwa-m-christopher"
  },
@@ -17788,9 +17850,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "5057030f7e"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -17799,6 +17858,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "5057030f7e"
   ],
   "id": "oudom-bol"
  },
@@ -17840,9 +17902,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "985a449639"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -17850,6 +17909,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "985a449639"
   ],
   "id": "ouk-khean"
  },
@@ -17876,9 +17938,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -17887,6 +17946,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "panha-lim"
  },
@@ -17913,9 +17975,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "5e493353e0"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17923,6 +17982,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "5e493353e0"
   ],
   "id": "pham-quangu-donga"
  },
@@ -17949,9 +18011,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "066e9ec179"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17959,6 +18018,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "066e9ec179"
   ],
   "id": "phannet-hor"
  },
@@ -17985,9 +18047,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "cf72a28631"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -17995,6 +18054,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "cf72a28631"
   ],
   "id": "phannet-pov"
  },
@@ -18021,9 +18083,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "6450dd1924"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -18031,6 +18090,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6450dd1924"
   ],
   "id": "pheakdey-nguonphan"
  },
@@ -18065,9 +18127,6 @@
    "rule"
   ],
   "pages": [],
-  "works": [
-   "38cfd5d35e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18075,6 +18134,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "38cfd5d35e"
   ],
   "id": "phearak-pok"
  },
@@ -18101,9 +18163,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "ec3df00541"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18111,6 +18170,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ec3df00541"
   ],
   "id": "phearun-ol"
  },
@@ -18145,9 +18207,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "066e9ec179"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18156,7 +18215,15 @@
    2024,
    2024
   ],
-  "id": "phichhang-ou"
+  "works": [
+   "066e9ec179"
+  ],
+  "id": "phichhang-ou",
+  "elsewhere": [
+   "cdfd141808",
+   "909e01da78",
+   "35049a6906"
+  ]
  },
  {
   "name": "Philippe Lalanda",
@@ -18181,9 +18248,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "cde58e277d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18191,6 +18255,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "cde58e277d"
   ],
   "id": "philippe-lalanda"
  },
@@ -18217,9 +18284,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "5730bcf69f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18227,6 +18291,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "5730bcf69f"
   ],
   "id": "phinavuth-chhay"
  },
@@ -18253,9 +18320,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "ae6960d4ff"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18263,6 +18327,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ae6960d4ff"
   ],
   "id": "phirum-leng"
  },
@@ -18289,9 +18356,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "98bb1b0efb"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18299,6 +18363,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "98bb1b0efb"
   ],
   "id": "phorn-phian"
  },
@@ -18325,9 +18392,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "87ac24c776"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18335,6 +18399,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "87ac24c776"
   ],
   "id": "phuong-dong"
  },
@@ -18369,9 +18436,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "d6f7d7aef5"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18379,6 +18443,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "d6f7d7aef5"
   ],
   "id": "phyrum-vor"
  },
@@ -18405,9 +18472,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "0b14ceae44"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18415,6 +18479,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "0b14ceae44"
   ],
   "id": "pichkhemara-morn"
  },
@@ -18447,9 +18514,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "492904e2f8"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18457,6 +18521,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "492904e2f8"
   ],
   "id": "pidor-ngin"
  },
@@ -18564,9 +18631,6 @@
    "norton"
   ],
   "pages": [],
-  "works": [
-   "9a60c65cb3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18574,6 +18638,9 @@
   "years": [
    2020,
    2020
+  ],
+  "works": [
+   "9a60c65cb3"
   ],
   "id": "pisal-nov"
  },
@@ -18600,9 +18667,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "5730bcf69f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18610,6 +18674,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "5730bcf69f"
   ],
   "id": "piseth-soeng"
  },
@@ -18634,9 +18701,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "12f80f378a"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18644,6 +18708,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "12f80f378a"
   ],
   "id": "piseth-sok"
  },
@@ -18668,9 +18735,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "08770ce0ec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18678,6 +18742,9 @@
   "years": [
    2018,
    2018
+  ],
+  "works": [
+   "08770ce0ec"
   ],
   "id": "pisey-tan"
  },
@@ -18712,9 +18779,6 @@
    "csuk"
   ],
   "pages": [],
-  "works": [
-   "340daf20b3"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18722,6 +18786,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "340daf20b3"
   ],
   "id": "pisith-chin"
  },
@@ -18746,9 +18813,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "8b52e2faa6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18756,6 +18820,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8b52e2faa6"
   ],
   "id": "poeung-kuong"
  },
@@ -18782,9 +18849,6 @@
    "btec"
   ],
   "pages": [],
-  "works": [
-   "98bb1b0efb"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18792,6 +18856,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "98bb1b0efb"
   ],
   "id": "por-sovattha"
  },
@@ -18818,9 +18885,6 @@
    "beltei"
   ],
   "pages": [],
-  "works": [
-   "ba340f1e10"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18828,6 +18892,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ba340f1e10"
   ],
   "id": "por-vutha"
  },
@@ -18862,9 +18929,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "381ed47030"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -18872,6 +18936,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "381ed47030"
   ],
   "id": "ry-hour"
  },
@@ -18898,9 +18965,6 @@
    "norton"
   ],
   "pages": [],
-  "works": [
-   "c91264c643"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -18908,6 +18972,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "c91264c643"
   ],
   "id": "rachel-mice"
  },
@@ -18934,9 +19001,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "a0c0bc5cfb"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp"
@@ -18944,6 +19008,9 @@
   "years": [
    2016,
    2016
+  ],
+  "works": [
+   "a0c0bc5cfb"
   ],
   "id": "rapid-sun"
  },
@@ -18995,9 +19062,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "82f06ff8ea"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -19005,6 +19069,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "82f06ff8ea"
   ],
   "id": "ratnak-sok"
  },
@@ -19039,9 +19106,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "311c2bc450"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -19049,6 +19113,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "311c2bc450"
   ],
   "id": "reatrey-pich"
  },
@@ -19075,9 +19142,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "406e5ab829"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -19085,6 +19149,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "406e5ab829"
   ],
   "id": "rithrolendo-ouk"
  },
@@ -19131,9 +19198,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "e88f3925fd"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -19141,6 +19205,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "e88f3925fd"
   ],
   "id": "rotanakkosal-chhun"
  },
@@ -19187,9 +19254,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "3cdc1209fd"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -19197,6 +19261,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "3cdc1209fd"
   ],
   "id": "rothny-mom"
  },
@@ -19223,9 +19290,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "eb08cff2d3"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -19233,6 +19297,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "eb08cff2d3"
   ],
   "id": "s-tam"
  },
@@ -19360,9 +19427,6 @@
    "psbu"
   ],
   "pages": [],
-  "works": [
-   "26b1d54ad0"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19370,6 +19434,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "26b1d54ad0"
   ],
   "id": "saban"
  },
@@ -19470,9 +19537,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "362368624d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -19481,7 +19545,44 @@
    2025,
    2025
   ],
+  "works": [
+   "362368624d"
+  ],
   "id": "sam-ang-keo"
+ },
+ {
+  "name": "Sam Onn Pich",
+  "orcid": "0009-0004-4994-8123",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "other-kh",
+    "start": 2026,
+    "url": "https://doi.org/10.29333/jdet/20107"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "other-kh",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "works": [
+   "949d27e8d1"
+  ],
+  "id": "sam-onn-pich"
  },
  {
   "name": "Sam Un Eng",
@@ -19504,9 +19605,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "d8c6fa38a8"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19514,6 +19612,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "d8c6fa38a8"
   ],
   "id": "sam-un-eng"
  },
@@ -19540,9 +19641,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "492904e2f8"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19550,6 +19648,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "492904e2f8"
   ],
   "id": "sambath-khen"
  },
@@ -19583,9 +19684,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "92f1ae49f6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -19593,6 +19691,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "92f1ae49f6"
   ],
   "id": "samboeun-hean"
  },
@@ -19625,9 +19726,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "3392832e10"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19635,6 +19733,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "3392832e10"
   ],
   "id": "samnang-long"
  },
@@ -19661,9 +19762,6 @@
    "psbu"
   ],
   "pages": [],
-  "works": [
-   "acae55cf19"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19671,6 +19769,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "acae55cf19"
   ],
   "id": "samphose-prak"
  },
@@ -19739,9 +19840,6 @@
    "bbu"
   ],
   "pages": [],
-  "works": [
-   "0a96df4e48"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19749,6 +19847,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0a96df4e48"
   ],
   "id": "samrach-chhurn"
  },
@@ -19782,9 +19883,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -19793,6 +19891,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "sandrine-nyotue"
  },
@@ -19821,9 +19922,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "b55be8fdbc"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19831,6 +19929,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "b55be8fdbc"
   ],
   "id": "sandro-vento"
  },
@@ -19857,9 +19958,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "ea944c4d80"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19867,6 +19965,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "ea944c4d80"
   ],
   "id": "saran-meas"
  },
@@ -19893,9 +19994,6 @@
    "psbu"
   ],
   "pages": [],
-  "works": [
-   "1a9d80ef42"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -19903,6 +20001,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42"
   ],
   "id": "saravuth-um"
  },
@@ -19964,9 +20065,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -19975,6 +20073,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "saren-sovann"
  },
@@ -20006,9 +20107,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "1f34664456"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -20017,6 +20115,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "1f34664456"
   ],
   "id": "sarom-mok-2"
  },
@@ -20041,9 +20142,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "8b52e2faa6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20051,6 +20149,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8b52e2faa6"
   ],
   "id": "sathiarany-vong"
  },
@@ -20075,9 +20176,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "1a9d80ef42"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20085,6 +20183,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42"
   ],
   "id": "satya-yen"
  },
@@ -20111,9 +20212,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "c97708b2be"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -20121,6 +20219,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "c97708b2be"
   ],
   "id": "sean-sreyka"
  },
@@ -20147,9 +20248,6 @@
    "cdri"
   ],
   "pages": [],
-  "works": [
-   "8380cd8ce1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20157,6 +20255,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8380cd8ce1"
   ],
   "id": "sei-hak-nou"
  },
@@ -20183,9 +20284,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "4a0a8f73f5"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -20194,6 +20292,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4a0a8f73f5"
   ],
   "id": "seihak-ron"
  },
@@ -20229,9 +20330,6 @@
    "bbu"
   ],
   "pages": [],
-  "works": [
-   "98bb1b0efb"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20239,6 +20337,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "98bb1b0efb"
   ],
   "id": "sela-chhen"
  },
@@ -20265,9 +20366,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "e7f24136a4"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp"
@@ -20275,6 +20373,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "e7f24136a4"
   ],
   "id": "sela-songeam"
  },
@@ -20301,9 +20402,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "484dc458fc"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -20311,6 +20409,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "484dc458fc"
   ],
   "id": "sendhil-kumar-k-s"
  },
@@ -20337,9 +20438,6 @@
    "camtech"
   ],
   "pages": [],
-  "works": [
-   "ec65ecb85d"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -20347,6 +20445,9 @@
   "years": [
    2023,
    2023
+  ],
+  "works": [
+   "ec65ecb85d"
   ],
   "id": "seng-kimlong"
  },
@@ -20391,9 +20492,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "3c464c17a7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -20401,6 +20499,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "3c464c17a7"
   ],
   "id": "serey-sok"
  },
@@ -20435,9 +20536,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "716ce351f6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20445,6 +20543,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "716ce351f6"
   ],
   "id": "sereyratana-leng"
  },
@@ -20471,9 +20572,6 @@
    "cdri"
   ],
   "pages": [],
-  "works": [
-   "8380cd8ce1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20481,6 +20579,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8380cd8ce1"
   ],
   "id": "sereyvicheth-chunly"
  },
@@ -20525,9 +20626,6 @@
    "camed"
   ],
   "pages": [],
-  "works": [
-   "ae57f75ecc"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20535,6 +20633,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ae57f75ecc"
   ],
   "id": "shamila-ramjawan"
  },
@@ -20561,9 +20662,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "066e9ec179"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -20571,6 +20669,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "066e9ec179"
   ],
   "id": "sidet-thet"
  },
@@ -20595,9 +20696,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "8b52e2faa6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20605,6 +20703,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8b52e2faa6"
   ],
   "id": "sieng-sokmney"
  },
@@ -20631,9 +20732,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "d2136c8239"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -20641,6 +20739,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "d2136c8239"
   ],
   "id": "siuphing-seun"
  },
@@ -20667,9 +20768,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "d9954c66b7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -20677,6 +20775,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "d9954c66b7"
   ],
   "id": "so-kimlang"
  },
@@ -20703,9 +20804,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "d6f7d7aef5"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20713,6 +20811,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "d6f7d7aef5"
   ],
   "id": "sokha-chan"
  },
@@ -20739,9 +20840,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "6450dd1924"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -20749,6 +20847,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6450dd1924"
   ],
   "id": "sokha-heng"
  },
@@ -20783,9 +20884,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "bbdc4e6e3e"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20793,6 +20891,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "bbdc4e6e3e"
   ],
   "id": "sokha-hoeurn"
  },
@@ -20819,9 +20920,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "58a4fcb017"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -20829,6 +20927,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "58a4fcb017"
   ],
   "id": "sokpheng-ly"
  },
@@ -20863,9 +20964,6 @@
    "cus"
   ],
   "pages": [],
-  "works": [
-   "0a96df4e48"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20873,6 +20971,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0a96df4e48"
   ],
   "id": "sokreth-suon"
  },
@@ -20899,9 +21000,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "9f757b349d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20909,6 +21007,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "9f757b349d"
   ],
   "id": "sokthea-kim"
  },
@@ -20935,9 +21036,6 @@
    "cdri"
   ],
   "pages": [],
-  "works": [
-   "8380cd8ce1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20945,6 +21043,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8380cd8ce1"
   ],
   "id": "sokun-theary-ty"
  },
@@ -20971,9 +21072,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "f423e3eaa6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -20981,6 +21079,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "f423e3eaa6"
   ],
   "id": "sokunthea-kem"
  },
@@ -21093,9 +21194,6 @@
    "psbu"
   ],
   "pages": [],
-  "works": [
-   "6a49ef3eec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21103,6 +21201,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6a49ef3eec"
   ],
   "id": "somara-sun"
  },
@@ -21129,9 +21230,6 @@
    "rac"
   ],
   "pages": [],
-  "works": [
-   "6a49ef3eec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21139,6 +21237,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6a49ef3eec"
   ],
   "id": "somuny-som"
  },
@@ -21165,9 +21266,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "d9954c66b7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -21175,6 +21273,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "d9954c66b7"
   ],
   "id": "songeam-kanha"
  },
@@ -21201,9 +21302,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "f86467519a"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -21211,6 +21309,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "f86467519a"
   ],
   "id": "songhieng-oeng"
  },
@@ -21237,9 +21338,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "276c75a738"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -21249,6 +21347,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "276c75a738"
   ],
   "id": "sopanhsorphea-phin"
  },
@@ -21293,9 +21394,6 @@
    "rua"
   ],
   "pages": [],
-  "works": [
-   "68f0ea0320"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -21303,6 +21401,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "68f0ea0320"
   ],
   "id": "sophak-pok"
  },
@@ -21329,9 +21430,6 @@
    "aub"
   ],
   "pages": [],
-  "works": [
-   "4434130b53"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml",
@@ -21340,6 +21438,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4434130b53"
   ],
   "id": "sophanidate-toem"
  },
@@ -21448,9 +21549,6 @@
    "cus"
   ],
   "pages": [],
-  "works": [
-   "6939bbe623"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21458,6 +21556,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6939bbe623"
   ],
   "id": "sophanna-kang"
  },
@@ -21537,9 +21638,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -21548,6 +21646,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "sophea-iv"
  },
@@ -21597,9 +21698,6 @@
    "uhst"
   ],
   "pages": [],
-  "works": [
-   "d6f7d7aef5"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21607,6 +21705,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "d6f7d7aef5"
   ],
   "id": "sopheak-sam"
  },
@@ -21648,9 +21749,6 @@
    "cdri"
   ],
   "pages": [],
-  "works": [
-   "8380cd8ce1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21658,6 +21756,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8380cd8ce1"
   ],
   "id": "sopheak-song"
  },
@@ -21684,9 +21785,6 @@
    "ppiedu"
   ],
   "pages": [],
-  "works": [
-   "836766e1e5"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21694,6 +21792,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "836766e1e5"
   ],
   "id": "soth-chea"
  },
@@ -21735,9 +21836,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "33ae32fcec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -21745,6 +21843,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "33ae32fcec"
   ],
   "id": "sothea-kok"
  },
@@ -21769,9 +21870,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "1a9d80ef42"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21779,6 +21877,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "1a9d80ef42"
   ],
   "id": "sothea-lim"
  },
@@ -21805,9 +21906,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "406e5ab829"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -21815,6 +21913,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "406e5ab829"
   ],
   "id": "sothea-seng"
  },
@@ -21847,9 +21948,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "7ac8eb125f"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21857,6 +21955,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "7ac8eb125f"
   ],
   "id": "sotheara-heng"
  },
@@ -21883,9 +21984,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "6f296546e9"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -21893,6 +21991,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "6f296546e9"
   ],
   "id": "sothun-darachhat"
  },
@@ -21919,9 +22020,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "d4fee659e7"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision"
@@ -21929,6 +22027,9 @@
   "years": [
    2016,
    2016
+  ],
+  "works": [
+   "d4fee659e7"
   ],
   "id": "sovann-chen",
   "elsewhere": [
@@ -21958,9 +22059,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "d31be947fc"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -21968,6 +22066,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "d31be947fc"
   ],
   "id": "sovann-en",
   "elsewhere": [
@@ -21995,9 +22096,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "33ae32fcec"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22005,6 +22103,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "33ae32fcec"
   ],
   "id": "sovann-prey"
  },
@@ -22031,9 +22132,6 @@
    "ume"
   ],
   "pages": [],
-  "works": [
-   "98c26ef65c"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22041,6 +22139,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "98c26ef65c"
   ],
   "id": "sovann-thai"
  },
@@ -22065,9 +22166,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "193ae56edd"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22075,6 +22173,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "193ae56edd"
   ],
   "id": "sovannara-thay"
  },
@@ -22109,9 +22210,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "f423e3eaa6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22119,6 +22217,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "f423e3eaa6"
   ],
   "id": "sovannra-yim"
  },
@@ -22145,9 +22246,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -22156,6 +22254,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "sowath-ly"
  },
@@ -22190,9 +22291,6 @@
    "cdri"
   ],
   "pages": [],
-  "works": [
-   "8380cd8ce1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22200,6 +22298,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "8380cd8ce1"
   ],
   "id": "sreynoch-sak"
  },
@@ -22240,9 +22341,6 @@
    "up"
   ],
   "pages": [],
-  "works": [
-   "f423e3eaa6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22250,6 +22348,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "f423e3eaa6"
   ],
   "id": "sreypeov-tun"
  },
@@ -22276,9 +22377,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "4e58e6e9b9"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22286,6 +22384,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "4e58e6e9b9"
   ],
   "id": "sreyvi-uann"
  },
@@ -22312,9 +22413,6 @@
    "npic"
   ],
   "pages": [],
-  "works": [
-   "bed78cb4a1"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22322,6 +22420,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "bed78cb4a1"
   ],
   "id": "sros-nhek"
  },
@@ -22348,9 +22449,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "276c75a738"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -22360,6 +22458,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "276c75a738"
   ],
   "id": "sumethisal-kith"
  },
@@ -22386,9 +22487,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "d9954c66b7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22396,6 +22494,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "d9954c66b7"
   ],
   "id": "sun-sokseka"
  },
@@ -22474,9 +22575,6 @@
    "bbu"
   ],
   "pages": [],
-  "works": [
-   "7166cef341"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22484,6 +22582,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "7166cef341"
   ],
   "id": "tapas-r-dash"
  },
@@ -22508,9 +22609,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "193ae56edd"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22518,6 +22616,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "193ae56edd"
   ],
   "id": "te-vantha"
  },
@@ -22544,9 +22645,6 @@
    "cadt"
   ],
   "pages": [],
-  "works": [
-   "d9954c66b7"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22554,6 +22652,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "d9954c66b7"
   ],
   "id": "teang-laksey"
  },
@@ -22586,9 +22687,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -22597,6 +22695,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "tephanie-sieng"
  },
@@ -22623,9 +22724,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "92f1ae49f6"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22633,6 +22731,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "92f1ae49f6"
   ],
   "id": "tepmony-sim"
  },
@@ -22659,9 +22760,6 @@
    "pasteur"
   ],
   "pages": [],
-  "works": [
-   "62cdffbc9c"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -22670,6 +22768,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "62cdffbc9c"
   ],
   "id": "tepy-sokun-chriv"
  },
@@ -22696,9 +22797,6 @@
    "iu"
   ],
   "pages": [],
-  "works": [
-   "9c30795dee"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22707,10 +22805,15 @@
    2025,
    2025
   ],
+  "works": [
+   "9c30795dee"
+  ],
   "id": "thirayu-meererksom",
   "elsewhere": [
    "accd126400",
-   "edb443713e"
+   "edb443713e",
+   "3f85ca24d1",
+   "a1a5b897aa"
   ]
  },
  {
@@ -22743,9 +22846,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "5bc8ff6714"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22753,6 +22853,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "5bc8ff6714"
   ],
   "id": "thura-peou"
  },
@@ -22779,9 +22882,6 @@
    "nubb"
   ],
   "pages": [],
-  "works": [
-   "c9a7c53dd6"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -22790,6 +22890,9 @@
   "years": [
    2021,
    2021
+  ],
+  "works": [
+   "c9a7c53dd6"
   ],
   "id": "titya-eng"
  },
@@ -22816,9 +22919,6 @@
    "itc"
   ],
   "pages": [],
-  "works": [
-   "d55fcb3a1d"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22826,6 +22926,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "d55fcb3a1d"
   ],
   "id": "ty-sok"
  },
@@ -22852,9 +22955,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "033a6f74c7"
-  ],
   "khmer_works": 0,
   "areas": [
    "nlp",
@@ -22863,6 +22963,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "033a6f74c7"
   ],
   "id": "vathanak-seng"
  },
@@ -22889,9 +22992,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "066e9ec179"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22899,6 +22999,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "066e9ec179"
   ],
   "id": "venviv-soem"
  },
@@ -22923,9 +23026,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "bcf4b27097"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -22933,6 +23033,9 @@
   "years": [
    2024,
    2024
+  ],
+  "works": [
+   "bcf4b27097"
   ],
   "id": "vicheka-rith"
  },
@@ -22965,9 +23068,6 @@
    "paragon"
   ],
   "pages": [],
-  "works": [
-   "dfa5b12e8c"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -22975,6 +23075,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "dfa5b12e8c"
   ],
   "id": "vinchhay-sea"
  },
@@ -23013,9 +23116,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "0e52f89e70"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -23023,6 +23123,9 @@
   "years": [
    2022,
    2022
+  ],
+  "works": [
+   "0e52f89e70"
   ],
   "id": "virak-khieu"
  },
@@ -23049,9 +23152,6 @@
    "uc"
   ],
   "pages": [],
-  "works": [
-   "c2aa38acdb"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -23059,6 +23159,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "c2aa38acdb"
   ],
   "id": "visalboth-pok"
  },
@@ -23120,9 +23223,6 @@
    "cus"
   ],
   "pages": [],
-  "works": [
-   "0a96df4e48"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -23130,6 +23230,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "0a96df4e48"
   ],
   "id": "vuthy-lonh"
  },
@@ -23156,9 +23259,6 @@
    "rupp"
   ],
   "pages": [],
-  "works": [
-   "1d87a20af8"
-  ],
   "khmer_works": 0,
   "areas": [
    "vision",
@@ -23167,6 +23267,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "1d87a20af8"
   ],
   "id": "vysal-vothy"
  },
@@ -23191,9 +23294,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "ced1919392"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -23201,6 +23301,9 @@
   "years": [
    2026,
    2026
+  ],
+  "works": [
+   "ced1919392"
   ],
   "id": "yem-dalene"
  },
@@ -23225,9 +23328,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "c2f0cbd370"
-  ],
   "khmer_works": 0,
   "areas": [
    "ai"
@@ -23235,6 +23335,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "c2f0cbd370"
   ],
   "id": "yun-darith"
  },
@@ -23259,9 +23362,6 @@
   "group": "cambodia",
   "kh": [],
   "pages": [],
-  "works": [
-   "2d5657bca8"
-  ],
   "khmer_works": 0,
   "areas": [
    "ml"
@@ -23269,6 +23369,9 @@
   "years": [
    2025,
    2025
+  ],
+  "works": [
+   "2d5657bca8"
   ],
   "id": "item-d57c55"
  }

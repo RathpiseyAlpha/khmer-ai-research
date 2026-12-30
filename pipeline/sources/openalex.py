@@ -78,13 +78,14 @@ def fetch(client) -> list[dict]:
     return [r for r in seen.values() if r]
 
 
-def _by_author(client, field: str, ids: list[str]) -> list[dict]:
+def _by_author(client, field: str, ids: list[str], about: tuple[str, ...] = ("primary_topic.field.id:17|22|18|26",)) -> list[dict]:
     found: dict[str, dict | None] = {}
     for start in range(0, len(ids), 40):
         batch = "|".join(sorted(ids)[start:start + 40])
-        for item in _pages(client, f"authorships.author.{field}:{batch},primary_topic.field.id:17|22|18|26", limit=8):
-            if item["id"] not in found:
-                found[item["id"]] = to_record(item)
+        for topic in about:
+            for item in _pages(client, f"authorships.author.{field}:{batch},{topic}", limit=8):
+                if item["id"] not in found:
+                    found[item["id"]] = to_record(item)
     return [r for r in found.values() if r]
 
 
@@ -99,4 +100,5 @@ def fetch_authors(client, numbers: list[str]) -> list[dict]:
     It reaches people without an ORCID. The number sometimes covers two people of
     one name, so the build asks for proof (people.proven) before it shows a work.
     """
-    return _by_author(client, "id", numbers)
+    # The second search finds AI papers that OpenAlex files under medicine, farming and other subjects.
+    return _by_author(client, "id", numbers, ("primary_topic.field.id:17|22|18|26", f"title_and_abstract.search:{AI_WORDS}"))

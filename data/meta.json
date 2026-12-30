@@ -1,80 +1,80 @@
 {
- "built": "2026-12-30",
+ "built": "2026-12-31",
  "started": "2026-12-30",
  "sources": {
   "arxiv": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 45,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "cinii": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 2,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "github": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 25,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "hal": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 59,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "huggingface": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 162,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "openaire": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 14,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "openalex": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 750,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "openalex_authors": {
-   "checked": "2026-12-30T16:56Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
-   "count": 849,
-   "updated": "2026-12-30T16:56Z"
+   "count": 1098,
+   "updated": "2026-12-30T17:04Z"
   },
   "openalex_people": {
-   "checked": "2026-12-30T16:56Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 361,
-   "updated": "2026-12-30T16:56Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "orcid": {
-   "checked": "2026-12-30T16:56Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 439,
-   "updated": "2026-12-30T16:56Z"
+   "updated": "2026-12-30T17:04Z"
   },
   "theses_fr": {
-   "checked": "2026-12-30T16:55Z",
+   "checked": "2026-12-30T17:04Z",
    "ok": true,
    "count": 11,
-   "updated": "2026-12-30T16:55Z"
+   "updated": "2026-12-30T17:04Z"
   }
  },
  "counts": {
-  "works": 618,
-  "elsewhere": 91,
+  "works": 636,
+  "elsewhere": 104,
   "khmer": 211,
-  "theses": 30,
-  "people": 503,
+  "theses": 32,
+  "people": 504,
   "abroad": 29,
   "institutions": 44
  }

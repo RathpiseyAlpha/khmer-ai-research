@@ -25,6 +25,9 @@ def check(outputs: dict, data: Path) -> list[str]:
     problems += [f"expected work is missing: {t}" for t in rules["works_present"] if title_key(t) not in titles]
     problems += [f"work must not be listed: {t}" for t in rules["works_absent"] if title_key(t) in titles]
 
+    other_titles = " ".join(title_key(w["title"]) for w in outputs["elsewhere"])
+    problems += [f"expected paper is missing on its author's page: {t}" for t in rules["elsewhere_present"] if title_key(t) not in other_titles]
+
     ids = [w["id"] for w in works]
     if len(ids) != len(set(ids)):
         problems.append("two works share an id")

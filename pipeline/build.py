@@ -178,19 +178,28 @@ def run() -> int:
                 w["basis"] = "person"
     kept = {i for i, w in enumerate(works) if w["basis"] and w.get("year") and w["kind"] != "dataset"}
 
-    chosen = []
+    # The rest of each person's AI papers, with proof. Not for people outside, whose other work is no concern of this index.
+    rest = []
     for (group, person), more in zip(people, further):
-        mine = sorted({n["work"] for n in group["mentions"]} & kept, key=lambda i: works[i].get("date") or "", reverse=True)
+        known = {n["work"] for n in group["mentions"]} & kept
+        found = proven(group, known, works, more, profiles.get(group["orcid"], {}), notes.get(group["key"], {})) if known and person["linked"] and not notes.get(group["key"], {}).get("hide") else set()
+        rest.append({i for i in found if works[i].get("year") and works[i]["kind"] != "dataset" and not _uploaded(works[i])})
+    for (_, person), found in zip(people, rest):        # the rule for ORCID records holds for these as well
+        window = _qualifies(person)
+        for i in found - kept if window else ():
+            if works[i]["year"] >= window["from"]:
+                works[i]["basis"] = "person"
+                kept.add(i)
+
+    chosen = []
+    for (group, person), more, found in zip(people, further, rest):
+        mine = sorted(({n["work"] for n in group["mentions"]} | found) & kept, key=lambda i: works[i].get("date") or "", reverse=True)
         about_khmer = sum(works[i]["khmer"] for i in mine)
         if not mine or notes.get(group["key"], {}).get("hide") or not (person["linked"] or about_khmer >= 2):
             continue
         person["_mine"] = mine
-        person["works"] = [works[i]["key"] for i in mine]
-        # The rest of their AI papers, written elsewhere or before: on their own page only, counted nowhere.
-        # Not for people outside, whose other work is no concern of this index, and no essays from upload sites.
-        rest = proven(group, set(mine), works, more, profiles.get(group["orcid"], {}), notes.get(group["key"], {})) if person["linked"] else set()
-        person["_other"] = sorted((i for i in rest - kept if works[i].get("year") and works[i]["kind"] != "dataset"
-                                   and not _uploaded(works[i])), key=lambda i: works[i].get("date") or "", reverse=True)
+        # What does not belong in the index is shown on their own page only, and counted nowhere.
+        person["_other"] = sorted(found - kept, key=lambda i: works[i].get("date") or "", reverse=True)
         # Somebody who signed one paper here in passing keeps that paper, and no more is added.
         if all(e["type"] == "paper" for e in person["evidence"]) and visited([works[i].get("date") or "" for i in mine], [works[i].get("date") or "" for i in person["_other"]]):
             person["_other"] = []
@@ -201,7 +210,9 @@ def run() -> int:
         person["years"] = [min(works[i]["year"] for i in mine), max(works[i]["year"] for i in mine)]
         chosen.append(person)
     elsewhere = {i for p in chosen for i in p["_other"]}
-    _keep_ids([works[i] for i in sorted(elsewhere) if i >= start], history["works"], today, taken)
+    _keep_ids([works[i] for i in sorted(elsewhere | kept) if i >= start], history["works"], today, taken)
+    for person in chosen:
+        person["works"] = [works[i]["key"] for i in person["_mine"]]
     chosen.sort(key=lambda p: (-p["khmer_works"], -len(p["works"]), p["name"]))
     assign_slugs(chosen, history["people"])
     for person in chosen:

@@ -535,6 +535,38 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "949d27e8d1",
+  "title": "Exploring students’ perceptions on the use of ChatGPT for English-speaking skills development: Insights from a Cambodian urban high school",
+  "year": 2026,
+  "date": "2026-12-14",
+  "kind": "article",
+  "venue": "Journal of Digital Educational Technology",
+  "areas": [
+   "ai"
+  ],
+  "basis": "affiliation",
+  "authors": [
+   {
+    "name": "Sam Onn Pich",
+    "person": "sam-onn-pich"
+   },
+   {
+    "name": "Sarin Sok",
+    "person": "sarin-sok",
+    "kh": [
+     "ute"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.29333/jdet/20107",
+  "doi": "10.29333/jdet/20107",
+  "pdf": "https://www.jdet.net/download/exploring-students-perceptions-on-the-use-of-chatgpt-for-english-speaking-skills-development-20107.pdf",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "c2aa38acdb",
   "title": "Artificial Intelligence in English Language Learning: Applications, Learning Outcomes, and Pedagogical Considerations",
   "year": 2026,
@@ -2972,6 +3004,31 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "15212a3b0a",
+  "title": "The Dual-Edged Sword of Generative AI in Cambodian Higher Education: Modeling the Influence of Perceived Benefits and Risks on Strategic Writing Outcomes",
+  "year": 2026,
+  "date": "2026-10-05",
+  "kind": "article",
+  "venue": "Open Praxis",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Mengkorn Pum",
+    "person": "mengkorn-pum"
+   }
+  ],
+  "url": "https://doi.org/10.55982/openpraxis.18.4.1084",
+  "doi": "10.55982/openpraxis.18.4.1084",
+  "pdf": "https://openpraxis.org/articles/1084/files/6ac37b0c564be.pdf",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "69480ebd7e",
@@ -7774,6 +7831,59 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "07fc5f7ebf",
+  "title": "The Algorithmic Researcher: AI, Reflexivity, and the Future of Qualitative Methodology",
+  "year": 2026,
+  "date": "2026-05-28",
+  "kind": "chapter",
+  "venue": "Advances in computational intelligence and robotics book series",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sovanna Huot",
+    "person": "sovanna-huot",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Seyha Kun",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Sovanna Loch",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Chheangkhy Hok",
+    "person": "chheangkhy-hok",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Kimyut Phin",
+    "person": "kimyut-phin",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.4018/979-8-3373-7640-0.ch004",
+  "doi": "10.4018/979-8-3373-7640-0.ch004",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "a3d60b014d",
   "title": "Graphology-Driven Sentiment and Character Analysis Based on Ensemble Deep Learning Algorithms",
   "year": 2026,
@@ -12287,6 +12397,41 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "fc7bb715b3",
+  "title": "Educating in the Age of AI: Preparing Cambodian Teachers and Students for an AI-Augmented Learning Future",
+  "year": 2025,
+  "date": "2025-12-30",
+  "kind": "article",
+  "venue": "Journal of Educational Technology and E-Learning Innovations",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sovanna Huot",
+    "person": "sovanna-huot",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Sovanna Loch",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.54536/jeteli.v1i2.5170",
+  "doi": "10.54536/jeteli.v1i2.5170",
+  "pdf": "https://journals.e-palli.com/home/index.php/jeteli/article/download/5170/2967",
+  "cited": 23,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "00da86916f",
   "title": "Optimization of Software Effort Estimation Using Hybrid Consistent Fuzzy Preference Relation and Least Squares Support Vector Machine",
   "year": 2025,
@@ -12417,6 +12562,32 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "4e40008b6a",
+  "title": "The Paradox of Augmentation and Erosion: Navigating Utility, Critical Agency, and TrustDeficit in AI Writing Tools among CambodianEnglish Major Undergraduates",
+  "year": 2025,
+  "date": "2025-12-19",
+  "kind": "article",
+  "venue": "Interdisciplinary Educational Technology",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Mengkorn Pum",
+    "person": "mengkorn-pum"
+   }
+  ],
+  "url": "https://doi.org/10.71176/interedtech/17573",
+  "doi": "10.71176/interedtech/17573",
+  "pdf": "https://interedtech.com/download/the-paradox-of-augmentation-and-erosion-navigating-utility-critical-agency-and-trustdeficit-in-ai-17573.pdf",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "f21b6e9e0a",
@@ -12811,6 +12982,38 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "df5a0f6e68",
+  "title": "Shaping Tomorrow: A Conceptual Framework for Integrating AI and Digital Literacy into Cambodian High School Education",
+  "year": 2025,
+  "date": "2025-12-09",
+  "kind": "article",
+  "venue": "Journal of Social and Educational Research",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sovanna Loch"
+   },
+   {
+    "name": "Sovanna Huot",
+    "person": "sovanna-huot",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.5281/zenodo.17868436",
+  "doi": "10.5281/zenodo.17868436",
+  "pdf": "https://zenodo.org/records/17868437/files/Loch%20&%20Huot2025.pdf",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "97607b7ae5",
@@ -13249,6 +13452,34 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "7263d8f677",
+  "title": "Digital Diplomacy in Cambodia: Embracing Artificial Intelligence for Strategic Engagement and National Development",
+  "year": 2025,
+  "date": "2025-11-20",
+  "kind": "chapter",
+  "venue": "Advances in computational intelligence and robotics book series",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sovanna Huot",
+    "person": "sovanna-huot",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.4018/979-8-3373-4937-4.ch013",
+  "doi": "10.4018/979-8-3373-4937-4.ch013",
+  "cited": 20,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "8ad466bee8",
@@ -14316,6 +14547,38 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "c2cb3f38ba",
+  "title": "Examining Graduate Students' Experiences in Using Generative AI for Academic Writing: Insights from Cambodian Higher Education",
+  "year": 2025,
+  "date": "2025-10-10",
+  "kind": "chapter",
+  "venue": "CRC Press eBooks",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sarin Sok",
+    "person": "sarin-sok"
+   },
+   {
+    "name": "Kimkong Heng",
+    "person": "kimkong-heng"
+   },
+   {
+    "name": "Koemhong Sol"
+   }
+  ],
+  "url": "https://doi.org/10.1201/9781003567257-10",
+  "doi": "10.1201/9781003567257-10",
+  "cited": 8,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "3cdc1209fd",
@@ -15580,6 +15843,72 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "22d8041670",
+  "title": "From rote to reflective: Integrating ChatGPT to transform learning outcomes in Cambodian education",
+  "year": 2025,
+  "date": "2025-07-02",
+  "kind": "article",
+  "venue": "International Journal of Language and Literary Studies",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sovanna Huot",
+    "person": "sovanna-huot",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Sovanna Loch",
+    "abroad": [
+     "IN"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.36892/ijlls.v7i4.2188",
+  "doi": "10.36892/ijlls.v7i4.2188",
+  "pdf": "https://ijlls.org/index.php/ijlls/article/download/2188/929",
+  "cited": 12,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "cd3ea23da6",
+  "title": "Artificial Intelligence (AI) Literacy: A Necessity in Modern Language Education",
+  "year": 2025,
+  "date": "2025-07-01",
+  "kind": "article",
+  "venue": "STARS (University of Central Florida)",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Samarnh Pang"
+   },
+   {
+    "name": "Engheang Nol",
+    "person": "engheang-nol"
+   },
+   {
+    "name": "Kimkong Heng",
+    "person": "kimkong-heng"
+   }
+  ],
+  "url": "https://stars.library.ucf.edu/jele/vol17/iss1/8",
+  "cited": 10,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "af949c5bb1",
   "title": "Neural network-guided optimization of dynamic systems for aerospace parameter estimation",
   "year": 2025,
@@ -16616,6 +16945,92 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "8e193df5d7",
+  "title": "Development of artificial neural network model for predicting the rapid maxillary expansion technique in children with cleft lip and palate",
+  "year": 2025,
+  "date": "2025-04-15",
+  "kind": "article",
+  "venue": "Frontiers in Dental Medicine",
+  "areas": [
+   "ml"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Mohamed Zahoor Ul Huqh",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Johari Yap Abdullah",
+    "abroad": [
+     "IN",
+     "MY"
+    ]
+   },
+   {
+    "name": "Adam Husein",
+    "abroad": [
+     "AE",
+     "MY"
+    ]
+   },
+   {
+    "name": "Matheel AL-Rawas",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Wan Muhamad Amir W Ahmad",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Nafij Bin Jamayet",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Mohammad Khursheed Alam",
+    "abroad": [
+     "SA"
+    ]
+   },
+   {
+    "name": "Mohd Rosli Bin Yahya",
+    "abroad": [
+     "MY"
+    ]
+   },
+   {
+    "name": "Siddharthan Selvaraj",
+    "person": "siddharthan-selvaraj",
+    "abroad": [
+     "IN"
+    ]
+   },
+   {
+    "name": "Abedelmalek Kalefh Tabnjh",
+    "abroad": [
+     "IN",
+     "JO",
+     "SE"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.3389/fdmed.2025.1530372",
+  "doi": "10.3389/fdmed.2025.1530372",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "b166996fea",
   "title": "Improving Diagnostic Accuracy of Brain Tumor MRI Classification Using Generative AI and Deep Learning Techniques",
   "year": 2025,
@@ -16811,6 +17226,40 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "a83e23c2b5",
+  "title": "Cooperative Education for Sustainability: AI in Learning Opportunities, Challenges, and Future Directions",
+  "year": 2025,
+  "date": "2025-03-06",
+  "kind": "chapter",
+  "venue": "Practice, progress, and proficiency in sustainability",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sereyrath Em",
+    "person": "sereyrath-em",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Buratin Khampirat",
+    "abroad": [
+     "TH"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.4018/979-8-3373-1917-9.ch004",
+  "doi": "10.4018/979-8-3373-1917-9.ch004",
+  "cited": 11,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "0a3af5e6a3",
@@ -17331,6 +17780,33 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "c9b861f2f9",
+  "title": "Aggregations of parametrizations and machine learning for gravity wave momentum flux reconstruction",
+  "year": 2025,
+  "date": "2025-01-20",
+  "kind": "conference",
+  "venue": "EGU General Assembly Conference Abstracts",
+  "areas": [
+   "ml"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sothea Has",
+    "person": "sothea-has",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.5194/egusphere-egu24-17446",
+  "doi": "10.5194/egusphere-egu24-17446",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "c936c4f604",
   "title": "Assessing the interdependence of rider fault-status and injury severity in motorcycle rear-end crashes: insights from bivariate probit and XGBoost-SHAP models",
   "year": 2025,
@@ -17732,6 +18208,66 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "4a07d2f507",
+  "title": "Advances in acid mine drainage management through artificial intelligence",
+  "year": 2025,
+  "date": "2025-01-01",
+  "kind": "chapter",
+  "venue": "Elsevier eBooks",
+  "areas": [
+   "ai"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Mokhinabonu Mardonova",
+    "abroad": [
+     "AU"
+    ]
+   },
+   {
+    "name": "Muhammad Kashif Shahid",
+    "person": "muhammad-kashif-shahid",
+    "abroad": [
+     "KR"
+    ]
+   },
+   {
+    "name": "Rouzbeh Abbassi",
+    "abroad": [
+     "AU"
+    ]
+   },
+   {
+    "name": "Jun Wei Lim",
+    "abroad": [
+     "IN",
+     "MY"
+    ]
+   },
+   {
+    "name": "Shukra Raj Paudel",
+    "abroad": [
+     "KR",
+     "NP"
+    ]
+   },
+   {
+    "name": "Bandita Mainali",
+    "abroad": [
+     "AU"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1016/b978-0-443-28911-8.00002-0",
+  "doi": "10.1016/b978-0-443-28911-8.00002-0",
+  "cited": 4,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "08f4fcecbb",
@@ -20090,6 +20626,77 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "6c4f7679a0",
+  "title": "Reconstructing Balloon‐Observed Gravity Wave Momentum Fluxes Using Machine Learning and Input From ERA5",
+  "year": 2024,
+  "date": "2024-04-27",
+  "kind": "article",
+  "venue": "Journal of Geophysical Research Atmospheres",
+  "areas": [
+   "ml"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sothea Has",
+    "person": "sothea-has",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Riwal Plougonven",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Aurélie Fischer",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Raj Rani",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "François Lott",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Albert Hertzog",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Aurélien Podglajen",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Milena Corcos",
+    "abroad": [
+     "US"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1029/2023jd040281",
+  "doi": "10.1029/2023jd040281",
+  "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2023JD040281",
+  "cited": 1,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "a3a20df497",
   "title": "A Conceptual Study on Perception Towards the Implementation of Artificial Intelligence in the Recruitment and Selection Process in MNC Companies",
   "year": 2024,
@@ -22058,6 +22665,56 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "6886409c75",
+  "title": "Traffic Safety Oriented Multi-Intersection Flow Prediction Based on Transformer and CNN",
+  "year": 2023,
+  "date": "2023-02-15",
+  "kind": "article",
+  "venue": "Security and Communication Networks",
+  "areas": [
+   "ml"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Tingting Fu",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Qianwen Yu",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Haksrun Lao",
+    "person": "haksrun-lao"
+   },
+   {
+    "name": "Peng Liu",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Shaohua Wan",
+    "abroad": [
+     "SA"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1155/2023/1363639",
+  "doi": "10.1155/2023/1363639",
+  "pdf": "https://downloads.hindawi.com/journals/scn/2023/1363639.pdf",
+  "cited": 13,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "87ac24c776",
@@ -29305,6 +29962,34 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "b341a4d00e",
+  "title": "On the use of a discriminant approach for handwritten word recognition based on bi-character models",
+  "year": 2013,
+  "date": "2013-11-08",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sophea Prum",
+    "person": "sophea-prum"
+   }
+  ],
+  "url": "https://theses.fr/2013LAROS418",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "La Rochelle Université",
+   "country": "FR"
+  },
+  "sources": [
+   "curated"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "a5e52e9826",
   "title": "Khmer Word Segmentation and Out-of-Vocabulary Words Detection Using Collocation Measurement of Repeated Characters Subsequences",
   "year": 2013,
@@ -29465,6 +30150,34 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "433803191c",
+  "title": "Towards autonomous adaptation of multilingual acoustic models for automatic speech processing",
+  "year": 2011,
+  "date": "2011-06-07",
+  "kind": "thesis",
+  "areas": [
+   "speech"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sethserey Sam",
+    "person": "sethserey-sam"
+   }
+  ],
+  "url": "https://theses.fr/2011GRENM017",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université de Grenoble",
+   "country": "FR"
+  },
+  "sources": [
+   "curated"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "5ed148b91f",

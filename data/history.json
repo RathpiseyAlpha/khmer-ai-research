@@ -12759,6 +12759,350 @@
   "title:False:llmassistedresourceawareweaklysupervisedmultimodalextractionofclimaterisksignalsfromesgdocuments": [
    "97f0ae054a",
    "2026-12-30"
+  ],
+  "curated:https://theses.fr/2011GRENM017": [
+   "433803191c",
+   "2026-12-31"
+  ],
+  "title:True:towardsautonomousadaptationofmultilingualacousticmodelsforautomaticspeechprocessing": [
+   "433803191c",
+   "2026-12-31"
+  ],
+  "curated:https://theses.fr/2013LAROS418": [
+   "b341a4d00e",
+   "2026-12-30"
+  ],
+  "doi:10.29333/jdet/20107": [
+   "949d27e8d1",
+   "2026-12-31"
+  ],
+  "openalex:W7251901315": [
+   "949d27e8d1",
+   "2026-12-31"
+  ],
+  "title:False:exploringstudentsperceptionsontheuseofchatgptforenglishspeakingskillsdevelopmentinsightsfromacambodianurbanhighschool": [
+   "949d27e8d1",
+   "2026-12-31"
+  ],
+  "doi:10.4028/www.scientific.net/amr.230-232.953": [
+   "cdfd141808",
+   "2026-12-31"
+  ],
+  "openalex:W2081008865": [
+   "cdfd141808",
+   "2026-12-31"
+  ],
+  "title:False:applicationsofneuralnetworksinmodelingandforecastingvolatilityofcrudeoilmarketsevidencesfromusandchina": [
+   "cdfd141808",
+   "2026-12-31"
+  ],
+  "doi:10.3389/fphy.2022.786639": [
+   "b16af881a9",
+   "2026-12-31"
+  ],
+  "openalex:W4229000034": [
+   "b16af881a9",
+   "2026-12-31"
+  ],
+  "title:False:machinelearningmethodsappliedtotheglobalmodelingofeventdrivenpitchanglediffusioncoefficientsduringhighspeedstreams": [
+   "b16af881a9",
+   "2026-12-31"
+  ],
+  "doi:10.23919/at-ap-rasc54737.2022.9814235": [
+   "337a186cda",
+   "2026-12-31"
+  ],
+  "openalex:W4284709502": [
+   "337a186cda",
+   "2026-12-31"
+  ],
+  "title:False:exploringpitchanglediffusionduringhighspeedstreamswithneuralnetworks": [
+   "337a186cda",
+   "2026-12-31"
+  ],
+  "doi:10.3390/ijerph191710860": [
+   "d22e78b5af",
+   "2026-12-31"
+  ],
+  "openalex:W4294325389": [
+   "d22e78b5af",
+   "2026-12-31"
+  ],
+  "title:False:clinicalapplicationsofartificialintelligenceandmachinelearninginchildrenwithcleftlipandpalateasystematicreview": [
+   "d22e78b5af",
+   "2026-12-31"
+  ],
+  "doi:10.1155/2023/1363639": [
+   "6886409c75",
+   "2026-12-31"
+  ],
+  "openalex:W4320914874": [
+   "6886409c75",
+   "2026-12-31"
+  ],
+  "title:False:trafficsafetyorientedmultiintersectionflowpredictionbasedontransformerandcnn": [
+   "6886409c75",
+   "2026-12-31"
+  ],
+  "doi:10.30880/ijie.2023.15.03.001": [
+   "3b778a5016",
+   "2026-12-31"
+  ],
+  "openalex:W4386013403": [
+   "3b778a5016",
+   "2026-12-31"
+  ],
+  "title:False:covid19symptomsclusteringandseverityclassificationusingmachinelearningapproach": [
+   "3b778a5016",
+   "2026-12-31"
+  ],
+  "doi:10.4018/979-8-3693-5266-3.ch003": [
+   "afba9b9abc",
+   "2026-12-31"
+  ],
+  "openalex:W4392573271": [
+   "afba9b9abc",
+   "2026-12-31"
+  ],
+  "title:False:applicationsofhighperformancecomputingandaiingreendigitalmarketing": [
+   "afba9b9abc",
+   "2026-12-31"
+  ],
+  "doi:10.1108/978-1-80455-342-820241009": [
+   "e549367a10",
+   "2026-12-31"
+  ],
+  "openalex:W4393980221": [
+   "e549367a10",
+   "2026-12-31"
+  ],
+  "title:False:impactofaionknowledgebasedmarketingastudyofb2bmarkets": [
+   "e549367a10",
+   "2026-12-31"
+  ],
+  "doi:10.1029/2023jd040281": [
+   "6c4f7679a0",
+   "2026-12-31"
+  ],
+  "openalex:W4395703326": [
+   "6c4f7679a0",
+   "2026-12-31"
+  ],
+  "title:False:reconstructingballoonobservedgravitywavemomentumfluxesusingmachinelearningandinputfromera5": [
+   "6c4f7679a0",
+   "2026-12-31"
+  ],
+  "doi:10.1002/jso.27673": [
+   "f6b203f282",
+   "2026-12-31"
+  ],
+  "openalex:W4396694198": [
+   "f6b203f282",
+   "2026-12-31"
+  ],
+  "title:False:predictingresponsetoneoadjuvantchemotherapyforcolorectallivermetastasisusingdeeplearningonprechemotherapycrosssectionali": [
+   "f6b203f282",
+   "2026-12-31"
+  ],
+  "doi:10.1016/b978-0-443-28911-8.00002-0": [
+   "4a07d2f507",
+   "2026-12-31"
+  ],
+  "openalex:W4407021147": [
+   "4a07d2f507",
+   "2026-12-31"
+  ],
+  "title:False:advancesinacidminedrainagemanagementthroughartificialintelligence": [
+   "4a07d2f507",
+   "2026-12-31"
+  ],
+  "doi:10.5194/egusphere-egu24-17446": [
+   "c9b861f2f9",
+   "2026-12-31"
+  ],
+  "openalex:W4392659232": [
+   "c9b861f2f9",
+   "2026-12-31"
+  ],
+  "title:False:aggregationsofparametrizationsandmachinelearningforgravitywavemomentumfluxreconstruction": [
+   "c9b861f2f9",
+   "2026-12-31"
+  ],
+  "doi:10.4018/979-8-3373-1917-9.ch004": [
+   "a83e23c2b5",
+   "2026-12-31"
+  ],
+  "openalex:W4408189411": [
+   "a83e23c2b5",
+   "2026-12-31"
+  ],
+  "title:False:cooperativeeducationforsustainabilityaiinlearningopportunitieschallengesandfuturedirections": [
+   "a83e23c2b5",
+   "2026-12-31"
+  ],
+  "doi:10.3389/fdmed.2025.1530372": [
+   "8e193df5d7",
+   "2026-12-31"
+  ],
+  "openalex:W4409466317": [
+   "8e193df5d7",
+   "2026-12-31"
+  ],
+  "title:False:developmentofartificialneuralnetworkmodelforpredictingtherapidmaxillaryexpansiontechniqueinchildrenwithcleftlipandpalate": [
+   "8e193df5d7",
+   "2026-12-31"
+  ],
+  "doi:10.1007/978-981-96-5650-9_11": [
+   "b0fa452aee",
+   "2026-12-31"
+  ],
+  "openalex:W4411379418": [
+   "b0fa452aee",
+   "2026-12-31"
+  ],
+  "title:False:revolutionizingagricultureharnessinghighperformancecomputingandartificialintelligenceforinnovativefarmingpractices": [
+   "b0fa452aee",
+   "2026-12-31"
+  ],
+  "openalex:W7113565046": [
+   "cd3ea23da6",
+   "2026-12-31"
+  ],
+  "title:False:artificialintelligenceailiteracyanecessityinmodernlanguageeducation": [
+   "cd3ea23da6",
+   "2026-12-31"
+  ],
+  "doi:10.36892/ijlls.v7i4.2188": [
+   "22d8041670",
+   "2026-12-31"
+  ],
+  "openalex:W4411938231": [
+   "22d8041670",
+   "2026-12-31"
+  ],
+  "title:False:fromrotetoreflectiveintegratingchatgpttotransformlearningoutcomesincambodianeducation": [
+   "22d8041670",
+   "2026-12-31"
+  ],
+  "doi:10.1007/s00508-025-02599-3": [
+   "a1a5b897aa",
+   "2026-12-31"
+  ],
+  "openalex:W4413318367": [
+   "a1a5b897aa",
+   "2026-12-31"
+  ],
+  "title:False:balancinginnovationandinterpretationevaluatingartificialintelligenceinadenomadetection": [
+   "a1a5b897aa",
+   "2026-12-31"
+  ],
+  "doi:10.4269/ajtmh.25-0470a": [
+   "3f85ca24d1",
+   "2026-12-31"
+  ],
+  "openalex:W4414655174": [
+   "3f85ca24d1",
+   "2026-12-31"
+  ],
+  "title:False:rethinkingmachinelearningmetricsinschistosomiasiscontroltowardpredictiveequityfieldreadinessandbiologicalforesight": [
+   "3f85ca24d1",
+   "2026-12-31"
+  ],
+  "doi:10.1201/9781003567257-10": [
+   "c2cb3f38ba",
+   "2026-12-31"
+  ],
+  "openalex:W4415022245": [
+   "c2cb3f38ba",
+   "2026-12-31"
+  ],
+  "title:False:examininggraduatestudentsexperiencesinusinggenerativeaiforacademicwritinginsightsfromcambodianhighereducation": [
+   "c2cb3f38ba",
+   "2026-12-31"
+  ],
+  "doi:10.4018/979-8-3373-4937-4.ch013": [
+   "7263d8f677",
+   "2026-12-31"
+  ],
+  "openalex:W7106125980": [
+   "7263d8f677",
+   "2026-12-31"
+  ],
+  "title:False:digitaldiplomacyincambodiaembracingartificialintelligenceforstrategicengagementandnationaldevelopment": [
+   "7263d8f677",
+   "2026-12-31"
+  ],
+  "doi:10.5281/zenodo.17868436": [
+   "df5a0f6e68",
+   "2026-12-31"
+  ],
+  "openalex:W7117309322": [
+   "df5a0f6e68",
+   "2026-12-31"
+  ],
+  "title:False:shapingtomorrowaconceptualframeworkforintegratingaianddigitalliteracyintocambodianhighschooleducation": [
+   "df5a0f6e68",
+   "2026-12-31"
+  ],
+  "doi:10.71176/interedtech/17573": [
+   "4e40008b6a",
+   "2026-12-31"
+  ],
+  "openalex:W7133121569": [
+   "4e40008b6a",
+   "2026-12-31"
+  ],
+  "title:False:theparadoxofaugmentationanderosionnavigatingutilitycriticalagencyandtrustdeficitinaiwritingtoolsamongcambodianenglishmaj": [
+   "4e40008b6a",
+   "2026-12-31"
+  ],
+  "doi:10.54536/jeteli.v1i2.5170": [
+   "fc7bb715b3",
+   "2026-12-31"
+  ],
+  "openalex:W7119114251": [
+   "fc7bb715b3",
+   "2026-12-31"
+  ],
+  "title:False:educatingintheageofaipreparingcambodianteachersandstudentsforanaiaugmentedlearningfuture": [
+   "fc7bb715b3",
+   "2026-12-31"
+  ],
+  "doi:10.1016/b978-0-443-34423-7.00004-3": [
+   "52f74b7c91",
+   "2026-12-31"
+  ],
+  "openalex:W7160052499": [
+   "52f74b7c91",
+   "2026-12-31"
+  ],
+  "title:False:roleofartificialintelligenceinhealthcare": [
+   "52f74b7c91",
+   "2026-12-31"
+  ],
+  "doi:10.4018/979-8-3373-7640-0.ch004": [
+   "07fc5f7ebf",
+   "2026-12-31"
+  ],
+  "openalex:W7162625930": [
+   "07fc5f7ebf",
+   "2026-12-31"
+  ],
+  "title:False:thealgorithmicresearcheraireflexivityandthefutureofqualitativemethodology": [
+   "07fc5f7ebf",
+   "2026-12-31"
+  ],
+  "doi:10.55982/openpraxis.18.4.1084": [
+   "15212a3b0a",
+   "2026-12-31"
+  ],
+  "openalex:W7220454082": [
+   "15212a3b0a",
+   "2026-12-31"
+  ],
+  "title:False:thedualedgedswordofgenerativeaiincambodianhighereducationmodelingtheinfluenceofperceivedbenefitsandrisksonstrategicwriti": [
+   "15212a3b0a",
+   "2026-12-31"
   ]
  },
  "people": {
@@ -13541,7 +13885,9 @@
   "name:kimleang ly#2": "kimleang-ly",
   "name:phannet pov#2": "phannet-pov",
   "name:mok sarom#2": "sarom-mok-2",
-  "name:kimsreng lim": "kimsreng-lim"
+  "name:kimsreng lim": "kimsreng-lim",
+  "orcid:0009-0004-4994-8123": "sam-onn-pich",
+  "name:onn pich sam": "sam-onn-pich"
  },
  "started": "2026-12-30"
 }
