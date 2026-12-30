@@ -8,6 +8,7 @@ export const STRINGS: Record<string, [string, string]> = {
 
   // Header and footer
   'nav.label': ['Main', 'ម៉ឺនុយមេ'],
+  'nav.menu': ['Menu', 'ម៉ឺនុយ'],
   'nav.papers': ['Papers', 'អត្ថបទ'],
   'nav.theses': ['Theses', 'និក្ខេបបទ'],
   'nav.people': ['People', 'អ្នកស្រាវជ្រាវ'],

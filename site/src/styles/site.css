@@ -59,16 +59,19 @@
 
   .top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 2rem; padding: 1.25rem var(--gutter); }
   .top .name { font-weight: 600; text-decoration: none; margin-inline-end: auto; }
-  .top nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; }
+  /* The menu is a popover. From 48rem on it is laid out as a row, whether or not it is "open". */
+  .top nav ul { position: static; inline-size: auto; block-size: auto; overflow: visible; border: 0; background: none; color: inherit; }
+  @media (min-width: 48rem) { .top nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; } .menu { display: none; } }
   .top nav a { display: inline-block; padding-block: 0.3rem; border-block-end: 2px solid transparent; text-decoration: none; color: var(--quiet); }
   .top nav a:hover { color: var(--ink); }
   .top nav a[aria-current] { color: var(--ink); border-color: currentColor; }
   .switches { display: flex; align-items: center; gap: 0.75rem; }
   .switches a { padding-block: 0.3rem; color: var(--quiet); text-decoration: none; white-space: nowrap; }
   .switches a:hover { color: var(--ink); }
-  .theme { display: grid; place-items: center; inline-size: 2.5rem; block-size: 2.5rem; margin-inline-end: -0.6rem; padding: 0; background: none; border: 0; border-radius: 4px; color: var(--quiet); cursor: pointer; }
-  .theme:hover { color: var(--ink); background: var(--wash); }
-  .theme svg { display: block; inline-size: 1.35rem; block-size: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .theme, .menu { place-items: center; inline-size: 2.75rem; block-size: 2.75rem; margin-inline-end: -0.7rem; padding: 0; background: none; border: 0; border-radius: 4px; color: var(--quiet); cursor: pointer; }
+  .theme { display: grid; }
+  .theme:hover, .menu:hover { color: var(--ink); background: var(--wash); }
+  .theme svg, .menu svg { display: block; inline-size: 1.35rem; block-size: 1.35rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
   /* The button names what it will do: bright while the page is dark, dark while it is bright. */
   .to-bright { display: none; }
   :root:has(> head > meta[name='color-scheme'][content='dark']) { .to-bright { display: block; } .to-dark { display: none; } }
@@ -153,12 +156,26 @@
     .top { gap: 0.25rem 1rem; }
     .top nav { order: 1; flex-basis: 100%; }
     .controls input[type='search'] { flex-basis: 100%; }
-    .controls select { flex: 1 1 9rem; max-width: none; }
+    .controls select, .controls select:lang(km) { flex: 1 1 9.25rem; max-width: none; }
     .places .cell::before, .things .cell::before { content: attr(data-label) ' '; color: var(--quiet); }
     .places > li { grid-template-columns: 3.25rem repeat(2, minmax(0, 1fr)); align-items: start; }
     .places .logo { grid-row: 1 / span 4; }
     .places .title { grid-column: 2 / -1; }
     .column-names { display: none !important; }
+  }
+  /* On a phone the menu opens under the header from a button at the end of the first row. */
+  @media (max-width: 47.99rem) {
+    .top { align-items: center; padding-block: 0.75rem; anchor-name: --top; }
+    .top nav { flex-basis: auto; margin-inline-start: -0.5rem; }
+    .menu { display: grid; color: var(--ink); }
+    .menu .cross { display: none; }
+    .menu:has(+ :popover-open) { .cross { display: inline; } .lines { display: none; } }
+    .top nav ul:popover-open { display: grid; position: absolute; inset: 4.25rem 0 auto; inset-block-start: anchor(--top bottom); inline-size: auto; margin: 0; padding: 0 var(--gutter) 1rem; background: var(--paper); border-block-end: 1px solid var(--line); }
+    .top nav ul::backdrop { background: rgb(0 0 0 / 0.35); }
+    .top nav ul a { display: block; padding-block: 0.7rem; border: 0; border-block-start: 1px solid var(--line); color: var(--ink); font-size: 1.125rem; }
+    .top nav ul a[aria-current] { border-color: var(--line); font-weight: 650; text-decoration: underline; text-decoration-thickness: 2px; text-decoration-color: currentColor; }
+    /* Without popovers, the links stay on the page. */
+    @supports not selector(:popover-open) { .menu { display: none; } .top nav { flex-basis: 100%; margin: 0; } .top nav ul { display: flex; flex-wrap: wrap; gap: 0 1.5rem; } .top nav ul a { border: 0; } }
   }
   .column-names { display: grid; gap: 0 var(--gap); color: var(--quiet); padding-bottom: 0.5rem; }
   @media (min-width: 62rem) { .column-names.for-places { grid-template-columns: 3.25rem minmax(0, 1fr) 9rem 5.5rem 5.5rem 6.5rem 7rem; align-items: end; } .column-names .wide { grid-column: 1 / span 2; } }

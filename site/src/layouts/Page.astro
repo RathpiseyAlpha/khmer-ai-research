@@ -35,6 +35,7 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
       <link rel="alternate" hreflang="x-default" href={url('en')} />
     </Fragment>}
     <link rel="icon" href={file('icon.svg')} type="image/svg+xml" />
+    <link rel="sitemap" href={file('sitemap.xml')} type="application/xml" />
     <link rel="alternate" type="application/atom+xml" title={L.t('foot.feed')} href={file('feed.xml')} />
     <link rel="preload" href={latin} as="font" type="font/woff2" crossorigin />
     {L.lang === 'km' && <link rel="preload" href={khmer} as="font" type="font/woff2" crossorigin />}
@@ -44,7 +45,10 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
       <a class="skip" href="#main">{L.t('nav.skip')}</a>
       <a class="name" href={L.href('')}>{name}</a>
       <nav aria-label={L.t('nav.label')}>
-        <ul>{nav.map((id) => <li><a href={L.href(`${id}/`)} aria-current={here === `${id}/` ? 'page' : undefined}>{L.t(`nav.${id}`)}</a></li>)}</ul>
+        <button type="button" class="menu" popovertarget="menu" aria-controls="menu" title={L.t('nav.menu')}>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path class="lines" d="M4 7h16M4 12h16M4 17h16" /><path class="cross" d="M6 6l12 12M18 6 6 18" /></svg><span class="visually-hidden">{L.t('nav.menu')}</span>
+        </button>
+        <ul id="menu" popover="auto">{nav.map((id) => <li><a href={L.href(`${id}/`)} aria-current={here === `${id}/` ? 'page' : undefined}>{L.t(`nav.${id}`)}</a></li>)}</ul>
       </nav>
       <div class="switches">
         {L.lang === 'km'

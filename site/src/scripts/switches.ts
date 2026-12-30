@@ -28,3 +28,6 @@ if (up) {
   new IntersectionObserver(([e]) => up.classList.toggle('on', !e.isIntersecting)).observe(sentinel);
   up.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: 'instant' }); document.querySelector<HTMLElement>('.top .name')?.focus({ preventScroll: true }); });
 }
+
+// A menu left open while the phone is turned would float over the wide header.
+matchMedia('(min-width: 48rem)').addEventListener('change', () => { const menu = document.getElementById('menu'); if (menu?.matches(':popover-open')) menu.hidePopover(); });
