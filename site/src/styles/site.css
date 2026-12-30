@@ -21,23 +21,26 @@
   --edge: light-dark(#8b8194, #7d7389);
   --mark: light-dark(#c6bfcc, #544b5f);
   --wash: light-dark(#f8f5f9, #211b27);
+  /* Latin letters come first; Khmer letters are only in Kantumruy Pro, so they always fall through to it. */
+  --sans: 'Instrument Sans Variable', 'Kantumruy Pro Variable', 'Noto Sans Khmer', system-ui, sans-serif;
+  --serif: 'Source Serif 4 Variable', 'Kantumruy Pro Variable', 'Noto Serif Khmer', Georgia, serif;
   --gutter: clamp(1rem, 4vw, 4rem);
   --gap: clamp(1rem, 2.5vw, 2.5rem);
 }
 
 @layer base {
-  html { font-family: 'Kantumruy Pro Variable', 'Noto Sans Khmer', system-ui, sans-serif; font-size: 100%; line-height: 1.55;
+  html { font-family: var(--sans); font-size: 100%; line-height: 1.55;
          background: var(--paper); color: var(--ink); accent-color: var(--lotus); scrollbar-gutter: stable; -webkit-text-size-adjust: 100%; }
   body { min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto; grid-template-columns: minmax(0, 1fr); }
   main { padding: clamp(1.5rem, 4vw, 3.5rem) var(--gutter) 4rem; min-width: 0; }
-  h1 { font-weight: 300; font-size: clamp(1.9rem, 1.2rem + 2.6vw, 3.4rem); line-height: 1.14; letter-spacing: -0.02em; text-wrap: balance; }
-  h2 { font-weight: 500; font-size: 1.25rem; line-height: 1.3; }
-  h3 { font-weight: 500; font-size: 1rem; }
+  h1 { font-weight: 650; font-size: clamp(1.75rem, 1.2rem + 2vw, 2.9rem); line-height: 1.14; letter-spacing: -0.015em; text-wrap: balance; }
+  h2 { font-weight: 600; font-size: 1.25rem; line-height: 1.3; }
+  h3 { font-weight: 600; font-size: 1rem; }
   /* Khmer stacks marks above and below the letters, so its lines need more room. */
   html:lang(km) { font-size: 106.25%; }
   :lang(km) { line-height: 1.8; letter-spacing: 0; }
   :lang(en) { line-height: 1.55; }
-  h1:lang(km) { font-size: clamp(1.6rem, 1.1rem + 2vw, 2.7rem); line-height: 1.6; }
+  h1:lang(km) { font-size: clamp(1.5rem, 1.05rem + 1.7vw, 2.4rem); line-height: 1.6; letter-spacing: 0; }
   h1:lang(en) { line-height: 1.14; }
   h2:lang(km), h3:lang(km) { line-height: 1.7; }
   a { color: inherit; text-decoration-color: var(--mark); text-decoration-thickness: 1px; text-underline-offset: 0.22em; overflow-wrap: anywhere; }
@@ -75,7 +78,7 @@
   .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; padding: 1.5rem var(--gutter); border-top: 1px solid var(--line); color: var(--quiet); font-size: 0.9375rem; }
 
   .head { display: grid; gap: 0.75rem; margin-bottom: 2rem; }
-  .head p { color: var(--quiet); font-size: 1.0625rem; }
+  .head p { font-family: var(--serif); color: var(--quiet); font-size: 1.125rem; }
 
   /* One row of controls. They wrap; the page never scrolls sideways. */
   .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-bottom: 1rem; }
