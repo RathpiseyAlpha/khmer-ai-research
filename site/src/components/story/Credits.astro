@@ -1,0 +1,40 @@
+---
+/** Everyone whose work a part of the article describes: every author of every paper, and every maker. */
+import Term from '../Term.astro';
+import { authorsOf, getThing, getWork, hostOf } from '../../blog/khmer-ai-2026';
+import { safe } from '../../lib/data';
+import { tools } from '../../lib/lang';
+interface Props { papers?: string; things?: string }
+const { papers, things } = Astro.props;
+const L = tools(Astro.url);
+const { t } = L;
+---
+{papers && <section class="credits">
+  <h3>{t('blog.papers')}</h3>
+  <ul>{papers.split(' ').map(getWork).map((w) => (
+    <li>
+      <p class="what"><a href={safe(w.url)} lang={L.as(w.title)}>{w.title}</a></p>
+      <p lang={L.as('')}>{authorsOf(w).map((a, i) => <>{i > 0 && ', '}{a.person ? <a href={L.href(`people/${a.person}/`)}>{a.name}</a> : a.name}</>)}</p>
+      <p class="quiet">{w.venue && <><Term of={L.words(w.venue)} />, </>}{L.day(w.date.slice(0, 7))}</p>
+    </li>
+  ))}</ul>
+</section>}
+{things && <section class="credits small">
+  <h3>{t('blog.things')}</h3>
+  <ul>{things.split(' ').map(getThing).map((x) => (
+    <li>
+      <p class="what"><a href={safe(x.url)} lang={L.as(x.name)}>{x.name}</a></p>
+      <p><Term of={L.words(x.by)} /></p>
+      <p class="quiet">{t(`res.${x.kind}`)}, <span lang={L.as('')}>{hostOf(x)}</span>, {L.day(x.date.slice(0, 7))}</p>
+    </li>
+  ))}</ul>
+</section>}
+<style>
+  .credits { padding-top: 1.25rem; }
+  .credits h3 { padding-bottom: 0.6rem; }
+  .credits ul { display: grid; gap: 1.1rem var(--gap); grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.9375rem; }
+  .small ul { grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); }
+  .credits li { min-width: 0; overflow-wrap: anywhere; }
+  .what { font-weight: 550; line-height: 1.4; }
+  .what:lang(km) { line-height: 1.7; }
+</style>

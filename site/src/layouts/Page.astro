@@ -10,7 +10,7 @@ import { file, tools, twin } from '../lib/lang';
 interface Props { title: string; description: string; here?: string; oneLanguage?: boolean }
 const { title, description, here, oneLanguage } = Astro.props;
 const L = tools(Astro.url);
-const nav = ['papers', 'theses', 'people', 'institutions', 'resources', 'about'];
+const nav = ['papers', 'theses', 'people', 'institutions', 'resources', 'blog', 'about'];
 const name = L.t('site.name');
 const full = here === 'home' ? name : `${title} | ${name}`;
 const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);

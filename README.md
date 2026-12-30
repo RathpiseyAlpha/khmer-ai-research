@@ -54,6 +54,8 @@ Everything a person decides is in `curated/`, and it wins over the sources.
 | --- | --- |
 | `institutions.yml` | Add a Cambodian institution or another spelling |
 | `theses.yml` | Add a thesis no source has. Open the record first and link to it |
+| `works.yml` | Add a paper no source has, or correct a record that a source has wrong |
+| `logos.yml` | Say where an institution's logo was taken from |
 | `people.yml` | Join two spellings of one person, or hide someone (`hide: true`) |
 | `labs.yml` | Add a lab or graduate programme, with the date its page was read |
 | `excludes.yml` | Leave out a work, with the reason |
@@ -61,6 +63,15 @@ Everything a person decides is in `curated/`, and it wins over the sources.
 | `checks.yml` | Known answers the build must reproduce |
 
 Then run `python -m pipeline build`.
+
+## The website
+
+- **Two languages.** English at `/`, Khmer at `/km/`, from the same pages. Every text is a pair in `site/src/lib/strings.ts`.
+- **Bright and dark.** It follows the device until the reader presses the switch.
+- **Lists** can be searched, filtered and sorted, 25 rows a page. The filters are in the address, so a view can be shared.
+- **Fonts** are free ones from Fontsource: Instrument Sans, Source Serif 4, and Inter Khmer Looped for Khmer.
+- **Blog.** An article is a folder in `site/src/blog/`. `khmer-ai-2026/article.ts` holds the text in both languages; `catalogue.json` holds the papers, datasets, models and code of 2026, frozen on 30 December 2026 and not touched by the weekly refresh. The numbers, credits and links in the article are made from that file. The build stops if a paper is credited nowhere, a link leads to something that is not in the file, or the two languages do not match.
+- **Asking questions about the research** is planned in `docs/ask-plan.md` and not built.
 
 ## Publish
 

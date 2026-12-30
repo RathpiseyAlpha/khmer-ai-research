@@ -1,0 +1,57 @@
+---
+import Page from '../../../../layouts/Page.astro';
+import ListTools from '../../../../components/ListTools.astro';
+import Pages from '../../../../components/Pages.astro';
+import Pick from '../../../../components/Pick.astro';
+import Term from '../../../../components/Term.astro';
+import { FROZEN, PATH, TOPICS, authorsOf, hostOf, things, works } from '../../../../blog/khmer-ai-2026';
+import { safe } from '../../../../lib/data';
+import { routes, seek, tools } from '../../../../lib/lang';
+import { STRINGS } from '../../../../lib/strings';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const topic = (k: string) => STRINGS[`topic.${k}`].join(' ');
+const rows = [
+  ...works.map((w) => ({ paper: w, thing: undefined, date: w.date })),
+  ...things.map((x) => ({ paper: undefined, thing: x, date: x.date })),
+].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+---
+<Page title={t('cat.title')} here="blog/" description={t('cat.desc')}>
+  <header class="head">
+    <h1>{t('cat.title')}</h1>
+    <p>{t('cat.desc')} {t('cat.lead', { day: L.day(FROZEN) })} <a href={L.href(PATH)}>{t('cat.back')}</a></p>
+  </header>
+  <form class="controls" data-list="#catalogue" role="search">
+    <input type="search" name="q" aria-label={t('cat.find')} placeholder={t('cat.hint')} autocomplete="off" />
+    <Pick name="kind" label={t('pick.type')} all={t('pick.type.all')} w={9} options={[['paper', t('nav.papers')], ['dataset', t('res.datasets')], ['model', t('res.models')], ['code', t('res.code')]]} />
+    <Pick name="topic" label={t('cat.topic')} all={t('cat.topic.all')} w={9.5} options={TOPICS.map((k) => [k, t(`topic.${k}`)])} />
+    <Pick name="group" label={t('cat.group')} all={t('cat.group.all')} w={9.5} options={[['khmer', t('cat.group.khmer')], ['wide', t('cat.group.wide')], ['copy', t('cat.group.copy')]]} />
+    <Pick name="sort" label={t('sort')} w={10.5} options={[['date-down', t('sort.date')], ['used-down', t('sort.downloads')]]} />
+  </form>
+  <ListTools count={rows.length} of="catalogue" />
+  <ul class="rows things" id="catalogue">
+    {rows.map(({ paper: w, thing: x }) => w ? (
+      <li data-words={seek([w.title, ...w.authors, w.venue, topic(w.topic)])} data-kind="paper" data-topic={w.topic} data-group={w.tier === 'khmer' ? 'khmer' : 'wide'} data-date={w.date} data-used="0">
+        <p class="quiet">{t('cat.paper')}</p>
+        <div><h3 class="title">{w.tier === 'khmer' && <span class="is-khmer" role="img" aria-label={t('paper.is-khmer')}></span>}<a href={safe(w.url)} lang={L.as(w.title)}>{w.title}</a></h3><p class="by" lang={L.as('')}>{authorsOf(w).map((a, i) => <>{i > 0 && ', '}{a.person ? <a href={L.href(`people/${a.person}/`)}>{a.name}</a> : a.name}</>)}</p></div>
+        <p class="by">{t(`topic.${w.topic}`)}</p>
+        <p class="by"><Term of={L.words(w.venue)} /></p>
+        <p class="by num">{L.day(w.date.slice(0, 7))}</p>
+      </li>
+    ) : x && (
+      <li data-words={seek([x.name, x.by, x.owner, topic(x.topic)])} data-kind={x.kind} data-topic={x.topic} data-group={x.copy ? 'copy' : x.tier ?? 'khmer'} data-date={x.date} data-used={x.used ?? 0}>
+        <p class="quiet">{t(`res.${x.kind}`)}</p>
+        <div><h3 class="title"><a href={safe(x.url)} lang={L.as(x.name)}>{x.name}</a></h3><p class="by">{t('res.by', { owner: x.by, host: hostOf(x) })}</p></div>
+        <p class="by">{t(`topic.${x.topic}`)}</p>
+        <p class="by num">{x.used ? <>{t('res.downloads', { n: L.n(x.used) })}<br /></> : ''}{x.likes ? t(x.kind === 'code' ? 'res.stars' : 'res.likes', { n: L.n(x.likes) }) : ''}</p>
+        <p class="by num">{L.day(x.date)}<br />{x.licence ? <span lang={L.as(x.licence)}>{x.licence}</span> : t('res.nolicence')}</p>
+      </li>
+    ))}
+  </ul>
+  <Pages />
+</Page>
+<script>import '../../../../scripts/list';</script>
+<style>
+  @media (min-width: 62rem) { #catalogue > li { grid-template-columns: 6.5rem minmax(0, 1fr) minmax(0, 13rem) minmax(0, 13rem) 9rem; } }
+</style>

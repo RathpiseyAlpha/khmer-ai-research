@@ -1,0 +1,32 @@
+---
+/** Bars with their values written out. Striped bars were made by a computer. */
+import { getThing } from '../../blog/khmer-ai-2026';
+import { LINES, SPEECH } from '../../blog/khmer-ai-2026/article';
+import { safe } from '../../lib/data';
+import { tools } from '../../lib/lang';
+interface Props { of: 'speech' | 'lines' }
+const { of } = Astro.props;
+const L = tools(Astro.url);
+const { t } = L;
+const rows = of === 'speech' ? SPEECH.map((x) => ({ ...x, n: x.hours })) : LINES.map((x) => ({ ...x, n: x.lines }));
+const top = Math.max(...rows.map((r) => r.n));
+---
+<figure class="chart">
+  <figcaption><h3>{t(`blog.${of}`)}</h3></figcaption>
+  <ul>{rows.map((r) => (
+    <li>
+      <p><a href={safe(getThing(r.ref).url)} lang={L.as(r.name)}>{r.name}</a></p>
+      <b class:list={{ striped: r.what === 'machine' }} style={`--w:${(100 * r.n / top).toFixed(2)}%`} aria-hidden="true"></b>
+      <p class="quiet num">{t(of === 'speech' ? 'blog.hours' : 'blog.count', { n: L.n(r.n) })}, {t(`what.${r.what}`)}</p>
+    </li>
+  ))}</ul>
+  <p class="quiet note">{t(`blog.${of}.note`)}</p>
+</figure>
+<style>
+  .chart { display: grid; gap: 0.9rem; align-content: start; padding: 1.25rem; background: var(--wash); border-radius: 4px; font-size: 0.9375rem; min-width: 0; }
+  ul { display: grid; gap: 0.8rem; }
+  li { min-width: 0; }
+  b { display: block; inline-size: max(2px, var(--w)); block-size: 0.75rem; margin-block: 0.3rem 0.15rem; background: var(--quiet); border-radius: 0 3px 3px 0; }
+  .striped { background: repeating-linear-gradient(135deg, var(--quiet) 0 2px, transparent 2px 6px); box-shadow: inset 0 0 0 1px var(--quiet); }
+  @media (forced-colors: active) { b { forced-color-adjust: none; } }
+</style>

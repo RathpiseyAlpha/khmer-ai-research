@@ -1,0 +1,44 @@
+---
+/** The year in one table: a dot for each paper about Khmer, a bar for what was made each month. */
+import { TOPICS, made, papers } from '../../blog/khmer-ai-2026';
+import { tools } from '../../lib/lang';
+const L = tools(Astro.url);
+const { t } = L;
+const months = [...Array(12)].map((_, i) => String(i + 1).padStart(2, '0'));
+const name = (m: string) => new Intl.DateTimeFormat(L.lang, { month: 'short', timeZone: 'UTC' }).format(Date.UTC(2026, Number(m) - 1, 1));
+const month = (date: string) => date.slice(5, 7);
+const dots = TOPICS.map((topic) => { const all = papers.filter((w) => w.topic === topic); return { topic, all, cells: [...months, ''].map((m) => all.filter((w) => month(w.date) === m)) }; });
+const bars = (['dataset', 'model', 'code'] as const).map((kind) => { const all = made.filter((x) => x.kind === kind); return { kind, n: all.length, cells: months.map((m) => all.filter((x) => month(x.date) === m).length) }; });
+const top = Math.max(...bars.flatMap((b) => b.cells));
+---
+<figure class="months" id="months">
+  <figcaption><h2>{t('blog.months')}</h2><p>{t('blog.months.note')} {t('blog.months.unknown')}</p></figcaption>
+  <table>
+    <thead><tr>{months.map((m) => <th scope="col"><span class="wide">{name(m)}</span><span class="tight" aria-hidden="true">{Number(m)}</span></th>)}<th scope="col"><span aria-hidden="true">?</span><span class="visually-hidden">{t('blog.nomonth')}</span></th></tr></thead>
+    {dots.map((r) => <tbody>
+      <tr><th colspan="13" scope="rowgroup">{t(`topic.${r.topic}`)} <span class="num quiet">{L.count('count.papers', r.all.length)}</span></th></tr>
+      <tr class="dots">{r.cells.map((c) => <td><span class="visually-hidden">{c.length}</span><span class="pile" aria-hidden="true">{c.map((w) => <i title={`${w.title}. ${w.authors.join(', ')}`}></i>)}</span></td>)}</tr>
+    </tbody>)}
+    {bars.map((r) => <tbody>
+      <tr><th colspan="13" scope="rowgroup">{t(r.kind === 'code' ? 'res.code' : `res.${r.kind}s`)} <span class="num quiet">{r.n}</span></th></tr>
+      <tr class="bars">{r.cells.map((n) => <td><span class="num">{n}</span><b style={`--h:${(n / top).toFixed(3)}`} aria-hidden="true"></b></td>)}<td></td></tr>
+    </tbody>)}
+  </table>
+</figure>
+<style>
+  .months { display: grid; gap: 1.25rem; padding-block: 2rem; border-block: 1px solid var(--line); }
+  figcaption { display: grid; gap: 0.5rem; }
+  figcaption p { color: var(--quiet); }
+  table { inline-size: 100%; table-layout: fixed; border-collapse: collapse; }
+  thead th { font-weight: 400; color: var(--quiet); font-size: 0.875rem; text-align: center; padding-bottom: 0.25rem; }
+  th[scope='rowgroup'] { text-align: start; font-weight: 600; padding-top: 0.9rem; border-top: 1px solid var(--line); }
+  th .num { font-weight: 400; margin-inline-start: 0.35rem; }
+  td { padding: 0.35rem 1px 0.9rem; vertical-align: top; text-align: center; }
+  .pile { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem; }
+  .pile i { inline-size: 0.8rem; block-size: 0.8rem; border-radius: 50%; background: var(--lotus); }
+  .bars td { vertical-align: bottom; font-size: 0.875rem; }
+  .bars b { display: block; block-size: calc(var(--h) * 5rem); max-inline-size: 2.5rem; margin-inline: auto; background: var(--quiet); border-radius: 3px 3px 0 0; }
+  .tight { display: none; }
+  @media (max-width: 47.99rem) { .wide { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); } .tight { display: inline; } .pile i { inline-size: 0.6rem; block-size: 0.6rem; } td { padding-inline: 1px; } .bars td { font-size: 0.8125rem; } }
+  @media (forced-colors: active) { .pile i, .bars b { forced-color-adjust: none; } }
+</style>
