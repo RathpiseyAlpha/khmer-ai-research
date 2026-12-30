@@ -1,0 +1,61 @@
+# Cambodian institutions the pipeline can recognise.
+#   match:   patterns, compared without accents or capitals
+#   generic: true when other countries have an institution of the same name;
+#            the affiliation must then also say Cambodia or a Cambodian city
+#   here:    extra patterns, such as initials, that count only next to Cambodia
+- {id: itc, name: Institute of Technology of Cambodia, short: ITC, km: វិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជា, kind: university, city: Phnom Penh, url: "https://itc.edu.kh", match: ["institute of technology of cambodia", "institut de technologie du cambodge", "cambodia institute of technology"], here: ["\\bitc\\b"]}
+- {id: rupp, name: Royal University of Phnom Penh, short: RUPP, km: សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ, kind: university, city: Phnom Penh, url: "https://www.rupp.edu.kh", match: ["royal university of phnom[- ]?penh", "universite royale de phnom[- ]?penh", "\\brupp\\b"]}
+- {id: cadt, name: Cambodia Academy of Digital Technology, short: CADT, km: បណ្ឌិត្យសភាបច្ចេកវិទ្យាឌីជីថលកម្ពុជា, kind: university, city: Phnom Penh, url: "https://www.cadt.edu.kh", match: ["cambodia academy of digital technology", "\\bcadt\\b", "national institute of posts,? telecom[a-z]*(,| and|,? &)", "\\bniptict\\b", "institute of digital research (and|&) innovation"]}
+- {id: npic, name: National Polytechnic Institute of Cambodia, short: NPIC, kind: university, city: Phnom Penh, url: "https://npic.edu.kh", match: ["national polytech?nic institute of cambodia", "\\bnpic\\b"]}
+- {id: paragon, name: Paragon International University, short: Paragon.U, kind: university, city: Phnom Penh, url: "https://paragoniu.edu.kh", match: ["paragon international university", "zaman university"]}
+- {id: aupp, name: American University of Phnom Penh, short: AUPP, kind: university, city: Phnom Penh, url: "https://www.aupp.edu.kh", match: ["american university of phnom[- ]?penh"]}
+- {id: iic, name: IIC University of Technology, short: IIC, kind: university, city: Phnom Penh, url: "https://iic.edu.kh", match: ["iic university of technology", "iic university"]}
+- {id: up, name: University of Puthisastra, short: UP, kind: university, city: Phnom Penh, url: "https://www.puthisastra.edu.kh", match: ["university of puthisastra", "puthisastra university"]}
+- {id: num, name: National University of Management, short: NUM, kind: university, city: Phnom Penh, url: "https://num.edu.kh", generic: true, match: ["national university of management"]}
+- {id: ppiu, name: Phnom Penh International University, short: PPIU, kind: university, city: Phnom Penh, url: "https://www.ppiu.edu.kh", match: ["phnom[- ]?penh international university"]}
+- {id: camed, name: CamEd Business School, short: CamEd, kind: university, city: Phnom Penh, match: ["camed business school"]}
+- {id: camtech, name: Cambodia University of Technology and Science, short: CamTech, kind: university, city: Phnom Penh, url: "https://camtech.edu.kh", match: ["cambodia university of technology and science", "\\bcamtech university\\b"]}
+- {id: puc, name: Paññāsāstra University of Cambodia, short: PUC, kind: university, city: Phnom Penh, url: "https://puc.edu.kh", match: ["pann?asastra university( of cambodia)?"]}
+- {id: norton, name: Norton University, short: NU, kind: university, city: Phnom Penh, url: "https://norton-u.com", generic: true, match: ["norton university"]}
+- {id: setec, name: SETEC Institute, short: SETEC, kind: university, city: Phnom Penh, url: "https://www.setecu.com", match: ["setec institute"]}
+- {id: bbu, name: Build Bright University, short: BBU, kind: university, city: Phnom Penh, url: "https://bbu.edu.kh", match: ["build bright university"]}
+- {id: beltei, name: BELTEI International University, short: BIU, kind: university, city: Phnom Penh, url: "https://www.beltei.edu.kh", match: ["beltei international university", "beltei"]}
+- {id: uc, name: The University of Cambodia, short: UC, kind: university, city: Phnom Penh, url: "https://uc.edu.kh", match: ["university of cambodia"]}
+- {id: cmu-kh, name: Cambodian Mekong University, short: CMU, kind: university, city: Phnom Penh, url: "https://mekong.edu.kh", match: ["cambodian mekong university"]}
+- {id: aub, name: ACLEDA University of Business, short: AUB, kind: university, city: Phnom Penh, url: "https://www.aub.edu.kh", match: ["acleda university of business", "acleda institute of business"]}
+- {id: kit, name: Kirirom Institute of Technology, short: KIT, kind: university, city: Kampong Speu, url: "https://www.kit.edu.kh", match: ["kirirom institute of technology"]}
+- {id: ksit, name: Kampong Speu Institute of Technology, short: KSIT, kind: university, city: Kampong Speu, match: ["kampong speu institute of technology"]}
+- {id: nubb, name: National University of Battambang, short: NUBB, kind: university, city: Battambang, url: "https://nubb.edu.kh", match: ["national university of battambang", "university of battambang"]}
+- {id: nmu, name: National Meanchey University, short: NMU, kind: university, city: Banteay Meanchey, match: ["national meanchey university", "mean ?chey university"]}
+- {id: sru, name: Svay Rieng University, short: SRU, kind: university, city: Svay Rieng, match: ["svay rieng university"]}
+- {id: csuk, name: Chea Sim University of Kamchaymear, short: CSUK, kind: university, city: Prey Veng, match: ["chea ?sim university of kam?chay ?mear", "university of chea ?sim k[ao]mchay ?mear"]}
+- {id: uok, name: University of Kratie, short: UKT, kind: university, city: Kratie, match: ["university of kratie"]}
+- {id: usea, name: University of South-East Asia, short: USEA, kind: university, city: Siem Reap, generic: true, match: ["university of south[- ]?east asia"]}
+- {id: angkor-u, name: Angkor University, short: AU, kind: university, city: Siem Reap, match: ["angkor university"]}
+- {id: rua, name: Royal University of Agriculture, short: RUA, kind: university, city: Phnom Penh, url: "https://rua.edu.kh", generic: true, match: ["royal university of agriculture"]}
+- {id: rule, name: Royal University of Law and Economics, short: RULE, kind: university, city: Phnom Penh, url: "https://rule.edu.kh", match: ["royal university of law and economics"]}
+- {id: uhs, name: University of Health Sciences, short: UHS, kind: university, city: Phnom Penh, url: "https://uhs.edu.kh", generic: true, match: ["university of health sciences?", "universite des sciences de la sante"]}
+- {id: rac, name: Royal Academy of Cambodia, short: RAC, kind: university, city: Phnom Penh, match: ["royal academy of cambodia"]}
+- {id: nie, name: National Institute of Education, short: NIE, kind: university, city: Phnom Penh, generic: true, match: ["national institute of education"]}
+- {id: iu, name: International University, short: IU, kind: university, city: Phnom Penh, generic: true, match: ["international university"]}
+- {id: cityu, name: City University, short: City U, kind: university, city: Phnom Penh, generic: true, match: ["\\bcity university\\b"]}
+- {id: western, name: Western University, short: WU, kind: university, city: Phnom Penh, generic: true, match: ["western university"]}
+- {id: ist, name: Institute of Science and Technology, short: IST, kind: university, city: Phnom Penh, generic: true, match: ["\\binstitute of science and technology"]}
+- {id: aeu, name: Asia Euro University, short: AEU, kind: university, city: Phnom Penh, match: ["asia euro university"]}
+- {id: chenla, name: Chenla University, short: CLU, kind: university, city: Phnom Penh, match: ["chenla university"]}
+- {id: life, name: Life University, short: Life U, kind: university, city: Sihanoukville, generic: true, match: ["\\blife university"]}
+- {id: ume, name: University of Management and Economics, short: UME, kind: university, city: Battambang, generic: true, match: ["university of management and economics"]}
+- {id: ppiedu, name: Phnom Penh Teacher Education College, short: PTEC, kind: university, city: Phnom Penh, match: ["phnom penh teacher education college"]}
+- {id: btec, name: Battambang Teacher Education College, short: BTEC, kind: university, city: Battambang, match: ["battambang teacher education college"]}
+- {id: open-institute, name: Open Institute, short: Open Institute, kind: organisation, city: Phnom Penh, generic: true, match: ["open institute"]}
+- {id: techo, name: Techo Startup Center, short: TSC, kind: organisation, city: Phnom Penh, match: ["techo startup cent(er|re)"]}
+- {id: pasteur, name: Institut Pasteur du Cambodge, short: IPC, kind: organisation, city: Phnom Penh, match: ["institut pasteur du cambodge", "pasteur institute (of|in) cambodia"]}
+- {id: cdri, name: Cambodia Development Resource Institute, short: CDRI, kind: organisation, city: Phnom Penh, match: ["cambodia development resource institute"]}
+- {id: uhst, name: University of Heng Samrin Thbongkhmum, short: UHST, kind: university, city: Tboung Khmum, match: ["university of heng samrin", "heng samrin (thbong|tboung) ?khmum university"]}
+- {id: cus, name: Cambodian University for Specialties, short: CUS, kind: university, city: Phnom Penh, match: ["cambodian university for specialties"]}
+- {id: psbu, name: Preah Sihamoniraja Buddhist University, short: SBU, kind: university, city: Phnom Penh, match: ["preah sihamoniraja buddhist university", "preah sihanouk raja buddhist university"]}
+- {id: rpitssr, name: Regional Polytechnic Institute Techo Sen Siem Reap, short: RPITSSR, kind: university, city: Siem Reap, match: ["regional polytechnic institute techo sen"]}
+- {id: imu-kh, name: International Management University, short: IMU, kind: university, city: Phnom Penh, generic: true, match: ["international management university"]}
+- {id: ute, name: University of Technology and Entrepreneurship, short: UTE, kind: university, city: Phnom Penh, generic: true, match: ["university of technology and entrepreneurship"]}
+- {id: mptc, name: Ministry of Post and Telecommunications, short: MPTC, kind: organisation, city: Phnom Penh, url: "https://mptc.gov.kh", generic: true, match: ["ministry of posts? and telecommunications?"]}
+- {id: edc, name: Electricité du Cambodge, short: EDC, kind: organisation, city: Phnom Penh, match: ["electricite du cambodge", "electricity of cambodia"]}

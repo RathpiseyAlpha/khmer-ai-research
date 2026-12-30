@@ -1,0 +1,2787 @@
+[
+ {
+  "id": "hf:dataset:CADT-IDRI/KhmerEduDoc",
+  "kind": "dataset",
+  "name": "KhmerEduDoc",
+  "owner": "CADT-IDRI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/CADT-IDRI/KhmerEduDoc",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 201,
+  "stars": 107,
+  "licence": "cc-by-nc-4.0",
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "gh:VietHoang1512/khmer-nltk",
+  "kind": "code",
+  "name": "khmer-nltk",
+  "owner": "VietHoang1512",
+  "host": "GitHub",
+  "url": "https://github.com/VietHoang1512/khmer-nltk",
+  "about": "Khmer natural language processing toolkit",
+  "tasks": [
+   "Word segmentation",
+   "Tagging, parsing and entities"
+  ],
+  "stars": 88,
+  "licence": "Apache-2.0",
+  "updated": "2026-03-17"
+ },
+ {
+  "id": "gh:seanghay/KhmerOCR",
+  "kind": "code",
+  "name": "KhmerOCR",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/KhmerOCR",
+  "about": "A Fast Khmer Optical Character Recognition (KhmerOCR)",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 61,
+  "licence": "MIT",
+  "updated": "2026-02-12"
+ },
+ {
+  "id": "gh:EKYCSolutions/khmer-ocr-benchmark-dataset",
+  "kind": "code",
+  "name": "khmer-ocr-benchmark-dataset",
+  "owner": "EKYCSolutions",
+  "host": "GitHub",
+  "url": "https://github.com/EKYCSolutions/khmer-ocr-benchmark-dataset",
+  "about": "A standardized benchmark dataset for Khmer Optical Character Recognition (OCR) engine.",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 45,
+  "licence": "MIT",
+  "updated": "2026-01-31"
+ },
+ {
+  "id": "gh:mrrtmob/kiri-ocr",
+  "kind": "code",
+  "name": "kiri-ocr",
+  "owner": "mrrtmob",
+  "host": "GitHub",
+  "url": "https://github.com/mrrtmob/kiri-ocr",
+  "about": "Kiri OCR is a lightweight, OCR library for English and Khmer documents.",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 44,
+  "licence": "Apache-2.0",
+  "updated": "2026-02-16"
+ },
+ {
+  "id": "gh:Sovichea/khmer_segmenter",
+  "kind": "code",
+  "name": "khmer_segmenter",
+  "owner": "Sovichea",
+  "host": "GitHub",
+  "url": "https://github.com/Sovichea/khmer_segmenter",
+  "about": "A zero-dependency, high-performance Khmer word segmenter using the Viterbi algorithm. Optimized for dictionary accuracy, ultra-low memory footprint, and edge de",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 39,
+  "licence": "MIT",
+  "updated": "2026-09-21"
+ },
+ {
+  "id": "hf:dataset:Digital-Divide-Data/khmer-speech-dataset",
+  "kind": "dataset",
+  "name": "khmer-speech-dataset",
+  "owner": "Digital-Divide-Data",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Digital-Divide-Data/khmer-speech-dataset",
+  "tasks": [
+   "Speech recognition",
+   "Classification and sentiment"
+  ],
+  "downloads": 1301,
+  "stars": 38,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-06-30"
+ },
+ {
+  "id": "gh:ye-kyaw-thu/khPOS",
+  "kind": "code",
+  "name": "khPOS",
+  "owner": "ye-kyaw-thu",
+  "host": "GitHub",
+  "url": "https://github.com/ye-kyaw-thu/khPOS",
+  "about": "khPOS (Khmer Part-of-Speech) Corpus for Khmer NLP Research and Developments",
+  "tasks": [
+   "Tagging, parsing and entities"
+  ],
+  "stars": 38,
+  "licence": "",
+  "updated": "2024-03-03"
+ },
+ {
+  "id": "gh:phylypo/khmer-text-data",
+  "kind": "code",
+  "name": "khmer-text-data",
+  "owner": "phylypo",
+  "host": "GitHub",
+  "url": "https://github.com/phylypo/khmer-text-data",
+  "about": "Khmer unicode text data for unsupervised learning language model",
+  "tasks": [
+   "Spelling and normalisation",
+   "Language models"
+  ],
+  "stars": 27,
+  "licence": "",
+  "updated": "2021-02-06"
+ },
+ {
+  "id": "gh:seanghay/betterkhmer",
+  "kind": "code",
+  "name": "betterkhmer",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/betterkhmer",
+  "about": "Regex-free, fast Khmer Encoding normalizer ported to 18 languages",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 23,
+  "licence": "",
+  "updated": "2026-12-28"
+ },
+ {
+  "id": "hf:model:seanghay/Qwen3-ASR-0.6B-Khmer",
+  "kind": "model",
+  "name": "Qwen3-ASR-0.6B-Khmer",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/Qwen3-ASR-0.6B-Khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 7684,
+  "stars": 20,
+  "licence": "apache-2.0",
+  "updated": "2026-07-03"
+ },
+ {
+  "id": "gh:netra-ai-lab/Netra-OCR",
+  "kind": "code",
+  "name": "Netra-OCR",
+  "owner": "netra-ai-lab",
+  "host": "GitHub",
+  "url": "https://github.com/netra-ai-lab/Netra-OCR",
+  "about": "A Squeeze-and-Excitation Transformer Network for Khmer Optical Character Recognition",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 15,
+  "licence": "MIT",
+  "updated": "2026-12-26"
+ },
+ {
+  "id": "hf:dataset:seanghay/khmer-dictionary-44k",
+  "kind": "dataset",
+  "name": "khmer-dictionary-44k",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/seanghay/khmer-dictionary-44k",
+  "tasks": [],
+  "downloads": 386,
+  "stars": 12,
+  "licence": "",
+  "updated": "2024-07-29"
+ },
+ {
+  "id": "hf:model:muyleanging/VoxPocket-TTS-Khmer",
+  "kind": "model",
+  "name": "VoxPocket-TTS-Khmer",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/muyleanging/VoxPocket-TTS-Khmer",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 1526,
+  "stars": 12,
+  "licence": "apache-2.0",
+  "updated": "2026-12-22"
+ },
+ {
+  "id": "gh:Socret360/joint-khmer-word-segmentation-and-pos-tagging",
+  "kind": "code",
+  "name": "joint-khmer-word-segmentation-and-pos-tagging",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/joint-khmer-word-segmentation-and-pos-tagging",
+  "about": "A Keras implementation of a deep learning network to simultaneously perform Word Segmentation and Part-of-Speech (POS) Tagging introduced by Bouy et al. in the ",
+  "tasks": [
+   "Word segmentation",
+   "Tagging, parsing and entities"
+  ],
+  "stars": 11,
+  "licence": "",
+  "updated": "2022-04-16"
+ },
+ {
+  "id": "hf:dataset:seanghay/khmer_mpwt_speech",
+  "kind": "dataset",
+  "name": "khmer_mpwt_speech",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/seanghay/khmer_mpwt_speech",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 113,
+  "stars": 11,
+  "licence": "",
+  "updated": "2023-06-22"
+ },
+ {
+  "id": "hf:model:seanghay/whisper-small-khmer-v2",
+  "kind": "model",
+  "name": "whisper-small-khmer-v2",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/whisper-small-khmer-v2",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 2907,
+  "stars": 11,
+  "licence": "apache-2.0",
+  "updated": "2025-01-10"
+ },
+ {
+  "id": "hf:dataset:seanghay/khmer_grkpp_speech",
+  "kind": "dataset",
+  "name": "khmer_grkpp_speech",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/seanghay/khmer_grkpp_speech",
+  "tasks": [],
+  "downloads": 130,
+  "stars": 9,
+  "licence": "",
+  "updated": "2023-07-03"
+ },
+ {
+  "id": "gh:seanghay/khmertagger",
+  "kind": "code",
+  "name": "khmertagger",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmertagger",
+  "about": "KhmerTagger: Inverse Text Normalization for Khmer Automatic Speech Recognition",
+  "tasks": [
+   "Speech recognition",
+   "Spelling and normalisation"
+  ],
+  "stars": 8,
+  "licence": "Apache-2.0",
+  "updated": "2025-09-06"
+ },
+ {
+  "id": "gh:netra-ai-lab/AkaraAlpha",
+  "kind": "code",
+  "name": "AkaraAlpha",
+  "owner": "netra-ai-lab",
+  "host": "GitHub",
+  "url": "https://github.com/netra-ai-lab/AkaraAlpha",
+  "about": "An English–Khmer transliteration system built on an Attention-Based Bidirectional GRU architecture. ",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 7,
+  "licence": "MIT",
+  "updated": "2026-12-26"
+ },
+ {
+  "id": "hf:dataset:kimleang123/khmer-text-dataset",
+  "kind": "dataset",
+  "name": "khmer-text-dataset",
+  "owner": "kimleang123",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/kimleang123/khmer-text-dataset",
+  "tasks": [
+   "Language models",
+   "Summarisation",
+   "Search and question answering"
+  ],
+  "downloads": 97,
+  "stars": 7,
+  "licence": "apache-2.0",
+  "updated": "2024-11-01"
+ },
+ {
+  "id": "hf:model:Darayut/khmer-text-recognition",
+  "kind": "model",
+  "name": "khmer-text-recognition",
+  "owner": "Darayut",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/Darayut/khmer-text-recognition",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 70,
+  "stars": 7,
+  "licence": "mit",
+  "updated": "2026-10-25"
+ },
+ {
+  "id": "hf:model:muyleanging/Sota-ASR-Khmer",
+  "kind": "model",
+  "name": "Sota-ASR-Khmer",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/muyleanging/Sota-ASR-Khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 14,
+  "stars": 7,
+  "licence": "other",
+  "updated": "2026-12-24"
+ },
+ {
+  "id": "hf:model:seanghay/albert-khmer-small",
+  "kind": "model",
+  "name": "albert-khmer-small",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/albert-khmer-small",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 134,
+  "stars": 6,
+  "licence": "apache-2.0",
+  "updated": "2026-03-20"
+ },
+ {
+  "id": "gh:realsannimith/khmer-dub-skills",
+  "kind": "code",
+  "name": "khmer-dub-skills",
+  "owner": "realsannimith",
+  "host": "GitHub",
+  "url": "https://github.com/realsannimith/khmer-dub-skills",
+  "about": "Claude Code skill: dub dramas and clips into Khmer with free Edge TTS, and make Khmer subtitles from Khmer speech",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "stars": 6,
+  "licence": "MIT",
+  "updated": "2026-10-31"
+ },
+ {
+  "id": "hf:dataset:SoyVitou/khmer-handwritten-dataset-4.2k",
+  "kind": "dataset",
+  "name": "khmer-handwritten-dataset-4.2k",
+  "owner": "SoyVitou",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SoyVitou/khmer-handwritten-dataset-4.2k",
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "downloads": 470,
+  "stars": 6,
+  "licence": "mit",
+  "updated": "2025-03-20"
+ },
+ {
+  "id": "gh:phylypo/khmer-language-model-ulmfit",
+  "kind": "code",
+  "name": "khmer-language-model-ulmfit",
+  "owner": "phylypo",
+  "host": "GitHub",
+  "url": "https://github.com/phylypo/khmer-language-model-ulmfit",
+  "about": "Khmer Language Model using ULMFiT",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 6,
+  "licence": "",
+  "updated": "2020-02-19"
+ },
+ {
+  "id": "hf:dataset:khopilot/khmer-lexicon",
+  "kind": "dataset",
+  "name": "khmer-lexicon",
+  "owner": "khopilot",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/khopilot/khmer-lexicon",
+  "tasks": [
+   "Language models",
+   "Tagging, parsing and entities",
+   "Classification and sentiment"
+  ],
+  "downloads": 68,
+  "stars": 6,
+  "licence": "cc-by-4.0",
+  "updated": "2025-08-19"
+ },
+ {
+  "id": "gh:rinabuoy/khmer-nlp-kcc",
+  "kind": "code",
+  "name": "khmer-nlp-kcc",
+  "owner": "rinabuoy",
+  "host": "GitHub",
+  "url": "https://github.com/rinabuoy/khmer-nlp-kcc",
+  "about": "Khmer word segmentation, POS tagging, and sentiment polarity",
+  "tasks": [
+   "Word segmentation",
+   "Tagging, parsing and entities",
+   "Classification and sentiment"
+  ],
+  "stars": 6,
+  "licence": "",
+  "updated": "2026-06-21"
+ },
+ {
+  "id": "hf:dataset:djsamseng/khmer-speech-large-english-google-translations",
+  "kind": "dataset",
+  "name": "khmer-speech-large-english-google-translations",
+  "owner": "djsamseng",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/djsamseng/khmer-speech-large-english-google-translations",
+  "tasks": [
+   "Speech recognition",
+   "Machine translation"
+  ],
+  "downloads": 111,
+  "stars": 6,
+  "licence": "",
+  "updated": "2026-03-17"
+ },
+ {
+  "id": "hf:model:vitouphy/wav2vec2-xls-r-300m-khmer",
+  "kind": "model",
+  "name": "wav2vec2-xls-r-300m-khmer",
+  "owner": "vitouphy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/vitouphy/wav2vec2-xls-r-300m-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 1187,
+  "stars": 6,
+  "licence": "apache-2.0",
+  "updated": "2023-05-13"
+ },
+ {
+  "id": "gh:SokhengDin/anaksor-ocr",
+  "kind": "code",
+  "name": "anaksor-ocr",
+  "owner": "SokhengDin",
+  "host": "GitHub",
+  "url": "https://github.com/SokhengDin/anaksor-ocr",
+  "about": "Khmer OCR (អានអក្សរ) for photos, scans and PDFs: text in reading order, searchable PDF and Word export. Python, ONNX Runtime or PyTorch. ",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 5,
+  "licence": "Apache-2.0",
+  "updated": "2026-12-29"
+ },
+ {
+  "id": "hf:dataset:kimleang123/khmer_question_answer",
+  "kind": "dataset",
+  "name": "khmer_question_answer",
+  "owner": "kimleang123",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/kimleang123/khmer_question_answer",
+  "tasks": [
+   "Search and question answering",
+   "Language models"
+  ],
+  "downloads": 128,
+  "stars": 5,
+  "licence": "mit",
+  "updated": "2025-09-27"
+ },
+ {
+  "id": "gh:danhhong/khmer_segment",
+  "kind": "code",
+  "name": "khmer_segment",
+  "owner": "danhhong",
+  "host": "GitHub",
+  "url": "https://github.com/danhhong/khmer_segment",
+  "about": "for Khmer Natural Language Processing and nextspell.com (Khmer Spellchecker)",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 5,
+  "licence": "",
+  "updated": "2021-10-21"
+ },
+ {
+  "id": "hf:dataset:SoyVitou/KhmerSynthetic1M",
+  "kind": "dataset",
+  "name": "KhmerSynthetic1M",
+  "owner": "SoyVitou",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SoyVitou/KhmerSynthetic1M",
+  "tasks": [],
+  "downloads": 284,
+  "stars": 5,
+  "licence": "apache-2.0",
+  "updated": "2026-02-01"
+ },
+ {
+  "id": "hf:model:seanghay/Qwen3-ASR-0.6B-Khmer-v4",
+  "kind": "model",
+  "name": "Qwen3-ASR-0.6B-Khmer-v4",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/Qwen3-ASR-0.6B-Khmer-v4",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 14,
+  "stars": 5,
+  "licence": "apache-2.0",
+  "updated": "2026-07-10"
+ },
+ {
+  "id": "hf:dataset:sengtha/iany-khmer-voice",
+  "kind": "dataset",
+  "name": "iany-khmer-voice",
+  "owner": "sengtha",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/sengtha/iany-khmer-voice",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 2883,
+  "stars": 4,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-07-19"
+ },
+ {
+  "id": "gh:LaySopanha/Khmer-Handwritten-Dataset",
+  "kind": "code",
+  "name": "Khmer-Handwritten-Dataset",
+  "owner": "LaySopanha",
+  "host": "GitHub",
+  "url": "https://github.com/LaySopanha/Khmer-Handwritten-Dataset",
+  "about": "Collection of Khmer handwritten data from high school lessons, homework, and exams. It is designed for training Khmer handwritten OCR using TrOCR models. Compil",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Handwriting and manuscripts"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2025-12-17"
+ },
+ {
+  "id": "gh:Khmer-NLP/khmer-nlp",
+  "kind": "code",
+  "name": "khmer-nlp",
+  "owner": "Khmer-NLP",
+  "host": "GitHub",
+  "url": "https://github.com/Khmer-NLP/khmer-nlp",
+  "about": "Khmer Natural Language Processing (KHNLP)",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 4,
+  "licence": "GPL-3.0",
+  "updated": "2025-06-27"
+ },
+ {
+  "id": "hf:dataset:CADT-IDRI/khmer-sala-ocr-16k",
+  "kind": "dataset",
+  "name": "khmer-sala-ocr-16k",
+  "owner": "CADT-IDRI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/CADT-IDRI/khmer-sala-ocr-16k",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 176,
+  "stars": 4,
+  "licence": "cc-by-nc-4.0",
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "gh:Phal-Sovandy/Khmer-Sign-Language-Translation-System",
+  "kind": "code",
+  "name": "Khmer-Sign-Language-Translation-System",
+  "owner": "Phal-Sovandy",
+  "host": "GitHub",
+  "url": "https://github.com/Phal-Sovandy/Khmer-Sign-Language-Translation-System",
+  "about": "Khmer Sign Language Translation System using AI and computer vision to convert sign gestures into readable text and speech through a web-based platform.",
+  "tasks": [
+   "Sign language"
+  ],
+  "stars": 4,
+  "licence": "ISC",
+  "updated": "2026-12-10"
+ },
+ {
+  "id": "hf:model:khmerttsopensource/khmer-tts",
+  "kind": "model",
+  "name": "khmer-tts",
+  "owner": "khmerttsopensource",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/khmerttsopensource/khmer-tts",
+  "tasks": [],
+  "downloads": 340,
+  "stars": 4,
+  "licence": "cc-by-nc-4.0",
+  "updated": "2026-05-01"
+ },
+ {
+  "id": "hf:dataset:mrrtmob/khmer_english_ocr_image_line",
+  "kind": "dataset",
+  "name": "khmer_english_ocr_image_line",
+  "owner": "mrrtmob",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/mrrtmob/khmer_english_ocr_image_line",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 254,
+  "stars": 4,
+  "licence": "cc-by-4.0",
+  "updated": "2026-01-19"
+ },
+ {
+  "id": "gh:rifatul-rifat/Pretrained-BERT-model-for-Khmer-language",
+  "kind": "code",
+  "name": "Pretrained-BERT-model-for-Khmer-language",
+  "owner": "rifatul-rifat",
+  "host": "GitHub",
+  "url": "https://github.com/rifatul-rifat/Pretrained-BERT-model-for-Khmer-language",
+  "about": "",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2021-01-19"
+ },
+ {
+  "id": "gh:RyanQuey/python-heroku-khmer-speech-to-text",
+  "kind": "code",
+  "name": "python-heroku-khmer-speech-to-text",
+  "owner": "RyanQuey",
+  "host": "GitHub",
+  "url": "https://github.com/RyanQuey/python-heroku-khmer-speech-to-text",
+  "about": "API for Cambodian speech recognition built with Django. Processes files, converts audio encoding if needed, optimizes configuration for the file, sends to Googl",
+  "tasks": [
+   "Speech recognition",
+   "Spelling and normalisation"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2023-07-11"
+ },
+ {
+  "id": "hf:dataset:muyleanging/Akkhara-Sing-Khmer",
+  "kind": "dataset",
+  "name": "Akkhara-Sing-Khmer",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/muyleanging/Akkhara-Sing-Khmer",
+  "tasks": [
+   "Language models",
+   "Machine translation"
+  ],
+  "downloads": 139,
+  "stars": 3,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-11-11"
+ },
+ {
+  "id": "hf:model:Nukthean/embeddinggemma-2-khmer-asr",
+  "kind": "model",
+  "name": "embeddinggemma-2-khmer-asr",
+  "owner": "Nukthean",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/Nukthean/embeddinggemma-2-khmer-asr",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 25,
+  "stars": 3,
+  "licence": "apache-2.0",
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "gh:PunleuTY/JomNam_Khmer_Text_Annotation",
+  "kind": "code",
+  "name": "JomNam_Khmer_Text_Annotation",
+  "owner": "PunleuTY",
+  "host": "GitHub",
+  "url": "https://github.com/PunleuTY/JomNam_Khmer_Text_Annotation",
+  "about": "About The Khmer Data Annotation Tool is a user-friendly web application designed to simplify the process of annotating and labeling Khmer text data in Image. In",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2026-03-27"
+ },
+ {
+  "id": "hf:dataset:seanghay/khmer-hanuman-100k",
+  "kind": "dataset",
+  "name": "khmer-hanuman-100k",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/seanghay/khmer-hanuman-100k",
+  "tasks": [],
+  "downloads": 71,
+  "stars": 3,
+  "licence": "",
+  "updated": "2024-11-18"
+ },
+ {
+  "id": "gh:SeanghortBorn/Khmer-Language-Model-v1.0",
+  "kind": "code",
+  "name": "Khmer-Language-Model-v1.0",
+  "owner": "SeanghortBorn",
+  "host": "GitHub",
+  "url": "https://github.com/SeanghortBorn/Khmer-Language-Model-v1.0",
+  "about": "",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2022-02-22"
+ },
+ {
+  "id": "hf:dataset:rinabuoy/khmerpolarity_reasoning",
+  "kind": "dataset",
+  "name": "khmerpolarity_reasoning",
+  "owner": "rinabuoy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/rinabuoy/khmerpolarity_reasoning",
+  "tasks": [],
+  "downloads": 56,
+  "stars": 3,
+  "licence": "",
+  "updated": "2025-09-04"
+ },
+ {
+  "id": "gh:phesophy2/KONKMENG-FULLSTACK-APPLICATION",
+  "kind": "code",
+  "name": "KONKMENG-FULLSTACK-APPLICATION",
+  "owner": "phesophy2",
+  "host": "GitHub",
+  "url": "https://github.com/phesophy2/KONKMENG-FULLSTACK-APPLICATION",
+  "about": "What is KONKMENG? KONKMENG is a bilingual (Khmer/English) AI-powered code analysis tool that helps Khmer developers understand, debug, and improve their code th",
+  "tasks": [
+   "Machine translation"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2026-03-27"
+ },
+ {
+  "id": "hf:model:Nukthean/krama-asr-khmer",
+  "kind": "model",
+  "name": "krama-asr-khmer",
+  "owner": "Nukthean",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/Nukthean/krama-asr-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 258,
+  "stars": 3,
+  "licence": "apache-2.0",
+  "updated": "2026-12-23"
+ },
+ {
+  "id": "hf:model:facebook/mms-tts-cmo-script_khmer",
+  "kind": "model",
+  "name": "mms-tts-cmo-script_khmer",
+  "owner": "facebook",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/facebook/mms-tts-cmo-script_khmer",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 19,
+  "stars": 3,
+  "licence": "cc-by-nc-4.0",
+  "updated": "2023-09-01"
+ },
+ {
+  "id": "hf:dataset:muyleanging/Sota-ASR-Khmer-Data",
+  "kind": "dataset",
+  "name": "Sota-ASR-Khmer-Data",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/muyleanging/Sota-ASR-Khmer-Data",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 192,
+  "stars": 3,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-11-27"
+ },
+ {
+  "id": "hf:dataset:SeyhaLite/Translate-Khmer-IT-And-Technology",
+  "kind": "dataset",
+  "name": "Translate-Khmer-IT-And-Technology",
+  "owner": "SeyhaLite",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SeyhaLite/Translate-Khmer-IT-And-Technology",
+  "tasks": [
+   "Machine translation"
+  ],
+  "downloads": 34,
+  "stars": 3,
+  "licence": "apache-2.0",
+  "updated": "2026-02-13"
+ },
+ {
+  "id": "hf:model:vitouphy/wav2vec2-xls-r-1b-khmer",
+  "kind": "model",
+  "name": "wav2vec2-xls-r-1b-khmer",
+  "owner": "vitouphy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/vitouphy/wav2vec2-xls-r-1b-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 36,
+  "stars": 3,
+  "licence": "apache-2.0",
+  "updated": "2022-05-16"
+ },
+ {
+  "id": "hf:model:sengtha/whisper-base-khmer",
+  "kind": "model",
+  "name": "whisper-base-khmer",
+  "owner": "sengtha",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/sengtha/whisper-base-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 680,
+  "stars": 3,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-07-20"
+ },
+ {
+  "id": "hf:model:ksoky/whisper-large-khmer-asr",
+  "kind": "model",
+  "name": "whisper-large-khmer-asr",
+  "owner": "ksoky",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/ksoky/whisper-large-khmer-asr",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 191,
+  "stars": 3,
+  "licence": "apache-2.0",
+  "updated": "2023-01-31"
+ },
+ {
+  "id": "hf:dataset:SoyVitou/62k-images-khmer-printed-dataset",
+  "kind": "dataset",
+  "name": "62k-images-khmer-printed-dataset",
+  "owner": "SoyVitou",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SoyVitou/62k-images-khmer-printed-dataset",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 207,
+  "stars": 2,
+  "licence": "mit",
+  "updated": "2025-02-27"
+ },
+ {
+  "id": "hf:model:muyleanging/Chakkhu-OCR-Khmer",
+  "kind": "model",
+  "name": "Chakkhu-OCR-Khmer",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/muyleanging/Chakkhu-OCR-Khmer",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 111,
+  "stars": 2,
+  "licence": "apache-2.0",
+  "updated": "2026-11-19"
+ },
+ {
+  "id": "hf:model:Vagabond404/khmer-asr-sota",
+  "kind": "model",
+  "name": "khmer-asr-sota",
+  "owner": "Vagabond404",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/Vagabond404/khmer-asr-sota",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 744,
+  "stars": 2,
+  "licence": "apache-2.0",
+  "updated": "2026-11-10"
+ },
+ {
+  "id": "hf:dataset:sovannpanhaseng/khmer-pile",
+  "kind": "dataset",
+  "name": "khmer-pile",
+  "owner": "sovannpanhaseng",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/sovannpanhaseng/khmer-pile",
+  "tasks": [],
+  "downloads": 179,
+  "stars": 2,
+  "licence": "odc-by",
+  "updated": "2026-09-14"
+ },
+ {
+  "id": "hf:dataset:nphearum/khmer-raw-text-3M-v2",
+  "kind": "dataset",
+  "name": "khmer-raw-text-3M-v2",
+  "owner": "nphearum",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/nphearum/khmer-raw-text-3M-v2",
+  "tasks": [
+   "Classification and sentiment",
+   "Summarisation",
+   "Search and question answering"
+  ],
+  "downloads": 126,
+  "stars": 2,
+  "licence": "mit",
+  "updated": "2026-04-26"
+ },
+ {
+  "id": "hf:dataset:rinabuoy/khmer-speech-dataset",
+  "kind": "dataset",
+  "name": "khmer-speech-dataset",
+  "owner": "rinabuoy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/rinabuoy/khmer-speech-dataset",
+  "tasks": [
+   "Speech recognition",
+   "Classification and sentiment"
+  ],
+  "downloads": 996,
+  "stars": 2,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-06-28"
+ },
+ {
+  "id": "hf:dataset:seanghay/khmer-spelling-corrections",
+  "kind": "dataset",
+  "name": "khmer-spelling-corrections",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/seanghay/khmer-spelling-corrections",
+  "tasks": [
+   "Spelling and normalisation",
+   "Language models"
+  ],
+  "downloads": 116,
+  "stars": 2,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-08-17"
+ },
+ {
+  "id": "hf:dataset:Panhapich/khmer-text-corpus",
+  "kind": "dataset",
+  "name": "khmer-text-corpus",
+  "owner": "Panhapich",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Panhapich/khmer-text-corpus",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 107,
+  "stars": 2,
+  "licence": "other",
+  "updated": "2026-07-07"
+ },
+ {
+  "id": "hf:dataset:manhp/khmer-yt-voice-dataset",
+  "kind": "dataset",
+  "name": "khmer-yt-voice-dataset",
+  "owner": "manhp",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/manhp/khmer-yt-voice-dataset",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 3913,
+  "stars": 2,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-04-19"
+ },
+ {
+  "id": "hf:dataset:lkhapple/KhmerOCR-Dataset",
+  "kind": "dataset",
+  "name": "KhmerOCR-Dataset",
+  "owner": "lkhapple",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/lkhapple/KhmerOCR-Dataset",
+  "tasks": [],
+  "downloads": 302,
+  "stars": 2,
+  "licence": "",
+  "updated": "2025-05-31"
+ },
+ {
+  "id": "hf:dataset:SeyhaLite/Translate-English-Khmer-All",
+  "kind": "dataset",
+  "name": "Translate-English-Khmer-All",
+  "owner": "SeyhaLite",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SeyhaLite/Translate-English-Khmer-All",
+  "tasks": [
+   "Machine translation"
+  ],
+  "downloads": 148,
+  "stars": 2,
+  "licence": "apache-2.0",
+  "updated": "2026-02-13"
+ },
+ {
+  "id": "hf:dataset:muyleanging/VoxPocket-TTS-Khmer-Data",
+  "kind": "dataset",
+  "name": "VoxPocket-TTS-Khmer-Data",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/muyleanging/VoxPocket-TTS-Khmer-Data",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 189,
+  "stars": 2,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "hf:model:seanghay/wav2vec2-base-khmer-phonetisaurus",
+  "kind": "model",
+  "name": "wav2vec2-base-khmer-phonetisaurus",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/wav2vec2-base-khmer-phonetisaurus",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 655,
+  "stars": 2,
+  "licence": "cc-by-4.0",
+  "updated": "2026-08-10"
+ },
+ {
+  "id": "hf:model:gagan3012/wav2vec2-xlsr-khmer",
+  "kind": "model",
+  "name": "wav2vec2-xlsr-khmer",
+  "owner": "gagan3012",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/gagan3012/wav2vec2-xlsr-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 36729,
+  "stars": 2,
+  "licence": "apache-2.0",
+  "updated": "2021-07-06"
+ },
+ {
+  "id": "hf:model:seanghay/whisper-small-khmer",
+  "kind": "model",
+  "name": "whisper-small-khmer",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/whisper-small-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 333,
+  "stars": 2,
+  "licence": "apache-2.0",
+  "updated": "2023-04-19"
+ },
+ {
+  "id": "hf:model:seanghay/xlm-roberta-khmer-small",
+  "kind": "model",
+  "name": "xlm-roberta-khmer-small",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/xlm-roberta-khmer-small",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 319,
+  "stars": 2,
+  "licence": "apache-2.0",
+  "updated": "2024-07-22"
+ },
+ {
+  "id": "hf:model:GKLMIP/bert-khmer-base-uncased-tokenized",
+  "kind": "model",
+  "name": "bert-khmer-base-uncased-tokenized",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/bert-khmer-base-uncased-tokenized",
+  "tasks": [
+   "Word segmentation",
+   "Language models"
+  ],
+  "downloads": 133,
+  "stars": 1,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:dataset:namae101/edmt-dictionary-english-khmer-llm-translated",
+  "kind": "dataset",
+  "name": "edmt-dictionary-english-khmer-llm-translated",
+  "owner": "namae101",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/namae101/edmt-dictionary-english-khmer-llm-translated",
+  "tasks": [],
+  "downloads": 104,
+  "stars": 1,
+  "licence": "apache-2.0",
+  "updated": "2026-08-27"
+ },
+ {
+  "id": "hf:dataset:mrrtmob/english-khmer-dictionary",
+  "kind": "dataset",
+  "name": "english-khmer-dictionary",
+  "owner": "mrrtmob",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/mrrtmob/english-khmer-dictionary",
+  "tasks": [
+   "Machine translation"
+  ],
+  "downloads": 147,
+  "stars": 1,
+  "licence": "cc-by-4.0",
+  "updated": "2026-02-28"
+ },
+ {
+  "id": "hf:dataset:SeyhaLite/Godot-Docs-English-Khmer-Translation-Memory",
+  "kind": "dataset",
+  "name": "Godot-Docs-English-Khmer-Translation-Memory",
+  "owner": "SeyhaLite",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SeyhaLite/Godot-Docs-English-Khmer-Translation-Memory",
+  "tasks": [],
+  "downloads": 113,
+  "stars": 1,
+  "licence": "cc-by-3.0",
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "hf:dataset:cheahour/khmer-eng-translated",
+  "kind": "dataset",
+  "name": "khmer-eng-translated",
+  "owner": "cheahour",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/cheahour/khmer-eng-translated",
+  "tasks": [],
+  "downloads": 45528,
+  "stars": 1,
+  "licence": "",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "hf:dataset:Thareah/khmer-handwriting",
+  "kind": "dataset",
+  "name": "khmer-handwriting",
+  "owner": "Thareah",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Thareah/khmer-handwriting",
+  "tasks": [
+   "Handwriting and manuscripts",
+   "Text recognition (OCR)"
+  ],
+  "downloads": 5204,
+  "stars": 1,
+  "licence": "mit",
+  "updated": "2026-10-28"
+ },
+ {
+  "id": "hf:dataset:olumideola/khmer-male-voices-nxkmer",
+  "kind": "dataset",
+  "name": "khmer-male-voices-nxkmer",
+  "owner": "olumideola",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/olumideola/khmer-male-voices-nxkmer",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 369,
+  "stars": 1,
+  "licence": "cc-by-4.0",
+  "updated": "2026-12-14"
+ },
+ {
+  "id": "hf:dataset:krotreaksmey/khmer-math-textbook",
+  "kind": "dataset",
+  "name": "khmer-math-textbook",
+  "owner": "krotreaksmey",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/krotreaksmey/khmer-math-textbook",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 509,
+  "stars": 1,
+  "licence": "apache-2.0",
+  "updated": "2026-10-17"
+ },
+ {
+  "id": "hf:dataset:khopilot/khmer-medical-qa",
+  "kind": "dataset",
+  "name": "khmer-medical-qa",
+  "owner": "khopilot",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/khopilot/khmer-medical-qa",
+  "tasks": [
+   "Search and question answering",
+   "Language models"
+  ],
+  "downloads": 126,
+  "stars": 1,
+  "licence": "apache-2.0",
+  "updated": "2025-08-15"
+ },
+ {
+  "id": "hf:dataset:jonny122/khmer-newspaper-layout-dataset",
+  "kind": "dataset",
+  "name": "khmer-newspaper-layout-dataset",
+  "owner": "jonny122",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/jonny122/khmer-newspaper-layout-dataset",
+  "tasks": [],
+  "downloads": 170,
+  "stars": 1,
+  "licence": "cc-by-4.0",
+  "updated": "2026-02-14"
+ },
+ {
+  "id": "hf:dataset:siliconwat/khmer-tipitaka-transcription",
+  "kind": "dataset",
+  "name": "khmer-tipitaka-transcription",
+  "owner": "siliconwat",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription",
+  "tasks": [],
+  "downloads": 614,
+  "stars": 1,
+  "licence": "cc0-1.0",
+  "updated": "2026-12-14"
+ },
+ {
+  "id": "hf:model:sengtha/khmer-tts-female-v2",
+  "kind": "model",
+  "name": "khmer-tts-female-v2",
+  "owner": "sengtha",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/sengtha/khmer-tts-female-v2",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 241,
+  "stars": 1,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-07-16"
+ },
+ {
+  "id": "hf:dataset:Chanrith123333/khmer_english_ocr_image_line",
+  "kind": "dataset",
+  "name": "khmer_english_ocr_image_line",
+  "owner": "Chanrith123333",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Chanrith123333/khmer_english_ocr_image_line",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 360,
+  "stars": 1,
+  "licence": "cc-by-4.0",
+  "updated": "2026-01-22"
+ },
+ {
+  "id": "hf:dataset:SoyVitou/KhmerST-Dataset-OCR-Cropped",
+  "kind": "dataset",
+  "name": "KhmerST-Dataset-OCR-Cropped",
+  "owner": "SoyVitou",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SoyVitou/KhmerST-Dataset-OCR-Cropped",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 120,
+  "stars": 1,
+  "licence": "apache-2.0",
+  "updated": "2026-02-01"
+ },
+ {
+  "id": "hf:dataset:mormleapsovann/kscript-khmer-ocr",
+  "kind": "dataset",
+  "name": "kscript-khmer-ocr",
+  "owner": "mormleapsovann",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/mormleapsovann/kscript-khmer-ocr",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 293,
+  "stars": 1,
+  "licence": "mit",
+  "updated": "2026-12-16"
+ },
+ {
+  "id": "hf:dataset:djsamseng/openslr-khmer-tts-asr",
+  "kind": "dataset",
+  "name": "openslr-khmer-tts-asr",
+  "owner": "djsamseng",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/djsamseng/openslr-khmer-tts-asr",
+  "tasks": [
+   "Speech synthesis",
+   "Speech recognition"
+  ],
+  "downloads": 400,
+  "stars": 1,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-04-06"
+ },
+ {
+  "id": "hf:model:ravuthz/VoxCPM2-khmer",
+  "kind": "model",
+  "name": "VoxCPM2-khmer",
+  "owner": "ravuthz",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/ravuthz/VoxCPM2-khmer",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 896,
+  "stars": 1,
+  "licence": "apache-2.0",
+  "updated": "2026-04-25"
+ },
+ {
+  "id": "hf:dataset:muyleanging/VoxPocket-TTS-Khmer-Data-Preview",
+  "kind": "dataset",
+  "name": "VoxPocket-TTS-Khmer-Data-Preview",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/muyleanging/VoxPocket-TTS-Khmer-Data-Preview",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 583,
+  "stars": 1,
+  "licence": "other",
+  "updated": "2026-11-19"
+ },
+ {
+  "id": "hf:model:Vira21/Whisper-Base-KhmerV2",
+  "kind": "model",
+  "name": "Whisper-Base-KhmerV2",
+  "owner": "Vira21",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/Vira21/Whisper-Base-KhmerV2",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 265,
+  "stars": 1,
+  "licence": "mit",
+  "updated": "2024-11-05"
+ },
+ {
+  "id": "hf:dataset:muyleanging/Atithi-Concierge-Khmer-Data",
+  "kind": "dataset",
+  "name": "Atithi-Concierge-Khmer-Data",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/muyleanging/Atithi-Concierge-Khmer-Data",
+  "tasks": [
+   "Language models",
+   "Search and question answering"
+  ],
+  "downloads": 1065,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-21"
+ },
+ {
+  "id": "hf:model:GKLMIP/bert-khmer-base-uncased",
+  "kind": "model",
+  "name": "bert-khmer-base-uncased",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/bert-khmer-base-uncased",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 113,
+  "stars": 0,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:model:GKLMIP/bert-khmer-small-uncased",
+  "kind": "model",
+  "name": "bert-khmer-small-uncased",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/bert-khmer-small-uncased",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 109,
+  "stars": 0,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:model:GKLMIP/bert-khmer-small-uncased-tokenized",
+  "kind": "model",
+  "name": "bert-khmer-small-uncased-tokenized",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/bert-khmer-small-uncased-tokenized",
+  "tasks": [
+   "Word segmentation",
+   "Language models"
+  ],
+  "downloads": 132,
+  "stars": 0,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:dataset:Kimang18/compact-DDD-Cambodia-khmer-speech-dataset-v0-2-0",
+  "kind": "dataset",
+  "name": "compact-DDD-Cambodia-khmer-speech-dataset-v0-2-0",
+  "owner": "Kimang18",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Kimang18/compact-DDD-Cambodia-khmer-speech-dataset-v0-2-0",
+  "tasks": [],
+  "downloads": 152,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-10-14"
+ },
+ {
+  "id": "hf:dataset:Mariya987/DDD-Cambodia-khmer-speech-dataset-f-adt2-0002",
+  "kind": "dataset",
+  "name": "DDD-Cambodia-khmer-speech-dataset-f-adt2-0002",
+  "owner": "Mariya987",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Mariya987/DDD-Cambodia-khmer-speech-dataset-f-adt2-0002",
+  "tasks": [],
+  "downloads": 112,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-07-03"
+ },
+ {
+  "id": "hf:dataset:KrorngAI/DDD-Cambodia-khmer-speech-dataset-parquet-000-159-en-translate",
+  "kind": "dataset",
+  "name": "DDD-Cambodia-khmer-speech-dataset-parquet-000-159-en-translate",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/KrorngAI/DDD-Cambodia-khmer-speech-dataset-parquet-000-159-en-translate",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 308,
+  "stars": 0,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-07-15"
+ },
+ {
+  "id": "hf:model:GKLMIP/electra-khmer-base-uncased",
+  "kind": "model",
+  "name": "electra-khmer-base-uncased",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/electra-khmer-base-uncased",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 140,
+  "stars": 0,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:model:GKLMIP/electra-khmer-base-uncased-tokenized",
+  "kind": "model",
+  "name": "electra-khmer-base-uncased-tokenized",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/electra-khmer-base-uncased-tokenized",
+  "tasks": [
+   "Word segmentation",
+   "Language models"
+  ],
+  "downloads": 161,
+  "stars": 0,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:model:GKLMIP/electra-khmer-small-uncased",
+  "kind": "model",
+  "name": "electra-khmer-small-uncased",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/electra-khmer-small-uncased",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 133,
+  "stars": 0,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:model:GKLMIP/electra-khmer-small-uncased-tokenized",
+  "kind": "model",
+  "name": "electra-khmer-small-uncased-tokenized",
+  "owner": "GKLMIP",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/GKLMIP/electra-khmer-small-uncased-tokenized",
+  "tasks": [
+   "Word segmentation",
+   "Language models"
+  ],
+  "downloads": 155,
+  "stars": 0,
+  "licence": "",
+  "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:model:REaksaa/F5-TTS-Khmer",
+  "kind": "model",
+  "name": "F5-TTS-Khmer",
+  "owner": "REaksaa",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/REaksaa/F5-TTS-Khmer",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 951,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-11-21"
+ },
+ {
+  "id": "hf:dataset:KrorngAI/fineweb-2-khmer-filter",
+  "kind": "dataset",
+  "name": "fineweb-2-khmer-filter",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/KrorngAI/fineweb-2-khmer-filter",
+  "tasks": [],
+  "downloads": 281,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-06"
+ },
+ {
+  "id": "hf:dataset:Nukthean/fleurs-khmer-cleaned",
+  "kind": "dataset",
+  "name": "fleurs-khmer-cleaned",
+  "owner": "Nukthean",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Nukthean/fleurs-khmer-cleaned",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 315,
+  "stars": 0,
+  "licence": "cc-by-4.0",
+  "updated": "2026-11-10"
+ },
+ {
+  "id": "hf:model:Soklang11/gemma3-khmer-qa",
+  "kind": "model",
+  "name": "gemma3-khmer-qa",
+  "owner": "Soklang11",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/Soklang11/gemma3-khmer-qa",
+  "tasks": [],
+  "downloads": 203,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "hf:model:BuzzASR/khmer",
+  "kind": "model",
+  "name": "khmer",
+  "owner": "BuzzASR",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/BuzzASR/khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 160,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-09-22"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-artical-summaries",
+  "kind": "dataset",
+  "name": "khmer-artical-summaries",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-artical-summaries",
+  "tasks": [
+   "Summarisation",
+   "Language models"
+  ],
+  "downloads": 269,
+  "stars": 0,
+  "licence": "cc-by-4.0",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-asr-text-clean",
+  "kind": "dataset",
+  "name": "khmer-asr-text-clean",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-asr-text-clean",
+  "tasks": [
+   "Language models",
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 402,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:cheahour/khmer-document-parser",
+  "kind": "dataset",
+  "name": "khmer-document-parser",
+  "owner": "cheahour",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/cheahour/khmer-document-parser",
+  "tasks": [
+   "Tagging, parsing and entities"
+  ],
+  "downloads": 30005,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-09"
+ },
+ {
+  "id": "hf:dataset:nphearum/khmer-english-emotional-speech",
+  "kind": "dataset",
+  "name": "khmer-english-emotional-speech",
+  "owner": "nphearum",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/nphearum/khmer-english-emotional-speech",
+  "tasks": [
+   "Speech synthesis",
+   "Speech recognition"
+  ],
+  "downloads": 397,
+  "stars": 0,
+  "licence": "cc-by-nc-sa-4.0",
+  "updated": "2026-12-26"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-fonts",
+  "kind": "dataset",
+  "name": "khmer-fonts",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-fonts",
+  "tasks": [],
+  "downloads": 118,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-11"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-gov-leaders",
+  "kind": "dataset",
+  "name": "khmer-gov-leaders",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-gov-leaders",
+  "tasks": [],
+  "downloads": 109,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-gov-news",
+  "kind": "dataset",
+  "name": "khmer-gov-news",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-gov-news",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 623,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-27"
+ },
+ {
+  "id": "hf:dataset:tozenz/khmer-handwriting-data",
+  "kind": "dataset",
+  "name": "khmer-handwriting-data",
+  "owner": "tozenz",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/tozenz/khmer-handwriting-data",
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "downloads": 150,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-05"
+ },
+ {
+  "id": "hf:dataset:somnangveth/Khmer-IPA",
+  "kind": "dataset",
+  "name": "Khmer-IPA",
+  "owner": "somnangveth",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/somnangveth/Khmer-IPA",
+  "tasks": [],
+  "downloads": 1170,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-24"
+ },
+ {
+  "id": "hf:model:byumatrixlab/khmer-ipa",
+  "kind": "model",
+  "name": "khmer-ipa",
+  "owner": "byumatrixlab",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/byumatrixlab/khmer-ipa",
+  "tasks": [],
+  "downloads": 153,
+  "stars": 0,
+  "licence": "apache-2.0",
+  "updated": "2026-06-22"
+ },
+ {
+  "id": "hf:dataset:cheahour/khmer-lexicon-word",
+  "kind": "dataset",
+  "name": "khmer-lexicon-word",
+  "owner": "cheahour",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/cheahour/khmer-lexicon-word",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 3776,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "hf:dataset:Panhapich/khmer-llada-shards",
+  "kind": "dataset",
+  "name": "khmer-llada-shards",
+  "owner": "Panhapich",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Panhapich/khmer-llada-shards",
+  "tasks": [],
+  "downloads": 155,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-09-14"
+ },
+ {
+  "id": "hf:dataset:krotreaksmey/khmer-math-textbook_v2",
+  "kind": "dataset",
+  "name": "khmer-math-textbook_v2",
+  "owner": "krotreaksmey",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/krotreaksmey/khmer-math-textbook_v2",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 173,
+  "stars": 0,
+  "licence": "apache-2.0",
+  "updated": "2026-11-01"
+ },
+ {
+  "id": "hf:model:angkor96/khmer-mT5-news-summarization",
+  "kind": "model",
+  "name": "khmer-mT5-news-summarization",
+  "owner": "angkor96",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/angkor96/khmer-mT5-news-summarization",
+  "tasks": [
+   "Summarisation"
+  ],
+  "downloads": 116,
+  "stars": 0,
+  "licence": "",
+  "updated": "2025-10-28"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-name-people",
+  "kind": "dataset",
+  "name": "khmer-name-people",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-name-people",
+  "tasks": [],
+  "downloads": 1053,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-06"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-name-people-full",
+  "kind": "dataset",
+  "name": "khmer-name-people-full",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-name-people-full",
+  "tasks": [],
+  "downloads": 734,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-name-sentences",
+  "kind": "dataset",
+  "name": "khmer-name-sentences",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-name-sentences",
+  "tasks": [
+   "Speech synthesis",
+   "Speech recognition"
+  ],
+  "downloads": 1059,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-04"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-news-articles",
+  "kind": "dataset",
+  "name": "khmer-news-articles",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-news-articles",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 1117,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-news-corpus",
+  "kind": "dataset",
+  "name": "khmer-news-corpus",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-news-corpus",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 1075,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-news-sentences",
+  "kind": "dataset",
+  "name": "khmer-news-sentences",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-news-sentences",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 406,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:model:Vatho/Khmer-ocm",
+  "kind": "model",
+  "name": "Khmer-ocm",
+  "owner": "Vatho",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/Vatho/Khmer-ocm",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 117,
+  "stars": 0,
+  "licence": "apache-2.0",
+  "updated": "2026-06-06"
+ },
+ {
+  "id": "hf:dataset:KimkosalYon/khmer-ocr-200k-siemreap-arial",
+  "kind": "dataset",
+  "name": "khmer-ocr-200k-siemreap-arial",
+  "owner": "KimkosalYon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/KimkosalYon/khmer-ocr-200k-siemreap-arial",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 151,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-07-05"
+ },
+ {
+  "id": "hf:dataset:gtm08/khmer-ocr-results",
+  "kind": "dataset",
+  "name": "khmer-ocr-results",
+  "owner": "gtm08",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/gtm08/khmer-ocr-results",
+  "tasks": [],
+  "downloads": 170,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-12-25"
+ },
+ {
+  "id": "hf:dataset:sovannpanhaseng/khmer-pile-raw",
+  "kind": "dataset",
+  "name": "khmer-pile-raw",
+  "owner": "sovannpanhaseng",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/sovannpanhaseng/khmer-pile-raw",
+  "tasks": [],
+  "downloads": 219,
+  "stars": 0,
+  "licence": "odc-by",
+  "updated": "2026-09-14"
+ },
+ {
+  "id": "hf:model:channudam/khmer-roberta-base",
+  "kind": "model",
+  "name": "khmer-roberta-base",
+  "owner": "channudam",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/channudam/khmer-roberta-base",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 107,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2024-07-23"
+ },
+ {
+  "id": "hf:dataset:dtwg-ai/khmer-speech-codeswitch-general",
+  "kind": "dataset",
+  "name": "khmer-speech-codeswitch-general",
+  "owner": "dtwg-ai",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/dtwg-ai/khmer-speech-codeswitch-general",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 821,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:dtwg-ai/khmer-speech-codeswitch-gov",
+  "kind": "dataset",
+  "name": "khmer-speech-codeswitch-gov",
+  "owner": "dtwg-ai",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/dtwg-ai/khmer-speech-codeswitch-gov",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 1458,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-01"
+ },
+ {
+  "id": "hf:dataset:Sophy15-St/khmer-speech-dataset",
+  "kind": "dataset",
+  "name": "khmer-speech-dataset",
+  "owner": "Sophy15-St",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Sophy15-St/khmer-speech-dataset",
+  "tasks": [
+   "Speech recognition",
+   "Classification and sentiment"
+  ],
+  "downloads": 546,
+  "stars": 0,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-08-19"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-speech-dataset",
+  "kind": "dataset",
+  "name": "khmer-speech-dataset",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-speech-dataset",
+  "tasks": [
+   "Speech recognition",
+   "Classification and sentiment"
+  ],
+  "downloads": 645,
+  "stars": 0,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:dtwg-ai/khmer-speech-general",
+  "kind": "dataset",
+  "name": "khmer-speech-general",
+  "owner": "dtwg-ai",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/dtwg-ai/khmer-speech-general",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 10670,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:dtwg-ai/khmer-speech-gov",
+  "kind": "dataset",
+  "name": "khmer-speech-gov",
+  "owner": "dtwg-ai",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/dtwg-ai/khmer-speech-gov",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 30043,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:dtwg-ai/khmer-speech-news",
+  "kind": "dataset",
+  "name": "khmer-speech-news",
+  "owner": "dtwg-ai",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/dtwg-ai/khmer-speech-news",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 33508,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:somnangveth/Khmer-Spell-Checker-V2",
+  "kind": "dataset",
+  "name": "Khmer-Spell-Checker-V2",
+  "owner": "somnangveth",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/somnangveth/Khmer-Spell-Checker-V2",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "downloads": 2673,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-24"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-spell-tagger-v1-data",
+  "kind": "dataset",
+  "name": "khmer-spell-tagger-v1-data",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-spell-tagger-v1-data",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "downloads": 5829,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-10"
+ },
+ {
+  "id": "hf:dataset:Sokheng/khmer-synthetic-ocr-v1-100k",
+  "kind": "dataset",
+  "name": "khmer-synthetic-ocr-v1-100k",
+  "owner": "Sokheng",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Sokheng/khmer-synthetic-ocr-v1-100k",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 136,
+  "stars": 0,
+  "licence": "cc-by-4.0",
+  "updated": "2026-05-26"
+ },
+ {
+  "id": "hf:dataset:chantysothy/khmer-synthetic-tts",
+  "kind": "dataset",
+  "name": "khmer-synthetic-tts",
+  "owner": "chantysothy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/chantysothy/khmer-synthetic-tts",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 258,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-10-28"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-tag-suggestion",
+  "kind": "dataset",
+  "name": "khmer-tag-suggestion",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-tag-suggestion",
+  "tasks": [],
+  "downloads": 987,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:cheahour/khmer-text",
+  "kind": "dataset",
+  "name": "khmer-text",
+  "owner": "cheahour",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/cheahour/khmer-text",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 3723,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-text-articles",
+  "kind": "dataset",
+  "name": "khmer-text-articles",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-text-articles",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 580,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-27"
+ },
+ {
+  "id": "hf:dataset:krotreaksmey/khmer-text-book",
+  "kind": "dataset",
+  "name": "khmer-text-book",
+  "owner": "krotreaksmey",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/krotreaksmey/khmer-text-book",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 21943,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-11-25"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-text-cleaned-tts",
+  "kind": "dataset",
+  "name": "khmer-text-cleaned-tts",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-text-cleaned-tts",
+  "tasks": [
+   "Speech synthesis",
+   "Speech recognition"
+  ],
+  "downloads": 12884,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:vichetkao/khmer-text-dataset",
+  "kind": "dataset",
+  "name": "khmer-text-dataset",
+  "owner": "vichetkao",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/vichetkao/khmer-text-dataset",
+  "tasks": [
+   "Classification and sentiment"
+  ],
+  "downloads": 4523,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-02-19"
+ },
+ {
+  "id": "hf:dataset:SoyVitou/Khmer-Text-Detection-0.2k",
+  "kind": "dataset",
+  "name": "Khmer-Text-Detection-0.2k",
+  "owner": "SoyVitou",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/SoyVitou/Khmer-Text-Detection-0.2k",
+  "tasks": [
+   "Scene text"
+  ],
+  "downloads": 300,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-02-25"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-text-recognition",
+  "kind": "dataset",
+  "name": "khmer-text-recognition",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-text-recognition",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 993,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-text-sentences",
+  "kind": "dataset",
+  "name": "khmer-text-sentences",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-text-sentences",
+  "tasks": [
+   "Language models",
+   "Language models"
+  ],
+  "downloads": 566,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-27"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-text-summarization-v2",
+  "kind": "dataset",
+  "name": "khmer-text-summarization-v2",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-text-summarization-v2",
+  "tasks": [
+   "Summarisation",
+   "Language models"
+  ],
+  "downloads": 274,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-text-summarization-v3",
+  "kind": "dataset",
+  "name": "khmer-text-summarization-v3",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-text-summarization-v3",
+  "tasks": [
+   "Summarisation",
+   "Language models"
+  ],
+  "downloads": 1277,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:krotreaksmey/khmer-textline-ocr",
+  "kind": "dataset",
+  "name": "khmer-textline-ocr",
+  "owner": "krotreaksmey",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/krotreaksmey/khmer-textline-ocr",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 100,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-11-01"
+ },
+ {
+  "id": "hf:dataset:chantysothy/khmer-tipitaka-buddha-life-speech",
+  "kind": "dataset",
+  "name": "khmer-tipitaka-buddha-life-speech",
+  "owner": "chantysothy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/chantysothy/khmer-tipitaka-buddha-life-speech",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 101,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-11-27"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-tts-500-dataset",
+  "kind": "dataset",
+  "name": "khmer-tts-500-dataset",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-tts-500-dataset",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "downloads": 11501,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:model:sengtha/khmer-tts-male-v2",
+  "kind": "model",
+  "name": "khmer-tts-male-v2",
+  "owner": "sengtha",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/sengtha/khmer-tts-male-v2",
+  "tasks": [],
+  "downloads": 198,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-07-24"
+ },
+ {
+  "id": "hf:dataset:chantysothy/khmer-yt-pseudo-asr-v2",
+  "kind": "dataset",
+  "name": "khmer-yt-pseudo-asr-v2",
+  "owner": "chantysothy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/chantysothy/khmer-yt-pseudo-asr-v2",
+  "tasks": [],
+  "downloads": 975,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-11-27"
+ },
+ {
+  "id": "hf:dataset:S-Sethisak/Khmer_English_Speech_Corpus",
+  "kind": "dataset",
+  "name": "Khmer_English_Speech_Corpus",
+  "owner": "S-Sethisak",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/S-Sethisak/Khmer_English_Speech_Corpus",
+  "tasks": [],
+  "downloads": 119,
+  "stars": 0,
+  "licence": "",
+  "updated": "2025-07-28"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer_gov_news_text_clean",
+  "kind": "dataset",
+  "name": "khmer_gov_news_text_clean",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer_gov_news_text_clean",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 34632,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:rinabuoy/khmer_math",
+  "kind": "dataset",
+  "name": "khmer_math",
+  "owner": "rinabuoy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/rinabuoy/khmer_math",
+  "tasks": [],
+  "downloads": 136,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-08-08"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer_tag_recommedation-v3",
+  "kind": "dataset",
+  "name": "khmer_tag_recommedation-v3",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer_tag_recommedation-v3",
+  "tasks": [],
+  "downloads": 1310,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer_tag_recommendations",
+  "kind": "dataset",
+  "name": "khmer_tag_recommendations",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer_tag_recommendations",
+  "tasks": [],
+  "downloads": 1009,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:model:AnTrc2/khmer_to_vi",
+  "kind": "model",
+  "name": "khmer_to_vi",
+  "owner": "AnTrc2",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/AnTrc2/khmer_to_vi",
+  "tasks": [],
+  "downloads": 103,
+  "stars": 0,
+  "licence": "",
+  "updated": "2025-06-28"
+ },
+ {
+  "id": "hf:dataset:dtwg-ai/khmer_tts_gov",
+  "kind": "dataset",
+  "name": "khmer_tts_gov",
+  "owner": "dtwg-ai",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/dtwg-ai/khmer_tts_gov",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 28604,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer_tts_gov",
+  "kind": "dataset",
+  "name": "khmer_tts_gov",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer_tts_gov",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 58946,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "hf:dataset:dtwg-ai/khmer_tts_sentences_name_gov",
+  "kind": "dataset",
+  "name": "khmer_tts_sentences_name_gov",
+  "owner": "dtwg-ai",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/dtwg-ai/khmer_tts_sentences_name_gov",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 17381,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-14"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer_tts_sentences_name_gov",
+  "kind": "dataset",
+  "name": "khmer_tts_sentences_name_gov",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer_tts_sentences_name_gov",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 16271,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-10"
+ },
+ {
+  "id": "hf:dataset:sovannpanhaseng/KhmerBench",
+  "kind": "dataset",
+  "name": "KhmerBench",
+  "owner": "sovannpanhaseng",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/sovannpanhaseng/KhmerBench",
+  "tasks": [
+   "Search and question answering",
+   "Classification and sentiment"
+  ],
+  "downloads": 178,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-11-23"
+ },
+ {
+  "id": "hf:dataset:KrorngAI/KhmerST",
+  "kind": "dataset",
+  "name": "KhmerST",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/KrorngAI/KhmerST",
+  "tasks": [],
+  "downloads": 441,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-06-06"
+ },
+ {
+  "id": "hf:dataset:Nukthean/krama-asr-khmer-corpus",
+  "kind": "dataset",
+  "name": "krama-asr-khmer-corpus",
+  "owner": "Nukthean",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Nukthean/krama-asr-khmer-corpus",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 19337,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-12-21"
+ },
+ {
+  "id": "hf:dataset:rinabuoy/layout-data-khmer-standardized",
+  "kind": "dataset",
+  "name": "layout-data-khmer-standardized",
+  "owner": "rinabuoy",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/rinabuoy/layout-data-khmer-standardized",
+  "tasks": [],
+  "downloads": 2849,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-08-18"
+ },
+ {
+  "id": "hf:model:sannimith/llama-3.1-khmer-law-chapter4",
+  "kind": "model",
+  "name": "llama-3.1-khmer-law-chapter4",
+  "owner": "sannimith",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/sannimith/llama-3.1-khmer-law-chapter4",
+  "tasks": [],
+  "downloads": 608,
+  "stars": 0,
+  "licence": "apache-2.0",
+  "updated": "2024-08-03"
+ },
+ {
+  "id": "hf:dataset:Nukthean/openslr42-khmer-cleaned",
+  "kind": "dataset",
+  "name": "openslr42-khmer-cleaned",
+  "owner": "Nukthean",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Nukthean/openslr42-khmer-cleaned",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 152,
+  "stars": 0,
+  "licence": "apache-2.0",
+  "updated": "2026-11-10"
+ },
+ {
+  "id": "hf:dataset:deepdml/openslr42-khmer-tts",
+  "kind": "dataset",
+  "name": "openslr42-khmer-tts",
+  "owner": "deepdml",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/deepdml/openslr42-khmer-tts",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 266,
+  "stars": 0,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-02-24"
+ },
+ {
+  "id": "hf:dataset:ffatty/plaintext-wikipedia-full-khmer",
+  "kind": "dataset",
+  "name": "plaintext-wikipedia-full-khmer",
+  "owner": "ffatty",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-khmer",
+  "tasks": [
+   "Language models"
+  ],
+  "downloads": 129,
+  "stars": 0,
+  "licence": "cc-by-sa-4.0",
+  "updated": "2026-12-20"
+ },
+ {
+  "id": "hf:model:nphearum/Qwen3.5-4B-khmer-delta",
+  "kind": "model",
+  "name": "Qwen3.5-4B-khmer-delta",
+  "owner": "nphearum",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/nphearum/Qwen3.5-4B-khmer-delta",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "downloads": 769,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-03-31"
+ },
+ {
+  "id": "hf:dataset:muyleanging/Sota-ASR-Khmer-Data-Preview",
+  "kind": "dataset",
+  "name": "Sota-ASR-Khmer-Data-Preview",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/muyleanging/Sota-ASR-Khmer-Data-Preview",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 223,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-11-19"
+ },
+ {
+  "id": "hf:dataset:muyleanging/Sota-ASR-Khmer-Data-v4",
+  "kind": "dataset",
+  "name": "Sota-ASR-Khmer-Data-v4",
+  "owner": "muyleanging",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/muyleanging/Sota-ASR-Khmer-Data-v4",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 102,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-11-27"
+ },
+ {
+  "id": "hf:dataset:krotreaksmey/synthetic_khmer_math",
+  "kind": "dataset",
+  "name": "synthetic_khmer_math",
+  "owner": "krotreaksmey",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/krotreaksmey/synthetic_khmer_math",
+  "tasks": [],
+  "downloads": 116,
+  "stars": 0,
+  "licence": "apache-2.0",
+  "updated": "2026-07-10"
+ },
+ {
+  "id": "hf:dataset:Kimang18/tokenized-fineweb-khmer",
+  "kind": "dataset",
+  "name": "tokenized-fineweb-khmer",
+  "owner": "Kimang18",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Kimang18/tokenized-fineweb-khmer",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "downloads": 418,
+  "stars": 0,
+  "licence": "",
+  "updated": "2026-12-08"
+ },
+ {
+  "id": "hf:model:seanghay/whisper-medium-khmer",
+  "kind": "model",
+  "name": "whisper-medium-khmer",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/whisper-medium-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 746,
+  "stars": 0,
+  "licence": "",
+  "updated": "2023-04-12"
+ },
+ {
+  "id": "hf:model:krotreaksmey/Yolo_Detect_khmer_math",
+  "kind": "model",
+  "name": "Yolo_Detect_khmer_math",
+  "owner": "krotreaksmey",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/krotreaksmey/Yolo_Detect_khmer_math",
+  "tasks": [],
+  "downloads": 270,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-10-18"
+ }
+]

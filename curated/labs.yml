@@ -1,0 +1,10 @@
+# Labs and graduate programmes. Every entry was read on its own page on the date given.
+- {id: itc-cvnlp, kind: lab, inst: itc, name: Lab of Computer Vision and Natural Language Processing, about: "Khmer ancient script and handwriting recognition, air-written Khmer characters, crop disease detection.", url: "https://sites.google.com/view/graduate-school-of-itc/programs/master-programs/computer-science", checked: 2026-12-30}
+- {id: cadt-nlp, kind: lab, inst: cadt, name: Khmer NLP research team, about: "Khmer machine translation, text recognition, text to speech and speech to text.", url: "https://www.cadt.edu.kh/research/nlp/", checked: 2026-12-30}
+- {id: idri, kind: lab, inst: cadt, name: Institute of Digital Research and Innovation (IDRI), about: "Khmer NLP, data science and AI, robotics and IoT.", url: "https://idri.edu.kh/?p=20", checked: 2026-12-30}
+- {id: camtech-ai, kind: lab, inst: camtech, name: AI Lab for Education, about: "AI in education, started in December 2022.", url: "https://camtech.edu.kh/ai-lab/", checked: 2026-12-30}
+- {id: itc-mcs, kind: master, inst: itc, name: Master of Computer Science, about: "Machine learning, computer vision, natural language processing and information security. Taught in English.", url: "https://sites.google.com/view/graduate-school-of-itc/programs/master-programs/computer-science", checked: 2026-12-30}
+- {id: cadt-mcs-ai, kind: master, inst: cadt, name: "Master of Computer Science, AI and Data Science", about: "For research or industry, with PhD scholarships listed among its benefits.", url: "https://graduate-school.cadt.edu.kh/", checked: 2026-12-30}
+- {id: rupp-mite, kind: master, inst: rupp, name: Master of Information Technology Engineering, url: "https://rupp.edu.kh/academics/faculties_and_institutes/gss", checked: 2026-12-30}
+- {id: rupp-mdse, kind: master, inst: rupp, name: Master of Data Science and Engineering, url: "https://rupp.edu.kh/academics/faculties_and_institutes/gss", checked: 2026-12-30}
+- {id: rupp-phd-dse, kind: phd, inst: rupp, name: PhD in Data Science and Engineering, url: "https://rupp.edu.kh/academics/faculties_and_institutes/gss", checked: 2026-12-30}

@@ -1,0 +1,53 @@
+[
+ {
+  "source": "cinii",
+  "id": "1910302385665845760",
+  "title": "低資源言語の音声認識のためのメタ情報の活用",
+  "year": 2023,
+  "date": "2023-03-23",
+  "kind": "thesis",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "カーク ソキー"
+   }
+  ],
+  "url": "https://cir.nii.ac.jp/crid/1910302385665845760",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Kyoto University",
+   "country": "JP"
+  }
+ },
+ {
+  "source": "cinii",
+  "id": "1910583860715112192",
+  "title": "Khmer Text Tokenization for Text Retrieval System",
+  "year": 2015,
+  "date": "2015-02-12",
+  "kind": "thesis",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Channa Van"
+   }
+  ],
+  "url": "https://cir.nii.ac.jp/crid/1910583860715112192",
+  "tasks": [
+   "Word segmentation",
+   "Search and question answering"
+  ],
+  "khmer": true,
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Waseda University",
+   "country": "JP"
+  }
+ }
+]

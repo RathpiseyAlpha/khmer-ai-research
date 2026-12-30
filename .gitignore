@@ -1,0 +1,9 @@
+# Raw API responses: may hold abstracts and personal details, never committed
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+site/dist/
+site/.astro/
+.env

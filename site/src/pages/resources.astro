@@ -1,0 +1,33 @@
+---
+import Page from '../layouts/Page.astro';
+import ListTools from '../components/ListTools.astro';
+import { day, resources, safe } from '../lib/data';
+const tasks = [...new Set(resources.flatMap((r) => r.tasks))].sort();
+const KIND: Record<string, string> = { dataset: 'Dataset', model: 'Model', code: 'Code' };
+const n = new Intl.NumberFormat('en');
+---
+<Page title="Resources" here="resources/" description="Open Khmer datasets, models and code on Hugging Face and GitHub.">
+  <header class="head">
+    <h1>Datasets, models and code for Khmer</h1>
+    <p>Found on Hugging Face and GitHub. Read each licence before use.</p>
+  </header>
+  <form class="controls" data-list="#things" data-noun="resource|resources" role="search">
+    <input type="search" name="q" aria-label="Search resources" placeholder="Name or owner" autocomplete="off" />
+    <select name="kind" aria-label="Type"><option value="">All types</option><option value="dataset">Datasets</option><option value="model">Models</option><option value="code">Code</option></select>
+    <select name="task" aria-label="Task"><option value="">All tasks</option>{tasks.map((t) => <option value={t.replaceAll(' ', '_')}>{t}</option>)}</select>
+    <select name="sort" aria-label="Order"><option value="stars-down">Most starred first</option><option value="downloads-down">Most downloaded first</option><option value="date-down">Recently updated first</option></select>
+  </form>
+  <ListTools count={resources.length} noun="resources" />
+  <ul class="rows things" id="things">
+    {resources.map((r) => (
+      <li data-words={`${r.name} ${r.owner} ${r.about ?? ''} ${r.tasks.join(' ')}`.toLowerCase()} data-kind={r.kind} data-task={r.tasks.map((t) => t.replaceAll(' ', '_')).join(' ')} data-stars={r.stars ?? 0} data-downloads={r.downloads ?? 0} data-date={r.updated}>
+        <p class="quiet">{KIND[r.kind]}</p>
+        <div><h3 class="title"><a href={safe(r.url)}>{r.name}</a></h3><p class="by">{r.owner} on {r.host}</p>{r.about && <p class="quiet">{r.about}</p>}</div>
+        <p class="by">{r.tasks.join(', ')}</p>
+        <p class="by num">{n.format(r.stars ?? 0)} {r.host === 'GitHub' ? 'stars' : 'likes'}{r.downloads ? <><br />{n.format(r.downloads)} downloads a month</> : ''}</p>
+        <p class="by num">{day(r.updated)}<br />{r.licence || 'No licence given'}</p>
+      </li>
+    ))}
+  </ul>
+</Page>
+<script>import '../scripts/list';</script>

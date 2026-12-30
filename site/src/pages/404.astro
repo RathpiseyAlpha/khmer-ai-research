@@ -1,0 +1,7 @@
+---
+import Page from '../layouts/Page.astro';
+import { href } from '../lib/data';
+---
+<Page title="Page not found" description="This page does not exist.">
+  <header class="head"><h1>This page does not exist</h1><p>The person or paper may have been removed. <a href={href('papers/')}>Search the papers</a></p></header>
+</Page>

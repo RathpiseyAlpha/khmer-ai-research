@@ -1,0 +1,41 @@
+---
+import Page from '../../layouts/Page.astro';
+import PaperRow from '../../components/PaperRow.astro';
+import { day, href, institutions, labs, people, placeOf, safe, works, type Institution } from '../../lib/data';
+export const getStaticPaths = () => institutions.map((place) => ({ params: { id: place.id }, props: { place } }));
+interface Props { place: Institution }
+const { place: i } = Astro.props;
+const list = works.filter((w) => w.authors.some((a) => a.kh?.includes(i.id)));
+const here = people.filter((p) => p.kh.includes(i.id) && p.group !== 'abroad');
+const away = people.filter((p) => p.kh.includes(i.id) && p.group === 'abroad');
+const own = labs.filter((l) => l.inst === i.id);
+const LAB: Record<string, string> = { lab: 'Lab', master: "Master's programme", phd: 'PhD programme' };
+---
+<Page title={i.name} description={`AI, machine learning, NLP and computer vision research at ${i.name}.`}>
+  <header class="head">
+    <h1>{i.name}</h1>
+    {i.km && <p lang="km">{i.km}</p>}
+    <p class="links"><span>{i.city}</span>{safe(i.url) && <a href={safe(i.url)}>Website</a>}</p>
+  </header>
+  <div class="two">
+    <section class="block" aria-labelledby="papers">
+      <h2 id="papers">{list.length} {list.length === 1 ? 'paper' : 'papers'}</h2>
+      <ul class="rows papers narrow">{list.slice(0, 40).map((w) => <PaperRow work={w} />)}</ul>
+      {list.length > 40 && <p class="more"><a href={href(`papers/?inst=${i.id}`)}>All {list.length} papers</a></p>}
+    </section>
+    <div class="stack side">
+      {own.length > 0 && <section class="block" aria-labelledby="labs"><h2 id="labs">Labs and programmes</h2>
+        <ul class="facts">{own.map((l) => <li><h3><a href={safe(l.url)}>{l.name}</a></h3><p class="quiet">{LAB[l.kind]}, page read {day(l.checked)}</p>{l.about && <p class="quiet">{l.about}</p>}</li>)}</ul></section>}
+      {away.length > 0 && <section class="block" aria-labelledby="away"><h2 id="away">Now abroad</h2>
+        <ul class="facts">{away.map((p) => <li><a href={href(`people/${p.id}/`)}>{p.name}</a><p class="quiet">{placeOf(p).org}, {placeOf(p).country}</p></li>)}</ul></section>}
+      {here.length > 0 && <section class="block" aria-labelledby="here"><h2 id="here">People</h2>
+        <ul class="facts names">{here.slice(0, 30).map((p) => <li><a href={href(`people/${p.id}/`)}>{p.name}</a><span class="num quiet">{p.works.length} {p.works.length === 1 ? 'paper' : 'papers'}</span></li>)}</ul>
+        {here.length > 30 && <p class="more"><a href={href(`people/?inst=${i.id}`)}>All {here.length} people</a></p>}</section>}
+    </div>
+  </div>
+</Page>
+<style>
+  .side { align-content: start; }
+  .names li { display: flex; justify-content: space-between; gap: 1rem; }
+  .more { padding-top: 0.75rem; border-top: 1px solid var(--line); }
+</style>

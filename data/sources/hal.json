@@ -1,0 +1,2013 @@
+[
+ {
+  "source": "hal",
+  "id": "hal-00959172",
+  "title": "VOICE AIDED INPUT FOR PHRASE SELECTION USING A LOW LEVEL ASR APPROACH - APPLICATION TO FRENCH AND KHMER PHRASEBOOKS",
+  "year": 2010,
+  "date": "2010",
+  "kind": "conference",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sereysethy Touch"
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Eric Castelli"
+   },
+   {
+    "name": "Christian Boitet"
+   }
+  ],
+  "url": "https://hal.science/hal-00959172v1",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "venue": "2d Workshop on Spoken Languages Technologies for Under-Resourced Languages (SLTU 2010)",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-00959194",
+  "title": "MotÀMot project: building a multilingual lexical system via bilingual dictionaries",
+  "year": 2010,
+  "date": "2010",
+  "kind": "conference",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Mathieu Mangeot"
+   },
+   {
+    "name": "Sereysethy Touch"
+   }
+  ],
+  "url": "https://hal.science/hal-00959194v1",
+  "venue": "Second International Workshop on Spoken Languages Technologies for Under-Resourced Languages",
+  "pdf": "https://hal.science/hal-00959194/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-00959229",
+  "title": "Des dictionnaires éditoriaux aux représentations XML standardisées",
+  "year": 2013,
+  "date": "2013",
+  "kind": "chapter",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Mathieu Mangeot"
+   },
+   {
+    "name": "Chantal Enguehard"
+   }
+  ],
+  "url": "https://hal.science/hal-00959229v2",
+  "doi": "10.1075/lis.30.08man",
+  "pdf": "https://hal.science/hal-00959229/document",
+  "lang": "fr"
+ },
+ {
+  "source": "hal",
+  "id": "hal-00983696",
+  "title": "A Multilingual Text Normalization Approach",
+  "year": 2014,
+  "date": "2014",
+  "kind": "chapter",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Brigitte Bigi"
+   }
+  ],
+  "url": "https://hal.science/hal-00983696v1",
+  "pdf": "https://hal.science/hal-00983696/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-00994800",
+  "title": "MotàMot project: conversion of a French-Khmer published dictionary for building a multilingual lexical system",
+  "year": 2014,
+  "date": "2014-05-27",
+  "kind": "conference",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Mathieu Mangeot"
+   }
+  ],
+  "url": "https://hal.science/hal-00994800v1",
+  "khmer": true,
+  "venue": "Languages Resources and Evaluation Conference",
+  "arxiv": "1405.5674",
+  "pdf": "https://hal.science/hal-00994800/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-01389856",
+  "title": "ICFHR 2016 Competition on the Analysis of Handwritten Text in Images of Balinese Palm Leaf Manuscripts",
+  "year": 2016,
+  "date": "2016-10-23",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Jean-Christophe Burie"
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Setiawan Hadi"
+   },
+   {
+    "name": "Made Windu Antara Kesiman"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   },
+   {
+    "name": "Erick Paulus"
+   },
+   {
+    "name": "Kimheng Sok"
+   },
+   {
+    "name": "I Made Gede Sunarya"
+   },
+   {
+    "name": "Dona Valy"
+   }
+  ],
+  "url": "https://hal.science/hal-01389856v1",
+  "venue": "15th International Conference on Frontiers in Handwriting Recognition 2016",
+  "doi": "10.1109/icfhr.2016.107",
+  "pdf": "https://hal.science/hal-01389856/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-01392526",
+  "title": "Which unit for acoustic and language modeling for Khmer Automatic Speech Recognition?",
+  "year": 2008,
+  "date": "2008",
+  "kind": "conference",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng"
+   },
+   {
+    "name": "Sethserey Sam"
+   },
+   {
+    "name": "Viet-Bac Le"
+   },
+   {
+    "name": "Brigitte Bigi"
+   },
+   {
+    "name": "Laurent Besacier"
+   }
+  ],
+  "url": "https://hal.science/hal-01392526v1",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "venue": "International Workshop on Spoken Languages Technologies for Under-resourced languages",
+  "pdf": "https://hal.science/hal-01392526/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-01392538",
+  "title": "First Broadcast News Transcription System for Khmer Language",
+  "year": 2008,
+  "date": "2008",
+  "kind": "conference",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng"
+   },
+   {
+    "name": "Sethserey Sam"
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Brigitte Bigi"
+   },
+   {
+    "name": "Eric Castelli '"
+   }
+  ],
+  "url": "https://hal.science/hal-01392538v1",
+  "khmer": true,
+  "venue": "Sixth International Conference on Language Resources and Evaluation",
+  "pdf": "https://hal.science/hal-01392538/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-01393605",
+  "title": "Multiple Text Segmentation for Statistical Language Modeling",
+  "year": 2009,
+  "date": "2009-09-06",
+  "kind": "conference",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng"
+   },
+   {
+    "name": "Laurent Besacier"
+   },
+   {
+    "name": "Brigitte Bigi"
+   },
+   {
+    "name": "Eric Castelli"
+   }
+  ],
+  "url": "https://hal.science/hal-01393605v1",
+  "venue": "Interspeech",
+  "pdf": "https://hal.science/hal-01393605/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-01439908",
+  "title": "Compte-rendu de John Haiman, Cambodian. Khmer, London Oriental and African Language Library, Vol. 16, John Benjamins Publishing Company, Amsterdam/Philadelphie, 2011, xx + 425 p.",
+  "year": 2015,
+  "date": "2015",
+  "kind": "article",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Michel Rithy Antelme"
+   },
+   {
+    "name": "Joseph Deth Thach"
+   }
+  ],
+  "url": "https://hal.science/hal-01439908v1",
+  "khmer": true,
+  "venue": "Bulletin de la Société de Linguistique de Paris",
+  "pdf": "https://hal.science/hal-01439908/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-02056905",
+  "title": "Dictionaries for Under-Resourced Languages: from Published Files to Standardized Resources Available on the Web",
+  "year": 2018,
+  "date": "2018-07-22",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Mathieu Mangeot"
+   },
+   {
+    "name": "Chantal Enguehard"
+   }
+  ],
+  "url": "https://hal.science/hal-02056905v1",
+  "pdf": "https://hal.science/hal-02056905/document",
+  "lang": "en",
+  "school": {
+   "name": "Laboratoire d'informatique de Grenoble",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "hal",
+  "id": "hal-02889820",
+  "title": "Benchmarking of Document Image Analysis Tasks for Palm Leaf Manuscripts from Southeast Asia",
+  "year": 2018,
+  "date": "2018-02",
+  "kind": "article",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Made Kesiman"
+   },
+   {
+    "name": "Dona Valy"
+   },
+   {
+    "name": "Jean-Christophe Burie"
+   },
+   {
+    "name": "Erick Paulus"
+   },
+   {
+    "name": "Mira Suryani"
+   },
+   {
+    "name": "Setiawan Hadi"
+   },
+   {
+    "name": "Michel Verleysen"
+   },
+   {
+    "name": "Sophea Chhun"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-02889820v1",
+  "venue": "Journal of Imaging",
+  "doi": "10.3390/jimaging4020043",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-02889824",
+  "title": "Southeast Asian palm leaf manuscript images: a review of handwritten text line segmentation methods and new challenges",
+  "year": 2017,
+  "date": "2017-01-01",
+  "kind": "article",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Made Windu Antara Kesiman"
+   },
+   {
+    "name": "Dona Valy"
+   },
+   {
+    "name": "Jean-Christophe Burie"
+   },
+   {
+    "name": "Erick Paulus"
+   },
+   {
+    "name": "I. Made Gede Sunarya"
+   },
+   {
+    "name": "Setiawan Hadi"
+   },
+   {
+    "name": "Kim Heng Sok"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-02889824v1",
+  "venue": "Journal of Electronic Imaging",
+  "doi": "10.1117/1.jei.26.1.011011",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-02889916",
+  "title": "ICFHR 2018 Competition On Document Image Analysis Tasks for Southeast Asian Palm Leaf Manuscripts",
+  "year": 2018,
+  "date": "2018-08-05",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Made Windu Antara Kesiman"
+   },
+   {
+    "name": "Dona Valy"
+   },
+   {
+    "name": "Jean Christophe Burie"
+   },
+   {
+    "name": "Erick Paulus"
+   },
+   {
+    "name": "Mira Suryani"
+   },
+   {
+    "name": "Setiawan Hadi"
+   },
+   {
+    "name": "Michel Verleysen"
+   },
+   {
+    "name": "Sophea Chhun"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-02889916v1",
+  "venue": "2018 16th International Conference on Frontiers in Handwriting Recognition (ICFHR)",
+  "doi": "10.1109/icfhr-2018.2018.00090",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-02889919",
+  "title": "Character and Text Recognition of Khmer Historical Palm Leaf Manuscripts",
+  "year": 2018,
+  "date": "2018-08-05",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Dona Valy"
+   },
+   {
+    "name": "Michel Verleysen"
+   },
+   {
+    "name": "Sophea Chhun"
+   },
+   {
+    "name": "Jean-Christophe Burie"
+   }
+  ],
+  "url": "https://hal.science/hal-02889919v1",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "venue": "2018 16th International Conference on Frontiers in Handwriting Recognition (ICFHR)",
+  "doi": "10.1109/icfhr-2018.2018.00012",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-02889937",
+  "title": "A New Khmer Palm Leaf Manuscript Dataset for Document Analysis and Recognition",
+  "year": 2017,
+  "date": "2017-11-10",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Dona Valy"
+   },
+   {
+    "name": "Michel Verleysen"
+   },
+   {
+    "name": "Sophea Chhun"
+   },
+   {
+    "name": "Jean-Christophe Burie"
+   }
+  ],
+  "url": "https://hal.science/hal-02889937v1",
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "venue": "the 4th International Workshop on on Historical Document Imaging and Processing",
+  "doi": "10.1145/3151509.3151510",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-03857012",
+  "title": "Local and Global Orientation Correction for Oriented Human (Pose) Detection",
+  "year": 2022,
+  "date": "2022-12-07",
+  "kind": "conference",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Rottana Ly",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Dominique Vaufreydaz"
+   },
+   {
+    "name": "Eric Castelli"
+   },
+   {
+    "name": "Sethserey Sam",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-03857012v1",
+  "venue": "The ASEAN Conference On Emerging Technologies 2022",
+  "pdf": "https://hal.science/hal-03857012/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-03865538",
+  "title": "Convolutional Time Delay Neural Network for Khmer Automatic Speech Recognition",
+  "year": 2022,
+  "date": "2022-11-05",
+  "kind": "conference",
+  "areas": [
+   "speech",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Nalin Srun",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Sotheara Leang",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Ye Kyaw",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Sethserey Sam",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://univ-grenoble-alpes.hal.science/hal-03865538v1",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "venue": "iSAI-NLP-AIoT 2022",
+  "pdf": "https://univ-grenoble-alpes.hal.science/hal-03865538/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-03871289",
+  "title": "Preliminary Study on SSCF-derived Polar Coordinate for ASR",
+  "year": 2022,
+  "date": "2022-12-07",
+  "kind": "conference",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sotheara Leang",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Eric Castelli"
+   },
+   {
+    "name": "Dominique Vaufreydaz"
+   },
+   {
+    "name": "Sethserey Sam",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-03871289v1",
+  "venue": "ACET 2022",
+  "arxiv": "2212.01245",
+  "pdf": "https://hal.science/hal-03871289/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04706818",
+  "title": "COCOR: Training and Assessing Rotation Invariance in Object and Human (Pose) Detection Tasks",
+  "year": 2024,
+  "date": "2024-07-19",
+  "kind": "conference",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Rottana Ly",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Dominique Vaufreydaz"
+   },
+   {
+    "name": "Eric Castelli"
+   },
+   {
+    "name": "Sethserey Sam",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-04706818v1",
+  "venue": "The 13th Conference on Information Technology and its Applications (CITA2024)",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04706860",
+  "title": "Exploring VQ-VAE with Prosody Parameters for Speaker Anonymization",
+  "year": 2024,
+  "date": "2024-09-06",
+  "kind": "conference",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sotheara Leang",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Anderson Augusma"
+   },
+   {
+    "name": "Eric Castelli"
+   },
+   {
+    "name": "Frédérique Letué"
+   },
+   {
+    "name": "Sethserey Sam",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Dominique Vaufreydaz"
+   }
+  ],
+  "url": "https://inria.hal.science/hal-04706860v1",
+  "venue": "Voice Privacy Challenge 2024 at INTERSPEECH 2024",
+  "pdf": "https://inria.hal.science/hal-04706860/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04739808",
+  "title": "Khmer Semantic Search Engine (KSE): Digital Information Access and Document Retrieval",
+  "year": 2024,
+  "date": "2024-10-21",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "kh": [
+     "itc"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-04739808v2",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "khmer": true,
+  "doi": "10.48550/arxiv.2406.09320",
+  "arxiv": "2406.09320",
+  "pdf": "https://hal.science/hal-04739808/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04789869",
+  "title": "A Survey on Importance of Homophones Spelling Correction Model for Khmer Authors",
+  "year": 2024,
+  "date": "2024-11-07",
+  "kind": "conference",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Madeth May"
+   },
+   {
+    "name": "Claudine Piau-Toffolon"
+   },
+   {
+    "name": "Sébastien Iksal"
+   }
+  ],
+  "url": "https://hal.science/hal-04789869v1",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "venue": "ASEAN Conference on Emerging Technologies (ACET 2024)",
+  "doi": "10.48550/arxiv.2411.10477",
+  "arxiv": "2411.10477",
+  "pdf": "https://hal.science/hal-04789869/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04789871",
+  "title": "Encoder-Decoder Language Model for Khmer Handwritten Text Recognition in Historical Documents",
+  "year": 2022,
+  "date": "2022-12-02",
+  "kind": "conference",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born",
+    "kh": [
+     "itc",
+     "cadt"
+    ]
+   },
+   {
+    "name": "Dona Valy",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Phutphalla Kong",
+    "kh": [
+     "itc"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-04789871v1",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Handwriting and manuscripts",
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "2022 14th International Conference on Software, Knowledge, Information Management and Applications (SKIMA)",
+  "doi": "10.1109/skima57145.2022.10029532",
+  "pdf": "https://hal.science/hal-04789871/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04841682",
+  "title": "KSW: Khmer Stop Word based Dictionary for Keyword Extraction",
+  "year": 2024,
+  "date": "2024-05-27",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Wangrui Zhang"
+   },
+   {
+    "name": "Sada Thuon"
+   }
+  ],
+  "url": "https://hal.science/hal-04841682v1",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "khmer": true,
+  "doi": "10.48550/arxiv.2405.17390",
+  "arxiv": "2405.17390",
+  "pdf": "https://hal.science/hal-04841682/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04847527",
+  "title": "Cambodian Historical Temples Classification Using Deep Learning",
+  "year": 2024,
+  "date": "2024-11-07",
+  "kind": "conference",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kimlang So",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Sokseka Sun",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Kanha Songeam",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Teang Laksey",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Sarin Eav",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Mengchhuong Ang",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Rottana Ly",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-04847527v1",
+  "heritage": true,
+  "venue": "The ASEAN Conference On Emerging Technologies 2024",
+  "pdf": "https://hal.science/hal-04847527/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-04922518",
+  "title": "Lung Cancer Classification Based on CT Images Using Hybrid Convolutional Neural Network-Random Forest Model",
+  "year": 2024,
+  "date": "2024-11-07",
+  "kind": "conference",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Nhem Darayut",
+    "kh": [
+     "rupp"
+    ]
+   },
+   {
+    "name": "Kim Sveng",
+    "kh": [
+     "rupp"
+    ]
+   },
+   {
+    "name": "Sean Sreyka",
+    "kh": [
+     "rupp"
+    ]
+   },
+   {
+    "name": "Soy Vitou"
+   },
+   {
+    "name": "Chhim Bunchhun",
+    "kh": [
+     "rupp"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-04922518v1",
+  "venue": "The ASEAN Conference On Emerging Technologies 2024",
+  "pdf": "https://hal.science/hal-04922518/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05116123",
+  "title": "PALM-SEA: DEEP LEARNING BASED-HISTORICAL DOCUMENT ANALYSIS ON PALM LEAF MANUSCRIPTS",
+  "year": 2024,
+  "date": "2024",
+  "kind": "preprint",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "kh": [
+     "itc"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-05116123v1",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05120511",
+  "title": "WildKhmerST: A Comprehensive Dataset and Benchmark for Khmer Scene Text Detection and Recognition in the Wild",
+  "year": 2025,
+  "date": "2025-09-16",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Vannkinh Nom",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Saly Keo",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman"
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Marçal Rossinyol"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-05120511v1",
+  "tasks": [
+   "Scene text"
+  ],
+  "khmer": true,
+  "venue": "The 19th International Conference on Document Analysis and Recognition",
+  "pdf": "https://hal.science/hal-05120511/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05140081",
+  "title": "KhmerST: A Low-Resource Khmer Scene Text Detection and Recognition Benchmark",
+  "year": 2024,
+  "date": "2024-12-08",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Vannkinh Nom",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman"
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-05140081v1",
+  "tasks": [
+   "Scene text"
+  ],
+  "khmer": true,
+  "venue": "17th Asian Conference on Computer Vision",
+  "doi": "10.1007/978-981-96-0917-8_22",
+  "pdf": "https://hal.science/hal-05140081/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05157225",
+  "title": "State-of-the-Art Khmer Text Recognition Using Deep Learning Models",
+  "year": 2024,
+  "date": "2024-11-23",
+  "kind": "conference",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Saly Keo",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Marçal Rossinyol"
+   }
+  ],
+  "url": "https://hal.science/hal-05157225v1",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "khmer": true,
+  "venue": "ASEAN Conference on Emerging Technologies 2024",
+  "pdf": "https://hal.science/hal-05157225/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05178406",
+  "title": "Visual Text Generation in Khmer Language: Challenges and Trends with Diffusion Models",
+  "year": 2025,
+  "date": "2025-09-16",
+  "kind": "conference",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Saly Keo",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Vannkinh Nom",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman"
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-05178406v2",
+  "khmer": true,
+  "venue": "The 19th International Conference on Document Analysis and Recognition",
+  "pdf": "https://hal.science/hal-05178406/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05188567",
+  "title": "Evaluating the Impact of Khmer Font Types on Text Recognition",
+  "year": 2024,
+  "date": "2024-11-07",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Vannkinh Nom",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman"
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-05188567v1",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "khmer": true,
+  "venue": "The ASEAN Conference on Emerging Technologies",
+  "pdf": "https://hal.science/hal-05188567/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05190765",
+  "title": "Exploring Dynamic Parameters for Vietnamese Gender-Independent ASR",
+  "year": 2025,
+  "date": "2025-07-14",
+  "kind": "conference",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sotheara Leang",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Éric Castelli"
+   },
+   {
+    "name": "Dominique Vaufreydaz"
+   },
+   {
+    "name": "Sethserey Sam",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://univ-grenoble-alpes.hal.science/hal-05190765v1",
+  "venue": "The 14th Conference on Information Technology and Its Applications (CITA 2025)",
+  "pdf": "https://univ-grenoble-alpes.hal.science/hal-05190765/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05191219",
+  "title": "Cross-Lingual Learning for Low-Resource Khmer Scene Text Detection and Recognition",
+  "year": 2025,
+  "date": "2025-09-16",
+  "kind": "conference",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Vannkinh Nom",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Saly Keo",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman"
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://hal.science/hal-05191219v1",
+  "tasks": [
+   "Scene text"
+  ],
+  "khmer": true,
+  "venue": "ICDAR 2025 Workshop on Documents Analysis of Low-resource Languages",
+  "pdf": "https://hal.science/hal-05191219/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05211136",
+  "title": "Optimal Initialization Scale for Neural Networks with Locally Quadratic Loss Landscapes: An SGD Dynamics Perspective",
+  "year": 2026,
+  "date": "2026-08-17",
+  "kind": "article",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Hiroshi Horii"
+   },
+   {
+    "name": "Sothea Has",
+    "kh": [
+     "itc"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-05211136v2",
+  "venue": "IEEE Transactions on Neural Networks and Learning Systems",
+  "doi": "10.1109/tnnls.2026.3721153",
+  "arxiv": "2508.12834",
+  "pdf": "https://hal.science/hal-05211136/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05220442",
+  "title": "PALM-LAY: A Multi-Script Cross-Regional Dataset for Layout Analysis of Palm Leaf Manuscripts",
+  "year": 2025,
+  "date": "2025-09-16",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Jun Du"
+   },
+   {
+    "name": "Panhapin Theang"
+   },
+   {
+    "name": "Ratana Thuon"
+   }
+  ],
+  "url": "https://hal.science/hal-05220442v1",
+  "venue": "International Conference on Document Analysis and Recognition Workshops",
+  "pdf": "https://hal.science/hal-05220442/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05249392",
+  "title": "Towards a Smarter Homophone Correction Tool: A Case Study in Khmer Writing",
+  "year": 2025,
+  "date": "2025-07-29",
+  "kind": "chapter",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Madeth May"
+   },
+   {
+    "name": "Claudine Piau-Toffolon"
+   },
+   {
+    "name": "Sébastien Iksal"
+   }
+  ],
+  "url": "https://hal.science/hal-05249392v1",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "doi": "10.1007/978-3-031-98284-2_19",
+  "pdf": "https://hal.science/hal-05249392/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05366651",
+  "title": "A Preliminary Study on Khmer Sign Language Recognition Using Neural Networks",
+  "year": 2025,
+  "date": "2025-11-13",
+  "kind": "conference",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Ponleur Veng",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Nab Mat",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Kimhuoy Yann",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Vichhika Sina",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Sokleap Som",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Rottana Ly",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-05366651v1",
+  "tasks": [
+   "Sign language"
+  ],
+  "khmer": true,
+  "venue": "The ASEAN Conference On Emerging Technologies 2025",
+  "pdf": "https://hal.science/hal-05366651/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05366661",
+  "title": "Baseline Deep Learning Model for Khmer Sign Language Recognition with a Small Dataset",
+  "year": 2025,
+  "date": "2025-11-13",
+  "kind": "conference",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sokleap Som",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Rottana Ly",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Nab Mat",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-05366661v1",
+  "tasks": [
+   "Sign language"
+  ],
+  "khmer": true,
+  "venue": "The ASEAN Conference On Emerging Technologies 2025",
+  "pdf": "https://hal.science/hal-05366661/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05366668",
+  "title": "Building a Khmer NER Benchmark from Health News Data Towards Event Extraction",
+  "year": 2025,
+  "date": "2025-11-13",
+  "kind": "conference",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Cheaminh Chiep",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Natt Korat",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Vathna Lay",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Rottana Ly",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-05366668v1",
+  "tasks": [
+   "Tagging, parsing and entities"
+  ],
+  "khmer": true,
+  "venue": "The ASEAN Conference On Emerging Technologies 2025: Student Track",
+  "pdf": "https://hal.science/hal-05366668/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05406491",
+  "title": "KH-FUNSD: A Hierarchical and Fine-Grained Layout Analysis Dataset for Low-Resource Khmer Business Document",
+  "year": 2025,
+  "date": "2025-10-22",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Jun Du"
+   }
+  ],
+  "url": "https://hal.science/hal-05406491v1",
+  "khmer": true,
+  "venue": "The 17th Asia Pacific Signal and Information Processing Association Annual Summit and Conference",
+  "pdf": "https://hal.science/hal-05406491/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05429497",
+  "title": "Model Selection for Homophone Spelling Correction in Low-Resource Languages: A Systematic Review with Khmer Case Study",
+  "year": 2025,
+  "date": "2025-09-05",
+  "kind": "conference",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Madeth May"
+   },
+   {
+    "name": "Claudine Piau-Toffolon"
+   },
+   {
+    "name": "Sébastien Iksal"
+   }
+  ],
+  "url": "https://hal.science/hal-05429497v1",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "venue": "International Conference on Information Systems in Higher Education (ISHE)",
+  "doi": "10.21467/proceedings.8.1.2",
+  "pdf": "https://hal.science/hal-05429497/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05429502",
+  "title": "Generative AI for Low-Resource NLP: Evaluating Khmer Data Generation for Homophone Spelling Correction",
+  "year": 2025,
+  "date": "2025-12-18",
+  "kind": "conference",
+  "areas": [
+   "nlp",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Madeth May"
+   },
+   {
+    "name": "Claudine Piau-Toffolon"
+   },
+   {
+    "name": "Sébastien Iksal"
+   }
+  ],
+  "url": "https://hal.science/hal-05429502v1",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "venue": "Speech and Language Technologies for Low-Resource Languages (SPELLL)",
+  "pdf": "https://hal.science/hal-05429502/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05672989",
+  "title": "KSE-Web: An Analysis of Hybrid Retrieval and LLM-Assisted Query Expansion for Low-Resource Khmer Semantic Search",
+  "year": 2026,
+  "date": "2026-08-30",
+  "kind": "conference",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   }
+  ],
+  "url": "https://hal.science/hal-05672989v1",
+  "tasks": [
+   "Search and question answering",
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "International Conference on Document Analysis and Recognition",
+  "pdf": "https://hal.science/hal-05672989/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05700563",
+  "title": "Calibration-Free 3D Multi-Camera People Tracking for Indoor Environment",
+  "year": 2026,
+  "date": "2026-07-19",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Ponleur Veng",
+    "kh": [
+     "cadt"
+    ]
+   },
+   {
+    "name": "Dominique Vaufreydaz"
+   },
+   {
+    "name": "Phutphalla Kong",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-05700563v1",
+  "venue": "The 15th Conference on Information Technology and its Applications (CITA2026)",
+  "arxiv": "2607.22731",
+  "pdf": "https://hal.science/hal-05700563/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05717003",
+  "title": "Supervised learning for low-resource isolated glyph recognition in palm leaf manuscripts",
+  "year": 2026,
+  "date": "2026-04",
+  "kind": "article",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Erick Paulus"
+   },
+   {
+    "name": "Jean-Christophe Burie"
+   },
+   {
+    "name": "Fons Verbeek"
+   }
+  ],
+  "url": "https://hal.science/hal-05717003v1",
+  "venue": "Pattern Recognition",
+  "doi": "10.1016/j.patcog.2025.112616",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05717052",
+  "title": "Text line extraction strategy for palm leaf manuscripts",
+  "year": 2023,
+  "date": "2023-10",
+  "kind": "article",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Erick Paulus"
+   },
+   {
+    "name": "Jean-Christophe Burie"
+   },
+   {
+    "name": "Fons Verbeek"
+   }
+  ],
+  "url": "https://hal.science/hal-05717052v1",
+  "venue": "Pattern Recognition Letters",
+  "doi": "10.1016/j.patrec.2023.08.007",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05724476",
+  "title": "Do MLLMs Really Understand Low-Resource Khmer Documents? A Pilot Study on Khmer Document VQA",
+  "year": 2026,
+  "date": "2026-08-17",
+  "kind": "conference",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Panhapin Theang"
+   }
+  ],
+  "url": "https://hal.science/hal-05724476v1",
+  "tasks": [
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "International Conference on Pattern Recognition 2026",
+  "pdf": "https://hal.science/hal-05724476/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05724484",
+  "title": "Angkorian-HeritageObj: AI-Assisted Visual Condition Assessment of Khmer Stone Heritage Objects",
+  "year": 2026,
+  "date": "2026-08-17",
+  "kind": "conference",
+  "areas": [
+   "vision",
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Panhapin Theang"
+   }
+  ],
+  "url": "https://hal.science/hal-05724484v1",
+  "heritage": true,
+  "venue": "International Conference on Pattern Recognition 2026",
+  "pdf": "https://hal.science/hal-05724484/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05757754",
+  "title": "PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions",
+  "year": 2026,
+  "date": "2026-08-02",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Jun Du"
+   },
+   {
+    "name": "Panhapin Theang"
+   }
+  ],
+  "url": "https://hal.science/hal-05757754v1",
+  "arxiv": "2609.31651",
+  "pdf": "https://hal.science/hal-05757754/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05820829",
+  "title": "FAU-Preserving Video Anonymization for Privacy-Aware Reproducible Research",
+  "year": 2026,
+  "date": "2026-10-05",
+  "kind": "conference",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sophin Chheng",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-05820829v1",
+  "venue": "Doctoral Consortium at the 28th International Conference on Multimodal Interaction (ICMI '26)",
+  "doi": "10.1145/3776574.3828967",
+  "pdf": "https://hal.science/hal-05820829/document",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "hal-05917589",
+  "title": "Ensemble Convolutional Neural Networks for Handwriting Recognition on Palm Leaf Manuscripts",
+  "year": 2024,
+  "date": "2024-08-24",
+  "kind": "conference",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Erick Paulus"
+   },
+   {
+    "name": "Jean-Christophe Burie"
+   },
+   {
+    "name": "Setiawan Hadi"
+   },
+   {
+    "name": "Fons J. Verbeek"
+   }
+  ],
+  "url": "https://hal.science/hal-05917589v1",
+  "venue": "3rd International Conference On Informatics, Computing, and Applied Mathematics (ICICAM 2024)",
+  "lang": "en"
+ },
+ {
+  "source": "hal",
+  "id": "tel-00081061",
+  "title": "Automatic Speech Recognition for Under-Ressourced Languages",
+  "year": 2006,
+  "date": "2006-06-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Viet Bac Le"
+   }
+  ],
+  "url": "https://theses.hal.science/tel-00081061v1",
+  "title_original": "Reconnaissance automatique de la parole pour des langues peu dotées",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "pdf": "https://theses.hal.science/tel-00081061/document",
+  "lang": "fr",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université Joseph-Fourier - Grenoble I",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "hal",
+  "id": "tel-00646236",
+  "title": "Toward a multi-level statistical language modeling for under-resourced language",
+  "year": 2010,
+  "date": "2010-03-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng"
+   }
+  ],
+  "url": "https://theses.hal.science/tel-00646236v1",
+  "title_original": "Vers une modélisation statistique multi-niveau du langage, application aux langues peu dotées",
+  "pdf": "https://theses.hal.science/tel-00646236/document",
+  "lang": "fr",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université de Grenoble",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "hal",
+  "id": "tel-04854310",
+  "title": "Towards rotation invariance for neural networks: Application to human (pose) detection",
+  "year": 2023,
+  "date": "2023-11-30",
+  "kind": "thesis",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Rottana Ly",
+    "kh": [
+     "cadt"
+    ]
+   }
+  ],
+  "url": "https://hal.science/tel-04854310v1",
+  "pdf": "https://hal.science/tel-04854310/document",
+  "lang": "en",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université Grenoble Alpes (UGA)",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "hal",
+  "id": "tel-05178432",
+  "title": "Predicting student performance through cross-institutional learning analytics : development of the CISE model and ReflectMate tool",
+  "year": 2025,
+  "date": "2025-05-21",
+  "kind": "thesis",
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Dynil Duch"
+   }
+  ],
+  "url": "https://theses.hal.science/tel-05178432v1",
+  "doi": "10.70675/3ccee9f4zf1d3z4955z8c20zc5a0f7efdfd8",
+  "pdf": "https://theses.hal.science/tel-05178432/document",
+  "lang": "en",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Le Mans Université",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "hal",
+  "id": "tel-05732862",
+  "title": "Toward robust representation for low-resource automatic speech recognition",
+  "year": 2025,
+  "date": "2025-12-08",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sotheara Leang"
+   }
+  ],
+  "url": "https://theses.hal.science/tel-05732862v1",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "pdf": "https://theses.hal.science/tel-05732862/document",
+  "lang": "en",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université Grenoble Alpes [2020-....]",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "hal",
+  "id": "tel-05913981",
+  "title": "Sor-Ser : Designing and Validating an Integrated NLP–Learning Analytics Framework for Khmer Homophone Correction",
+  "year": 2026,
+  "date": "2026-10-08",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born"
+   }
+  ],
+  "url": "https://theses.hal.science/tel-05913981v1",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "pdf": "https://theses.hal.science/tel-05913981/document",
+  "lang": "en",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Le Mans Université",
+   "country": "FR"
+  }
+ }
+]

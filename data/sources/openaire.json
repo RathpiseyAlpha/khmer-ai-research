@@ -1,0 +1,351 @@
+[
+ {
+  "source": "openaire",
+  "id": "dblp________::76b237125e02dbdd0496bf6a1a820c77",
+  "title": "Document image analysis and text recognition on Khmer historical manuscripts.",
+  "year": null,
+  "date": "",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Dona Valy"
+   }
+  ],
+  "url": "https://hdl.handle.net/2078.1/227674",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "level": "phd",
+  "status": "completed"
+ },
+ {
+  "source": "openaire",
+  "id": "dedup_wf_002::5e6c5cf43f5f66be6dcef5db1854b7fb",
+  "title": "Automatic Speech Recognition for Under-Ressourced Languages",
+  "year": 2006,
+  "date": "2006-01-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Viet Bac Le"
+   }
+  ],
+  "url": "https://theses.hal.science/tel-00081061v1",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Grenoble Alpes University"
+  }
+ },
+ {
+  "source": "openaire",
+  "id": "dedup_wf_002::9e1eb4aae6b903fb9270e1001c1013ea",
+  "title": "Satellite and UAV Imagery for Flood Mapping and Damage Assessment in Mozambique using Machine Learning",
+  "year": 2025,
+  "date": "2025-01-01",
+  "kind": "thesis",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Manuel Nhangumbe"
+   }
+  ],
+  "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-363806",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Royal Institute of Technology"
+  }
+ },
+ {
+  "source": "openaire",
+  "id": "dedup_wf_002::f924b6d7d8eae74f8bfa20854c41e9d3",
+  "title": "Toward a multi-level statistical language modeling for under-resourced language",
+  "year": 2010,
+  "date": "2010-01-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng"
+   }
+  ],
+  "url": "https://theses.hal.science/tel-00646236v1",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "French National Centre for Scientific Research"
+  }
+ },
+ {
+  "source": "openaire",
+  "id": "dedup_wf_002::ff8fc45504b5a83ff925c4528f4ebf4d",
+  "title": "Adaptive Analysis and Processing of Structured Multilingual Documents.",
+  "year": 2006,
+  "date": "2006-01-19",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Huanfeng Ma"
+   }
+  ],
+  "url": "https://hdl.handle.net/1903/3318",
+  "level": "phd",
+  "status": "completed"
+ },
+ {
+  "source": "openaire",
+  "id": "doi_________::c04dbc856b15ff2b422b85e9e3ccf287",
+  "title": "Improving accuracy, stability, and practicability of poverty-targeting tools in the context of vietnamese ethnic minorities",
+  "year": 2025,
+  "date": "2025-01-01",
+  "kind": "thesis",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Be Thanh Duong"
+   }
+  ],
+  "url": "https://dx.doi.org/10.60848/13816",
+  "khmer": true,
+  "doi": "10.60848/13816",
+  "level": "phd",
+  "status": "completed"
+ },
+ {
+  "source": "openaire",
+  "id": "doi_________::e913c1215612d06955f86387d4b57700",
+  "title": "Evaluating climate change-related risks on road surface deterioration under various SSP scenarios using XG-boost and LSTM : the case of cambodia",
+  "year": 2026,
+  "date": "2026-09-21",
+  "kind": "thesis",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sunny Yin"
+   }
+  ],
+  "url": "https://doi.org/10.58837/chula.the.2026.28",
+  "doi": "10.58837/chula.the.2026.28",
+  "level": "phd",
+  "status": "completed"
+ },
+ {
+  "source": "openaire",
+  "id": "doi_dedup___::0d0210e37ae5628cc845dafce88e96bb",
+  "title": "Toward robust representation for low-resource automatic speech recognition",
+  "year": 2026,
+  "date": "2026-08-31",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sotheara Leang",
+    "orcid": "0009-0005-1122-723x"
+   }
+  ],
+  "url": "https://doi.org/10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
+  "doi": "10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "French Institute for Research in Computer Science and Automation"
+  }
+ },
+ {
+  "source": "openaire",
+  "id": "doi_dedup___::16e426bf7bbf45c40b2605d6ecca9ee5",
+  "title": "Analyzing Generative AI Adoption Across Generational Groups in Higher Education Using NLP and Machine Learning",
+  "year": 2026,
+  "date": "2026-07-02",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Sopanhsorphea Phin"
+   },
+   {
+    "name": "Sumethisal Kith"
+   },
+   {
+    "name": "Flordeliza Poncio"
+   }
+  ],
+  "url": "https://dx.doi.org/10.5281/zenodo.21124537",
+  "doi": "10.5281/zenodo.21124536",
+  "status": "completed"
+ },
+ {
+  "source": "openaire",
+  "id": "doi_dedup___::4c091d467482b689e4aafe72ba177e86",
+  "title": "FL-XAI-ER: Federated Learning with Explainable AI For Energy-Renewable Edge Cloud Computing",
+  "year": 2026,
+  "date": "2026-05-10",
+  "kind": "thesis",
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Soumya Ranjan Jena",
+    "orcid": "0000-0003-1099-5649"
+   }
+  ],
+  "url": "https://dx.doi.org/10.5281/zenodo.20109457",
+  "doi": "10.5281/zenodo.20109456",
+  "status": "completed"
+ },
+ {
+  "source": "openaire",
+  "id": "doi_dedup___::54468f6d1a6ca04740478edc542828af",
+  "title": "3D Image Processing, Analysis, and Software Development of Khmer Inscriptions",
+  "year": 2016,
+  "date": "2016-01-01",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Chamroeun Khim"
+   }
+  ],
+  "url": "https://dx.doi.org/10.11588/heidok.00022171",
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "doi": "10.11588/heidok.00022171",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Heidelberg University"
+  }
+ },
+ {
+  "source": "openaire",
+  "id": "doi_dedup___::6e1f9e41c27d9f3a1f1ca56a13d546b2",
+  "title": "Computer Vision-Based Cambodian Sign Language Recognition: A Spatial Deep Learning Benchmark with Signer-Independent Evaluation",
+  "year": 2026,
+  "date": "2026-07-01",
+  "kind": "thesis",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Lykuoyhay Sout",
+    "orcid": "0009-0004-4340-4766"
+   },
+   {
+    "name": "Phearamoneath Phan",
+    "orcid": "0009-0009-7893-5870"
+   },
+   {
+    "name": "Sidavid Sin"
+   }
+  ],
+  "url": "https://dx.doi.org/10.5281/zenodo.21108447",
+  "tasks": [
+   "Sign language"
+  ],
+  "khmer": true,
+  "doi": "10.5281/zenodo.21108448",
+  "status": "completed",
+  "school": {
+   "name": "Paragon International University"
+  }
+ },
+ {
+  "source": "openaire",
+  "id": "doi_dedup___::9f36a41e8ec532fa23d39342e1c6ec4a",
+  "title": "Akhara: A Study on a Style-Conditioned Latent Diffusion Model for Khmer Handwriting Synthesis",
+  "year": 2026,
+  "date": "2026-07-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kolbot Pen"
+   },
+   {
+    "name": "Sidavid Sin"
+   }
+  ],
+  "url": "https://dx.doi.org/10.5281/zenodo.21099788",
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "doi": "10.5281/zenodo.21099787",
+  "status": "completed"
+ },
+ {
+  "source": "openaire",
+  "id": "od______1493::6a20917056aa4e718e062c1da97b911d",
+  "title": "Document image analysis and text recognition on Khmer historical manuscripts",
+  "year": 2020,
+  "date": "2020-01-01",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Michel Verleysen"
+   },
+   {
+    "name": "Dona Valy"
+   }
+  ],
+  "url": "https://hdl.handle.net/2078.5/169353",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "status": "completed",
+  "school": {
+   "name": "Université Catholique de Louvain"
+  }
+ }
+]

@@ -1,0 +1,298 @@
+[
+ {
+  "source": "theses.fr",
+  "id": "2006GRE10061",
+  "title": "Automatic speech recognition for under-ressourced languages",
+  "year": 2006,
+  "date": "2006-01-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Viêt Bac Lê"
+   }
+  ],
+  "url": "https://theses.fr/2006GRE10061",
+  "title_original": "Reconnaissance automatique de la parole pour des langues peu dotées",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université Joseph Fourier, Grenoble",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "2010GRENM010",
+  "title": "Toward a multi-level statistical language modeling for under-resourced languages",
+  "year": 2010,
+  "date": "2010-01-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sopheap Seng"
+   }
+  ],
+  "url": "https://theses.fr/2010GRENM010",
+  "title_original": "Vers une modélisation statistique multi-niveau du langage : application aux langues peu dotées",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université de Grenoble",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "2025GRALM065",
+  "title": "Toward robust representation for low-resource automatic speech recognition",
+  "year": 2025,
+  "date": "2025-12-08",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Sotheara Leang"
+   }
+  ],
+  "url": "https://theses.fr/2025GRALM065",
+  "title_original": "Vers une représentation robuste pour la reconnaissance automatique de la parole des langues peu dotées",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "doi": "10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université Grenoble Alpes",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "2025LEMA1008",
+  "title": "Predicting student performance through cross-institutional learning analytics : development of the CISE model and ReflectMate tool",
+  "year": 2025,
+  "date": "2025-05-21",
+  "kind": "thesis",
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Dynil Duch"
+   }
+  ],
+  "url": "https://theses.fr/2025LEMA1008",
+  "doi": "10.70675/3ccee9f4zf1d3z4955z8c20zc5a0f7efdfd8",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Le Mans Université",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "2026LEMA1020",
+  "title": "Sor-Ser : Designing and Validating an Integrated NLP–Learning Analytics Framework for Khmer Homophone Correction",
+  "year": 2026,
+  "date": "2026-10-08",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born"
+   }
+  ],
+  "url": "https://theses.fr/2026LEMA1020",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "doi": "10.70675/8fd4944cz8915z42cdza2dez190fd93da569",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Le Mans Université",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "2026UTLSP053",
+  "title": "The vehicle as an intelligent thing",
+  "year": 2026,
+  "date": "2026-06-23",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Chan Daraly Chin",
+    "kh": [
+     "itc"
+    ]
+   }
+  ],
+  "url": "https://theses.fr/2026UTLSP053",
+  "title_original": "Le véhicule comme objet intelligent",
+  "doi": "10.70675/2d39c316z695dz4e3fzbb33za0198a0298f2",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université de Toulouse",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "s371261",
+  "title": "Archaeological Mapping in Southeast Asia from Airborne LiDAR data with Machine Learning",
+  "year": 2023,
+  "date": "2023-10-01",
+  "kind": "thesis",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Yohann Perron"
+   }
+  ],
+  "url": "https://theses.fr/s371261",
+  "title_original": "Cartographie archéologique en Asie du Sud-Est à partir de données LiDAR aéroportées avec l'apprentissage automatique",
+  "heritage": true,
+  "level": "phd",
+  "status": "ongoing",
+  "school": {
+   "name": "Institut polytechnique de Paris",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "s395437",
+  "title": "Toward End-to-End Scene Text Spotting: Khmer Script as a Representative of Low-Resource Languages",
+  "year": 2023,
+  "date": "2023-11-01",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Vannkinh Nom"
+   }
+  ],
+  "url": "https://theses.fr/s395437",
+  "title_original": "Vers la détection et la reconnaissance de texte dans des scènes de bout en bout : l'écriture khmère comme représentante des langues à faibles ressources",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Scene text"
+  ],
+  "khmer": true,
+  "level": "phd",
+  "status": "ongoing",
+  "school": {
+   "name": "La Rochelle Université",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "s395457",
+  "title": "Efficient scene-text recognition: Application to low-resourced scripts",
+  "year": 2024,
+  "date": "2024-02-08",
+  "kind": "thesis",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Keo Saly"
+   }
+  ],
+  "url": "https://theses.fr/s395457",
+  "title_original": "Reconnaissance efficace de texte de scène : application aux scripts à faibles ressources",
+  "level": "phd",
+  "status": "ongoing",
+  "school": {
+   "name": "La Rochelle Université",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "s429748",
+  "title": "Data Anonymization on Video (Multi-Person) While Preserving Emotional Information",
+  "year": 2025,
+  "date": "2025-12-01",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sophin Chheng"
+   }
+  ],
+  "url": "https://theses.fr/s429748",
+  "title_original": "Anonymisation des vidéos multi-personnes tout en préservant les informations émotionnelles",
+  "level": "phd",
+  "status": "ongoing",
+  "school": {
+   "name": "Université Grenoble Alpes",
+   "country": "FR"
+  }
+ },
+ {
+  "source": "theses.fr",
+  "id": "s445733",
+  "title": "The Khmer Empire in Space and Time: From Deep Learning Detection to the Spatio-Chronological Analysis of Archaeological Occupation",
+  "year": 2026,
+  "date": "2026-11-02",
+  "kind": "thesis",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Constance Labrunye"
+   }
+  ],
+  "url": "https://theses.fr/s445733",
+  "title_original": "L'Empire khmer dans l'espace et dans le temps : De la détection par apprentissage profond à l'analyse spatio-chronologique de l'occupation archéologique",
+  "heritage": true,
+  "level": "phd",
+  "status": "ongoing",
+  "school": {
+   "name": "Université Gustave Eiffel",
+   "country": "FR"
+  }
+ }
+]

@@ -1,0 +1,6 @@
+# Works left out on purpose. Match by doi, title or author, and give the reason.
+- {title: 低資源言語の音声認識のためのメタ情報の活用, reason: same thesis as the English record in theses.yml}
+- {title: poverty-targeting tools, reason: "about Khmer households in Vietnam, not the language"}
+- {title: Silicon Wat as Cambodian Civilizational Architecture, reason: "an essay, not research on heritage or AI methods"}
+- {title: The Boundaries of a Bequest, reason: "an essay on inheritance; Khmer is only the language of some recordings"}
+- {title: Impact of Online Customer Review, reason: "OCR here means online customer review, not text recognition"}

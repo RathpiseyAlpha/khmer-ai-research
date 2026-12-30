@@ -1,0 +1,32 @@
+---
+import { AREAS, country, day, href, instById, isNew, KINDS, safe, type Work } from '../lib/data';
+interface Props { work: Work; self?: string }
+const { work: w, self } = Astro.props;
+const insts = [...new Set(w.authors.flatMap((a) => a.kh ?? []))];
+const shown = w.authors.length > 12 ? w.authors.slice(0, 10) : w.authors;
+const level = w.level === 'phd' ? 'PhD thesis' : w.level === 'master' ? "Master's thesis" : 'Thesis, level not recorded';
+const kind = w.kind === 'thesis' ? `${level}${w.status === 'ongoing' ? ', in progress' : ''}` : KINDS[w.kind];
+const place = w.kind === 'thesis' ? [w.school?.name, country(w.school?.country)].filter(Boolean).join(', ') : w.venue;
+const words = [w.title, w.title_original, w.venue, w.school?.name, ...w.authors.map((a) => a.name), ...(w.tasks ?? []), ...w.areas.map((a) => AREAS[a]), ...insts.map((i) => `${instById.get(i)?.name} ${instById.get(i)?.short}`)].join(' ');
+---
+<li data-words={words.toLowerCase()} data-area={w.areas.join(' ')} data-task={(w.tasks ?? []).map((t) => t.replaceAll(' ', '_')).join(' ')} data-inst={insts.join(' ')}
+    data-year={w.year} data-khmer={w.khmer ? '1' : ''} data-level={w.kind === 'thesis' ? (w.status === 'ongoing' ? 'now ' : '') + (w.level ?? 'other') : ''} data-country={w.school?.country ?? ''}
+    data-date={w.date} data-cited={w.cited ?? 0}>
+  <div>
+    <h3 class="title">
+      {w.khmer && <span class="is-khmer" role="img" aria-label="About the Khmer language"></span>}<a href={safe(w.url)}>{w.title}</a>
+    </h3>
+    <p class="by">
+      {shown.map((a, i) => <>{i > 0 && ', '}{a.person && a.person !== self ? <a href={href(`people/${a.person}/`)}>{a.name}</a> : a.name}</>)}{shown.length < w.authors.length && ` and ${w.authors.length - shown.length} more`}
+    </p>
+  </div>
+  <p class="when num">{day(w.date)}{isNew(w.seen) && <span class="lotus"> New</span>}</p>
+  <p class="by">{place ? <>{place}<br /></> : ''}{kind}</p>
+  <div class="by">
+    <p>{w.areas.map((a) => AREAS[a]).join(', ')}</p>
+    <p class="links num">
+      {safe(w.pdf) && <a href={safe(w.pdf)}>PDF<span class="visually-hidden"> of {w.title}</span></a>}
+      {w.cited ? <span>Cited {w.cited} {w.cited === 1 ? 'time' : 'times'}</span> : null}
+    </p>
+  </div>
+</li>

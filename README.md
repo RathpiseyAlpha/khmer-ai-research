@@ -1,0 +1,76 @@
+# Khmer AI Research
+
+An index of research in Khmer language technology, speech, computer vision, machine learning and AI: papers, theses, people, institutions, and open datasets, models and code. It covers universities in Cambodia, people abroad with a recorded link to Cambodia, and anyone anywhere who works on Khmer.
+
+A Python pipeline collects the data every week from open sources. A static website (Astro, no server, no database) shows it.
+
+## Run it
+
+```
+python -m venv .venv
+.venv/Scripts/python -m pip install -r requirements.txt     # Linux and macOS: .venv/bin/python
+.venv/Scripts/python -m pipeline all                        # about 4 minutes the first time
+.venv/Scripts/python -m pytest
+
+cd site
+npm ci
+npm run dev                                                 # http://localhost:4321/khmer-ai-research/
+```
+
+| Command | What it does |
+| --- | --- |
+| `python -m pipeline fetch` | Ask every source and store one clean snapshot each in `data/sources/` |
+| `python -m pipeline build` | Merge the snapshots into `data/*.json`, which the site reads |
+| `python -m pipeline all` | Both |
+| `--offline` | Use only responses already in `.cache/` |
+| `--accept-drop` | Store a much smaller result, after a rule was tightened on purpose |
+
+## How the pipeline works
+
+1. **Fetch.** One module per source in `pipeline/sources/`. Each host has one queue with a minimum gap, `Retry-After` is respected, and every response is cached on disk. Only official APIs are used. A site that blocks programs (DBLP does) is left out.
+2. **Normalise.** Every source is turned into one record shape (`record.py`). Affiliations are matched one string at a time (`affiliations.py`), because names such as "International University" exist in several countries.
+3. **Classify.** Rules on the title and abstract decide the area, the Khmer task, and whether the work is about Khmer or only mentions it (`classify.py`).
+4. **Merge.** Records of one work are joined by DOI, arXiv number, title and authors. The published version leads its preprint (`merge.py`).
+5. **Link people.** Mentions are joined by ORCID, or by name plus a shared co-author or institution. Khmer names appear in both orders, so order is ignored (`people.py`).
+6. **Check.** Known answers in `curated/checks.yml` must hold, counts must not collapse, and no e-mail address or abstract may appear. If a check fails, nothing is written (`validate.py`).
+
+If a source fails or suddenly returns far less, its last good snapshot stays in use and the About page says so.
+
+### Sources
+
+OpenAlex, arXiv, HAL, theses.fr, OpenAIRE, CiNii, ORCID, Hugging Face, GitHub.
+
+### Rules about people
+
+- Nationality is never guessed, and a name is never evidence.
+- Every person linked to Cambodia has a recorded reason: study or work on their ORCID record, a paper signed from a Cambodian institution, a thesis, or a checked entry.
+- E-mail addresses are not kept. Raw responses stay in `.cache/`, which is not committed.
+
+## Correct the data by hand
+
+Everything a person decides is in `curated/`, and it wins over the sources.
+
+| File | Use it to |
+| --- | --- |
+| `institutions.yml` | Add a Cambodian institution or another spelling |
+| `theses.yml` | Add a thesis no source has. Open the record first and link to it |
+| `people.yml` | Join two spellings of one person, or hide someone (`hide: true`) |
+| `labs.yml` | Add a lab or graduate programme, with the date its page was read |
+| `excludes.yml` | Leave out a work, with the reason |
+| `schools.yml` | Give the country of a foreign university |
+| `checks.yml` | Known answers the build must reproduce |
+
+Then run `python -m pipeline build`.
+
+## Publish
+
+`.github/workflows/site.yml` tests and publishes on every push, and refreshes the data every Monday.
+
+1. In the repository, open **Settings > Pages** and set **Source** to **GitHub Actions**.
+2. Get a free OpenAlex key at <https://openalex.org/settings/api> and add it under **Settings > Secrets and variables > Actions** as `OPENALEX_API_KEY`. Without a key, the weekly run shares a small daily allowance with everyone on the same network, so it may keep last week's data.
+
+To serve the site from another address, set `SITE_URL` and `BASE_PATH` when building.
+
+## Known gaps
+
+Most master's theses from universities in Cambodia are not online. Local journals without DOIs, people without an ORCID record, and PhDs in progress outside France are also mostly missing. `curated/` is the place to fill these in.

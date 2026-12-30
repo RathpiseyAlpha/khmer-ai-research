@@ -1,0 +1,16 @@
+# Known answers. A build that breaks one of these is not published.
+people_present: [Dona Valy, Rina Buoy, Vannkinh Nom, Kak Soky, Dynil Duch, Hour Kaing, Channa Van, Sopheap Seng, Nimol Thuon]
+people_absent: [Cambodge Bist, Sheikh Zayed]
+works_present:
+  - Document image analysis and text recognition on Khmer historical manuscripts
+  - Khmer Text Tokenization for Text Retrieval System
+  # PhD theses abroad whose records give no Cambodian address
+  - Incorporating Meta Information for Speech Recognition of Low-resource Language
+  - Predicting student performance through cross-institutional learning analytics
+  - Toward a multi-level statistical language modeling for under-resourced language
+  - "Efficient scene-text recognition: Application to low-resourced scripts"
+  - Data Anonymization on Video (Multi-Person) While Preserving Emotional Information
+works_absent:
+  - Khmer Rouge Ideology
+  - Survival During and After Khmer Rouge
+  - Combining aesthetics and perception for display retargeting

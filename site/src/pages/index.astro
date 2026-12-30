@@ -1,0 +1,128 @@
+---
+import Page from '../layouts/Page.astro';
+import PaperRow from '../components/PaperRow.astro';
+import { href, meta, people, safe, works } from '../lib/data';
+
+const total = works.length;
+const khmer = works.filter((w) => w.khmer).length;
+const abroad = people.filter((p) => p.group === 'abroad').length;
+
+// One row per year, newest first; early years share a row.
+const FIRST = 2015;
+const byYear = new Map<number, typeof works>();
+for (const w of works) {
+  const year = Math.max(w.year, FIRST - 1);
+  byYear.set(year, [...(byYear.get(year) ?? []), w]);
+}
+const years = [...byYear.entries()].sort((a, b) => b[0] - a[0])
+  .map(([year, list]) => ({ year, list: [...list].sort((a, b) => Number(b.khmer ?? 0) - Number(a.khmer ?? 0)), khmer: list.filter((w) => w.khmer).length }));
+
+const tasks = new Map<string, number>();
+for (const w of works) for (const t of w.tasks ?? []) tasks.set(t, (tasks.get(t) ?? 0) + 1);
+const taskList = [...tasks.entries()].sort((a, b) => b[1] - a[1]);
+const latest = works.filter((w) => w.khmer).slice(0, 8);
+---
+<Page title="Khmer AI Research" here="home" description="Papers, theses and people in Khmer language technology, AI, machine learning and computer vision, in Cambodia and abroad.">
+  <div class="stack">
+    <section class="intro">
+      <h1>Khmer language technology, AI and computer vision research, in Cambodia and abroad</h1>
+      <form class="find" action={href('papers/')} role="search">
+        <label for="q" class="visually-hidden">Search papers</label>
+        <input id="q" name="q" type="search" placeholder="Title, author or university" autocomplete="off" />
+        <button type="submit">Search papers</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="plot-title">
+      <div class="plot-head">
+        <h2 id="plot-title">Every paper, one mark each</h2>
+        <p class="quiet"><span class="is-khmer" aria-hidden="true"></span>{khmer} about the Khmer language</p>
+        <p class="quiet"><span class="is-khmer other" aria-hidden="true"></span>{total - khmer} other AI research</p>
+      </div>
+      <ol class="plot">
+        {years.map(({ year, list, khmer: k }) => (
+          <li>
+            {year >= FIRST
+              ? <a class="num" href={href(`papers/?year=${year}`)} aria-label={`${year}: ${list.length} papers, ${k} about the Khmer language`}>{year}</a>
+              : <span class="num quiet">Before</span>}
+            <div aria-hidden="true">{list.map((w) => <b class={w.khmer ? 'k' : undefined} data-t={w.title} data-u={safe(w.url)}></b>)}</div>
+          </li>
+        ))}
+      </ol>
+      <p class="readout quiet" data-readout>Point at a mark to read its title.</p>
+    </section>
+
+    <div class="two">
+      <section class="block" aria-labelledby="latest">
+        <h2 id="latest">Latest work on Khmer</h2>
+        <ul class="rows papers narrow">{latest.map((w) => <PaperRow work={w} />)}</ul>
+        <p class="more"><a href={href('papers/?khmer=1')}>All {khmer} papers on Khmer</a></p>
+      </section>
+      <div class="stack side">
+        <section class="block" aria-labelledby="tasks">
+          <h2 id="tasks">Khmer papers by task</h2>
+          <ul class="facts tasks">
+            {taskList.map(([t, n]) => <li><a href={href(`papers/?task=${encodeURIComponent(t.replaceAll(' ', '_'))}`)}>{t}</a><span class="num quiet">{n}</span></li>)}
+          </ul>
+        </section>
+        <section class="block" aria-labelledby="abroad">
+          <h2 id="abroad">People and degrees</h2>
+          <ul class="facts tasks">
+            <li><a href={href('people/?group=cambodia')}>Researchers in Cambodia</a><span class="num quiet">{people.filter((p) => p.group === 'cambodia').length}</span></li>
+            <li><a href={href('people/?group=abroad')}>Linked to Cambodia, now abroad</a><span class="num quiet">{abroad}</span></li>
+            <li><a href={href('theses/?level=phd')}>PhD theses</a><span class="num quiet">{works.filter((w) => w.level === 'phd').length}</span></li>
+            <li><a href={href('theses/?level=master')}>Master's theses</a><span class="num quiet">{works.filter((w) => w.level === 'master').length}</span></li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+</Page>
+<style>
+  .intro { display: grid; gap: 1.75rem; }
+  .intro h1 { max-inline-size: 34ch; }
+  .find { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+  .find input { flex: 1 1 16rem; max-inline-size: 40rem; }
+  .find button { min-height: 2.75rem; padding: 0.4rem 1.25rem; border: 1px solid var(--ink); border-radius: 4px; background: var(--ink); color: var(--paper); cursor: pointer; }
+  .find button:hover { background: var(--lotus); border-color: var(--lotus); }
+  .plot-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 1.75rem; margin-bottom: 1rem; }
+  .plot-head h2 { margin-inline-end: auto; }
+  .is-khmer.other { background: var(--mark); }
+  .plot { display: grid; gap: 0.45rem; }
+  .plot li { display: grid; grid-template-columns: 4rem minmax(0, 1fr); align-items: start; }
+  .plot li > a, .plot li > span { line-height: 1.25rem; text-decoration: none; }
+  .plot li > a:hover { text-decoration: underline; }
+  .plot div { display: flex; flex-wrap: wrap; }
+  .plot b { inline-size: 1.25rem; block-size: 1.25rem; display: block; cursor: pointer; background: radial-gradient(circle closest-side, var(--mark) 72%, transparent 76%); }
+  .plot b.k { background-image: radial-gradient(circle closest-side, var(--lotus) 72%, transparent 76%); }
+  .plot b:hover, .plot b.on { background-image: radial-gradient(circle closest-side, var(--ink) 92%, transparent 96%); }
+  .readout { min-height: 3.1em; margin-top: 0.75rem; }
+  .more { padding-top: 1rem; border-top: 1px solid var(--line); }
+  .tasks li { display: flex; justify-content: space-between; gap: 1rem; }
+  .side { align-content: start; }
+  @media (max-width: 40rem) { .plot li { grid-template-columns: 3.25rem minmax(0, 1fr); } .plot b { inline-size: 1rem; block-size: 1rem; } }
+</style>
+<script>
+  // Point at a mark to read its title; press it to open the paper.
+  const plot = document.querySelector<HTMLElement>('.plot')!;
+  const out = document.querySelector<HTMLElement>('[data-readout]')!;
+  let on: HTMLElement | null = null;
+  function show(mark: HTMLElement) {
+    if (mark === on) return;
+    on?.classList.remove('on');
+    on = mark;
+    mark.classList.add('on');
+    const link = document.createElement('a');
+    link.textContent = mark.dataset.t ?? '';
+    if (mark.dataset.u) link.href = mark.dataset.u;
+    out.replaceChildren(link);
+  }
+  plot.addEventListener('pointerover', (e) => { const m = (e.target as Element).closest<HTMLElement>('b'); if (m) show(m); });
+  plot.addEventListener('click', (e) => {
+    const m = (e.target as Element).closest<HTMLElement>('b');
+    if (!m) return;
+    const touch = (e as PointerEvent).pointerType === 'touch';
+    show(m);
+    if (!touch && m.dataset.u) location.href = m.dataset.u;   // on a phone, the title below is the link
+  });
+</script>

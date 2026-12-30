@@ -1,0 +1,385 @@
+[
+ {
+  "id": "gh:EKYCSolutions/khmer-ocr-benchmark-dataset",
+  "kind": "code",
+  "name": "khmer-ocr-benchmark-dataset",
+  "owner": "EKYCSolutions",
+  "host": "GitHub",
+  "url": "https://github.com/EKYCSolutions/khmer-ocr-benchmark-dataset",
+  "about": "A standardized benchmark dataset for Khmer Optical Character Recognition (OCR) engine.",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 45,
+  "licence": "MIT",
+  "updated": "2026-01-31"
+ },
+ {
+  "id": "gh:Khmer-NLP/khmer-nlp",
+  "kind": "code",
+  "name": "khmer-nlp",
+  "owner": "Khmer-NLP",
+  "host": "GitHub",
+  "url": "https://github.com/Khmer-NLP/khmer-nlp",
+  "about": "Khmer Natural Language Processing (KHNLP)",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 4,
+  "licence": "GPL-3.0",
+  "updated": "2025-06-27"
+ },
+ {
+  "id": "gh:LaySopanha/Khmer-Handwritten-Dataset",
+  "kind": "code",
+  "name": "Khmer-Handwritten-Dataset",
+  "owner": "LaySopanha",
+  "host": "GitHub",
+  "url": "https://github.com/LaySopanha/Khmer-Handwritten-Dataset",
+  "about": "Collection of Khmer handwritten data from high school lessons, homework, and exams. It is designed for training Khmer handwritten OCR using TrOCR models. Compil",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Handwriting and manuscripts"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2025-12-17"
+ },
+ {
+  "id": "gh:Phal-Sovandy/Khmer-Sign-Language-Translation-System",
+  "kind": "code",
+  "name": "Khmer-Sign-Language-Translation-System",
+  "owner": "Phal-Sovandy",
+  "host": "GitHub",
+  "url": "https://github.com/Phal-Sovandy/Khmer-Sign-Language-Translation-System",
+  "about": "Khmer Sign Language Translation System using AI and computer vision to convert sign gestures into readable text and speech through a web-based platform.",
+  "tasks": [
+   "Sign language"
+  ],
+  "stars": 4,
+  "licence": "ISC",
+  "updated": "2026-12-10"
+ },
+ {
+  "id": "gh:PunleuTY/JomNam_Khmer_Text_Annotation",
+  "kind": "code",
+  "name": "JomNam_Khmer_Text_Annotation",
+  "owner": "PunleuTY",
+  "host": "GitHub",
+  "url": "https://github.com/PunleuTY/JomNam_Khmer_Text_Annotation",
+  "about": "About The Khmer Data Annotation Tool is a user-friendly web application designed to simplify the process of annotating and labeling Khmer text data in Image. In",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2026-03-27"
+ },
+ {
+  "id": "gh:RyanQuey/python-heroku-khmer-speech-to-text",
+  "kind": "code",
+  "name": "python-heroku-khmer-speech-to-text",
+  "owner": "RyanQuey",
+  "host": "GitHub",
+  "url": "https://github.com/RyanQuey/python-heroku-khmer-speech-to-text",
+  "about": "API for Cambodian speech recognition built with Django. Processes files, converts audio encoding if needed, optimizes configuration for the file, sends to Googl",
+  "tasks": [
+   "Speech recognition",
+   "Spelling and normalisation"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2023-07-11"
+ },
+ {
+  "id": "gh:SeanghortBorn/Khmer-Language-Model-v1.0",
+  "kind": "code",
+  "name": "Khmer-Language-Model-v1.0",
+  "owner": "SeanghortBorn",
+  "host": "GitHub",
+  "url": "https://github.com/SeanghortBorn/Khmer-Language-Model-v1.0",
+  "about": "",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2022-02-22"
+ },
+ {
+  "id": "gh:Socret360/joint-khmer-word-segmentation-and-pos-tagging",
+  "kind": "code",
+  "name": "joint-khmer-word-segmentation-and-pos-tagging",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/joint-khmer-word-segmentation-and-pos-tagging",
+  "about": "A Keras implementation of a deep learning network to simultaneously perform Word Segmentation and Part-of-Speech (POS) Tagging introduced by Bouy et al. in the ",
+  "tasks": [
+   "Word segmentation",
+   "Tagging, parsing and entities"
+  ],
+  "stars": 11,
+  "licence": "",
+  "updated": "2022-04-16"
+ },
+ {
+  "id": "gh:SokhengDin/anaksor-ocr",
+  "kind": "code",
+  "name": "anaksor-ocr",
+  "owner": "SokhengDin",
+  "host": "GitHub",
+  "url": "https://github.com/SokhengDin/anaksor-ocr",
+  "about": "Khmer OCR (អានអក្សរ) for photos, scans and PDFs: text in reading order, searchable PDF and Word export. Python, ONNX Runtime or PyTorch. ",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 5,
+  "licence": "Apache-2.0",
+  "updated": "2026-12-29"
+ },
+ {
+  "id": "gh:Sovichea/khmer_segmenter",
+  "kind": "code",
+  "name": "khmer_segmenter",
+  "owner": "Sovichea",
+  "host": "GitHub",
+  "url": "https://github.com/Sovichea/khmer_segmenter",
+  "about": "A zero-dependency, high-performance Khmer word segmenter using the Viterbi algorithm. Optimized for dictionary accuracy, ultra-low memory footprint, and edge de",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 39,
+  "licence": "MIT",
+  "updated": "2026-09-21"
+ },
+ {
+  "id": "gh:VietHoang1512/khmer-nltk",
+  "kind": "code",
+  "name": "khmer-nltk",
+  "owner": "VietHoang1512",
+  "host": "GitHub",
+  "url": "https://github.com/VietHoang1512/khmer-nltk",
+  "about": "Khmer natural language processing toolkit",
+  "tasks": [
+   "Word segmentation",
+   "Tagging, parsing and entities"
+  ],
+  "stars": 88,
+  "licence": "Apache-2.0",
+  "updated": "2026-03-17"
+ },
+ {
+  "id": "gh:danhhong/khmer_segment",
+  "kind": "code",
+  "name": "khmer_segment",
+  "owner": "danhhong",
+  "host": "GitHub",
+  "url": "https://github.com/danhhong/khmer_segment",
+  "about": "for Khmer Natural Language Processing and nextspell.com (Khmer Spellchecker)",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 5,
+  "licence": "",
+  "updated": "2021-10-21"
+ },
+ {
+  "id": "gh:mrrtmob/kiri-ocr",
+  "kind": "code",
+  "name": "kiri-ocr",
+  "owner": "mrrtmob",
+  "host": "GitHub",
+  "url": "https://github.com/mrrtmob/kiri-ocr",
+  "about": "Kiri OCR is a lightweight, OCR library for English and Khmer documents.",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 44,
+  "licence": "Apache-2.0",
+  "updated": "2026-02-16"
+ },
+ {
+  "id": "gh:netra-ai-lab/AkaraAlpha",
+  "kind": "code",
+  "name": "AkaraAlpha",
+  "owner": "netra-ai-lab",
+  "host": "GitHub",
+  "url": "https://github.com/netra-ai-lab/AkaraAlpha",
+  "about": "An English–Khmer transliteration system built on an Attention-Based Bidirectional GRU architecture. ",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 7,
+  "licence": "MIT",
+  "updated": "2026-12-26"
+ },
+ {
+  "id": "gh:netra-ai-lab/Netra-OCR",
+  "kind": "code",
+  "name": "Netra-OCR",
+  "owner": "netra-ai-lab",
+  "host": "GitHub",
+  "url": "https://github.com/netra-ai-lab/Netra-OCR",
+  "about": "A Squeeze-and-Excitation Transformer Network for Khmer Optical Character Recognition",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 15,
+  "licence": "MIT",
+  "updated": "2026-12-26"
+ },
+ {
+  "id": "gh:phesophy2/KONKMENG-FULLSTACK-APPLICATION",
+  "kind": "code",
+  "name": "KONKMENG-FULLSTACK-APPLICATION",
+  "owner": "phesophy2",
+  "host": "GitHub",
+  "url": "https://github.com/phesophy2/KONKMENG-FULLSTACK-APPLICATION",
+  "about": "What is KONKMENG? KONKMENG is a bilingual (Khmer/English) AI-powered code analysis tool that helps Khmer developers understand, debug, and improve their code th",
+  "tasks": [
+   "Machine translation"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2026-03-27"
+ },
+ {
+  "id": "gh:phylypo/khmer-language-model-ulmfit",
+  "kind": "code",
+  "name": "khmer-language-model-ulmfit",
+  "owner": "phylypo",
+  "host": "GitHub",
+  "url": "https://github.com/phylypo/khmer-language-model-ulmfit",
+  "about": "Khmer Language Model using ULMFiT",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 6,
+  "licence": "",
+  "updated": "2020-02-19"
+ },
+ {
+  "id": "gh:phylypo/khmer-text-data",
+  "kind": "code",
+  "name": "khmer-text-data",
+  "owner": "phylypo",
+  "host": "GitHub",
+  "url": "https://github.com/phylypo/khmer-text-data",
+  "about": "Khmer unicode text data for unsupervised learning language model",
+  "tasks": [
+   "Spelling and normalisation",
+   "Language models"
+  ],
+  "stars": 27,
+  "licence": "",
+  "updated": "2021-02-06"
+ },
+ {
+  "id": "gh:realsannimith/khmer-dub-skills",
+  "kind": "code",
+  "name": "khmer-dub-skills",
+  "owner": "realsannimith",
+  "host": "GitHub",
+  "url": "https://github.com/realsannimith/khmer-dub-skills",
+  "about": "Claude Code skill: dub dramas and clips into Khmer with free Edge TTS, and make Khmer subtitles from Khmer speech",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "stars": 6,
+  "licence": "MIT",
+  "updated": "2026-10-31"
+ },
+ {
+  "id": "gh:rifatul-rifat/Pretrained-BERT-model-for-Khmer-language",
+  "kind": "code",
+  "name": "Pretrained-BERT-model-for-Khmer-language",
+  "owner": "rifatul-rifat",
+  "host": "GitHub",
+  "url": "https://github.com/rifatul-rifat/Pretrained-BERT-model-for-Khmer-language",
+  "about": "",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2021-01-19"
+ },
+ {
+  "id": "gh:rinabuoy/khmer-nlp-kcc",
+  "kind": "code",
+  "name": "khmer-nlp-kcc",
+  "owner": "rinabuoy",
+  "host": "GitHub",
+  "url": "https://github.com/rinabuoy/khmer-nlp-kcc",
+  "about": "Khmer word segmentation, POS tagging, and sentiment polarity",
+  "tasks": [
+   "Word segmentation",
+   "Tagging, parsing and entities",
+   "Classification and sentiment"
+  ],
+  "stars": 6,
+  "licence": "",
+  "updated": "2026-06-21"
+ },
+ {
+  "id": "gh:seanghay/KhmerOCR",
+  "kind": "code",
+  "name": "KhmerOCR",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/KhmerOCR",
+  "about": "A Fast Khmer Optical Character Recognition (KhmerOCR)",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "stars": 61,
+  "licence": "MIT",
+  "updated": "2026-02-12"
+ },
+ {
+  "id": "gh:seanghay/betterkhmer",
+  "kind": "code",
+  "name": "betterkhmer",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/betterkhmer",
+  "about": "Regex-free, fast Khmer Encoding normalizer ported to 18 languages",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 23,
+  "licence": "",
+  "updated": "2026-12-28"
+ },
+ {
+  "id": "gh:seanghay/khmertagger",
+  "kind": "code",
+  "name": "khmertagger",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmertagger",
+  "about": "KhmerTagger: Inverse Text Normalization for Khmer Automatic Speech Recognition",
+  "tasks": [
+   "Speech recognition",
+   "Spelling and normalisation"
+  ],
+  "stars": 8,
+  "licence": "Apache-2.0",
+  "updated": "2025-09-06"
+ },
+ {
+  "id": "gh:ye-kyaw-thu/khPOS",
+  "kind": "code",
+  "name": "khPOS",
+  "owner": "ye-kyaw-thu",
+  "host": "GitHub",
+  "url": "https://github.com/ye-kyaw-thu/khPOS",
+  "about": "khPOS (Khmer Part-of-Speech) Corpus for Khmer NLP Research and Developments",
+  "tasks": [
+   "Tagging, parsing and entities"
+  ],
+  "stars": 38,
+  "licence": "",
+  "updated": "2024-03-03"
+ }
+]

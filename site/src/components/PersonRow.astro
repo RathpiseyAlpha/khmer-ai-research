@@ -1,0 +1,16 @@
+---
+import { AREAS, country, degreeName, href, instById, placeOf, studyTags, type Person } from '../lib/data';
+interface Props { person: Person }
+const { person: p } = Astro.props;
+const at = placeOf(p);
+const higher = p.degrees.filter((d) => d.degree === 'phd' || d.degree === 'master');
+const words = [p.name, at.org, at.country, ...p.kh.map((i) => `${instById.get(i)?.name} ${instById.get(i)?.short}`), ...p.degrees.map((d) => `${d.org} ${country(d.country)}`), ...p.areas.map((a) => AREAS[a])].join(' ');
+---
+<li data-words={words.toLowerCase()} data-group={p.group} data-area={p.areas.join(' ')} data-inst={p.kh.join(' ')} data-study={studyTags(p)} data-country={p.now.country ?? ''}
+    data-works={p.works.length} data-khmerworks={p.khmer_works} data-name={p.name}>
+  <h3 class="title"><a href={href(`people/${p.id}/`)}>{p.name}</a></h3>
+  <p>{p.now.role && p.group === 'abroad' && /student/i.test(p.now.role) ? `${p.now.role}, ` : ''}{at.org || <span class="quiet">Not recorded</span>}{at.country && at.country !== 'Cambodia' && <>, {at.country}</>}</p>
+  <p class="by">{higher.slice(0, 2).map((d, i) => <>{i > 0 && <br />}{degreeName(d)}{d.status === 'ongoing' ? ' in progress' : ''}, {d.org}{d.country && d.country !== 'KH' ? `, ${country(d.country)}` : ''}</>)}</p>
+  <p class="by">{p.areas.map((a) => AREAS[a]).join(', ')}</p>
+  <p class="num">{p.works.length} {p.works.length === 1 ? 'paper' : 'papers'}{p.khmer_works > 0 && <><br /><span class="is-khmer" aria-hidden="true"></span>{p.khmer_works} on Khmer</>}</p>
+</li>

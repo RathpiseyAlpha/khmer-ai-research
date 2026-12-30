@@ -1,0 +1,10 @@
+---
+/** The tally, and what to do when nothing matches. */
+interface Props { count: number; noun: string }
+const { count, noun } = Astro.props;
+---
+<p class="tally" role="status" data-tally>{count} {noun}</p>
+<div class="none" data-none hidden>
+  <p>No {noun} match these filters.</p>
+  <button type="button" class="plain" data-clear>Clear the filters</button>
+</div>

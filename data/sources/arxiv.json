@@ -1,0 +1,1563 @@
+[
+ {
+  "source": "arxiv",
+  "id": "1405.5674",
+  "title": "MotàMot project: conversion of a French-Khmer published dictionary for building a multilingual lexical system",
+  "year": 2014,
+  "date": "2014-05-22",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Mathieu Mangeot"
+   }
+  ],
+  "url": "https://arxiv.org/abs/1405.5674",
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "1405.5674",
+  "pdf": "https://arxiv.org/pdf/1405.5674"
+ },
+ {
+  "source": "arxiv",
+  "id": "1703.02166",
+  "title": "Building a Syllable Database to Solve the Problem of Khmer Word Segmentation",
+  "year": 2017,
+  "date": "2017-03-07",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nam Tran Van"
+   }
+  ],
+  "url": "https://arxiv.org/abs/1703.02166",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "1703.02166",
+  "pdf": "https://arxiv.org/pdf/1703.02166"
+ },
+ {
+  "source": "arxiv",
+  "id": "2011.07933",
+  "title": "Score Combination for Improved Parallel Corpus Filtering for Low Resource Conditions",
+  "year": 2020,
+  "date": "2020-11-16",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Muhammad N. ElNokrashy"
+   },
+   {
+    "name": "Amr Hendy"
+   },
+   {
+    "name": "Mohamed Abdelghaffar"
+   },
+   {
+    "name": "Mohamed Afify"
+   },
+   {
+    "name": "Ahmed Tawfik"
+   },
+   {
+    "name": "Hany Hassan Awadalla"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2011.07933",
+  "venue": "arXiv",
+  "arxiv": "2011.07933",
+  "pdf": "https://arxiv.org/pdf/2011.07933"
+ },
+ {
+  "source": "arxiv",
+  "id": "2012.09617",
+  "title": "Who is more ready to get back in shape?",
+  "year": 2020,
+  "date": "2020-11-30",
+  "kind": "preprint",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Rajius Idzalika"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2012.09617",
+  "venue": "arXiv",
+  "arxiv": "2012.09617",
+  "pdf": "https://arxiv.org/pdf/2012.09617"
+ },
+ {
+  "source": "arxiv",
+  "id": "2103.16801",
+  "title": "Joint Khmer Word Segmentation and Part-of-Speech Tagging Using Deep Learning",
+  "year": 2021,
+  "date": "2021-03-31",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Nguonly Taing"
+   },
+   {
+    "name": "Sokchea Kor"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2103.16801",
+  "tasks": [
+   "Word segmentation",
+   "Tagging, parsing and entities"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2103.16801",
+  "pdf": "https://arxiv.org/pdf/2103.16801"
+ },
+ {
+  "source": "arxiv",
+  "id": "2106.10875",
+  "title": "An End-to-End Khmer Optical Character Recognition using Sequence-to-Sequence with Attention",
+  "year": 2021,
+  "date": "2021-06-21",
+  "kind": "preprint",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Sokchea Kor"
+   },
+   {
+    "name": "Nguonly Taing"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2106.10875",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2106.10875",
+  "pdf": "https://arxiv.org/pdf/2106.10875"
+ },
+ {
+  "source": "arxiv",
+  "id": "2112.06748",
+  "title": "Khmer Text Classification Using Word Embedding and Neural Networks",
+  "year": 2021,
+  "date": "2021-12-13",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Nguonly Taing"
+   },
+   {
+    "name": "Sovisal Chenda"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2112.06748",
+  "tasks": [
+   "Classification and sentiment"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2112.06748",
+  "pdf": "https://arxiv.org/pdf/2112.06748"
+ },
+ {
+  "source": "arxiv",
+  "id": "2112.08918",
+  "title": "Khmer Word Search: Challenges, Solutions, and Semantic-Aware Search",
+  "year": 2021,
+  "date": "2021-12-16",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Nguonly Taing"
+   },
+   {
+    "name": "Sovisal Chenda"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2112.08918",
+  "tasks": [
+   "Spelling and normalisation",
+   "Search and question answering"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2112.08918",
+  "pdf": "https://arxiv.org/pdf/2112.08918"
+ },
+ {
+  "source": "arxiv",
+  "id": "2208.11194",
+  "title": "Bitext Mining for Low-Resource Languages via Contrastive Learning",
+  "year": 2022,
+  "date": "2022-08-23",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Weiting Tan"
+   },
+   {
+    "name": "Philipp Koehn"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2208.11194",
+  "venue": "arXiv",
+  "arxiv": "2208.11194",
+  "pdf": "https://arxiv.org/pdf/2208.11194"
+ },
+ {
+  "source": "arxiv",
+  "id": "2312.00738",
+  "title": "SeaLLMs -- Large Language Models for Southeast Asia",
+  "year": 2023,
+  "date": "2023-12-01",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Xuan-Phi Nguyen"
+   },
+   {
+    "name": "Wenxuan Zhang"
+   },
+   {
+    "name": "Xin Li"
+   },
+   {
+    "name": "Mahani Aljunied"
+   },
+   {
+    "name": "Zhiqiang Hu"
+   },
+   {
+    "name": "Chenhui Shen"
+   },
+   {
+    "name": "Yew Ken Chia"
+   },
+   {
+    "name": "Xingxuan Li"
+   },
+   {
+    "name": "Jianyu Wang"
+   },
+   {
+    "name": "Qingyu Tan"
+   },
+   {
+    "name": "Liying Cheng"
+   },
+   {
+    "name": "Guanzheng Chen"
+   },
+   {
+    "name": "Yue Deng"
+   },
+   {
+    "name": "Sen Yang"
+   },
+   {
+    "name": "Chaoqun Liu"
+   },
+   {
+    "name": "Hang Zhang"
+   },
+   {
+    "name": "Lidong Bing"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2312.00738",
+  "venue": "arXiv",
+  "arxiv": "2312.00738",
+  "pdf": "https://arxiv.org/pdf/2312.00738"
+ },
+ {
+  "source": "arxiv",
+  "id": "2405.17390",
+  "title": "KSW: Khmer Stop Word based Dictionary for Keyword Extraction",
+  "year": 2024,
+  "date": "2024-05-27",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Wangrui Zhang"
+   },
+   {
+    "name": "Sada Thuon"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2405.17390",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2405.17390",
+  "pdf": "https://arxiv.org/pdf/2405.17390"
+ },
+ {
+  "source": "arxiv",
+  "id": "2406.09320",
+  "title": "Khmer Semantic Search Engine (KSE): Digital Information Access and Document Retrieval",
+  "year": 2024,
+  "date": "2024-06-13",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2406.09320",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2406.09320",
+  "pdf": "https://arxiv.org/pdf/2406.09320"
+ },
+ {
+  "source": "arxiv",
+  "id": "2407.19672",
+  "title": "SeaLLMs 3: Open Foundation and Chat Multilingual Large Language Models for Southeast Asian Languages",
+  "year": 2024,
+  "date": "2024-07-29",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Wenxuan Zhang"
+   },
+   {
+    "name": "Hou Pong Chan"
+   },
+   {
+    "name": "Yiran Zhao"
+   },
+   {
+    "name": "Mahani Aljunied"
+   },
+   {
+    "name": "Jianyu Wang"
+   },
+   {
+    "name": "Chaoqun Liu"
+   },
+   {
+    "name": "Yue Deng"
+   },
+   {
+    "name": "Zhiqiang Hu"
+   },
+   {
+    "name": "Weiwen Xu"
+   },
+   {
+    "name": "Yew Ken Chia"
+   },
+   {
+    "name": "Xin Li"
+   },
+   {
+    "name": "Lidong Bing"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2407.19672",
+  "venue": "arXiv",
+  "arxiv": "2407.19672",
+  "pdf": "https://arxiv.org/pdf/2407.19672"
+ },
+ {
+  "source": "arxiv",
+  "id": "2408.11942",
+  "title": "What are the limits of cross-lingual dense passage retrieval for low-resource languages?",
+  "year": 2024,
+  "date": "2024-08-21",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Jie Wu"
+   },
+   {
+    "name": "Zhaochun Ren"
+   },
+   {
+    "name": "Suzan Verberne"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2408.11942",
+  "venue": "arXiv",
+  "arxiv": "2408.11942",
+  "pdf": "https://arxiv.org/pdf/2408.11942"
+ },
+ {
+  "source": "arxiv",
+  "id": "2410.18277",
+  "title": "KhmerST: A Low-Resource Khmer Scene Text Detection and Recognition Benchmark",
+  "year": 2024,
+  "date": "2024-10-23",
+  "kind": "preprint",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Vannkinh Nom"
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman"
+   },
+   {
+    "name": "Mickaël Coustaty"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2410.18277",
+  "tasks": [
+   "Scene text"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2410.18277",
+  "pdf": "https://arxiv.org/pdf/2410.18277"
+ },
+ {
+  "source": "arxiv",
+  "id": "2411.10477",
+  "title": "A Survey on Importance of Homophones Spelling Correction Model for Khmer Authors",
+  "year": 2024,
+  "date": "2024-11-11",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Seanghort Born"
+   },
+   {
+    "name": "Madeth May"
+   },
+   {
+    "name": "Claudine Piau-Toffolon"
+   },
+   {
+    "name": "Sébastien Iksal"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2411.10477",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2411.10477",
+  "pdf": "https://arxiv.org/pdf/2411.10477"
+ },
+ {
+  "source": "arxiv",
+  "id": "2412.05203",
+  "title": "Archaeoscape: Bringing Aerial Laser Scanning Archaeology to the Deep Learning Era",
+  "year": 2024,
+  "date": "2024-12-06",
+  "kind": "preprint",
+  "areas": [
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Yohann Perron"
+   },
+   {
+    "name": "Vladyslav Sydorov"
+   },
+   {
+    "name": "Adam P. Wijker"
+   },
+   {
+    "name": "Damian Evans"
+   },
+   {
+    "name": "Christophe Pottier"
+   },
+   {
+    "name": "Loic Landrieu"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2412.05203",
+  "venue": "arXiv",
+  "arxiv": "2412.05203",
+  "pdf": "https://arxiv.org/pdf/2412.05203"
+ },
+ {
+  "source": "arxiv",
+  "id": "2504.05747",
+  "title": "SEA-LION: Southeast Asian Languages in One Network",
+  "year": 2025,
+  "date": "2025-04-08",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Raymond Ng"
+   },
+   {
+    "name": "Thanh Ngan Nguyen"
+   },
+   {
+    "name": "Yuli Huang"
+   },
+   {
+    "name": "Ngee Chia Tai"
+   },
+   {
+    "name": "Wai Yi Leong"
+   },
+   {
+    "name": "Wei Qi Leong"
+   },
+   {
+    "name": "Xianbin Yong"
+   },
+   {
+    "name": "Jian Gang Ngui"
+   },
+   {
+    "name": "Yosephine Susanto"
+   },
+   {
+    "name": "Nicholas Cheng"
+   },
+   {
+    "name": "Hamsawardhini Rengarajan"
+   },
+   {
+    "name": "Peerat Limkonchotiwat"
+   },
+   {
+    "name": "Adithya Venkatadri Hulagadri"
+   },
+   {
+    "name": "Kok Wai Teng"
+   },
+   {
+    "name": "Yeo Yeow Tong"
+   },
+   {
+    "name": "Bryan Siow"
+   },
+   {
+    "name": "Wei Yi Teo"
+   },
+   {
+    "name": "Wayne Lau"
+   },
+   {
+    "name": "Choon Meng Tan"
+   },
+   {
+    "name": "Brandon Ong"
+   },
+   {
+    "name": "Zhi Hao Ong"
+   },
+   {
+    "name": "Jann Railey Montalan"
+   },
+   {
+    "name": "Adwin Chan"
+   },
+   {
+    "name": "Sajeban Antonyrex"
+   },
+   {
+    "name": "Ren Lee"
+   },
+   {
+    "name": "Esther Choa"
+   },
+   {
+    "name": "David Ong Tat-Wee"
+   },
+   {
+    "name": "Bing Jie Darius Liu"
+   },
+   {
+    "name": "William Chandra Tjhi"
+   },
+   {
+    "name": "Erik Cambria"
+   },
+   {
+    "name": "Leslie Teo"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2504.05747",
+  "venue": "arXiv",
+  "arxiv": "2504.05747",
+  "pdf": "https://arxiv.org/pdf/2504.05747"
+ },
+ {
+  "source": "arxiv",
+  "id": "2505.11008",
+  "title": "Reconstructing Syllable Sequences in Abugida Scripts with Incomplete Inputs",
+  "year": 2025,
+  "date": "2025-05-16",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Ye Kyaw Thu"
+   },
+   {
+    "name": "Thazin Myint Oo"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2505.11008",
+  "venue": "arXiv",
+  "arxiv": "2505.11008",
+  "pdf": "https://arxiv.org/pdf/2505.11008"
+ },
+ {
+  "source": "arxiv",
+  "id": "2505.21753",
+  "title": "From prosthetic memory to prosthetic denial: Auditing whether large language models are prone to mass atrocity denialism",
+  "year": 2025,
+  "date": "2025-05-27",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Roberto Ulloa"
+   },
+   {
+    "name": "Eve M. Zucker"
+   },
+   {
+    "name": "Daniel Bultmann"
+   },
+   {
+    "name": "David J. Simon"
+   },
+   {
+    "name": "Mykola Makhortykh"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2505.21753",
+  "venue": "arXiv",
+  "arxiv": "2505.21753",
+  "pdf": "https://arxiv.org/pdf/2505.21753"
+ },
+ {
+  "source": "arxiv",
+  "id": "2506.23963",
+  "title": "Evaluating the Impact of Khmer Font Types on Text Recognition",
+  "year": 2025,
+  "date": "2025-06-30",
+  "kind": "preprint",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Vannkinh Nom"
+   },
+   {
+    "name": "Souhail Bakkali"
+   },
+   {
+    "name": "Muhammad Muzzamil Luqman"
+   },
+   {
+    "name": "Mickael Coustaty"
+   },
+   {
+    "name": "Jean-Marc Ogier"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2506.23963",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2506.23963",
+  "pdf": "https://arxiv.org/pdf/2506.23963"
+ },
+ {
+  "source": "arxiv",
+  "id": "2511.09313",
+  "title": "Towards Explainable Khmer Polarity Classification",
+  "year": 2025,
+  "date": "2025-11-12",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Marry Kong"
+   },
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Sovisal Chenda"
+   },
+   {
+    "name": "Nguonly Taing"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2511.09313",
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2511.09313",
+  "pdf": "https://arxiv.org/pdf/2511.09313"
+ },
+ {
+  "source": "arxiv",
+  "id": "2511.09812",
+  "title": "Khmer Spellchecking: A Holistic Approach",
+  "year": 2025,
+  "date": "2025-11-12",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Marry Kong"
+   },
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Sovisal Chenda"
+   },
+   {
+    "name": "Nguonly Taing"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2511.09812",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2511.09812",
+  "pdf": "https://arxiv.org/pdf/2511.09812"
+ },
+ {
+  "source": "arxiv",
+  "id": "2512.11849",
+  "title": "KH-FUNSD: A Hierarchical and Fine-Grained Layout Analysis Dataset for Low-Resource Khmer Business Document",
+  "year": 2025,
+  "date": "2025-12-04",
+  "kind": "preprint",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Jun Du"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2512.11849",
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2512.11849",
+  "pdf": "https://arxiv.org/pdf/2512.11849"
+ },
+ {
+  "source": "arxiv",
+  "id": "2512.13552",
+  "title": "PrahokBART: A Pre-trained Sequence-to-Sequence Model for Khmer Natural Language Generation",
+  "year": 2025,
+  "date": "2025-12-15",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Hour Kaing"
+   },
+   {
+    "name": "Raj Dabre"
+   },
+   {
+    "name": "Haiyue Song"
+   },
+   {
+    "name": "Van-Hien Tran"
+   },
+   {
+    "name": "Hideki Tanaka"
+   },
+   {
+    "name": "Masao Utiyama"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2512.13552",
+  "tasks": [
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2512.13552",
+  "pdf": "https://arxiv.org/pdf/2512.13552"
+ },
+ {
+  "source": "arxiv",
+  "id": "2601.02965",
+  "title": "Low-Resource Heuristics for Bahnaric Optical Character Recognition Improvement",
+  "year": 2026,
+  "date": "2026-01-06",
+  "kind": "preprint",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Phat Tran"
+   },
+   {
+    "name": "Phuoc Pham"
+   },
+   {
+    "name": "Hung Trinh"
+   },
+   {
+    "name": "Tho Quan"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2601.02965",
+  "venue": "arXiv",
+  "arxiv": "2601.02965",
+  "pdf": "https://arxiv.org/pdf/2601.02965"
+ },
+ {
+  "source": "arxiv",
+  "id": "2603.00702",
+  "title": "Towards Universal Khmer Text Recognition",
+  "year": 2026,
+  "date": "2026-02-28",
+  "kind": "preprint",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Marry Kong"
+   },
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Sovisal Chenda"
+   },
+   {
+    "name": "Nguonly Taing"
+   },
+   {
+    "name": "Masakazu Iwamura"
+   },
+   {
+    "name": "Koichi Kise"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2603.00702",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2603.00702",
+  "pdf": "https://arxiv.org/pdf/2603.00702"
+ },
+ {
+  "source": "arxiv",
+  "id": "2603.00707",
+  "title": "Towards Khmer Scene Document Layout Detection",
+  "year": 2026,
+  "date": "2026-02-28",
+  "kind": "preprint",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Marry Kong"
+   },
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Sovisal Chenda"
+   },
+   {
+    "name": "Nguonly Taing"
+   },
+   {
+    "name": "Masakazu Iwamura"
+   },
+   {
+    "name": "Koichi Kise"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2603.00707",
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2603.00707",
+  "pdf": "https://arxiv.org/pdf/2603.00707"
+ },
+ {
+  "source": "arxiv",
+  "id": "2604.21370",
+  "title": "MKJ at SemEval-2026 Task 9: A Comparative Study of Generalist, Specialist, and Ensemble Strategies for Multilingual Polarization",
+  "year": 2026,
+  "date": "2026-04-23",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Maziar Kianimoghadam Jouneghani"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2604.21370",
+  "venue": "arXiv",
+  "doi": "10.18653/v1/2026.semeval-1.181",
+  "arxiv": "2604.21370",
+  "pdf": "https://arxiv.org/pdf/2604.21370"
+ },
+ {
+  "source": "arxiv",
+  "id": "2605.22099",
+  "title": "A Comparative Study of Language Models for Khmer Retrieval-Augmented Question Answering",
+  "year": 2026,
+  "date": "2026-05-21",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Sereiwathna Ros"
+   },
+   {
+    "name": "Phannet Pov"
+   },
+   {
+    "name": "Ratanaktepi Chhor"
+   },
+   {
+    "name": "Kimleang Ly"
+   },
+   {
+    "name": "Wan-Sup Cho"
+   },
+   {
+    "name": "Saksonita Khoeurn"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2605.22099",
+  "tasks": [
+   "Search and question answering",
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2605.22099",
+  "pdf": "https://arxiv.org/pdf/2605.22099"
+ },
+ {
+  "source": "arxiv",
+  "id": "2605.22203",
+  "title": "Evaluation of Chunking Strategies for Effective Text Embedding in Low-Resource Language on Agricultural Documents",
+  "year": 2026,
+  "date": "2026-05-21",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Sovandara Chhoun"
+   },
+   {
+    "name": "Pichdara Po"
+   },
+   {
+    "name": "Sereiwathna Ros"
+   },
+   {
+    "name": "Wan-Sup Cho"
+   },
+   {
+    "name": "Saksonita Khoeurn"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2605.22203",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2605.22203",
+  "pdf": "https://arxiv.org/pdf/2605.22203"
+ },
+ {
+  "source": "arxiv",
+  "id": "2606.09178",
+  "title": "Culturally-Adapted Red-Teaming Across East and Southeast Asian Contexts: A Methodological and Comparative Analysis",
+  "year": 2026,
+  "date": "2026-06-08",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Hyeji Choi"
+   },
+   {
+    "name": "Yongtaek Lim"
+   },
+   {
+    "name": "Minwoo Kim"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2606.09178",
+  "venue": "arXiv",
+  "arxiv": "2606.09178",
+  "pdf": "https://arxiv.org/pdf/2606.09178"
+ },
+ {
+  "source": "arxiv",
+  "id": "2606.26618",
+  "title": "Closing the Quality Gap in Low-Resource Text-to-Speech: LoRA Fine-Tuning of VoxCPM2 for Khmer and Korean",
+  "year": 2026,
+  "date": "2026-06-25",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Phannet Pov"
+   },
+   {
+    "name": "Hyun Woo Park"
+   },
+   {
+    "name": "Voneat Pen"
+   },
+   {
+    "name": "Sovandara Chhoun"
+   },
+   {
+    "name": "Wan-Sup Cho"
+   },
+   {
+    "name": "Saksonita Khoeurn"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2606.26618",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2606.26618",
+  "pdf": "https://arxiv.org/pdf/2606.26618"
+ },
+ {
+  "source": "arxiv",
+  "id": "2607.08362",
+  "title": "Echoes Across Vietnam's Highlands, Delta, and Coast: A Multilingual Corpus for Cham, Khmer, and Tay-Nung",
+  "year": 2026,
+  "date": "2026-07-09",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Anh Trac Duc Dinh"
+   },
+   {
+    "name": "Khang Nhat Hoang Vo"
+   },
+   {
+    "name": "Vinh Cong Doan"
+   },
+   {
+    "name": "Tai Tien Ta"
+   },
+   {
+    "name": "Khoa Duc Anh Lam"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2607.08362",
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2607.08362",
+  "pdf": "https://arxiv.org/pdf/2607.08362"
+ },
+ {
+  "source": "arxiv",
+  "id": "2608.04433",
+  "title": "MERaLiON-GR: Speech Gender Recognition Model for English and SEA Languages",
+  "year": 2026,
+  "date": "2026-08-05",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Qiongqiong Wang"
+   },
+   {
+    "name": "Ai Ti Aw"
+   },
+   {
+    "name": "Nancy F. Chen"
+   },
+   {
+    "name": "Ying Lay Chiu"
+   },
+   {
+    "name": "Yang Ding"
+   },
+   {
+    "name": "Yingxu He"
+   },
+   {
+    "name": "Ridong Jiang"
+   },
+   {
+    "name": "Zhuohan Liu"
+   },
+   {
+    "name": "Yanfeng Lu"
+   },
+   {
+    "name": "Yi Ma"
+   },
+   {
+    "name": "Muhammad Huzaifah"
+   },
+   {
+    "name": "Nabilah Binte Md Johan"
+   },
+   {
+    "name": "Nattadaporn Lertcheva"
+   },
+   {
+    "name": "Pham Minh Duc"
+   },
+   {
+    "name": "Sailor Hardik Bhupendra"
+   },
+   {
+    "name": "Siti Umairah Binte Mohammad Salleh"
+   },
+   {
+    "name": "Shuo Sun"
+   },
+   {
+    "name": "Tarun Kumar Vangani"
+   },
+   {
+    "name": "Jeremy H. M. Wong"
+   },
+   {
+    "name": "Jinyang Wu"
+   },
+   {
+    "name": "Longyin Zhang"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2608.04433",
+  "venue": "arXiv",
+  "arxiv": "2608.04433",
+  "pdf": "https://arxiv.org/pdf/2608.04433"
+ },
+ {
+  "source": "arxiv",
+  "id": "2608.21365",
+  "title": "KSE-Web: An Analysis of Hybrid Retrieval and LLM-Assisted Query Expansion for Low-Resource Khmer Semantic Search",
+  "year": 2026,
+  "date": "2026-06-17",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2608.21365",
+  "tasks": [
+   "Search and question answering",
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2608.21365",
+  "pdf": "https://arxiv.org/pdf/2608.21365"
+ },
+ {
+  "source": "arxiv",
+  "id": "2608.28635",
+  "title": "Do MLLMs Really Understand Low-Resource Khmer Documents? A Pilot Study on Khmer Document VQA",
+  "year": 2026,
+  "date": "2026-08-08",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Panhapin Theang"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2608.28635",
+  "tasks": [
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2608.28635",
+  "pdf": "https://arxiv.org/pdf/2608.28635"
+ },
+ {
+  "source": "arxiv",
+  "id": "2608.30213",
+  "title": "Towards a Joint Khmer Text Recognition and Word Segmentation",
+  "year": 2026,
+  "date": "2026-08-31",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Marry Kong"
+   },
+   {
+    "name": "Rina Buoy"
+   },
+   {
+    "name": "Sovisal Chenda"
+   },
+   {
+    "name": "Nguonly Taing"
+   },
+   {
+    "name": "Masakazu Iwamura"
+   },
+   {
+    "name": "Koichi Kise"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2608.30213",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Word segmentation"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2608.30213",
+  "pdf": "https://arxiv.org/pdf/2608.30213"
+ },
+ {
+  "source": "arxiv",
+  "id": "2609.30984",
+  "title": "THA: Weighted Finite-State Text Normalization and Inverse Text Normalization for Khmer",
+  "year": 2026,
+  "date": "2026-09-25",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Seanghay Yath"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2609.30984",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2609.30984",
+  "pdf": "https://arxiv.org/pdf/2609.30984"
+ },
+ {
+  "source": "arxiv",
+  "id": "2609.31651",
+  "title": "PalmLeaf-VQA: A Multi-Script Visual Question Answering Benchmark for Historical Palm-Leaf Manuscript Understanding Across Diverse Regions",
+  "year": 2026,
+  "date": "2026-09-14",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Nimol Thuon"
+   },
+   {
+    "name": "Jun Du"
+   },
+   {
+    "name": "Panhapin Theang"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2609.31651",
+  "venue": "arXiv",
+  "arxiv": "2609.31651",
+  "pdf": "https://arxiv.org/pdf/2609.31651"
+ },
+ {
+  "source": "arxiv",
+  "id": "2610.26155",
+  "title": "DeepSEA: A Multilingual Evaluation Benchmark for Southeast Asia",
+  "year": 2026,
+  "date": "2026-10-19",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Jiuzhou Han"
+   },
+   {
+    "name": "Abhishek Bijay Mishra"
+   },
+   {
+    "name": "Trevor Cohn"
+   },
+   {
+    "name": "Shubham Mittal"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2610.26155",
+  "venue": "arXiv",
+  "arxiv": "2610.26155",
+  "pdf": "https://arxiv.org/pdf/2610.26155"
+ },
+ {
+  "source": "arxiv",
+  "id": "2611.09222",
+  "title": "Khmer PFGen-Bench: Building a Judge-Free Benchmark for Open-Ended Generation in a Low-Resource Language",
+  "year": 2026,
+  "date": "2026-11-06",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Mengsay Loem"
+   },
+   {
+    "name": "Kentaro Imajo"
+   },
+   {
+    "name": "Ryota Ozaki"
+   },
+   {
+    "name": "Masanori Hirano"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2611.09222",
+  "tasks": [
+   "Language models"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2611.09222",
+  "pdf": "https://arxiv.org/pdf/2611.09222"
+ },
+ {
+  "source": "arxiv",
+  "id": "2611.13059",
+  "title": "A Multi-Word Tokenizer for 204 Languages That Needs Fewer Tokens Than GPT-4o's, Including on English",
+  "year": 2026,
+  "date": "2026-11-09",
+  "kind": "preprint",
+  "areas": [
+   "nlp",
+   "ai"
+  ],
+  "authors": [
+   {
+    "name": "Johin Johny Arimbur"
+   },
+   {
+    "name": "Ankur Ashit Ghosh"
+   },
+   {
+    "name": "Shervin Sam"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2611.13059",
+  "venue": "arXiv",
+  "arxiv": "2611.13059",
+  "pdf": "https://arxiv.org/pdf/2611.13059"
+ },
+ {
+  "source": "arxiv",
+  "id": "2612.00235",
+  "title": "Confident, Not Calibrated: Auditing System-One Decision Models and LLMs for Automated Triage",
+  "year": 2026,
+  "date": "2026-11-30",
+  "kind": "preprint",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Nikhilesh Narkhede"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2612.00235",
+  "venue": "arXiv",
+  "arxiv": "2612.00235",
+  "pdf": "https://arxiv.org/pdf/2612.00235"
+ },
+ {
+  "source": "arxiv",
+  "id": "2612.20018",
+  "title": "Attention to Sign: Multilingual Transfer Learning for Low-Resource Khmer Sign Language Recognition",
+  "year": 2026,
+  "date": "2026-12-12",
+  "kind": "preprint",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sovandy Phal"
+   },
+   {
+    "name": "Vat Vann"
+   },
+   {
+    "name": "Hangcheav Chhi"
+   },
+   {
+    "name": "Meakputsoktheara Mony"
+   },
+   {
+    "name": "Panhaprasith Chim"
+   },
+   {
+    "name": "Hengsreng Toek"
+   },
+   {
+    "name": "Rottana Ly"
+   }
+  ],
+  "url": "https://arxiv.org/abs/2612.20018",
+  "tasks": [
+   "Sign language"
+  ],
+  "khmer": true,
+  "venue": "arXiv",
+  "arxiv": "2612.20018",
+  "pdf": "https://arxiv.org/pdf/2612.20018"
+ }
+]

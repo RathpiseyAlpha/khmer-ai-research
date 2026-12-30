@@ -1,0 +1,62 @@
+{
+ "arxiv": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 45,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "cinii": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 2,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "github": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 25,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "hal": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 59,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "huggingface": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 162,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "openaire": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 14,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "openalex": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 749,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "openalex_people": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 361,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "orcid": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 439,
+  "updated": "2026-12-30T10:22Z"
+ },
+ "theses_fr": {
+  "checked": "2026-12-30T10:22Z",
+  "ok": true,
+  "count": 11,
+  "updated": "2026-12-30T10:22Z"
+ }
+}

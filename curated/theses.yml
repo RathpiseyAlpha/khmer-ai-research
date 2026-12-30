@@ -1,0 +1,43 @@
+# Theses no source lists well. Each was confirmed on the document or its record.
+- title: Maximum Matching and Rule-Based Techniques for Khmer Word Segmentation
+  author: Pakrigna Long
+  level: master
+  year: 2017
+  school: {name: "King Mongkut's Institute of Technology Ladkrabang", country: TH}
+  url: "https://opacimages.lib.kmitl.ac.th/medias/pdf/09026348.pdf"
+- title: Towards deep learning on speech recognition for Khmer language
+  author: Chanmann Lim
+  level: master
+  year: 2016
+  school: {name: University of Missouri, country: US}
+  url: "https://hdl.handle.net/10355/56110"
+- title: Incorporating Meta Information for Speech Recognition of Low-resource Language
+  author: Kak Soky
+  level: phd
+  year: 2023
+  date: "2023-03-23"
+  topic: Khmer speech recognition
+  school: {name: Kyoto University, country: JP}
+  url: "https://repository.kulib.kyoto-u.ac.jp/handle/2433/283848"
+- title: Towards Morphological And Syntactic Analyses For The Khmer Language
+  author: Hour Kaing
+  level: phd
+  year: 2022
+  date: "2022-03-31"
+  topic: natural language processing
+  school: {name: Nara Institute of Science and Technology, country: JP}
+  url: "https://doi.org/10.34413/dr.01829"
+- title: Innovative Techniques for Reduced-Complexity Text Recognition
+  author: Rina Buoy
+  level: phd
+  year: 2024
+  date: "2024-09-23"
+  school: {name: Osaka Metropolitan University, country: JP}
+  url: "https://doi.org/10.24729/0002001315"
+- title: Phonetic reduction in Central Khmer
+  author: Vatho Chem
+  level: phd
+  year: 2026
+  topic: speech corpus
+  school: {name: University of Cologne, country: DE}
+  url: "https://kups.ub.uni-koeln.de/81756/"

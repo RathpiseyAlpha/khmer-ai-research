@@ -1,0 +1,14 @@
+{
+  "name": "khmer-ai-research-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/kantumruy-pro": "^6.0.0",
+    "astro": "^7.4.1"
+  }
+}
