@@ -2,6 +2,8 @@
 
 Status: proposal, 30 December 2026. Nothing is built yet.
 
+See also [short summaries of the papers](summary-plan.md), which needs no server and could come first.
+
 ## What the reader gets
 
 The search box on the home page gets a second button, **Ask**. A reader types a question in Khmer or English and gets a short answer in the same language. Every sentence with a fact carries a number that opens the paper it came from, and those papers are listed under the answer like on the Papers page.
