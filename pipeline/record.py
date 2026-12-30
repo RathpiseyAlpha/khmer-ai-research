@@ -1,6 +1,8 @@
 """The one record shape every source is turned into."""
 from __future__ import annotations
 
+import re
+
 from . import affiliations
 from .classify import classify
 from .text import arxiv_id, clean, norm_doi, tidy_name
@@ -43,7 +45,9 @@ def work(source: str, source_id: str, title: str, *, abstract: str = "", subfiel
         return None
     record = {
         "source": source, "id": source_id, "title": clean(title_en) or title, "year": year, "date": date or (str(year) if year else ""),
-        "kind": kind, "areas": topic["areas"], "authors": authors or [], "url": url,
+        "kind": kind, "areas": topic["areas"], "url": url,
+        # Recordings of talks list the conference, with its year, as the first author.
+        "authors": [a for a in authors or [] if not re.search(r"\b20\d\d\b", a["name"])],
     }
     if clean(title_en) and clean(title_en) != title:
         record["title_original"] = title

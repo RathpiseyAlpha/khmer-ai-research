@@ -42,3 +42,12 @@ def test_khmer_temples_are_not_khmer_language():
 def test_archaeology_is_heritage_not_language():
     result = classify("Archaeological mapping with deep learning", "Remains of Khmer cities. We study the Khmer Empire and Khmer temples around Angkor, in Khmer sites.")
     assert result["heritage"] and not result["khmer"]
+
+
+def test_khmer_students_learning_english_are_not_about_khmer():
+    assert not classify("Fostering AI Tools in Oral Fluency Developing among Khmer(1) EFL University Students", "Ten Khmer EFL students used an AI tool.")["khmer"]
+
+
+def test_khmer_stone_inscriptions_are_about_the_script():
+    result = classify("A Benchmark for Khmer Stone Inscription Analysis", extra="document image analysis")
+    assert result["strong"] and result["khmer"]

@@ -10,12 +10,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.fr/2006GRE10061",
   "authors": [
    {
     "name": "Viêt Bac Lê"
    }
   ],
-  "url": "https://theses.fr/2006GRE10061",
   "title_original": "Reconnaissance automatique de la parole pour des langues peu dotées",
   "tasks": [
    "Speech recognition"
@@ -39,12 +39,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.fr/2010GRENM010",
   "authors": [
    {
     "name": "Sopheap Seng"
    }
   ],
-  "url": "https://theses.fr/2010GRENM010",
   "title_original": "Vers une modélisation statistique multi-niveau du langage : application aux langues peu dotées",
   "level": "phd",
   "status": "completed",
@@ -64,12 +64,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.fr/2025GRALM065",
   "authors": [
    {
     "name": "Sotheara Leang"
    }
   ],
-  "url": "https://theses.fr/2025GRALM065",
   "title_original": "Vers une représentation robuste pour la reconnaissance automatique de la parole des langues peu dotées",
   "tasks": [
    "Speech recognition"
@@ -94,12 +94,12 @@
    "ml",
    "ai"
   ],
+  "url": "https://theses.fr/2025LEMA1008",
   "authors": [
    {
     "name": "Dynil Duch"
    }
   ],
-  "url": "https://theses.fr/2025LEMA1008",
   "doi": "10.70675/3ccee9f4zf1d3z4955z8c20zc5a0f7efdfd8",
   "level": "phd",
   "status": "completed",
@@ -119,12 +119,12 @@
    "nlp",
    "ai"
   ],
+  "url": "https://theses.fr/2026LEMA1020",
   "authors": [
    {
     "name": "Seanghort Born"
    }
   ],
-  "url": "https://theses.fr/2026LEMA1020",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -147,6 +147,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://theses.fr/2026UTLSP053",
   "authors": [
    {
     "name": "Chan Daraly Chin",
@@ -155,7 +156,6 @@
     ]
    }
   ],
-  "url": "https://theses.fr/2026UTLSP053",
   "title_original": "Le véhicule comme objet intelligent",
   "doi": "10.70675/2d39c316z695dz4e3fzbb33za0198a0298f2",
   "level": "phd",
@@ -176,12 +176,12 @@
    "vision",
    "ml"
   ],
+  "url": "https://theses.fr/s371261",
   "authors": [
    {
     "name": "Yohann Perron"
    }
   ],
-  "url": "https://theses.fr/s371261",
   "title_original": "Cartographie archéologique en Asie du Sud-Est à partir de données LiDAR aéroportées avec l'apprentissage automatique",
   "heritage": true,
   "level": "phd",
@@ -202,12 +202,12 @@
    "nlp",
    "vision"
   ],
+  "url": "https://theses.fr/s395437",
   "authors": [
    {
     "name": "Vannkinh Nom"
    }
   ],
-  "url": "https://theses.fr/s395437",
   "title_original": "Vers la détection et la reconnaissance de texte dans des scènes de bout en bout : l'écriture khmère comme représentante des langues à faibles ressources",
   "tasks": [
    "Text recognition (OCR)",
@@ -232,12 +232,12 @@
    "vision",
    "ml"
   ],
+  "url": "https://theses.fr/s395457",
   "authors": [
    {
     "name": "Keo Saly"
    }
   ],
-  "url": "https://theses.fr/s395457",
   "title_original": "Reconnaissance efficace de texte de scène : application aux scripts à faibles ressources",
   "level": "phd",
   "status": "ongoing",
@@ -256,12 +256,12 @@
   "areas": [
    "vision"
   ],
+  "url": "https://theses.fr/s429748",
   "authors": [
    {
     "name": "Sophin Chheng"
    }
   ],
-  "url": "https://theses.fr/s429748",
   "title_original": "Anonymisation des vidéos multi-personnes tout en préservant les informations émotionnelles",
   "level": "phd",
   "status": "ongoing",
@@ -280,12 +280,12 @@
   "areas": [
    "ml"
   ],
+  "url": "https://theses.fr/s445733",
   "authors": [
    {
     "name": "Constance Labrunye"
    }
   ],
-  "url": "https://theses.fr/s445733",
   "title_original": "L'Empire khmer dans l'espace et dans le temps : De la détection par apprentissage profond à l'analyse spatio-chronologique de l'occupation archéologique",
   "heritage": true,
   "level": "phd",

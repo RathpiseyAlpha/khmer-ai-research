@@ -6,7 +6,7 @@ from collections import defaultdict
 from .text import name_key, name_tokens, title_key
 
 RANK = {"article": 0, "conference": 0, "chapter": 1, "book": 1, "thesis": 2, "preprint": 3, "dataset": 4}
-TRUST = {"openalex": 0, "openalex_people": 0, "curated": 0, "theses.fr": 1, "hal": 2, "openaire": 3, "cinii": 3, "arxiv": 4}
+TRUST = {"openalex": 0, "openalex_people": 0, "curated": -1, "theses.fr": 1, "hal": 2, "openaire": 3, "cinii": 3, "arxiv": 4}
 
 
 class Groups:

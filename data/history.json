@@ -11975,6 +11975,58 @@
   "title:False:shdyolo12anefficientrealtimedetectionusingenhancedyoloarchitecture": [
    "6450dd1924",
    "2026-12-30"
+  ],
+  "curated:https://doi.org/10.18720/spbpu/3/2026/vr/vr26-5575": [
+   "377ae6ba05",
+   "2026-12-30"
+  ],
+  "title:True:researchanddevelopmentofamachinetranslationmethodforthelowresourcevietnamesekhmerlanguagepairusingthesealionlargelanguag": [
+   "377ae6ba05",
+   "2026-12-30"
+  ],
+  "doi:10.47772/ijriss.2026.100500341": [
+   "d27b5e6561",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.47772/ijriss.2026.100500341": [
+   "d27b5e6561",
+   "2026-12-30"
+  ],
+  "title:False:protorolesemanticrolelabelingforkhmeranewapproachforargumentclassification": [
+   "d27b5e6561",
+   "2026-12-30"
+  ],
+  "doi:10.1007/978-3-032-36039-7_23": [
+   "1ea1942215",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.1007/978-3-032-36039-7_23": [
+   "1ea1942215",
+   "2026-12-30"
+  ],
+  "title:False:angkorianksiamultitaskbenchmarkforkhmerstoneinscriptionanalysis": [
+   "1ea1942215",
+   "2026-12-30"
+  ],
+  "curated:https://aclanthology.org/2026.aacl-srw.24/": [
+   "542c00c57f",
+   "2026-12-30"
+  ],
+  "doi:10.1515/pdtc-2026-0041": [
+   "95c98528dd",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.1515/pdtc-2026-0041": [
+   "95c98528dd",
+   "2026-12-30"
+  ],
+  "title:False:frompalmleafimagesilostosearchableiiifobjectsaminimalescriptoriumworkflowforkhmermanuscriptheritage": [
+   "95c98528dd",
+   "2026-12-30"
+  ],
+  "openalex:W7204045580": [
+   "1ea1942215",
+   "2026-12-30"
   ]
  },
  "people": {
@@ -12070,7 +12122,7 @@
   "name:bigi brigitte": "brigitte-bigi",
   "name:chenda nou": "chenda-nou",
   "orcid:0009-0004-6719-8602": "guangyi-xu",
-  "name:guangyi xu": "guangyi-xu",
+  "name:guangyi xu": "guangyi-xu-2",
   "orcid:0000-0001-7298-1598": "huong-thanh-le",
   "name:huong le thanh": "huong-thanh-le",
   "orcid:0000-0002-2387-0389": "jun-du",
@@ -12179,7 +12231,7 @@
   "name:kimheng sok": "kimheng-sok",
   "name:phann raksmey": "raksmey-phann",
   "orcid:0009-0007-4605-0790": "sarom-mok",
-  "name:mok sarom": "sarom-mok",
+  "name:mok sarom": "sarom-mok-2",
   "name:ny virbora": "virbora-ny",
   "name:chamroeun khim": "chamroeun-khim",
   "name:cheaminh chiep": "cheaminh-chiep",
@@ -12748,8 +12800,11 @@
   "name:vothy vysal": "vysal-vothy",
   "name:dalene yem": "yem-dalene",
   "name:darith yun": "yun-darith",
-  "orcid:0000-0001-8516-3746": "item",
-  "name:林海 陈": "item"
+  "orcid:0000-0001-8516-3746": "item-d57c55",
+  "name:林海 陈": "item-d57c55",
+  "orcid:0009-0006-9105-7855": "panhapin-theang",
+  "name:panhapin theang": "panhapin-theang",
+  "name:ranysakol thuon": "ranysakol-thuon"
  },
  "started": "2026-12-30"
 }

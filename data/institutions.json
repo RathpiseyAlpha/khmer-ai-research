@@ -26,6 +26,18 @@
   "alumni": 3
  },
  {
+  "id": "paragon",
+  "name": "Paragon International University",
+  "short": "Paragon.U",
+  "kind": "university",
+  "city": "Phnom Penh",
+  "url": "https://paragoniu.edu.kh",
+  "works": 37,
+  "khmer_works": 11,
+  "people": 36,
+  "alumni": 2
+ },
+ {
   "id": "iic",
   "name": "IIC University of Technology",
   "short": "IIC",
@@ -39,18 +51,6 @@
   "alumni": 0
  },
  {
-  "id": "paragon",
-  "name": "Paragon International University",
-  "short": "Paragon.U",
-  "kind": "university",
-  "city": "Phnom Penh",
-  "url": "https://paragoniu.edu.kh",
-  "works": 36,
-  "khmer_works": 10,
-  "people": 35,
-  "alumni": 2
- },
- {
   "id": "rupp",
   "name": "Royal University of Phnom Penh",
   "short": "RUPP",
@@ -59,7 +59,7 @@
   "city": "Phnom Penh",
   "url": "https://www.rupp.edu.kh",
   "works": 35,
-  "khmer_works": 12,
+  "khmer_works": 11,
   "people": 53,
   "alumni": 8
  },

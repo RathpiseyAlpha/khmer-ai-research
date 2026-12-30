@@ -9,12 +9,12 @@
   "areas": [
    "speech"
   ],
+  "url": "https://cir.nii.ac.jp/crid/1910302385665845760",
   "authors": [
    {
     "name": "カーク ソキー"
    }
   ],
-  "url": "https://cir.nii.ac.jp/crid/1910302385665845760",
   "level": "phd",
   "status": "completed",
   "school": {
@@ -32,12 +32,12 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://cir.nii.ac.jp/crid/1910583860715112192",
   "authors": [
    {
     "name": "Channa Van"
    }
   ],
-  "url": "https://cir.nii.ac.jp/crid/1910583860715112192",
   "tasks": [
    "Word segmentation",
    "Search and question answering"

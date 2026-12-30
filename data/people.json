@@ -559,6 +559,54 @@
   "id": "sethserey-sam"
  },
  {
+  "name": "Thuon Nimol",
+  "orcid": "0009-0003-8113-0973",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2018,
+    "url": "https://doi.org/10.1109/icip.2018.8451809"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "org": "University of Science and Technology of China",
+   "country": "CN",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "abroad",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "works": [
+   "cb2dc318e5",
+   "eb27a39ae2",
+   "810f4cfc2b",
+   "1ea1942215",
+   "24c23f6243",
+   "b68105f7c7",
+   "d8c293d6a9",
+   "910620d60d",
+   "e69e3d3b3d",
+   "06ca581d7c",
+   "1fef082a63"
+  ],
+  "khmer_works": 8,
+  "areas": [
+   "vision",
+   "nlp",
+   "ml"
+  ],
+  "years": [
+   2018,
+   2026
+  ],
+  "id": "thuon-nimol"
+ },
+ {
   "name": "Vannkinh Nom",
   "orcid": "0009-0004-4684-0416",
   "evidence": [
@@ -718,53 +766,6 @@
    2026
   ],
   "id": "sokkhey-phauk"
- },
- {
-  "name": "Thuon Nimol",
-  "orcid": "0009-0003-8113-0973",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2018,
-    "url": "https://doi.org/10.1109/icip.2018.8451809"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "org": "University of Science and Technology of China",
-   "country": "CN",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "abroad",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "works": [
-   "cb2dc318e5",
-   "eb27a39ae2",
-   "810f4cfc2b",
-   "24c23f6243",
-   "b68105f7c7",
-   "d8c293d6a9",
-   "910620d60d",
-   "e69e3d3b3d",
-   "06ca581d7c",
-   "1fef082a63"
-  ],
-  "khmer_works": 7,
-  "areas": [
-   "vision",
-   "nlp",
-   "ml"
-  ],
-  "years": [
-   2018,
-   2026
-  ],
-  "id": "thuon-nimol"
  },
  {
   "name": "Mickael Coustaty",
@@ -1003,9 +1004,9 @@
   ],
   "pages": [],
   "works": [
+   "0ef583d0a3",
    "d2136c8239",
    "53087d42f1",
-   "0ef583d0a3",
    "c094b518d8",
    "01de071121",
    "93e25c26c7",
@@ -1471,7 +1472,7 @@
   "now": {
    "kh": "rupp",
    "country": "KH",
-   "since": 2027,
+   "since": 2026,
    "basis": "paper"
   },
   "group": "cambodia",
@@ -1501,7 +1502,7 @@
   ],
   "years": [
    2023,
-   2027
+   2026
   ],
   "id": "sovila-srun"
  },
@@ -1811,6 +1812,37 @@
   "id": "claudine-piau-toffolon"
  },
  {
+  "name": "Jun Du",
+  "orcid": "0000-0002-2387-0389",
+  "evidence": [],
+  "degrees": [],
+  "now": {
+   "org": "University of Science and Technology of China",
+   "country": "CN",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "international",
+  "kh": [],
+  "pages": [],
+  "works": [
+   "1ea1942215",
+   "24c23f6243",
+   "b68105f7c7",
+   "06ca581d7c"
+  ],
+  "khmer_works": 4,
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "years": [
+   2022,
+   2026
+  ],
+  "id": "jun-du"
+ },
+ {
   "name": "Sébastien Iksal",
   "orcid": "0000-0002-3439-5667",
   "evidence": [],
@@ -1894,8 +1926,8 @@
   "kh": [],
   "pages": [],
   "works": [
-   "c040d99c0b",
    "a875d10147",
+   "c040d99c0b",
    "90feea1c24",
    "61fc4c20a1"
   ],
@@ -2471,36 +2503,6 @@
   "id": "huong-thanh-le"
  },
  {
-  "name": "Jun Du",
-  "orcid": "0000-0002-2387-0389",
-  "evidence": [],
-  "degrees": [],
-  "now": {
-   "org": "University of Science and Technology of China",
-   "country": "CN",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "international",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "24c23f6243",
-   "b68105f7c7",
-   "06ca581d7c"
-  ],
-  "khmer_works": 3,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2022,
-   2025
-  ],
-  "id": "jun-du"
- },
- {
   "name": "Keshan Sodimana",
   "orcid": "",
   "evidence": [],
@@ -3068,8 +3070,8 @@
    "2ea30d8625",
    "253f3c70a3",
    "fa991c9f5b",
-   "4444272d6e",
    "e7f24136a4",
+   "4444272d6e",
    "b25ce2af66",
    "16bd0b01a1"
   ],
@@ -3187,8 +3189,8 @@
   "pages": [],
   "works": [
    "e801d0c1d7",
-   "341bfbdd27",
    "696085749b",
+   "341bfbdd27",
    "39c834ee44",
    "1402376c2c",
    "5730bcf69f"
@@ -3320,7 +3322,7 @@
   ],
   "years": [
    2024,
-   2027
+   2026
   ],
   "id": "bunchhun-chhim"
  },
@@ -3501,6 +3503,44 @@
   "id": "darayut-nhem"
  },
  {
+  "name": "Panhapin Theang",
+  "orcid": "0009-0006-9105-7855",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "other-kh",
+    "start": 2025,
+    "url": "https://doi.org/10.1016/j.patrec.2025.04.031"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "org": "Université Paris Cité",
+   "country": "FR",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "international",
+  "kh": [],
+  "pages": [],
+  "works": [
+   "cb2dc318e5",
+   "eb27a39ae2",
+   "1ea1942215"
+  ],
+  "khmer_works": 2,
+  "areas": [
+   "vision",
+   "nlp",
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "panhapin-theang"
+ },
+ {
   "name": "Tharoeun Thap",
   "orcid": "",
   "evidence": [
@@ -3567,30 +3607,6 @@
    2018
   ],
   "id": "alexander-gutkin"
- },
- {
-  "name": "Aquarius",
-  "orcid": "",
-  "evidence": [],
-  "degrees": [],
-  "now": {},
-  "group": "international",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "22d620316c",
-   "35a3aff729"
-  ],
-  "khmer_works": 2,
-  "areas": [
-   "nlp",
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "aquarius"
  },
  {
   "name": "Bamnang Yin",
@@ -3971,7 +3987,7 @@
    2024,
    2025
   ],
-  "id": "kimleang-ly"
+  "id": "kimleang-ly-2"
  },
  {
   "name": "Masato Mimura",
@@ -4133,7 +4149,7 @@
    2026,
    2026
   ],
-  "id": "phannet-pov"
+  "id": "phannet-pov-2"
  },
  {
   "name": "Pov Sorn",
@@ -5286,7 +5302,7 @@
   ],
   "years": [
    2022,
-   2027
+   2026
   ],
   "id": "makara-mao"
  },
@@ -5426,53 +5442,6 @@
    2024
   ],
   "id": "raksmey-phann"
- },
- {
-  "name": "Sarom Mok",
-  "orcid": "0009-0007-4605-0790",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "University of Cambodia",
-    "start": 2023,
-    "url": "https://orcid.org/0009-0007-4605-0790"
-   },
-   {
-    "type": "paper",
-    "kh": "rupp",
-    "start": 2026,
-    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "org": "University of Cambodia",
-   "country": "KH",
-   "role": "Professor and PhD Supervisor",
-   "kh": "uc",
-   "since": 2023,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "uc",
-   "rupp"
-  ],
-  "pages": [],
-  "works": [
-   "1a9d80ef42",
-   "6a49ef3eec",
-   "9e0459bd9e"
-  ],
-  "khmer_works": 1,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "sarom-mok"
  },
  {
   "name": "Virbora Ny",
@@ -5736,41 +5705,6 @@
    2025
   ],
   "id": "phang-chhay"
- },
- {
-  "name": "Ramy Chhun",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "other-kh",
-    "start": 2026,
-    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "other-kh",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [],
-  "pages": [],
-  "works": [
-   "1a9d80ef42",
-   "9e0459bd9e"
-  ],
-  "khmer_works": 1,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "ramy-chhun"
  },
  {
   "name": "Sokhunraksmey Thuol",
@@ -6257,42 +6191,6 @@
    2025
   ],
   "id": "chea-cheat"
- },
- {
-  "name": "Chorvy Vong",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "rupp",
-    "start": 2026,
-    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "rupp",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "rupp"
-  ],
-  "pages": [],
-  "works": [
-   "9e0459bd9e"
-  ],
-  "khmer_works": 1,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "id": "chorvy-vong"
  },
  {
   "name": "Hangcheav Chhi",
@@ -6811,7 +6709,7 @@
    2026,
    2026
   ],
-  "id": "kimleang-ly-2"
+  "id": "kimleang-ly"
  },
  {
   "name": "Kimseng Lor",
@@ -7424,6 +7322,42 @@
    2014
   ],
   "id": "pongsametrey-sok"
+ },
+ {
+  "name": "Ranysakol Thuon",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "paragon",
+    "start": 2026,
+    "url": "https://doi.org/10.1007/978-3-032-36039-7_23"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "paragon",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "paragon"
+  ],
+  "pages": [],
+  "works": [
+   "1ea1942215"
+  ],
+  "khmer_works": 1,
+  "areas": [
+   "vision"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "ranysakol-thuon"
  },
  {
   "name": "Rotha Pho",
@@ -9723,8 +9657,8 @@
   ],
   "pages": [],
   "works": [
-   "468706804c",
    "5f2259ad7b",
+   "468706804c",
    "328454aaec",
    "7367660004"
   ],
@@ -10013,8 +9947,8 @@
   "pages": [],
   "works": [
    "e801d0c1d7",
-   "39c834ee44",
    "341bfbdd27",
+   "39c834ee44",
    "5730bcf69f"
   ],
   "khmer_works": 0,
@@ -10991,6 +10925,53 @@
    2026
   ],
   "id": "sambath-khoem"
+ },
+ {
+  "name": "Sarom Mok",
+  "orcid": "0009-0007-4605-0790",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "University of Cambodia",
+    "start": 2023,
+    "url": "https://orcid.org/0009-0007-4605-0790"
+   },
+   {
+    "type": "paper",
+    "kh": "rupp",
+    "start": 2026,
+    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "org": "University of Cambodia",
+   "country": "KH",
+   "role": "Professor and PhD Supervisor",
+   "kh": "uc",
+   "since": 2023,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "uc",
+   "rupp"
+  ],
+  "pages": [],
+  "works": [
+   "1a9d80ef42",
+   "6a49ef3eec",
+   "9e0459bd9e"
+  ],
+  "khmer_works": 0,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "sarom-mok"
  },
  {
   "name": "Senghuy Chea",
@@ -12464,6 +12445,41 @@
    2026
   ],
   "id": "putheara-dy"
+ },
+ {
+  "name": "Ramy Chhun",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "other-kh",
+    "start": 2026,
+    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "other-kh",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [],
+  "pages": [],
+  "works": [
+   "1a9d80ef42",
+   "9e0459bd9e"
+  ],
+  "khmer_works": 0,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "ramy-chhun"
  },
  {
   "name": "Sakada Sakhoeun",
@@ -14938,6 +14954,42 @@
   "id": "cholsa-kosal"
  },
  {
+  "name": "Chorvy Vong",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "rupp",
+    "start": 2026,
+    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "rupp",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "rupp"
+  ],
+  "pages": [],
+  "works": [
+   "9e0459bd9e"
+  ],
+  "khmer_works": 0,
+  "areas": [
+   "ai"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "id": "chorvy-vong"
+ },
+ {
   "name": "Claude Flamand",
   "orcid": "0000-0002-8064-445X",
   "evidence": [
@@ -16163,7 +16215,7 @@
    {
     "type": "paper",
     "kh": "rupp",
-    "start": 2027,
+    "start": 2026,
     "url": "https://doi.org/10.32604/cmc.2026.092467"
    }
   ],
@@ -16171,7 +16223,7 @@
   "now": {
    "kh": "rupp",
    "country": "KH",
-   "since": 2027,
+   "since": 2026,
    "basis": "paper"
   },
   "group": "cambodia",
@@ -16187,8 +16239,8 @@
    "vision"
   ],
   "years": [
-   2027,
-   2027
+   2026,
+   2026
   ],
   "id": "keovichear-ouk"
  },
@@ -18458,7 +18510,7 @@
    2025,
    2025
   ],
-  "id": "phannet-pov-2"
+  "id": "phannet-pov"
  },
  {
   "name": "Pheakdey Nguonphan",
@@ -18467,7 +18519,7 @@
    {
     "type": "paper",
     "kh": "rupp",
-    "start": 2027,
+    "start": 2026,
     "url": "https://doi.org/10.32604/cmc.2026.092467"
    }
   ],
@@ -18475,7 +18527,7 @@
   "now": {
    "kh": "rupp",
    "country": "KH",
-   "since": 2027,
+   "since": 2026,
    "basis": "paper"
   },
   "group": "cambodia",
@@ -18491,8 +18543,8 @@
    "vision"
   ],
   "years": [
-   2027,
-   2027
+   2026,
+   2026
   ],
   "id": "pheakdey-nguonphan"
  },
@@ -21326,7 +21378,7 @@
    {
     "type": "paper",
     "kh": "rupp",
-    "start": 2027,
+    "start": 2026,
     "url": "https://doi.org/10.32604/cmc.2026.092467"
    }
   ],
@@ -21334,7 +21386,7 @@
   "now": {
    "kh": "rupp",
    "country": "KH",
-   "since": 2027,
+   "since": 2026,
    "basis": "paper"
   },
   "group": "cambodia",
@@ -21350,8 +21402,8 @@
    "vision"
   ],
   "years": [
-   2027,
-   2027
+   2026,
+   2026
   ],
   "id": "sokha-heng"
  },
@@ -23931,6 +23983,6 @@
    2025,
    2025
   ],
-  "id": "item"
+  "id": "item-d57c55"
  }
 ]

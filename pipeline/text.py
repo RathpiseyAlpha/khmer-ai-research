@@ -1,6 +1,7 @@
 """Small text helpers shared by every step."""
 from __future__ import annotations
 
+import hashlib
 import html
 import re
 import unicodedata
@@ -52,7 +53,7 @@ def tidy_name(name: str) -> str:
 
 
 def slug(value: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", fold(value)).strip("-")[:80] or "item"
+    return re.sub(r"[^a-z0-9]+", "-", fold(value)).strip("-")[:80] or "item-" + hashlib.sha1(value.encode()).hexdigest()[:6]
 
 
 def abstract_from_index(index: dict | None) -> str:

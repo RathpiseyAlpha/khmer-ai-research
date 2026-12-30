@@ -88,11 +88,12 @@ TASKS: dict[str, re.Pattern] = {
 
 _KHMER = re.compile(r"\bkhmers?\b|\bkhm[eè]re?s?\b|ខ្មែរ|クメール語|カンボジア語|cambodian (language|script|text|speech|sign|dialect|character)"
                     r"|\bkhPOS\b|langue cambodgienne", re.I)
-_NOT_LANGUAGE = re.compile(r"khmers? rouges?|red khmer|mon[- ]khmer|khmer empire|empires? khm[eè]re?s?|khmer temple|khmer architect|kun khmer|khmer (dance|music|food|cuisine|people|ethnic|household|minorit|stone|heritage|sculpture)", re.I)
+_NOT_LANGUAGE = re.compile(r"khmers? rouges?|red khmer|mon[- ]khmer|khmer empire|empires? khm[eè]re?s?|khmer temple|khmer architect|kun khmer|khmer (dance|music|food|cuisine|people|ethnic|household|minorit|stone(?! inscription)|heritage|sculpture)"
+                           r"|khmer(\(\d\))? (efl|esl|learners?|students?|teachers?|undergraduates?)\b", re.I)
 _KHMER_LANGUAGE = re.compile(r"(khmer|cambodian)[- ](\w+[- ])?(language|script|text|speech|character|word|document|sentence|corpus|sign|voice|handwrit|dataset|asr|ocr|nlp|manuscript|"
                              r"news|spelling|homophone|writing|font|question|translation|english)|(in|into|to|from) khmer\b(?! \w*(empire|temple|site|cit|civili|period|world|art\b|archaeo|monument|territor))"
                              r"|(langue|[ée]criture|texte|parole) khm[eè]re\b", re.I)
-_HERITAGE = re.compile(r"khmer (temple|heritage|empire|stone|sculpture|statue|architect|ceramic|art\b|cultural)|cambodian (historical )?(temple|heritage)|\bangkor(ian)?\b|empire khmer", re.I)
+_HERITAGE = re.compile(r"khmer (temple|heritage|empire|stone(?! inscription)|sculpture|statue|architect|ceramic|art\b|cultural)|cambodian (historical )?(temple|heritage)|\bangkor(ian)?\b|empire khmer", re.I)
 # 'khmer' is also a k-mer counting package for DNA sequencing.
 _KMER = re.compile(r"k-?mer count|nucleotide|sequencing reads|\bgenom|de ?bruijn", re.I)
 

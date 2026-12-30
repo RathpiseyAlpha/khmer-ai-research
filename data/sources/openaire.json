@@ -9,12 +9,12 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hdl.handle.net/2078.1/227674",
   "authors": [
    {
     "name": "Dona Valy"
    }
   ],
-  "url": "https://hdl.handle.net/2078.1/227674",
   "tasks": [
    "Text recognition (OCR)",
    "Handwriting and manuscripts"
@@ -34,12 +34,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.hal.science/tel-00081061v1",
   "authors": [
    {
     "name": "Viet Bac Le"
    }
   ],
-  "url": "https://theses.hal.science/tel-00081061v1",
   "tasks": [
    "Speech recognition"
   ],
@@ -60,12 +60,12 @@
   "areas": [
    "ml"
   ],
+  "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-363806",
   "authors": [
    {
     "name": "Manuel Nhangumbe"
    }
   ],
-  "url": "http://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-363806",
   "level": "phd",
   "status": "completed",
   "school": {
@@ -83,12 +83,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.hal.science/tel-00646236v1",
   "authors": [
    {
     "name": "Sopheap Seng"
    }
   ],
-  "url": "https://theses.hal.science/tel-00646236v1",
   "level": "phd",
   "status": "completed",
   "school": {
@@ -105,12 +105,12 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hdl.handle.net/1903/3318",
   "authors": [
    {
     "name": "Huanfeng Ma"
    }
   ],
-  "url": "https://hdl.handle.net/1903/3318",
   "level": "phd",
   "status": "completed"
  },
@@ -124,12 +124,12 @@
   "areas": [
    "ml"
   ],
+  "url": "https://dx.doi.org/10.60848/13816",
   "authors": [
    {
     "name": "Be Thanh Duong"
    }
   ],
-  "url": "https://dx.doi.org/10.60848/13816",
   "khmer": true,
   "doi": "10.60848/13816",
   "level": "phd",
@@ -145,12 +145,12 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.58837/chula.the.2026.28",
   "authors": [
    {
     "name": "Sunny Yin"
    }
   ],
-  "url": "https://doi.org/10.58837/chula.the.2026.28",
   "doi": "10.58837/chula.the.2026.28",
   "level": "phd",
   "status": "completed"
@@ -167,13 +167,13 @@
    "speech",
    "vision"
   ],
+  "url": "https://doi.org/10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
   "authors": [
    {
     "name": "Sotheara Leang",
     "orcid": "0009-0005-1122-723x"
    }
   ],
-  "url": "https://doi.org/10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
   "doi": "10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
   "level": "phd",
   "status": "completed",
@@ -193,6 +193,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://dx.doi.org/10.5281/zenodo.21124537",
   "authors": [
    {
     "name": "Sopanhsorphea Phin"
@@ -204,7 +205,6 @@
     "name": "Flordeliza Poncio"
    }
   ],
-  "url": "https://dx.doi.org/10.5281/zenodo.21124537",
   "doi": "10.5281/zenodo.21124536",
   "status": "completed"
  },
@@ -219,13 +219,13 @@
    "ml",
    "ai"
   ],
+  "url": "https://dx.doi.org/10.5281/zenodo.20109457",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
     "orcid": "0000-0003-1099-5649"
    }
   ],
-  "url": "https://dx.doi.org/10.5281/zenodo.20109457",
   "doi": "10.5281/zenodo.20109456",
   "status": "completed"
  },
@@ -239,12 +239,12 @@
   "areas": [
    "vision"
   ],
+  "url": "https://dx.doi.org/10.11588/heidok.00022171",
   "authors": [
    {
     "name": "Chamroeun Khim"
    }
   ],
-  "url": "https://dx.doi.org/10.11588/heidok.00022171",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -267,6 +267,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://dx.doi.org/10.5281/zenodo.21108447",
   "authors": [
    {
     "name": "Lykuoyhay Sout",
@@ -280,7 +281,6 @@
     "name": "Sidavid Sin"
    }
   ],
-  "url": "https://dx.doi.org/10.5281/zenodo.21108447",
   "tasks": [
    "Sign language"
   ],
@@ -303,6 +303,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://dx.doi.org/10.5281/zenodo.21099788",
   "authors": [
    {
     "name": "Kolbot Pen"
@@ -311,7 +312,6 @@
     "name": "Sidavid Sin"
    }
   ],
-  "url": "https://dx.doi.org/10.5281/zenodo.21099788",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -329,6 +329,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hdl.handle.net/2078.5/169353",
   "authors": [
    {
     "name": "Michel Verleysen"
@@ -337,7 +338,6 @@
     "name": "Dona Valy"
    }
   ],
-  "url": "https://hdl.handle.net/2078.5/169353",
   "tasks": [
    "Text recognition (OCR)",
    "Handwriting and manuscripts"

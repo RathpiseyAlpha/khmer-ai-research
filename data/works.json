@@ -2,8 +2,8 @@
  {
   "id": "6450dd1924",
   "title": "SHD-YOLO12: An Efficient Real-Time Detection Using Enhanced YOLO Architecture",
-  "year": 2027,
-  "date": "2027-01-01",
+  "year": 2026,
+  "date": "2026-12-30",
   "kind": "article",
   "venue": "Computers, Materials & Continua",
   "areas": [
@@ -1474,6 +1474,33 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "95c98528dd",
+  "title": "From Palm-Leaf Image Silos to Searchable IIIF Objects: A Minimal eScriptorium Workflow for Khmer Manuscript Heritage",
+  "year": 2026,
+  "date": "2026-11-18",
+  "kind": "article",
+  "venue": "Preservation, Digital Technology & Culture",
+  "areas": [
+   "vision"
+  ],
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "SeHa Thach"
+   }
+  ],
+  "url": "https://doi.org/10.1515/pdtc-2026-0041",
+  "doi": "10.1515/pdtc-2026-0041",
+  "sources": [
+   "curated"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "890eec6e0a",
   "title": "Skeleton-Based Recognition of Khmer Traditional Dance Using Deep Temporal Sequence Models",
   "year": 2026,
@@ -2303,6 +2330,34 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "542c00c57f",
+  "title": "Small Model, Native Design: Exploring Linguistic Purity and Reduced Language Bleeding in a 100M Khmer Language Model",
+  "year": 2026,
+  "date": "2026-11",
+  "kind": "conference",
+  "venue": "IJCNLP-AACL 2026, Student Research Workshop",
+  "areas": [
+   "nlp"
+  ],
+  "tasks": [
+   "Language models"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "Sovannpanha Seng"
+   }
+  ],
+  "url": "https://aclanthology.org/2026.aacl-srw.24/",
+  "doi": "10.48448/m0rd-r111",
+  "sources": [
+   "curated",
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "d8fea121c9",
   "title": "Neam: Open Named Entity Recognition for Khmer News with a Small ALBERT Ensemble",
   "year": 2026,
@@ -2323,36 +2378,6 @@
   ],
   "url": "https://doi.org/10.13140/rg.2.2.17688.97280",
   "doi": "10.13140/rg.2.2.17688.97280",
-  "sources": [
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "542c00c57f",
-  "title": "Small Model, Native Design: Exploring Linguistic Purity and Reduced Language Bleeding in a 100M Khmer Language Model",
-  "year": 2026,
-  "date": "2026-10-29",
-  "kind": "article",
-  "venue": "Underline Science Inc.",
-  "areas": [
-   "nlp"
-  ],
-  "tasks": [
-   "Language models"
-  ],
-  "khmer": true,
-  "basis": "khmer",
-  "authors": [
-   {
-    "name": "Association For Computational Linguistics 2026"
-   },
-   {
-    "name": "Sovannpanha Seng"
-   }
-  ],
-  "url": "https://doi.org/10.48448/m0rd-r111",
-  "doi": "10.48448/m0rd-r111",
   "sources": [
    "openalex"
   ],
@@ -3095,6 +3120,7 @@
    },
    {
     "name": "Panhapin Theang",
+    "person": "panhapin-theang",
     "abroad": [
      "FR"
     ]
@@ -3131,7 +3157,7 @@
   "authors": [
    {
     "name": "Phannet Pov",
-    "person": "phannet-pov",
+    "person": "phannet-pov-2",
     "abroad": [
      "KR"
     ]
@@ -3206,6 +3232,7 @@
    },
    {
     "name": "Panhapin Theang",
+    "person": "panhapin-theang",
     "abroad": [
      "FR"
     ]
@@ -3816,8 +3843,7 @@
     "person": "thon-ly"
    },
    {
-    "name": "Aquarius",
-    "person": "aquarius"
+    "name": "Aquarius"
    }
   ],
   "url": "https://doi.org/10.5281/zenodo.22155053",
@@ -4055,6 +4081,60 @@
   "doi": "10.22373/adabiya.v28i2.36653",
   "pdf": "https://jurnal.ar-raniry.ac.id/index.php/adabiya/article/download/36653/13380",
   "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "1ea1942215",
+  "title": "Angkorian-KSI: A Multi-task Benchmark for Khmer Stone Inscription Analysis",
+  "year": 2026,
+  "date": "2026-08-24",
+  "kind": "conference",
+  "venue": "ICDAR 2026, Lecture Notes in Computer Science",
+  "areas": [
+   "vision"
+  ],
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "Nimol Thuon",
+    "person": "thuon-nimol",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Jun Du",
+    "person": "jun-du",
+    "abroad": [
+     "CN"
+    ]
+   },
+   {
+    "name": "Ranysakol Thuon",
+    "person": "ranysakol-thuon",
+    "kh": [
+     "paragon"
+    ]
+   },
+   {
+    "name": "Panhapin Theang",
+    "person": "panhapin-theang",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/978-3-032-36039-7_23",
+  "doi": "10.1007/978-3-032-36039-7_23",
+  "cited": 1,
+  "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -4499,8 +4579,7 @@
   "areas": [
    "ai"
   ],
-  "khmer": true,
-  "basis": "khmer",
+  "basis": "affiliation",
   "authors": [
    {
     "name": "Sarom Mok",
@@ -7759,6 +7838,30 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "d27b5e6561",
+  "title": "Proto-Role Semantic Role Labeling for Khmer: A New Approach for Argument Classification",
+  "year": 2026,
+  "date": "2026-06-01",
+  "kind": "article",
+  "venue": "International Journal of Research and Innovation in Social Science",
+  "areas": [
+   "nlp"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "Thach Thi Omnara"
+   }
+  ],
+  "url": "https://doi.org/10.47772/ijriss.2026.100500341",
+  "doi": "10.47772/ijriss.2026.100500341",
+  "sources": [
+   "curated"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "1854a68662",
   "title": "KyrgyzDentex: A Unique Multi-Modal Dental Radiograph Dataset from Kyrgyzstan with Classical Machine Learning and Deep Learning Benchmarks for Caries Detection",
   "year": 2026,
@@ -7960,8 +8063,7 @@
     "person": "thon-ly"
    },
    {
-    "name": "Aquarius",
-    "person": "aquarius"
+    "name": "Aquarius"
    }
   ],
   "url": "https://doi.org/10.5281/zenodo.23084956",
@@ -8158,7 +8260,7 @@
    },
    {
     "name": "Phannet Pov",
-    "person": "phannet-pov",
+    "person": "phannet-pov-2",
     "abroad": [
      "KR"
     ]
@@ -8171,7 +8273,7 @@
    },
    {
     "name": "Kimleang Ly",
-    "person": "kimleang-ly-2",
+    "person": "kimleang-ly",
     "kh": [
      "mptc"
     ]
@@ -11882,42 +11984,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "bad28e44e2",
-  "title": "Phonetic reduction in Central Khmer",
-  "year": 2026,
-  "date": "2026-01-01",
-  "kind": "thesis",
-  "venue": "Kölner Universitäts PublikationsServer (Universität zu Köln)",
-  "areas": [
-   "ml",
-   "speech"
-  ],
-  "khmer": true,
-  "basis": "khmer",
-  "authors": [
-   {
-    "name": "Vatho Chem",
-    "person": "vatho-chem",
-    "abroad": [
-     "DE"
-    ]
-   }
-  ],
-  "url": "http://kups.ub.uni-koeln.de/81756/",
-  "pdf": "https://kups.ub.uni-koeln.de/81756/1/Vatho_Chem_Phonetic_reduction_in_Central_Khmer_Dissertation_KUPS.pdf",
-  "level": "phd",
-  "status": "completed",
-  "school": {
-   "name": "University of Cologne",
-   "country": "DE"
-  },
-  "sources": [
-   "curated",
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "7790e7778d",
   "title": "Navigating AI‐Induced Job Displacement and Skill Demands: Insights From an Emerging Market Perspective",
   "year": 2026,
@@ -12639,6 +12705,74 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "377ae6ba05",
+  "title": "Research and development of a machine translation method for the low-resource Vietnamese – Khmer language pair using the SEA-LION large language model",
+  "year": 2026,
+  "date": "2026",
+  "kind": "thesis",
+  "areas": [
+   "nlp"
+  ],
+  "tasks": [
+   "Machine translation",
+   "Language models"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "Фам Ван Ньян"
+   }
+  ],
+  "url": "https://doi.org/10.18720/spbpu/3/2026/vr/vr26-5575",
+  "level": "master",
+  "status": "completed",
+  "school": {
+   "name": "Peter the Great St. Petersburg Polytechnic University",
+   "country": "RU"
+  },
+  "sources": [
+   "curated"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "bad28e44e2",
+  "title": "Phonetic reduction in Central Khmer",
+  "year": 2026,
+  "date": "2026",
+  "kind": "thesis",
+  "venue": "Kölner Universitäts PublikationsServer (Universität zu Köln)",
+  "areas": [
+   "speech",
+   "ml"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "Vatho Chem",
+    "person": "vatho-chem",
+    "abroad": [
+     "DE"
+    ]
+   }
+  ],
+  "url": "https://kups.ub.uni-koeln.de/81756/",
+  "pdf": "https://kups.ub.uni-koeln.de/81756/1/Vatho_Chem_Phonetic_reduction_in_Central_Khmer_Dissertation_KUPS.pdf",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "University of Cologne",
+   "country": "DE"
+  },
+  "sources": [
+   "curated",
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "8aadcdf0aa",
   "title": "Empowering Consumer Electronics With Lightweight AI Application for Early Alzheimer’s Detection Assisted by Acoustic Signals",
   "year": 2025,
@@ -12947,7 +13081,7 @@
   "authors": [
    {
     "name": "Linhai Chen",
-    "person": "item"
+    "person": "item-d57c55"
    },
    {
     "name": "Xiuyu Jiang"
@@ -17078,7 +17212,7 @@
   "authors": [
    {
     "name": "Kimleang Ly",
-    "person": "kimleang-ly",
+    "person": "kimleang-ly-2",
     "kh": [
      "itc"
     ]
@@ -17171,7 +17305,7 @@
   "authors": [
    {
     "name": "Phannet Pov",
-    "person": "phannet-pov-2",
+    "person": "phannet-pov",
     "kh": [
      "itc"
     ]
@@ -19286,7 +19420,7 @@
   "authors": [
    {
     "name": "Kimleang Ly",
-    "person": "kimleang-ly",
+    "person": "kimleang-ly-2",
     "kh": [
      "itc"
     ]
@@ -30720,44 +30854,6 @@
   "seen": "2026-12-30"
  },
  {
-  "id": "578190af54",
-  "title": "Towards deep learning on speech recognition for Khmer language",
-  "year": 2016,
-  "date": "2016-01-01",
-  "kind": "thesis",
-  "venue": "MOspace Institutional Repository (University of Missouri)",
-  "areas": [
-   "speech",
-   "ml"
-  ],
-  "tasks": [
-   "Speech recognition"
-  ],
-  "khmer": true,
-  "basis": "khmer",
-  "authors": [
-   {
-    "name": "Chanmann Lim",
-    "abroad": [
-     "US"
-    ]
-   }
-  ],
-  "url": "https://hdl.handle.net/10355/56110",
-  "cited": 1,
-  "level": "master",
-  "status": "completed",
-  "school": {
-   "name": "University of Missouri",
-   "country": "US"
-  },
-  "sources": [
-   "curated",
-   "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
   "id": "d4fee659e7",
   "title": "Improvement of feature preservation in high efficiency video coding",
   "year": 2016,
@@ -30823,6 +30919,44 @@
   },
   "sources": [
    "openaire",
+   "openalex"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
+  "id": "578190af54",
+  "title": "Towards deep learning on speech recognition for Khmer language",
+  "year": 2016,
+  "date": "2016",
+  "kind": "thesis",
+  "venue": "MOspace Institutional Repository (University of Missouri)",
+  "areas": [
+   "speech",
+   "ml"
+  ],
+  "tasks": [
+   "Speech recognition"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "Chanmann Lim",
+    "abroad": [
+     "US"
+    ]
+   }
+  ],
+  "url": "https://hdl.handle.net/10355/56110",
+  "cited": 1,
+  "level": "master",
+  "status": "completed",
+  "school": {
+   "name": "University of Missouri",
+   "country": "US"
+  },
+  "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"

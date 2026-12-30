@@ -41,3 +41,10 @@
   topic: speech corpus
   school: {name: University of Cologne, country: DE}
   url: "https://kups.ub.uni-koeln.de/81756/"
+- title: "Research and development of a machine translation method for the low-resource Vietnamese – Khmer language pair using the SEA-LION large language model"
+  author: Фам Ван Ньян
+  level: master
+  year: 2026
+  topic: machine translation
+  school: {name: Peter the Great St. Petersburg Polytechnic University, country: RU}
+  url: "https://doi.org/10.18720/spbpu/3/2026/vr/vr26-5575"

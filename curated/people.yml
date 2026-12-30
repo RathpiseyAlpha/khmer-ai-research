@@ -3,3 +3,4 @@
 #   hide: true leaves the person off the People page (also used for removal requests)
 - {name: Kak Soky, also: [カーク ソキー]}
 - {name: Yoshinori Shiga, hide: true, reason: "OpenAlex attached a Cambodian co-author's address to this author on one 2019 paper"}
+- {name: Aquarius, hide: true, reason: "an AI system that Thon Ly names as co-author, not a person"}

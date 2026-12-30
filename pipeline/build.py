@@ -35,6 +35,18 @@ def _curated_theses() -> list[dict]:
     return records
 
 
+def _curated_works() -> list[dict]:
+    """Papers no source brings, or that a source lists without its published version."""
+    records = []
+    for item in _yaml("works.yml"):
+        date_ = str(item["date"])
+        records.append(make_work("curated", item["url"], item["title"], extra=item.get("topic", ""), subfield="1702", year=int(date_[:4]), date=date_,
+                                 kind=item["kind"], venue=item["venue"], doi=item.get("doi", ""), url=item["url"], authors=[author(n) for n in item["authors"]]))
+        if not records[-1]:
+            raise SystemExit(f"curated/works.yml: the rules see no AI topic in '{item['title']}'. Add a topic.")
+    return records
+
+
 def _countries(records: list[dict], profiles: dict) -> dict[str, str]:
     """University name -> country, learned from the records that give both."""
     seen: dict[str, Counter] = defaultdict(Counter)
@@ -105,10 +117,13 @@ def run() -> int:
     today = date.today().isoformat()
     path = DATA / "history.json"
     history = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"works": {}, "people": {}, "started": today}
-    records = [r for name in WORK_SOURCES for r in load(name)] + _curated_theses()
+    records = [r for name in WORK_SOURCES for r in load(name)] + _curated_theses() + _curated_works()
     rules = _yaml("excludes.yml")
     works = [w for w in (combine(c) for c in cluster(records)) if not _excluded(w, rules)]
     _keep_ids(works, history["works"], today)
+    for w in works:                                     # a journal issue may be dated ahead; until then, show the day it was found
+        if (w.get("date") or "") > today:
+            w["date"], w["year"] = w["seen"], int(w["seen"][:4])
 
     curated = _yaml("people.yml")
     profiles = {p["id"]: p for p in load("orcid")}

@@ -1,0 +1,32 @@
+# Papers that no source brings by itself, or that a source lists without the published version.
+# Each was read on the publisher's own record. "topic" is only needed when the title does not say it.
+- title: "Angkorian-KSI: A Multi-task Benchmark for Khmer Stone Inscription Analysis"
+  authors: [Nimol Thuon, Jun Du, Ranysakol Thuon, Panhapin Theang]
+  date: "2026-08-24"
+  kind: conference
+  venue: "ICDAR 2026, Lecture Notes in Computer Science"
+  doi: 10.1007/978-3-032-36039-7_23
+  url: "https://doi.org/10.1007/978-3-032-36039-7_23"
+  topic: document image analysis, inscription
+- title: "From Palm-Leaf Image Silos to Searchable IIIF Objects: A Minimal eScriptorium Workflow for Khmer Manuscript Heritage"
+  authors: [SeHa Thach]
+  date: "2026-11-18"
+  kind: article
+  venue: "Preservation, Digital Technology & Culture"
+  doi: 10.1515/pdtc-2026-0041
+  url: "https://doi.org/10.1515/pdtc-2026-0041"
+  topic: document image analysis, palm-leaf manuscript
+- title: "Proto-Role Semantic Role Labeling for Khmer: A New Approach for Argument Classification"
+  authors: [Thach Thi Omnara]
+  date: "2026-06-01"
+  kind: article
+  venue: International Journal of Research and Innovation in Social Science
+  doi: 10.47772/ijriss.2026.100500341
+  url: "https://doi.org/10.47772/ijriss.2026.100500341"
+  topic: natural language processing
+- title: "Small Model, Native Design: Exploring Linguistic Purity and Reduced Language Bleeding in a 100M Khmer Language Model"
+  authors: [Sovannpanha Seng]
+  date: "2026-11"
+  kind: conference
+  venue: "IJCNLP-AACL 2026, Student Research Workshop"
+  url: "https://aclanthology.org/2026.aacl-srw.24/"

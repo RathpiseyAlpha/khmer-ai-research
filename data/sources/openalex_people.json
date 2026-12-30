@@ -9,6 +9,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5539/mas.v3n12p28",
   "authors": [
    {
     "name": "Phichhang Ou",
@@ -32,7 +33,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5539/mas.v3n12p28",
   "venue": "Modern Applied Science",
   "doi": "10.5539/mas.v3n12p28",
   "pdf": "https://ccsenet.org/journal/index.php/mas/article/download/4586/3925",
@@ -49,6 +49,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.14738/jbemi.13.267",
   "authors": [
    {
     "name": "V. Chandramohan",
@@ -66,7 +67,6 @@
     "openalex": "A5109173036"
    }
   ],
-  "url": "https://doi.org/10.14738/jbemi.13.267",
   "venue": "Journal of Biomedical Engineering and Medical Imaging",
   "doi": "10.14738/jbemi.13.267",
   "pdf": "https://scholarpublishing.org/index.php/JBEMi/article/download/267/147",
@@ -83,6 +83,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5539/jmr.v2n2p11",
   "authors": [
    {
     "name": "Phichhang Ou",
@@ -106,7 +107,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5539/jmr.v2n2p11",
   "venue": "Journal of Mathematics Research",
   "doi": "10.5539/jmr.v2n2p11",
   "pdf": "https://ccsenet.org/journal/index.php/jmr/article/download/5942/4721",
@@ -123,6 +123,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.14445/22315381/ijett-v10p264",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -134,7 +135,6 @@
     "openalex": "A5056202384"
    }
   ],
-  "url": "https://doi.org/10.14445/22315381/ijett-v10p264",
   "venue": "International Journal of Engineering Trends and Technology",
   "doi": "10.14445/22315381/ijett-v10p264",
   "cited": 7,
@@ -151,6 +151,7 @@
    "vision",
    "ml"
   ],
+  "url": "http://repository.kln.ac.lk/jspui/bitstream/123456789/15622/1/22.pdf",
   "authors": [
    {
     "name": "Huy Quoc Nguyen",
@@ -172,7 +173,6 @@
     "openalex": "A5081089928"
    }
   ],
-  "url": "http://repository.kln.ac.lk/jspui/bitstream/123456789/15622/1/22.pdf",
   "lang": "en"
  },
  {
@@ -185,6 +185,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1166/jctn.2017.6808",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -203,7 +204,6 @@
     "openalex": "A5084119414"
    }
   ],
-  "url": "https://doi.org/10.1166/jctn.2017.6808",
   "venue": "Journal of Computational and Theoretical Nanoscience",
   "doi": "10.1166/jctn.2017.6808",
   "lang": "en"
@@ -219,6 +219,7 @@
    "vision",
    "ai"
   ],
+  "url": "http://ijcsi.org/papers/IJCSI-10-5-2-55-64.pdf",
   "authors": [
    {
     "name": "Mahmood ul Hassan",
@@ -235,7 +236,6 @@
     "openalex": "A5110256847"
    }
   ],
-  "url": "http://ijcsi.org/papers/IJCSI-10-5-2-55-64.pdf",
   "pdf": "https://ijcsi.org/papers/IJCSI-10-5-2-55-64.pdf",
   "cited": 4,
   "lang": "en"
@@ -250,6 +250,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/ecticon.2017.8096269",
   "authors": [
    {
     "name": "Sotheany Nou",
@@ -273,7 +274,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/ecticon.2017.8096269",
   "venue": "International Conference on Electrical Engineering/Electronics, Computer, Telecommunications and Information Technology (ECTI-CON)",
   "doi": "10.1109/ecticon.2017.8096269",
   "cited": 7,
@@ -289,6 +289,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.5281/zenodo.1339709",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -301,7 +302,6 @@
     "openalex": "A5084119414"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.1339709",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.1339709",
   "pdf": "https://zenodo.org/records/1339710/files/10006197.pdf",
@@ -318,6 +318,7 @@
    "vision",
    "ai"
   ],
+  "url": "https://doi.org/10.1109/iccisci.2019.8716445",
   "authors": [
    {
     "name": "Mahmood ul Hassan",
@@ -350,7 +351,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iccisci.2019.8716445",
   "doi": "10.1109/iccisci.2019.8716445",
   "lang": "en"
  },
@@ -364,6 +364,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/itc-cscc.2019.8793331",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -387,7 +388,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/itc-cscc.2019.8793331",
   "venue": "International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC)",
   "doi": "10.1109/itc-cscc.2019.8793331",
   "cited": 36,
@@ -403,6 +403,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.48550/arxiv.1909.09370",
   "authors": [
    {
     "name": "Aurélie Fisher",
@@ -449,7 +450,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.1909.09370",
   "venue": "arXiv",
   "doi": "10.48550/arxiv.1909.09370",
   "arxiv": "1909.09370",
@@ -466,6 +466,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.14569/ijacsa.2020.0110104",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -489,7 +490,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.14569/ijacsa.2020.0110104",
   "venue": "International Journal of Advanced Computer Science and Applications",
   "doi": "10.14569/ijacsa.2020.0110104",
   "pdf": "https://thesai.org/Downloads/Volume11No1/Paper_4-Hybrid_Machine_Learning_Algorithms.pdf",
@@ -506,6 +506,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1007/s11276-020-02289-0",
   "authors": [
    {
     "name": "Phet Aimtongkham",
@@ -566,7 +567,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s11276-020-02289-0",
   "venue": "Wireless Networks",
   "doi": "10.1007/s11276-020-02289-0",
   "cited": 9,
@@ -582,6 +582,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.4186/ej.2020.24.1.73",
   "authors": [
    {
     "name": "Pisal Nov",
@@ -606,7 +607,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4186/ej.2020.24.1.73",
   "venue": "Engineering Journal",
   "doi": "10.4186/ej.2020.24.1.73",
   "cited": 12,
@@ -622,6 +622,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://www.ijert.org/research/traffic-sign-detection-and-recognition-using-image-processing-IJERTCONV8IS08019.pdf",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -642,7 +643,6 @@
     "openalex": "A5072486522"
    }
   ],
-  "url": "https://www.ijert.org/research/traffic-sign-detection-and-recognition-using-image-processing-IJERTCONV8IS08019.pdf",
   "cited": 15,
   "lang": "en"
  },
@@ -656,6 +656,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/nitc48475.2019.9114515",
   "authors": [
    {
     "name": "Y. S. P Weerasinghe",
@@ -690,7 +691,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/nitc48475.2019.9114515",
   "venue": "National Information Technology Conference (NITC)",
   "doi": "10.1109/nitc48475.2019.9114515",
   "cited": 19,
@@ -706,6 +706,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5573/ieiespc.2020.9.3.217",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -739,7 +740,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5573/ieiespc.2020.9.3.217",
   "venue": "IEIE Transactions on Smart Processing and Computing",
   "doi": "10.5573/ieiespc.2020.9.3.217",
   "cited": 29,
@@ -755,6 +755,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.14569/ijacsa.2020.0110704",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -781,7 +782,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.14569/ijacsa.2020.0110704",
   "venue": "International Journal of Advanced Computer Science and Applications",
   "doi": "10.14569/ijacsa.2020.0110704",
   "pdf": "https://thesai.org/Downloads/Volume11No7/Paper_4-Developing_Web_based_Support_Systems.pdf",
@@ -798,6 +798,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.kint.2020.07.044",
   "authors": [
    {
     "name": "Catherine P. Jayapandian",
@@ -1491,7 +1492,6 @@
     "openalex": "A5075118241"
    }
   ],
-  "url": "https://doi.org/10.1016/j.kint.2020.07.044",
   "venue": "Kidney International",
   "doi": "10.1016/j.kint.2020.07.044",
   "pdf": "https://www.kidney-international.org/article/S0085253820309625/pdf",
@@ -1508,6 +1508,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5573/ieiespc.2020.9.4.298",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -1531,7 +1532,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5573/ieiespc.2020.9.4.298",
   "venue": "IEIE Transactions on Smart Processing and Computing",
   "doi": "10.5573/ieiespc.2020.9.4.298",
   "cited": 22,
@@ -1547,6 +1547,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.14569/ijacsa.2020.0110862",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -1573,7 +1574,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.14569/ijacsa.2020.0110862",
   "venue": "International Journal of Advanced Computer Science and Applications",
   "doi": "10.14569/ijacsa.2020.0110862",
   "pdf": "https://thesai.org/Downloads/Volume11No8/Paper_62-Study_on_Dominant_Factor_for_Academic_Performance.pdf",
@@ -1590,6 +1590,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.32604/cmc.2021.014141",
   "authors": [
    {
     "name": "Masroor Ahmed",
@@ -1650,7 +1651,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.32604/cmc.2021.014141",
   "venue": "Computers, Materials & Continua",
   "doi": "10.32604/cmc.2021.014141",
   "pdf": "https://www.techscience.com/ueditor/files/TSP-CMC-67-1/TSP_CMC_14141/TSP_CMC_14141.pdf",
@@ -1667,6 +1667,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://publications.waset.org/10011857/pdf",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -1678,7 +1679,6 @@
     "openalex": "A5109488518"
    }
   ],
-  "url": "https://publications.waset.org/10011857/pdf",
   "venue": "World Academy of Science, Engineering and Technology, International Journal of Computer and Information Engineering",
   "pdf": "https://publications.waset.org/10011857.pdf",
   "cited": 8,
@@ -1695,6 +1695,7 @@
    "nlp",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2021.3064830",
   "authors": [
    {
     "name": "Tam Sakirin",
@@ -1734,7 +1735,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2021.3064830",
   "venue": "IEEE Access",
   "doi": "10.1109/access.2021.3064830",
   "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/9312710/09373371.pdf",
@@ -1752,6 +1752,7 @@
    "nlp",
    "ml"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2103.16801",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -1777,7 +1778,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2103.16801",
   "tasks": [
    "Word segmentation",
    "Tagging, parsing and entities"
@@ -1800,6 +1800,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1080/00949655.2021.1891539",
   "authors": [
    {
     "name": "Sothea Has",
@@ -1855,7 +1856,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1080/00949655.2021.1891539",
   "venue": "Journal of Statistical Computation and Simulation",
   "doi": "10.1080/00949655.2021.1891539",
   "pdf": "https://hal.science/hal-02280297v3/file/KFC-Procedure.pdf",
@@ -1872,6 +1872,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/jsen.2021.3079516",
   "authors": [
    {
     "name": "Vantha Chhoeum",
@@ -1907,7 +1908,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/jsen.2021.3079516",
   "venue": "IEEE Sensors Journal",
   "doi": "10.1109/jsen.2021.3079516",
   "cited": 10,
@@ -1923,6 +1923,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5120/ijca2021921305",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -1940,7 +1941,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5120/ijca2021921305",
   "venue": "International Journal of Computer Applications",
   "doi": "10.5120/ijca2021921305",
   "pdf": "https://doi.org/10.5120/ijca2021921305",
@@ -1957,6 +1957,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/diagnostics11061052",
   "authors": [
    {
     "name": "Leang Sim Nguon",
@@ -2043,7 +2044,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/diagnostics11061052",
   "venue": "Diagnostics",
   "doi": "10.3390/diagnostics11061052",
   "pdf": "https://www.mdpi.com/2075-4418/11/6/1052/pdf?version=1623139062",
@@ -2060,6 +2060,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5958/2278-4853.2021.00359.1",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -2071,7 +2072,6 @@
     "openalex": "A5020643868"
    }
   ],
-  "url": "https://doi.org/10.5958/2278-4853.2021.00359.1",
   "venue": "Asian Journal of Multidimensional Research",
   "doi": "10.5958/2278-4853.2021.00359.1",
   "cited": 1,
@@ -2087,6 +2087,7 @@
   "areas": [
    "ml"
   ],
+  "url": "http://dspace.kci.go.kr/handle/kci/470481",
   "authors": [
    {
     "name": "Phauk Sokkhey",
@@ -2098,7 +2099,6 @@
     "openalex": "A5109488518"
    }
   ],
-  "url": "http://dspace.kci.go.kr/handle/kci/470481",
   "lang": "en"
  },
  {
@@ -2111,6 +2111,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1109/icscee50312.2021.9497996",
   "authors": [
    {
     "name": "Shadi M S Hilles",
@@ -2187,7 +2188,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icscee50312.2021.9497996",
   "venue": "International Conference on Smart Computing and Electronic Enterprise (ICSCEE)",
   "doi": "10.1109/icscee50312.2021.9497996",
   "cited": 46,
@@ -2203,6 +2203,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/s21165484",
   "authors": [
    {
     "name": "Vantha Chhoeum",
@@ -2238,7 +2239,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/s21165484",
   "venue": "Sensors",
   "doi": "10.3390/s21165484",
   "pdf": "https://www.mdpi.com/1424-8220/21/16/5484/pdf?version=1629166198",
@@ -2255,6 +2255,7 @@
   "areas": [
    "ml"
   ],
+  "url": "http://ir.kdu.ac.lk/handle/345/4549",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -2271,7 +2272,6 @@
     "openalex": "A5086657258"
    }
   ],
-  "url": "http://ir.kdu.ac.lk/handle/345/4549",
   "cited": 3,
   "lang": "en"
  },
@@ -2285,6 +2285,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5815/ijwmt.2021.05.03",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -2302,7 +2303,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5815/ijwmt.2021.05.03",
   "venue": "International Journal of Wireless and Microwave Technologies",
   "doi": "10.5815/ijwmt.2021.05.03",
   "pdf": "https://www.mecs-press.org/ijwmt/ijwmt-v11-n5/IJWMT-V11-N5-3.pdf",
@@ -2320,6 +2320,7 @@
    "nlp",
    "ml"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2112.06748",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -2345,7 +2346,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2112.06748",
   "tasks": [
    "Classification and sentiment"
   ],
@@ -2367,6 +2367,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1007/s41870-022-00858-4",
   "authors": [
    {
     "name": "Kalyan Kumar Jena",
@@ -2433,7 +2434,6 @@
     "openalex": "A5033072252"
    }
   ],
-  "url": "https://doi.org/10.1007/s41870-022-00858-4",
   "venue": "International Journal of Information Technology",
   "doi": "10.1007/s41870-022-00858-4",
   "cited": 41,
@@ -2449,6 +2449,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3837/tiis.2022.02.020",
   "authors": [
    {
     "name": "Sony Peng",
@@ -2495,7 +2496,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3837/tiis.2022.02.020",
   "venue": "KSII Transactions on Internet and Information Systems",
   "doi": "10.3837/tiis.2022.02.020",
   "pdf": "https://itiis.org/digital-library/manuscript/file/25317/TIIS Vol 16, No 2-20.pdf",
@@ -2512,6 +2512,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2112.08918",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -2537,7 +2538,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2112.08918",
   "tasks": [
    "Spelling and normalisation",
    "Search and question answering"
@@ -2560,6 +2560,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5815/ijwmt.2022.02.03",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -2605,7 +2606,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5815/ijwmt.2022.02.03",
   "venue": "International Journal of Wireless and Microwave Technologies",
   "doi": "10.5815/ijwmt.2022.02.03",
   "pdf": "https://www.mecs-press.org/ijwmt/ijwmt-v12-n2/IJWMT-V12-N2-3.pdf",
@@ -2623,6 +2623,7 @@
    "vision",
    "ai"
   ],
+  "url": "https://doi.org/10.28919/jmcs/5100",
   "authors": [
    {
     "name": "Mahmood ul Hassan",
@@ -2639,7 +2640,6 @@
     "openalex": "A5161250095"
    }
   ],
-  "url": "https://doi.org/10.28919/jmcs/5100",
   "venue": "Journal of Mathematical and Computational Science",
   "doi": "10.28919/jmcs/5100",
   "lang": "en"
@@ -2654,6 +2654,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1080/17457300.2022.2081985",
   "authors": [
    {
     "name": "Chamroeun Se",
@@ -2700,7 +2701,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1080/17457300.2022.2081985",
   "venue": "International Journal of Injury Control and Safety Promotion",
   "doi": "10.1080/17457300.2022.2081985",
   "cited": 35,
@@ -2717,6 +2717,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.46223/hcmcoujs.tech.en.12.1.2217.2022",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -2749,7 +2750,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.46223/hcmcoujs.tech.en.12.1.2217.2022",
   "tasks": [
    "Text recognition (OCR)"
   ],
@@ -2770,6 +2770,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5815/ijmecs.2022.03.04",
   "authors": [
    {
     "name": "R.m.p.k. Rasnayake",
@@ -2797,7 +2798,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5815/ijmecs.2022.03.04",
   "venue": "International Journal of Modern Education and Computer Science",
   "doi": "10.5815/ijmecs.2022.03.04",
   "pdf": "https://www.mecs-press.org/ijmecs/ijmecs-v14-n3/IJMECS-V14-N3-4.pdf",
@@ -2814,6 +2814,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.32604/cmc.2022.028229",
   "authors": [
    {
     "name": "Ghulam Gilanie",
@@ -2903,7 +2904,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.32604/cmc.2022.028229",
   "venue": "Computers, Materials & Continua",
   "doi": "10.32604/cmc.2022.028229",
   "pdf": "https://www.techscience.com/ueditor/files/cmc/TSP_CMC-73-2/TSP_CMC_28229/TSP_CMC_28229.pdf",
@@ -2920,6 +2920,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2022.3172300",
   "authors": [
    {
     "name": "Lihour Nov",
@@ -2955,7 +2956,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2022.3172300",
   "venue": "IEEE Access",
   "doi": "10.1109/access.2022.3172300",
   "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/09766317.pdf",
@@ -2973,6 +2973,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.3390/cancers14205111",
   "authors": [
    {
     "name": "Kangwon Seo",
@@ -3049,7 +3050,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/cancers14205111",
   "venue": "Cancers",
   "doi": "10.3390/cancers14205111",
   "pdf": "https://www.mdpi.com/2072-6694/14/20/5111/pdf?version=1666677408",
@@ -3066,6 +3066,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1186/s13677-022-00348-9",
   "authors": [
    {
     "name": "Tingting Fu",
@@ -3119,7 +3120,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1186/s13677-022-00348-9",
   "venue": "Journal of Cloud Computing Advances Systems and Applications",
   "doi": "10.1186/s13677-022-00348-9",
   "pdf": "https://journalofcloudcomputing.springeropen.com/counter/pdf/10.1186/s13677-022-00348-9",
@@ -3136,6 +3136,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1002/mop.33502",
   "authors": [
    {
     "name": "Thorn Chrek",
@@ -3170,7 +3171,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1002/mop.33502",
   "venue": "Microwave and Optical Technology Letters",
   "doi": "10.1002/mop.33502",
   "cited": 5,
@@ -3187,6 +3187,7 @@
    "speech",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/isai-nlp56921.2022.9960286",
   "authors": [
    {
     "name": "Nalin Srun",
@@ -3225,7 +3226,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/isai-nlp56921.2022.9960286",
   "tasks": [
    "Speech recognition"
   ],
@@ -3246,6 +3246,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1002/9781119905141.ch1",
   "authors": [
    {
     "name": "Hesham A. E. Magd",
@@ -3284,7 +3285,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1002/9781119905141.ch1",
   "venue": "Wiley eBooks",
   "doi": "10.1002/9781119905141.ch1",
   "cited": 24,
@@ -3300,6 +3300,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2212.01245",
   "authors": [
    {
     "name": "Sotheara Leang",
@@ -3363,7 +3364,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2212.01245",
   "venue": "arXiv",
   "doi": "10.48550/arxiv.2212.01245",
   "arxiv": "2212.01245",
@@ -3381,6 +3381,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5815/ijem.2022.02.01",
   "authors": [
    {
     "name": "I.d.m.s Rupasinghe",
@@ -3404,7 +3405,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5815/ijem.2022.02.01",
   "venue": "International Journal of Engineering and Manufacturing",
   "doi": "10.5815/ijem.2022.02.01",
   "pdf": "https://www.mecs-press.org/ijem/ijem-v12-n2/IJEM-V12-N2-1.pdf",
@@ -3421,6 +3421,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2022.3212387",
   "authors": [
    {
     "name": "Narith Saum",
@@ -3460,7 +3461,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2022.3212387",
   "venue": "IEEE Access",
   "doi": "10.1109/access.2022.3212387",
   "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/9668973/09912397.pdf?arnumber=9912397",
@@ -3477,6 +3477,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.2139/ssrn.4263953",
   "authors": [
    {
     "name": "Abdulsalam Ibrahim Shema",
@@ -3523,7 +3524,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.2139/ssrn.4263953",
   "venue": "SSRN Electronic Journal",
   "doi": "10.2139/ssrn.4263953",
   "cited": 2,
@@ -3539,6 +3539,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/slaai-icai56923.2022.10002492",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -3595,7 +3596,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/slaai-icai56923.2022.10002492",
   "venue": "SLAAI International Conference on Artificial Intelligence (SLAAI-ICAI)",
   "doi": "10.1109/slaai-icai56923.2022.10002492",
   "cited": 1,
@@ -3611,6 +3611,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/isap53582.2022.9998871",
   "authors": [
    {
     "name": "Lihour Nov",
@@ -3645,7 +3646,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/isap53582.2022.9998871",
   "venue": "International Symposium on Antennas and Propagation",
   "doi": "10.1109/isap53582.2022.9998871",
   "lang": "en"
@@ -3660,6 +3660,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/slaai-icai56923.2022.10002655",
   "authors": [
    {
     "name": "Rhns Jayathissa",
@@ -3683,7 +3684,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/slaai-icai56923.2022.10002655",
   "venue": "SLAAI International Conference on Artificial Intelligence (SLAAI-ICAI)",
   "doi": "10.1109/slaai-icai56923.2022.10002655",
   "cited": 2,
@@ -3700,6 +3700,7 @@
    "nlp",
    "vision"
   ],
+  "url": "https://doi.org/10.1109/skima57145.2022.10029532",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -3726,7 +3727,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/skima57145.2022.10029532",
   "tasks": [
    "Text recognition (OCR)",
    "Handwriting and manuscripts",
@@ -3749,6 +3749,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/app13053083",
   "authors": [
    {
     "name": "Prohim Tam",
@@ -3793,7 +3794,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/app13053083",
   "venue": "Applied Sciences",
   "doi": "10.3390/app13053083",
   "pdf": "https://www.mdpi.com/2076-3417/13/5/3083/pdf?version=1677724169",
@@ -3810,6 +3810,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/electronics12071533",
   "authors": [
    {
     "name": "Chamali Sandamini",
@@ -3888,7 +3889,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/electronics12071533",
   "venue": "Electronics",
   "doi": "10.3390/electronics12071533",
   "pdf": "https://www.mdpi.com/2079-9292/12/7/1533/pdf?version=1679641430",
@@ -3906,6 +3906,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.58346/jowua.2023.i1.002",
   "authors": [
    {
     "name": "Sovannarith Heng",
@@ -3919,7 +3920,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.58346/jowua.2023.i1.002",
   "venue": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
   "doi": "10.58346/jowua.2023.i1.002",
   "pdf": "https://doi.org/10.58346/jowua.2023.i1.002",
@@ -3936,6 +3936,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/iccq57276.2023.10114664",
   "authors": [
    {
     "name": "Al Khan",
@@ -3971,7 +3972,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iccq57276.2023.10114664",
   "venue": "International Conference on Code Quality (ICCQ)",
   "doi": "10.1109/iccq57276.2023.10114664",
   "pdf": "https://arxiv.org/pdf/2305.09695",
@@ -3988,6 +3988,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1155/2023/5076429",
   "authors": [
    {
     "name": "Menghay Phoeuk",
@@ -4012,7 +4013,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1155/2023/5076429",
   "venue": "Advances in Civil Engineering",
   "doi": "10.1155/2023/5076429",
   "pdf": "https://downloads.hindawi.com/journals/ace/2023/5076429.pdf",
@@ -4030,6 +4030,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/ihcsp56702.2023.10127143",
   "authors": [
    {
     "name": "Amrnvb Pethiyagoda",
@@ -4084,7 +4085,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/ihcsp56702.2023.10127143",
   "venue": "IEEE International Conference on Innovations in High Speed Communication and Signal Processing (IHCSP)",
   "doi": "10.1109/ihcsp56702.2023.10127143",
   "cited": 2,
@@ -4100,6 +4100,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/eng4020085",
   "authors": [
    {
     "name": "R. M. M. R. Rathnayake",
@@ -4146,7 +4147,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/eng4020085",
   "venue": "Eng—Advances in Engineering",
   "doi": "10.3390/eng4020085",
   "pdf": "https://www.mdpi.com/2673-4117/4/2/85/pdf?version=1685428718",
@@ -4164,6 +4164,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.37394/232028.2023.3.3",
   "authors": [
    {
     "name": "Nadin Pethiyagoda",
@@ -4207,7 +4208,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.37394/232028.2023.3.3",
   "venue": "International Journal of Computational and Applied Mathematics & Computer Science",
   "doi": "10.37394/232028.2023.3.3",
   "pdf": "https://doi.org/10.37394/232028.2023.3.3",
@@ -4225,6 +4225,7 @@
    "nlp",
    "speech"
   ],
+  "url": "https://doi.org/10.1109/icecco58239.2023.10146600",
   "authors": [
    {
     "name": "Ruslan Isaev",
@@ -4281,7 +4282,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icecco58239.2023.10146600",
   "venue": "International Conference on Electronics, Computer and Computation",
   "doi": "10.1109/icecco58239.2023.10146600",
   "pdf": "https://arxiv.org/pdf/2307.05501",
@@ -4298,6 +4298,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2023.3273487",
   "authors": [
    {
     "name": "Hafiz Aamir Hafeez",
@@ -4387,7 +4388,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2023.3273487",
   "venue": "IEEE Access",
   "doi": "10.1109/access.2023.3273487",
   "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/10005208/10119150.pdf",
@@ -4404,6 +4404,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/informatics10030066",
   "authors": [
    {
     "name": "Thanapong Champahom",
@@ -4471,7 +4472,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/informatics10030066",
   "venue": "Informatics",
   "doi": "10.3390/informatics10030066",
   "pdf": "https://www.mdpi.com/2227-9709/10/3/66/pdf?version=1692349334",
@@ -4488,6 +4488,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/app13179505",
   "authors": [
    {
     "name": "Makara Mao",
@@ -4534,7 +4535,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/app13179505",
   "venue": "Applied Sciences",
   "doi": "10.3390/app13179505",
   "pdf": "https://www.mdpi.com/2076-3417/13/17/9505/pdf?version=1692753787",
@@ -4551,6 +4551,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.18517/ijaseit.13.4.19019",
   "authors": [
    {
     "name": "Makara Mao",
@@ -4586,7 +4587,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.18517/ijaseit.13.4.19019",
   "venue": "International Journal on Advanced Science, Engineering and Information Technology",
   "doi": "10.18517/ijaseit.13.4.19019",
   "pdf": "https://www.insightsociety.org/ojaseit/index.php/ijaseit/article/download/19019/3834",
@@ -4603,6 +4603,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/iciis58898.2023.10253515",
   "authors": [
    {
     "name": "Dasuni Ganepola",
@@ -4637,7 +4638,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iciis58898.2023.10253515",
   "venue": "IEEE International Conference on Industrial and Information Systems (ICIIS)",
   "doi": "10.1109/iciis58898.2023.10253515",
   "cited": 5,
@@ -4653,6 +4653,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/signals4040036",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -4681,7 +4682,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/signals4040036",
   "venue": "Signals",
   "doi": "10.3390/signals4040036",
   "pdf": "https://www.mdpi.com/2624-6120/4/4/36/pdf?version=1695624251",
@@ -4698,6 +4698,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.11648/j.jeee.20231105.11",
   "authors": [
    {
     "name": "Virbora Ny",
@@ -4722,7 +4723,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.11648/j.jeee.20231105.11",
   "venue": "Journal of Electrical and Electronic Engineering",
   "doi": "10.11648/j.jeee.20231105.11",
   "pdf": "https://article.sciencepublishinggroup.com/pdf/10.11648.j.jeee.20231105.11.pdf",
@@ -4739,6 +4739,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/jsen.2023.3317412",
   "authors": [
    {
     "name": "Vantha Chhoeum",
@@ -4763,7 +4764,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/jsen.2023.3317412",
   "venue": "IEEE Sensors Journal",
   "doi": "10.1109/jsen.2023.3317412",
   "cited": 4,
@@ -4779,6 +4779,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2023.3331431",
   "authors": [
    {
     "name": "Lihour Nov",
@@ -4813,7 +4814,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2023.3331431",
   "venue": "IEEE Access",
   "doi": "10.1109/access.2023.3331431",
   "pdf": "https://ieeexplore.ieee.org/ielx7/6287639/6514899/10313125.pdf",
@@ -4832,6 +4832,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2023.3332361",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -4874,7 +4875,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2023.3332361",
   "tasks": [
    "Text recognition (OCR)"
   ],
@@ -4895,6 +4895,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.3390/jimaging9110248",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -4937,7 +4938,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/jimaging9110248",
   "venue": "Journal of Imaging",
   "doi": "10.3390/jimaging9110248",
   "pdf": "https://www.mdpi.com/2313-433X/9/11/248/pdf?version=1700051278",
@@ -4954,6 +4954,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1145/3628454.3630163",
   "authors": [
    {
     "name": "Chanarin Heng",
@@ -4978,7 +4979,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1145/3628454.3630163",
   "khmer": true,
   "doi": "10.1145/3628454.3630163",
   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3628454.3630163",
@@ -4994,6 +4994,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.3390/jimaging9120276",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -5036,7 +5037,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/jimaging9120276",
   "venue": "Journal of Imaging",
   "doi": "10.3390/jimaging9120276",
   "pdf": "https://www.mdpi.com/2313-433X/9/12/276/pdf?version=1702459649",
@@ -5053,6 +5053,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1109/iotais60147.2023.10346040",
   "authors": [
    {
     "name": "Chanarin Heng",
@@ -5077,7 +5078,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iotais60147.2023.10346040",
   "khmer": true,
   "venue": "IEEE International Conference on Internet of Things and Intelligence Systems (IoTaIS)",
   "doi": "10.1109/iotais60147.2023.10346040",
@@ -5093,6 +5093,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/slaai-icai59257.2023.10365021",
   "authors": [
    {
     "name": "R. M. M. R. Rathnayake",
@@ -5128,7 +5129,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/slaai-icai59257.2023.10365021",
   "venue": "SLAAI International Conference on Artificial Intelligence (SLAAI-ICAI)",
   "doi": "10.1109/slaai-icai59257.2023.10365021",
   "cited": 10,
@@ -5144,6 +5144,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.60026/ijpamed.v8i2.104",
   "authors": [
    {
     "name": "Enrico Moch",
@@ -5157,7 +5158,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.60026/ijpamed.v8i2.104",
   "venue": "International Journal of Public Administration, Management and Economic Development",
   "doi": "10.60026/ijpamed.v8i2.104",
   "pdf": "https://www.ijpamed.eu/index.php/journal/article/download/104/98",
@@ -5174,6 +5174,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-031-51135-6_1",
   "authors": [
    {
     "name": "M. W. P. Maduranga",
@@ -5209,7 +5210,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-031-51135-6_1",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-3-031-51135-6_1",
   "cited": 3,
@@ -5225,6 +5225,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-031-51135-6_4",
   "authors": [
    {
     "name": "Dasuni Ganepola",
@@ -5260,7 +5261,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-031-51135-6_4",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-3-031-51135-6_4",
   "cited": 1,
@@ -5276,6 +5276,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/ecice59523.2023.10383018",
   "authors": [
    {
     "name": "Abdallah M M Altrad",
@@ -5286,7 +5287,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/ecice59523.2023.10383018",
   "venue": "IEEE Eurasia Conference on IOT, Communication and Engineering (ECICE)",
   "doi": "10.1109/ecice59523.2023.10383018",
   "cited": 4,
@@ -5303,6 +5303,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.3390/s24020549",
   "authors": [
    {
     "name": "Makara Mao",
@@ -5338,7 +5339,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/s24020549",
   "venue": "Sensors",
   "doi": "10.3390/s24020549",
   "pdf": "https://www.mdpi.com/1424-8220/24/2/549/pdf?version=1705340039",
@@ -5355,6 +5355,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00010-3",
   "authors": [
    {
     "name": "Hesham A. E. Magd",
@@ -5394,7 +5395,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00010-3",
   "venue": "Elsevier eBooks",
   "doi": "10.1016/b978-0-323-95315-3.00010-3",
   "cited": 11,
@@ -5410,6 +5410,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00004-8",
   "authors": [
    {
     "name": "Shad Ahmad Khan",
@@ -5438,7 +5439,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00004-8",
   "venue": "Elsevier eBooks",
   "doi": "10.1016/b978-0-323-95315-3.00004-8",
   "cited": 28,
@@ -5454,6 +5454,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00005-x",
   "authors": [
    {
     "name": "Henry Jonathan Karyamsetty",
@@ -5491,7 +5492,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/b978-0-323-95315-3.00005-x",
   "venue": "Elsevier eBooks",
   "doi": "10.1016/b978-0-323-95315-3.00005-x",
   "cited": 16,
@@ -5507,6 +5507,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.15388/kalbotyra.2023.76.4",
   "authors": [
    {
     "name": "Ruslan Isaev",
@@ -5542,7 +5543,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.15388/kalbotyra.2023.76.4",
   "venue": "Kalbotyra",
   "doi": "10.15388/kalbotyra.2023.76.4",
   "pdf": "https://www.zurnalai.vu.lt/kalbotyra/article/download/34292/32741",
@@ -5559,6 +5559,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1109/skima59232.2023.10387355",
   "authors": [
    {
     "name": "Sophea Prum",
@@ -5591,7 +5592,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/skima59232.2023.10387355",
   "venue": "International Conference on Software, Knowledge, Information Management and Applications (SKIMA)",
   "doi": "10.1109/skima59232.2023.10387355",
   "cited": 1,
@@ -5607,6 +5607,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.17762/ijritcc.v11i9.9184",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -5614,7 +5615,6 @@
     "openalex": "A5109173036"
    }
   ],
-  "url": "https://doi.org/10.17762/ijritcc.v11i9.9184",
   "venue": "International Journal on Recent and Innovation Trends in Computing and Communication",
   "doi": "10.17762/ijritcc.v11i9.9184",
   "pdf": "https://ijritcc.org/index.php/ijritcc/article/download/9184/7082",
@@ -5631,6 +5631,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/s24030865",
   "authors": [
    {
     "name": "Mahmood ul Hassan",
@@ -5698,7 +5699,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/s24030865",
   "venue": "Sensors",
   "doi": "10.3390/s24030865",
   "pdf": "https://www.mdpi.com/1424-8220/24/3/865/pdf?version=1706517984",
@@ -5715,6 +5715,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.3390/s24030874",
   "authors": [
    {
     "name": "Muhammad Ehtisham",
@@ -5806,7 +5807,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/s24030874",
   "venue": "Sensors",
   "doi": "10.3390/s24030874",
   "pdf": "https://www.mdpi.com/1424-8220/24/3/874/pdf?version=1706524115",
@@ -5823,6 +5823,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1186/s43067-024-00138-0",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -5851,7 +5852,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1186/s43067-024-00138-0",
   "venue": "Journal of Electrical Systems and Information Technology",
   "doi": "10.1186/s43067-024-00138-0",
   "pdf": "https://jesit.springeropen.com/counter/pdf/10.1186/s43067-024-00138-0",
@@ -5868,6 +5868,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2402.11433",
   "authors": [
    {
     "name": "M. W. P. Maduranga",
@@ -5875,7 +5876,6 @@
     "openalex": "A5082627382"
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2402.11433",
   "venue": "arXiv",
   "doi": "10.48550/arxiv.2402.11433",
   "arxiv": "2402.11433",
@@ -5893,6 +5893,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/icsc60394.2023.10441073",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -5928,7 +5929,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icsc60394.2023.10441073",
   "doi": "10.1109/icsc60394.2023.10441073",
   "cited": 4,
   "lang": "en"
@@ -5944,6 +5944,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.1016/j.oor.2024.100244",
   "authors": [
    {
     "name": "Hema Suryawanshi",
@@ -5990,7 +5991,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.oor.2024.100244",
   "venue": "Oral Oncology Reports",
   "doi": "10.1016/j.oor.2024.100244",
   "pdf": "https://www.sciencedirect.com/science/article/pii/S2772906024000906/pdf",
@@ -6007,6 +6007,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.62458/jafess.160224.5(2)10-16",
   "authors": [
    {
     "name": "Anil Kumar Makhija",
@@ -6017,7 +6018,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.62458/jafess.160224.5(2)10-16",
   "venue": "Journal of Accounting Finance Economics and Social Sciences",
   "doi": "10.62458/jafess.160224.5(2)10-16",
   "pdf": "https://drive.usercontent.google.com/u/0/uc?id=10aMlqxvhgHFQoOmAjDkZtX07LZnqSrQA&export=download",
@@ -6034,6 +6034,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3693-5266-3.ch001",
   "authors": [
    {
     "name": "Arshi Naim",
@@ -6096,7 +6097,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3693-5266-3.ch001",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3693-5266-3.ch001",
   "cited": 22,
@@ -6112,6 +6112,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1061/9780784485262.062",
   "authors": [
    {
     "name": "Farheen Hussain",
@@ -6154,7 +6155,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1061/9780784485262.062",
   "venue": "ASCE Construction Research Congress (CRC)",
   "doi": "10.1061/9780784485262.062",
   "cited": 7,
@@ -6171,6 +6171,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.58496/bjai/2023/003",
   "authors": [
    {
     "name": "Tam Sakirin",
@@ -6185,7 +6186,6 @@
     "openalex": "A5104263473"
    }
   ],
-  "url": "https://doi.org/10.58496/bjai/2023/003",
   "venue": "Babylonian Journal of Artificial Intelligence",
   "doi": "10.58496/bjai/2023/003",
   "pdf": "https://mesopotamian.press/journals/index.php/BJAI/article/download/201/192",
@@ -6203,6 +6203,7 @@
    "nlp",
    "ai"
   ],
+  "url": "https://doi.org/10.5815/ijwmt.2024.02.01",
   "authors": [
    {
     "name": "NW Chanaka Lasantha",
@@ -6236,7 +6237,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5815/ijwmt.2024.02.01",
   "venue": "International Journal of Wireless and Microwave Technologies",
   "doi": "10.5815/ijwmt.2024.02.01",
   "pdf": "https://www.mecs-press.org/ijwmt/ijwmt-v14-n2/IJWMT-V14-N2-1.pdf",
@@ -6253,6 +6253,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-981-97-0180-3_57",
   "authors": [
    {
     "name": "Phichhang Ou",
@@ -6284,7 +6285,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-97-0180-3_57",
   "venue": "Algorithms for Intelligent Systems",
   "doi": "10.1007/978-981-97-0180-3_57",
   "cited": 1,
@@ -6300,6 +6300,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1007/s00138-024-01527-1",
   "authors": [
    {
     "name": "Sotheany Nou",
@@ -6346,7 +6347,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s00138-024-01527-1",
   "venue": "Machine Vision and Applications",
   "doi": "10.1007/s00138-024-01527-1",
   "pdf": "https://link.springer.com/content/pdf/10.1007/s00138-024-01527-1.pdf",
@@ -6363,6 +6363,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-031-47942-7_19",
   "authors": [
    {
     "name": "M. W. P. Maduranga",
@@ -6420,7 +6421,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-031-47942-7_19",
   "venue": "Signals and Communication Technology",
   "doi": "10.1007/978-3-031-47942-7_19",
   "cited": 1,
@@ -6436,6 +6436,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/gcitc60406.2023.10425954",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -6449,7 +6450,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/gcitc60406.2023.10425954",
   "venue": "Global Conference on Information Technologies and Communications (GCITC)",
   "doi": "10.1109/gcitc60406.2023.10425954",
   "cited": 10,
@@ -6466,6 +6466,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.3390/signals5020013",
   "authors": [
    {
     "name": "Dasuni Ganepola",
@@ -6512,7 +6513,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/signals5020013",
   "venue": "Signals",
   "doi": "10.3390/signals5020013",
   "pdf": "https://www.mdpi.com/2624-6120/5/2/13/pdf?version=1714057160",
@@ -6529,6 +6529,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1108/978-1-83549-272-720241005",
   "authors": [
    {
     "name": "Henry Jonathan",
@@ -6564,7 +6565,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1108/978-1-83549-272-720241005",
   "venue": "Emerald Group Publishing Limited eBooks",
   "doi": "10.1108/978-1-83549-272-720241005",
   "cited": 23,
@@ -6580,6 +6580,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/s10032-024-00470-1",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -6622,7 +6623,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s10032-024-00470-1",
   "venue": "International Journal on Document Analysis and Recognition (IJDAR)",
   "doi": "10.1007/s10032-024-00470-1",
   "cited": 4,
@@ -6639,6 +6639,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1007/s10032-024-00474-x",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -6681,7 +6682,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s10032-024-00474-x",
   "venue": "International Journal on Document Analysis and Recognition (IJDAR)",
   "doi": "10.1007/s10032-024-00474-x",
   "cited": 3,
@@ -6698,6 +6698,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.3390/electronics13142732",
   "authors": [
    {
     "name": "Makara Mao",
@@ -6733,7 +6734,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/electronics13142732",
   "venue": "Electronics",
   "doi": "10.3390/electronics13142732",
   "pdf": "https://www.mdpi.com/2079-9292/13/14/2732/pdf?version=1721891843",
@@ -6750,6 +6750,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.28991/cej-2024-010-06-011",
   "authors": [
    {
     "name": "Wimon Laphrom",
@@ -6827,7 +6828,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.28991/cej-2024-010-06-011",
   "venue": "Civil Engineering Journal",
   "doi": "10.28991/cej-2024-010-06-011",
   "pdf": "https://www.civilejournal.org/index.php/cej/article/download/4935/pdf",
@@ -6844,6 +6844,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1007/978-981-97-3302-6_5",
   "authors": [
    {
     "name": "Siphat Lim",
@@ -6870,7 +6871,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-97-3302-6_5",
   "venue": "Lecture Notes in Networks and Systems",
   "doi": "10.1007/978-981-97-3302-6_5",
   "cited": 1,
@@ -6887,6 +6887,7 @@
    "vision",
    "ai"
   ],
+  "url": "https://doi.org/10.1145/3674912.3674936",
   "authors": [
    {
     "name": "Akbiike Toktosunova",
@@ -6944,7 +6945,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1145/3674912.3674936",
   "venue": "International Conference on Computer Systems and Technologies (CompSysTech)",
   "doi": "10.1145/3674912.3674936",
   "cited": 5,
@@ -6961,6 +6961,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1145/3674912.3674916",
   "authors": [
    {
     "name": "Ilgiz Zhumaev",
@@ -6995,7 +6996,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1145/3674912.3674916",
   "venue": "International Conference on Computer Systems and Technologies (CompSysTech)",
   "doi": "10.1145/3674912.3674916",
   "cited": 2,
@@ -7011,6 +7011,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/tce.2024.3442015",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -7096,7 +7097,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/tce.2024.3442015",
   "venue": "IEEE Transactions on Consumer Electronics",
   "doi": "10.1109/tce.2024.3442015",
   "cited": 50,
@@ -7112,6 +7112,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.3390/telecom5030041",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -7157,7 +7158,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/telecom5030041",
   "venue": "Telecom",
   "doi": "10.3390/telecom5030041",
   "pdf": "https://www.mdpi.com/2673-4001/5/3/41/pdf?version=1723773815",
@@ -7174,6 +7174,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/tvt.2024.3437640",
   "authors": [
    {
     "name": "Valmik Tilwari",
@@ -7220,7 +7221,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/tvt.2024.3437640",
   "venue": "IEEE Transactions on Vehicular Technology",
   "doi": "10.1109/tvt.2024.3437640",
   "cited": 43,
@@ -7236,6 +7236,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1016/j.heliyon.2024.e36846",
   "authors": [
    {
     "name": "Badr Saad Alotaibi",
@@ -7315,7 +7316,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.heliyon.2024.e36846",
   "venue": "Heliyon",
   "doi": "10.1016/j.heliyon.2024.e36846",
   "cited": 77,
@@ -7332,6 +7332,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.14569/ijacsa.2024.01508120",
   "authors": [
    {
     "name": "Saravit Soeng",
@@ -7369,7 +7370,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.14569/ijacsa.2024.01508120",
   "venue": "International Journal of Advanced Computer Science and Applications",
   "doi": "10.14569/ijacsa.2024.01508120",
   "pdf": "https://thesai.org/Downloads/Volume15No8/Paper_120-A_Simple_and_Efficient_Approach_for_Extracting_Object_Hierarchy.pdf",
@@ -7385,6 +7385,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://doi.org/10.21437/spsc.2024-21",
   "authors": [
    {
     "name": "Sotheara Leang",
@@ -7422,7 +7423,6 @@
     "openalex": "A5039861716"
    }
   ],
-  "url": "https://doi.org/10.21437/spsc.2024-21",
   "venue": "Symposium on Security and Privacy in Speech Communication (SPSC)",
   "doi": "10.21437/spsc.2024-21",
   "pdf": "https://arxiv.org/pdf/2409.15882",
@@ -7439,6 +7439,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.3390/electronics13193840",
   "authors": [
    {
     "name": "Makara Mao",
@@ -7474,7 +7475,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/electronics13193840",
   "venue": "Electronics",
   "doi": "10.3390/electronics13193840",
   "cited": 73,
@@ -7491,6 +7491,7 @@
    "nlp",
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3693-5380-6.ch022",
   "authors": [
    {
     "name": "H. Dharmendra",
@@ -7548,7 +7549,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3693-5380-6.ch022",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3693-5380-6.ch022",
   "cited": 1,
@@ -7564,6 +7564,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/bdcc8100128",
   "authors": [
    {
     "name": "Panuwat Wisutwattanasak",
@@ -7632,7 +7633,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/bdcc8100128",
   "venue": "Big Data and Cognitive Computing",
   "doi": "10.3390/bdcc8100128",
   "cited": 17,
@@ -7648,6 +7648,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-031-74127-2_7",
   "authors": [
    {
     "name": "Chamroeun Se",
@@ -7716,7 +7717,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-031-74127-2_7",
   "venue": "Lecture Notes in Networks and Systems",
   "doi": "10.1007/978-3-031-74127-2_7",
   "lang": "en"
@@ -7731,6 +7731,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-981-97-9793-6_11",
   "authors": [
    {
     "name": "Dasuni Ganepola",
@@ -7776,7 +7777,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-97-9793-6_11",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-981-97-9793-6_11",
   "cited": 1,
@@ -7792,6 +7792,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.38027/ai-driven-7",
   "authors": [
    {
     "name": "Abdulsalam Ibrahim Shema",
@@ -7804,7 +7805,6 @@
     "openalex": "A5058200021"
    }
   ],
-  "url": "https://doi.org/10.38027/ai-driven-7",
   "doi": "10.38027/ai-driven-7",
   "cited": 3,
   "lang": "en"
@@ -7819,6 +7819,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2411.10477",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -7884,7 +7885,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2411.10477",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -7906,6 +7906,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-981-96-0917-8_22",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -7986,7 +7987,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-96-0917-8_22",
   "tasks": [
    "Scene text"
   ],
@@ -8007,6 +8007,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.20944/preprints202412.0998.v1",
   "authors": [
    {
     "name": "Ruslan Isaev",
@@ -8023,7 +8024,6 @@
     "openalex": "A5113076826"
    }
   ],
-  "url": "https://doi.org/10.20944/preprints202412.0998.v1",
   "venue": "Preprints.org",
   "doi": "10.20944/preprints202412.0998.v1",
   "cited": 3,
@@ -8040,6 +8040,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1007/s41870-024-02363-2",
   "authors": [
    {
     "name": "Sotheany Nou",
@@ -8086,7 +8087,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s41870-024-02363-2",
   "venue": "International Journal of Information Technology",
   "doi": "10.1007/s41870-024-02363-2",
   "pdf": "https://link.springer.com/content/pdf/10.1007/s41870-024-02363-2.pdf",
@@ -8103,6 +8103,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.iatssr.2024.12.003",
   "authors": [
    {
     "name": "Jirapon Sunkpho",
@@ -8149,7 +8150,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.iatssr.2024.12.003",
   "venue": "IATSS Research",
   "doi": "10.1016/j.iatssr.2024.12.003",
   "pdf": "https://www.sciencedirect.com/science/article/pii/S0386111224000591/pdf",
@@ -8166,6 +8166,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.20944/preprints202412.2500.v1",
   "authors": [
    {
     "name": "Bekturali Orozov",
@@ -8178,7 +8179,6 @@
     "openalex": "A5063039198"
    }
   ],
-  "url": "https://doi.org/10.20944/preprints202412.2500.v1",
   "venue": "Preprints.org",
   "doi": "10.20944/preprints202412.2500.v1",
   "cited": 2,
@@ -8195,6 +8195,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/slaai-icai63667.2024.10844944",
   "authors": [
    {
     "name": "S.d.t. Akalanka Siriwardana",
@@ -8217,7 +8218,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/slaai-icai63667.2024.10844944",
   "venue": "SLAAI International Conference on Artificial Intelligence (SLAAI-ICAI)",
   "doi": "10.1109/slaai-icai63667.2024.10844944",
   "lang": "en"
@@ -8232,6 +8232,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/slaai-icai63667.2024.10844954",
   "authors": [
    {
     "name": "R. G. C. Upeksha",
@@ -8270,7 +8271,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/slaai-icai63667.2024.10844954",
   "venue": "SLAAI International Conference on Artificial Intelligence (SLAAI-ICAI)",
   "doi": "10.1109/slaai-icai63667.2024.10844954",
   "cited": 1,
@@ -8286,6 +8286,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/slaai-icai63667.2024.10844973",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -8331,7 +8332,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/slaai-icai63667.2024.10844973",
   "venue": "SLAAI International Conference on Artificial Intelligence (SLAAI-ICAI)",
   "doi": "10.1109/slaai-icai63667.2024.10844973",
   "cited": 7,
@@ -8347,6 +8347,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.34257/gjcstevol24is1pg1",
   "authors": [
    {
     "name": "NW Chanaka Lasantha",
@@ -8362,7 +8363,6 @@
     "openalex": "A5047647382"
    }
   ],
-  "url": "https://doi.org/10.34257/gjcstevol24is1pg1",
   "venue": "Global Journal of Computer Science and Technology",
   "doi": "10.34257/gjcstevol24is1pg1",
   "pdf": "https://computerresearch.org/index.php/computer/article/download/102400/23306",
@@ -8379,6 +8379,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-981-97-8702-9_23",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -8421,7 +8422,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-97-8702-9_23",
   "khmer": true,
   "venue": "Lecture Notes in Computer Science",
   "doi": "10.1007/978-981-97-8702-9_23",
@@ -8438,6 +8438,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://hal.science/hal-04922518",
   "authors": [
    {
     "name": "Darayut Nhem",
@@ -8473,7 +8474,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-04922518",
   "venue": "HAL",
   "pdf": "https://hal.science/hal-04922518/document",
   "cited": 2,
@@ -8489,6 +8489,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-981-96-1399-1_12",
   "authors": [
    {
     "name": "H. K. I. S. Lakmal",
@@ -8524,7 +8525,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-96-1399-1_12",
   "venue": "Proceedings in Technology Transfer",
   "doi": "10.1007/978-981-96-1399-1_12",
   "lang": "en"
@@ -8539,6 +8539,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-981-96-1399-1_16",
   "authors": [
    {
     "name": "W. C. Nirmal",
@@ -8574,7 +8575,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-96-1399-1_16",
   "venue": "Proceedings in Technology Transfer",
   "doi": "10.1007/978-981-96-1399-1_16",
   "cited": 2,
@@ -8590,6 +8590,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.21203/rs.3.rs-6125612/v1",
   "authors": [
    {
     "name": "Sandamini Neththikumara",
@@ -8635,7 +8636,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.21203/rs.3.rs-6125612/v1",
   "venue": "Research Square",
   "doi": "10.21203/rs.3.rs-6125612/v1",
   "pdf": "https://www.researchsquare.com/article/rs-6125612/latest.pdf",
@@ -8652,6 +8652,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.3390/engproc2025089033",
   "authors": [
    {
     "name": "Makara Mao",
@@ -8698,7 +8699,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/engproc2025089033",
   "venue": "IEEE International Conference on Knowledge Innovation and Invention (ICKII)",
   "doi": "10.3390/engproc2025089033",
   "pdf": "https://www.mdpi.com/2673-4591/89/1/33/pdf?version=1741071928",
@@ -8715,6 +8715,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/s44196-025-00783-x",
   "authors": [
    {
     "name": "Muhammad Umar Rashid",
@@ -8801,7 +8802,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s44196-025-00783-x",
   "venue": "International Journal of Computational Intelligence Systems",
   "doi": "10.1007/s44196-025-00783-x",
   "pdf": "https://link.springer.com/content/pdf/10.1007/s44196-025-00783-x.pdf",
@@ -8818,6 +8818,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.62458/021024-02",
   "authors": [
    {
     "name": "Anil Kumar Makhija",
@@ -8828,7 +8829,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.62458/021024-02",
   "venue": "Faculty Publications",
   "doi": "10.62458/021024-02",
   "pdf": "https://cam-ed.edu.kh/wp-content/uploads/2025/02/Machine-Learning-and-Deep-Learning-approaches.pdf",
@@ -8844,6 +8844,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1109/tce.2025.3552533",
   "authors": [
    {
     "name": "Abdul Rehman",
@@ -8909,7 +8910,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/tce.2025.3552533",
   "venue": "IEEE Transactions on Consumer Electronics",
   "doi": "10.1109/tce.2025.3552533",
   "cited": 7,
@@ -8925,6 +8925,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1080/17457300.2025.2485032",
   "authors": [
    {
     "name": "Chamroeun Se",
@@ -9013,7 +9014,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1080/17457300.2025.2485032",
   "venue": "International Journal of Injury Control and Safety Promotion",
   "doi": "10.1080/17457300.2025.2485032",
   "cited": 5,
@@ -9029,6 +9029,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1371/journal.pone.0312520",
   "authors": [
    {
     "name": "Ali Alqazzaz",
@@ -9137,7 +9138,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1371/journal.pone.0312520",
   "venue": "PLoS ONE",
   "doi": "10.1371/journal.pone.0312520",
   "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0312520&type=printable",
@@ -9154,6 +9154,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.3390/s25072270",
   "authors": [
    {
     "name": "Makara Mao",
@@ -9178,7 +9179,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/s25072270",
   "venue": "Sensors",
   "doi": "10.3390/s25072270",
   "pdf": "https://www.mdpi.com/1424-8220/25/7/2270/pdf?version=1743685452",
@@ -9195,6 +9195,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/tce.2025.3559432",
   "authors": [
    {
     "name": "Khalid Mahmood",
@@ -9266,7 +9267,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/tce.2025.3559432",
   "venue": "IEEE Transactions on Consumer Electronics",
   "doi": "10.1109/tce.2025.3559432",
   "cited": 9,
@@ -9282,6 +9282,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/telecom6020025",
   "authors": [
    {
     "name": "Rahul Deo Verma",
@@ -9331,7 +9332,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/telecom6020025",
   "venue": "Telecom",
   "doi": "10.3390/telecom6020025",
   "pdf": "https://www.mdpi.com/2673-4001/6/2/25/pdf?version=1744207808",
@@ -9349,6 +9349,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.58496/bjai/2025/005",
   "authors": [
    {
     "name": "Cheam Sokea",
@@ -9367,7 +9368,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.58496/bjai/2025/005",
   "venue": "Babylonian Journal of Artificial Intelligence",
   "doi": "10.58496/bjai/2025/005",
   "pdf": "https://mesopotamian.press/journals/index.php/BJAI/article/download/766/621",
@@ -9384,6 +9384,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/icarc64760.2025.10962945",
   "authors": [
    {
     "name": "NW Chanaka Lasantha",
@@ -9441,7 +9442,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icarc64760.2025.10962945",
   "venue": "International Conference on Advanced Research in Computing (ICARC)",
   "doi": "10.1109/icarc64760.2025.10962945",
   "cited": 5,
@@ -9458,6 +9458,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1111/coin.70049",
   "authors": [
    {
     "name": "Aditya Mahamkali",
@@ -9498,7 +9499,6 @@
     "openalex": "A5054166874"
    }
   ],
-  "url": "https://doi.org/10.1111/coin.70049",
   "venue": "Computational Intelligence",
   "doi": "10.1111/coin.70049",
   "cited": 7,
@@ -9514,6 +9514,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1109/iccta60978.2023.10969368",
   "authors": [
    {
     "name": "Hesham A. E. Magd",
@@ -9542,7 +9543,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iccta60978.2023.10969368",
   "venue": "International Conference on Computer Theory and Applications (ICCTA)",
   "doi": "10.1109/iccta60978.2023.10969368",
   "cited": 1,
@@ -9558,6 +9558,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1109/icsc64553.2025.10968200",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -9624,7 +9625,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icsc64553.2025.10968200",
   "doi": "10.1109/icsc64553.2025.10968200",
   "cited": 4,
   "lang": "en"
@@ -9639,6 +9639,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/icmlas64557.2025.10968841",
   "authors": [
    {
     "name": "Deena Sunil",
@@ -9704,7 +9705,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icmlas64557.2025.10968841",
   "venue": "International Conference on Machine Learning and Autonomous Systems (ICMLAS)",
   "doi": "10.1109/icmlas64557.2025.10968841",
   "lang": "en"
@@ -9719,6 +9719,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.30574/wjaets.2025.15.1.0337",
   "authors": [
    {
     "name": "Chandrasekaran Saravanakumar",
@@ -9741,7 +9742,6 @@
     "name": "Hariharan B"
    }
   ],
-  "url": "https://doi.org/10.30574/wjaets.2025.15.1.0337",
   "venue": "World Journal of Advanced Engineering Technology and Sciences",
   "doi": "10.30574/wjaets.2025.15.1.0337",
   "pdf": "https://journalwjaets.com/sites/default/files/fulltext_pdf/WJAETS-2025-0337.pdf",
@@ -9757,6 +9757,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.20944/preprints202504.2465.v2",
   "authors": [
    {
     "name": "Umut Arpidinov",
@@ -9780,7 +9781,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.20944/preprints202504.2465.v2",
   "venue": "Preprints.org",
   "doi": "10.20944/preprints202504.2465.v2",
   "pdf": "https://www.preprints.org/frontend/manuscript/3de1727a0b3983e4c57a8eb03578c963/download_pub",
@@ -9797,6 +9797,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.20944/preprints202505.0186.v1",
   "authors": [
    {
     "name": "Zhusupbek Saipidinov",
@@ -9830,7 +9831,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.20944/preprints202505.0186.v1",
   "venue": "Preprints.org",
   "doi": "10.20944/preprints202505.0186.v1",
   "pdf": "https://www.preprints.org/frontend/manuscript/6dca12cf4e831e631317d4f071380a12/download_pub",
@@ -9846,6 +9846,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1109/jiot.2025.3567634",
   "authors": [
    {
     "name": "Abdul Rehman",
@@ -9914,7 +9915,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/jiot.2025.3567634",
   "venue": "IEEE Internet of Things Journal",
   "doi": "10.1109/jiot.2025.3567634",
   "cited": 12,
@@ -9930,6 +9930,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.infrared.2025.105898",
   "authors": [
    {
     "name": "Arienkhe Endurance Osemudiamhen",
@@ -9980,7 +9981,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.infrared.2025.105898",
   "venue": "Infrared Physics & Technology",
   "doi": "10.1016/j.infrared.2025.105898",
   "cited": 6,
@@ -9996,6 +9996,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1080/17457300.2025.2504975",
   "authors": [
    {
     "name": "Chamroeun Se",
@@ -10064,7 +10065,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1080/17457300.2025.2504975",
   "venue": "International Journal of Injury Control and Safety Promotion",
   "doi": "10.1080/17457300.2025.2504975",
   "cited": 5,
@@ -10080,6 +10080,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-031-88042-1_7",
   "authors": [
    {
     "name": "H. K. I. S. Lakmal",
@@ -10137,7 +10138,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-031-88042-1_7",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-3-031-88042-1_7",
   "lang": "en"
@@ -10152,6 +10152,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://doi.org/10.1063/5.0264830",
   "authors": [
    {
     "name": "Channareth Srun",
@@ -10189,7 +10190,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1063/5.0264830",
   "tasks": [
    "Speech recognition"
   ],
@@ -10209,6 +10209,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.32913/mic-ict-research-vn.v2025.n1.1377",
   "authors": [
    {
     "name": "Natt Korat",
@@ -10235,7 +10236,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.32913/mic-ict-research-vn.v2025.n1.1377",
   "tasks": [
    "Classification and sentiment"
   ],
@@ -10255,6 +10255,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.5114/jos.2025.151576",
   "authors": [
    {
     "name": "Gürkan Ünsal",
@@ -10358,7 +10359,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5114/jos.2025.151576",
   "venue": "Journal of Stomatology",
   "doi": "10.5114/jos.2025.151576",
   "pdf": "https://www.termedia.pl/Journal/-137/pdf-56142-10?filename=JOS-01131-Deep.pdf",
@@ -10375,6 +10375,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/icciaa65327.2025.11012992",
   "authors": [
    {
     "name": "Sophannet Phan",
@@ -10419,7 +10420,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icciaa65327.2025.11012992",
   "venue": "International Conference on Computational Intelligence Approaches and Applications (ICCIAA)",
   "doi": "10.1109/icciaa65327.2025.11012992",
   "cited": 2,
@@ -10436,6 +10436,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1371/journal.pone.0325253",
   "authors": [
    {
     "name": "Vungsovanreach Kong",
@@ -10503,7 +10504,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1371/journal.pone.0325253",
   "venue": "PLoS ONE",
   "doi": "10.1371/journal.pone.0325253",
   "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0325253&type=printable",
@@ -10520,6 +10520,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.37284/eajis.8.1.3178",
   "authors": [
    {
     "name": "Enrico Moch",
@@ -10533,7 +10534,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.37284/eajis.8.1.3178",
   "venue": "East African Journal of Interdisciplinary Studies",
   "doi": "10.37284/eajis.8.1.3178",
   "pdf": "https://journals.eanso.org/index.php/eajis/article/download/3178/3767",
@@ -10550,6 +10550,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/s00521-025-11307-1",
   "authors": [
    {
     "name": "Harris V. John",
@@ -10596,7 +10597,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s00521-025-11307-1",
   "venue": "Neural Computing and Applications",
   "doi": "10.1007/s00521-025-11307-1",
   "cited": 1,
@@ -10612,6 +10612,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.62411/faith.3048-3719-98",
   "authors": [
    {
     "name": "Mariyam Mohammed Ashraf",
@@ -10634,7 +10635,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.62411/faith.3048-3719-98",
   "venue": "Journal of Future Artificial Intelligence and Technologies",
   "doi": "10.62411/faith.3048-3719-98",
   "cited": 5,
@@ -10650,6 +10650,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.4018/979-8-3693-4030-1.ch020",
   "authors": [
    {
     "name": "Kaneeka Vidanage",
@@ -10674,7 +10675,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3693-4030-1.ch020",
   "venue": "IGI Global eBooks",
   "doi": "10.4018/979-8-3693-4030-1.ch020",
   "lang": "en"
@@ -10689,6 +10689,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.treng.2025.100369",
   "authors": [
    {
     "name": "Sonita Sum",
@@ -10756,7 +10757,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.treng.2025.100369",
   "venue": "Transportation Engineering",
   "doi": "10.1016/j.treng.2025.100369",
   "cited": 31,
@@ -10772,6 +10772,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.22260/isarc2025/0079",
   "authors": [
    {
     "name": "Shan Zheng",
@@ -10839,7 +10840,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.22260/isarc2025/0079",
   "venue": "International Symposium on Automation and Robotics in Construction (ISARC)",
   "doi": "10.22260/isarc2025/0079",
   "pdf": "https://www.iaarc.org/./publications/fulltext/079_Falling_Objects_Debris_Detection_System_Using_Surveillance_Camera_at_Construction_Site.pdf",
@@ -10855,6 +10855,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1038/s41598-025-12978-5",
   "authors": [
    {
     "name": "Xiaoran Liu",
@@ -10905,7 +10906,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1038/s41598-025-12978-5",
   "venue": "Scientific Reports",
   "doi": "10.1038/s41598-025-12978-5",
   "pdf": "https://www.nature.com/articles/s41598-025-12978-5.pdf",
@@ -10922,6 +10922,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1007/978-3-031-98284-2_19",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -10991,7 +10992,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-031-98284-2_19",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -11012,6 +11012,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/ecti-con64996.2025.11100311",
   "authors": [
    {
     "name": "Mengseu Pheng",
@@ -11064,7 +11065,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/ecti-con64996.2025.11100311",
   "venue": "International Conference on Electrical Engineering/Electronics, Computer, Telecommunications and Information Technology (ECTI-CON)",
   "doi": "10.1109/ecti-con64996.2025.11100311",
   "cited": 1,
@@ -11080,6 +11080,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-981-96-6303-3_19",
   "authors": [
    {
     "name": "Md. Abdul Ahad Rifat",
@@ -11152,7 +11153,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-96-6303-3_19",
   "venue": "Lecture Notes in Networks and Systems",
   "doi": "10.1007/978-981-96-6303-3_19",
   "lang": "en"
@@ -11167,6 +11167,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/tce.2025.3604254",
   "authors": [
    {
     "name": "Abdul Rehman",
@@ -11232,7 +11233,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/tce.2025.3604254",
   "venue": "IEEE Transactions on Consumer Electronics",
   "doi": "10.1109/tce.2025.3604254",
   "cited": 13,
@@ -11248,6 +11248,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1109/icdici66477.2025.11134988",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -11272,7 +11273,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icdici66477.2025.11134988",
   "venue": "International Conference on Data Intelligence and Cognitive Informatics (ICDICI)",
   "doi": "10.1109/icdici66477.2025.11134988",
   "cited": 5,
@@ -11289,6 +11289,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/compsystech65493.2025.11137220",
   "authors": [
    {
     "name": "Azamat Ibragimov",
@@ -11349,7 +11350,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/compsystech65493.2025.11137220",
   "venue": "International Conference on Computer Systems and Technologies (CompSysTech)",
   "doi": "10.1109/compsystech65493.2025.11137220",
   "pdf": "https://arxiv.org/pdf/2506.17946",
@@ -11366,6 +11366,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/s10032-025-00554-6",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -11426,7 +11427,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s10032-025-00554-6",
   "khmer": true,
   "venue": "International Journal on Document Analysis and Recognition (IJDAR)",
   "doi": "10.1007/s10032-025-00554-6",
@@ -11443,6 +11443,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-04630-7_20",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -11546,7 +11547,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-04630-7_20",
   "tasks": [
    "Scene text"
   ],
@@ -11566,6 +11566,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1016/j.mtcomm.2025.113862",
   "authors": [
    {
     "name": "Meenert Phornphanit",
@@ -11622,7 +11623,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.mtcomm.2025.113862",
   "venue": "Materials Today Communications",
   "doi": "10.1016/j.mtcomm.2025.113862",
   "cited": 1,
@@ -11638,6 +11638,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/tnnls.2026.3721153",
   "authors": [
    {
     "name": "Hiroshi Horii",
@@ -11679,7 +11680,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/tnnls.2026.3721153",
   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
   "doi": "10.1109/tnnls.2026.3721153",
   "pdf": "https://arxiv.org/pdf/2508.12834",
@@ -11696,6 +11696,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-09371-4_21",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -11794,7 +11795,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-09371-4_21",
   "tasks": [
    "Scene text"
   ],
@@ -11815,6 +11815,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/sym17101700",
   "authors": [
    {
     "name": "Sreyleak Sam",
@@ -11904,7 +11905,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/sym17101700",
   "venue": "Symmetry",
   "doi": "10.3390/sym17101700",
   "pdf": "https://www.mdpi.com/2073-8994/17/10/1700/pdf?version=1760088935",
@@ -11921,6 +11921,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-981-95-9575-4_12",
   "authors": [
    {
     "name": "Zhuo Li",
@@ -12006,7 +12007,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-95-9575-4_12",
   "venue": "Lecture Notes in Computer Science",
   "doi": "10.1007/978-981-95-9575-4_12",
   "pdf": "https://arxiv.org/pdf/2507.03341",
@@ -12023,6 +12023,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1038/s41598-025-23398-w",
   "authors": [
    {
     "name": "Khalid Mahmood",
@@ -12104,7 +12105,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1038/s41598-025-23398-w",
   "venue": "Scientific Reports",
   "doi": "10.1038/s41598-025-23398-w",
   "pdf": "https://www.nature.com/articles/s41598-025-23398-w.pdf",
@@ -12121,6 +12121,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/app15158419",
   "authors": [
    {
     "name": "Barbara Szymanik",
@@ -12210,7 +12211,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/app15158419",
   "venue": "Applied Sciences",
   "doi": "10.3390/app15158419",
   "cited": 5,
@@ -12227,6 +12227,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1038/s41598-025-97301-y",
   "authors": [
    {
     "name": "D. Banumathy",
@@ -12271,7 +12272,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1038/s41598-025-97301-y",
   "venue": "Scientific Reports",
   "doi": "10.1038/s41598-025-97301-y",
   "pdf": "https://www.nature.com/articles/s41598-025-97301-y.pdf",
@@ -12288,6 +12288,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.52403/ijrr.20251039",
   "authors": [
    {
     "name": "Frederik Günther",
@@ -12316,7 +12317,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.52403/ijrr.20251039",
   "venue": "International Journal of Research and Review",
   "doi": "10.52403/ijrr.20251039",
   "pdf": "https://doi.org/10.52403/ijrr.20251039",
@@ -12333,6 +12333,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-03072-6_6",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -12379,7 +12380,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-03072-6_6",
   "venue": "Lecture Notes in Networks and Systems",
   "doi": "10.1007/978-3-032-03072-6_6",
   "lang": "en"
@@ -12395,6 +12395,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.1201/9781003654483-32",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -12407,7 +12408,6 @@
     "openalex": "A5040444558"
    }
   ],
-  "url": "https://doi.org/10.1201/9781003654483-32",
   "venue": "CRC Press eBooks",
   "doi": "10.1201/9781003654483-32",
   "cited": 4,
@@ -12424,6 +12424,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1201/9781003654483-100",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -12440,7 +12441,6 @@
     "openalex": "A5120266385"
    }
   ],
-  "url": "https://doi.org/10.1201/9781003654483-100",
   "venue": "CRC Press eBooks",
   "doi": "10.1201/9781003654483-100",
   "lang": "en"
@@ -12455,6 +12455,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1201/9781003654483-90",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -12475,7 +12476,6 @@
     "openalex": "A5035421684"
    }
   ],
-  "url": "https://doi.org/10.1201/9781003654483-90",
   "venue": "CRC Press eBooks",
   "doi": "10.1201/9781003654483-90",
   "cited": 1,
@@ -12493,6 +12493,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1201/9781003731689-64",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -12519,7 +12520,6 @@
     "openalex": "A5051230581"
    }
   ],
-  "url": "https://doi.org/10.1201/9781003731689-64",
   "venue": "CRC Press eBooks",
   "doi": "10.1201/9781003731689-64",
   "cited": 1,
@@ -12535,6 +12535,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/mercon67903.2025.11217052",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -12581,7 +12582,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/mercon67903.2025.11217052",
   "venue": "Moratuwa Engineering Research Conference (MERCon)",
   "doi": "10.1109/mercon67903.2025.11217052",
   "lang": "en"
@@ -12596,6 +12596,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2511.09313",
   "authors": [
    {
     "name": "Marry Kong",
@@ -12628,7 +12629,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2511.09313",
   "khmer": true,
   "venue": "arXiv",
   "doi": "10.48550/arxiv.2511.09313",
@@ -12646,6 +12646,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2511.09812",
   "authors": [
    {
     "name": "Marry Kong",
@@ -12678,7 +12679,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2511.09812",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -12700,6 +12700,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1049/cmu2.70113",
   "authors": [
    {
     "name": "Jarallah Alqahtani",
@@ -12743,7 +12744,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1049/cmu2.70113",
   "venue": "IET Communications",
   "doi": "10.1049/cmu2.70113",
   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/cmu2.70113",
@@ -12760,6 +12760,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2506.23963",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -12840,7 +12841,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2506.23963",
   "tasks": [
    "Text recognition (OCR)"
   ],
@@ -12862,6 +12862,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.21203/rs.3.rs-7441997/v1",
   "authors": [
    {
     "name": "Mahira Ali",
@@ -12924,7 +12925,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.21203/rs.3.rs-7441997/v1",
   "venue": "Research Square",
   "doi": "10.21203/rs.3.rs-7441997/v1",
   "pdf": "https://www.researchsquare.com/article/rs-7441997/latest.pdf",
@@ -12942,6 +12942,7 @@
    "nlp",
    "ai"
   ],
+  "url": "https://doi.org/10.1061/9780784486115.053",
   "authors": [
    {
     "name": "Meta Soy",
@@ -12966,7 +12967,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1061/9780784486115.053",
   "venue": "ASCE International Conference on Computing in Civil Engineering (i3CE)",
   "doi": "10.1061/9780784486115.053",
   "cited": 3,
@@ -12983,6 +12983,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/icset65917.2025.11284231",
   "authors": [
    {
     "name": "Nazira Abdillaeva",
@@ -13007,7 +13008,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icset65917.2025.11284231",
   "venue": "IEEE International Conference on System Engineering and Technology (ICSET)",
   "doi": "10.1109/icset65917.2025.11284231",
   "cited": 2,
@@ -13023,6 +13023,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/democon65705.2025.11282820",
   "authors": [
    {
     "name": "Sandamini Neththikumara",
@@ -13047,7 +13048,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/democon65705.2025.11282820",
   "venue": "IEEE Digital Education and MOOCS Conference (DEMOcon)",
   "doi": "10.1109/democon65705.2025.11282820",
   "cited": 8,
@@ -13063,6 +13063,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://research.ijcaonline.org/ncfc/number1/ncfc1001.pdf",
   "authors": [
    {
     "name": "A. Poongodai",
@@ -13133,7 +13134,6 @@
     "openalex": "A5022909736"
    }
   ],
-  "url": "https://research.ijcaonline.org/ncfc/number1/ncfc1001.pdf",
   "cited": 7,
   "lang": "en"
  },
@@ -13147,6 +13147,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1145/3770501.3770511",
   "authors": [
    {
     "name": "D Karthikeyan",
@@ -13214,7 +13215,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1145/3770501.3770511",
   "venue": "International Conference on the Internet of Things (IoT)",
   "doi": "10.1145/3770501.3770511",
   "pdf": "https://dl.acm.org/doi/pdf/10.1145/3770501.3770511",
@@ -13232,6 +13232,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.63180/jsrm.thestap.2026.1.4",
   "authors": [
    {
     "name": "Sokroeurn Ang",
@@ -13278,7 +13279,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.63180/jsrm.thestap.2026.1.4",
   "venue": "STAP Journal of Security Risk Management",
   "doi": "10.63180/jsrm.thestap.2026.1.4",
   "pdf": "https://thestap.blob.core.windows.net/jsrm/articles/published/886608279229.pdf",
@@ -13295,6 +13295,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.51983/ijiss-2026.16.1.23",
   "authors": [
    {
     "name": "Abdallah M M Altrad",
@@ -13350,7 +13351,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.51983/ijiss-2026.16.1.23",
   "venue": "Indian Journal of Information Sources and Services",
   "doi": "10.51983/ijiss-2026.16.1.23",
   "pdf": "https://ojs.trp.org.in/index.php/ijiss/article/download/5457/7959",
@@ -13368,6 +13368,7 @@
    "nlp",
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-09371-4_14",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -13428,7 +13429,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-09371-4_14",
   "tasks": [
    "Machine translation"
   ],
@@ -13447,6 +13447,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-00972-2_7",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -13507,7 +13508,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-00972-2_7",
   "tasks": [
    "Machine translation"
   ],
@@ -13526,6 +13526,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-09371-4_9",
   "authors": [
    {
     "name": "Saly Keo",
@@ -13624,7 +13625,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-09371-4_9",
   "khmer": true,
   "venue": "Lecture Notes in Computer Science",
   "doi": "10.1007/978-3-032-09371-4_9",
@@ -13643,6 +13643,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-00972-2_55",
   "authors": [
    {
     "name": "Kimlong Ngin",
@@ -13661,7 +13662,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-00972-2_55",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -13681,6 +13681,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-00972-2_39",
   "authors": [
    {
     "name": "Makara Mao",
@@ -13716,7 +13717,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-00972-2_39",
   "venue": "Lecture Notes in Networks and Systems",
   "doi": "10.1007/978-3-032-00972-2_39",
   "lang": "en"
@@ -13731,6 +13731,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-06725-8_27",
   "authors": [
    {
     "name": "Burul Shambetova",
@@ -13777,7 +13778,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-06725-8_27",
   "venue": "Lecture Notes in Information Systems and Organisation",
   "doi": "10.1007/978-3-032-06725-8_27",
   "lang": "en"
@@ -13793,6 +13793,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2024.v12.i1.02",
   "authors": [
    {
     "name": "Chanchen Pork",
@@ -13818,7 +13819,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2024.v12.i1.02",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -13840,6 +13840,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2024.v12.i1.01",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -13873,7 +13874,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2024.v12.i1.01",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -13894,6 +13894,7 @@
    "nlp",
    "ai"
   ],
+  "url": "https://hal.science/hal-05429502v1",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -13955,7 +13956,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05429502v1",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -13974,6 +13974,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3373-6598-5.ch016",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -13995,7 +13996,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3373-6598-5.ch016",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3373-6598-5.ch016",
   "cited": 8,
@@ -14011,6 +14011,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/s26020530",
   "authors": [
    {
     "name": "Emmanuella Ogun",
@@ -14045,7 +14046,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/s26020530",
   "venue": "Sensors",
   "doi": "10.3390/s26020530",
   "pdf": "https://www.mdpi.com/1424-8220/26/2/530/pdf?version=1768310026",
@@ -14062,6 +14062,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.18356/26178419-32-2-10",
   "authors": [
    {
     "name": "United Nations Economic And Social Commission For Asia And The Pacific",
@@ -14083,7 +14084,6 @@
     "openalex": "A5103112184"
    }
   ],
-  "url": "https://doi.org/10.18356/26178419-32-2-10",
   "venue": "Asia-Pacific sustainable development journal",
   "doi": "10.18356/26178419-32-2-10",
   "cited": 4,
@@ -14099,6 +14099,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.63180/jjic.thestap.2026.1.3",
   "authors": [
    {
     "name": "Sopheaktra Huy",
@@ -14143,7 +14144,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.63180/jjic.thestap.2026.1.3",
   "venue": "Jordanian Journal of Informatics and Computing",
   "doi": "10.63180/jjic.thestap.2026.1.3",
   "pdf": "https://thestap.blob.core.windows.net/jjic/articles/published/44844043578.pdf",
@@ -14160,6 +14160,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.52403/ijrr.20260119",
   "authors": [
    {
     "name": "Peter Schlecht",
@@ -14195,7 +14196,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.52403/ijrr.20260119",
   "venue": "International Journal of Research and Review",
   "doi": "10.52403/ijrr.20260119",
   "pdf": "https://doi.org/10.52403/ijrr.20260119",
@@ -14214,6 +14214,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.1016/j.actpsy.2026.106268",
   "authors": [
    {
     "name": "Socheat In",
@@ -14237,7 +14238,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.actpsy.2026.106268",
   "venue": "Acta Psychologica",
   "doi": "10.1016/j.actpsy.2026.106268",
   "cited": 14,
@@ -14253,6 +14253,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/iceei68459.2025.11330515",
   "authors": [
    {
     "name": "Abdallah M M Altrad",
@@ -14313,7 +14314,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iceei68459.2025.11330515",
   "doi": "10.1109/iceei68459.2025.11330515",
   "lang": "en"
  },
@@ -14327,6 +14327,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/iceei68459.2025.11331053",
   "authors": [
    {
     "name": "Abdallah M M Altrad",
@@ -14396,7 +14397,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iceei68459.2025.11331053",
   "doi": "10.1109/iceei68459.2025.11331053",
   "cited": 3,
   "lang": "en"
@@ -14411,6 +14411,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1109/icit64950.2025.11049187",
   "authors": [
    {
     "name": "Abdallah M M Altrad",
@@ -14424,7 +14425,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icit64950.2025.11049187",
   "venue": "International Conference on Information Technology (ICIT), Al-Zaytoonah University of Jordan",
   "doi": "10.1109/icit64950.2025.11049187",
   "cited": 2,
@@ -14440,6 +14440,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.36227/techrxiv.176964110.02978086/v1",
   "authors": [
    {
     "name": "Sea Vinchhay",
@@ -14450,7 +14451,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.36227/techrxiv.176964110.02978086/v1",
   "venue": "TechRxiv",
   "doi": "10.36227/techrxiv.176964110.02978086/v1",
   "pdf": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176964110.02978086/v1",
@@ -14466,6 +14466,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-15809-3_34",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -14516,7 +14517,6 @@
     "openalex": "A5148445814"
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-15809-3_34",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-3-032-15809-3_34",
   "lang": "en"
@@ -14531,6 +14531,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/futuretransp6010039",
   "authors": [
    {
     "name": "Savalee Uttra",
@@ -14599,7 +14600,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/futuretransp6010039",
   "venue": "Future Transportation",
   "doi": "10.3390/futuretransp6010039",
   "pdf": "https://www.mdpi.com/2673-7590/6/1/39/pdf?version=1770793463",
@@ -14616,6 +14616,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.7717/peerj-cs.3525",
   "authors": [
    {
     "name": "Sokheang Chan",
@@ -14662,7 +14663,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.7717/peerj-cs.3525",
   "venue": "PeerJ Computer Science",
   "doi": "10.7717/peerj-cs.3525",
   "cited": 1,
@@ -14678,6 +14678,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-05366668v1",
   "authors": [
    {
     "name": "Cheaminh Chiep",
@@ -14711,7 +14712,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05366668v1",
   "tasks": [
    "Tagging, parsing and entities"
   ],
@@ -14730,6 +14730,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.21467/proceedings.8.1.2",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -14795,7 +14796,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.21467/proceedings.8.1.2",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -14815,6 +14815,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1109/bigdia68682.2025.11383419",
   "authors": [
    {
     "name": "Prohim Tam",
@@ -14874,7 +14875,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/bigdia68682.2025.11383419",
   "venue": "International Conference on Big Data and Information Analytics (BigDIA)",
   "doi": "10.1109/bigdia68682.2025.11383419",
   "lang": "en"
@@ -14890,6 +14890,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2026.3666649",
   "authors": [
    {
     "name": "Kimlong Ngin",
@@ -14941,7 +14942,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2026.3666649",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -14962,6 +14962,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/icrai68431.2025.11396728",
   "authors": [
    {
     "name": "Kimlong Ngin",
@@ -15006,7 +15007,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icrai68431.2025.11396728",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -15024,6 +15024,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/ccwc67433.2026.11393724",
   "authors": [
    {
     "name": "Nethshan M. Narasinghe",
@@ -15111,7 +15112,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/ccwc67433.2026.11393724",
   "venue": "IEEE Annual Computing and Communication Workshop and Conference (CCWC)",
   "doi": "10.1109/ccwc67433.2026.11393724",
   "lang": "en"
@@ -15126,6 +15126,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-36023-6_40",
   "authors": [
    {
     "name": "Marry Kong",
@@ -15186,7 +15187,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-36023-6_40",
   "tasks": [
    "Text recognition (OCR)"
   ],
@@ -15207,6 +15207,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3373-4908-4.ch012",
   "authors": [
    {
     "name": "Enrio Moch",
@@ -15231,7 +15232,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3373-4908-4.ch012",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3373-4908-4.ch012",
   "lang": "en"
@@ -15246,6 +15246,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.trip.2026.101935",
   "authors": [
    {
     "name": "Panuwat Wisutwattanasak",
@@ -15313,7 +15314,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.trip.2026.101935",
   "venue": "Transportation Research Interdisciplinary Perspectives",
   "doi": "10.1016/j.trip.2026.101935",
   "pdf": "https://www.sciencedirect.com/science/article/pii/S2590198226001004/pdf",
@@ -15331,6 +15331,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.61945/cjbar.2025.7.3.02",
   "authors": [
    {
     "name": "Darayut Nhem",
@@ -15348,7 +15349,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.61945/cjbar.2025.7.3.02",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -15369,6 +15369,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.61945/cjbar.2025.7.3.01",
   "authors": [
    {
     "name": "Bunchhun Chhim",
@@ -15393,7 +15394,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.61945/cjbar.2025.7.3.01",
   "tasks": [
    "Text recognition (OCR)"
   ],
@@ -15413,6 +15413,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/3ict68299.2025.11442105",
   "authors": [
    {
     "name": "Norith Chealy",
@@ -15460,7 +15461,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/3ict68299.2025.11442105",
   "venue": "International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)",
   "doi": "10.1109/3ict68299.2025.11442105",
   "cited": 1,
@@ -15476,6 +15476,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/s12596-026-03128-9",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -15522,7 +15523,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/s12596-026-03128-9",
   "venue": "Journal of Optics",
   "doi": "10.1007/s12596-026-03128-9",
   "lang": "en"
@@ -15537,6 +15537,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/iatmsi68868.2026.11465409",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -15571,7 +15572,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iatmsi68868.2026.11465409",
   "venue": "IEEE International Conference on Interdisciplinary Approaches in Technology and Management for Social Innovation (IATMSI)",
   "doi": "10.1109/iatmsi68868.2026.11465409",
   "lang": "en"
@@ -15586,6 +15586,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-22062-2_15",
   "authors": [
    {
     "name": "H. K. I. S. Lakmal",
@@ -15648,7 +15649,6 @@
     "openalex": "A5148445814"
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-22062-2_15",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-3-032-22062-2_15",
   "lang": "en"
@@ -15663,6 +15663,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.66705/zakg0c54",
   "authors": [
    {
     "name": "Enrico Moch",
@@ -15676,7 +15677,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.66705/zakg0c54",
   "venue": "Journal of Entrepreneurship and Global Business Strategy",
   "doi": "10.66705/zakg0c54",
   "pdf": "https://jeagbs.com/index.php/jeagbs/article/download/1/2",
@@ -15692,6 +15692,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/automation7020065",
   "authors": [
    {
     "name": "Satyabrata Aich",
@@ -15806,7 +15807,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/automation7020065",
   "venue": "Automation",
   "doi": "10.3390/automation7020065",
   "pdf": "https://www.mdpi.com/2673-4052/7/2/65/pdf?version=1776679635",
@@ -15824,6 +15824,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.1109/icecco67619.2026.11488789",
   "authors": [
    {
     "name": "Mohammad Imtiyaz Gulbarga",
@@ -15856,7 +15857,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icecco67619.2026.11488789",
   "venue": "International Conference on Electronics, Computer and Computation",
   "doi": "10.1109/icecco67619.2026.11488789",
   "lang": "en"
@@ -15872,6 +15872,7 @@
    "nlp",
    "speech"
   ],
+  "url": "https://doi.org/10.1109/icecco67619.2026.11488758",
   "authors": [
    {
     "name": "Radmir Gumerov",
@@ -15892,7 +15893,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icecco67619.2026.11488758",
   "venue": "International Conference on Electronics, Computer and Computation",
   "doi": "10.1109/icecco67619.2026.11488758",
   "cited": 1,
@@ -15909,6 +15909,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.19892996",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -15919,7 +15920,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.19892996",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.19892996",
   "pdf": "https://zenodo.org/records/19892997/files/PhD%20Research%20Paper_%20Soumya%20Ranjan%20Jena.docx.pdf",
@@ -15935,6 +15935,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.19893684",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -15945,7 +15946,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.19893684",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.19893684",
   "pdf": "https://zenodo.org/records/19893685/files/PhD_Thesis_AI_Energy_Efficient_Edge_Cloud.docx.pdf",
@@ -15961,6 +15961,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3373-7852-7.ch009",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -16012,7 +16013,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3373-7852-7.ch009",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3373-7852-7.ch009",
   "cited": 2,
@@ -16028,6 +16028,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/iciprob69625.2026.11497926",
   "authors": [
    {
     "name": "Mwp Maduranga",
@@ -16074,7 +16075,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iciprob69625.2026.11497926",
   "venue": "International Conference on Image Processing and Robotics (ICIPRoB)",
   "doi": "10.1109/iciprob69625.2026.11497926",
   "lang": "en"
@@ -16089,6 +16089,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/iciprob69625.2026.11497792",
   "authors": [
    {
     "name": "Rajib Guha Thakurta",
@@ -16150,7 +16151,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/iciprob69625.2026.11497792",
   "venue": "International Conference on Image Processing and Robotics (ICIPRoB)",
   "doi": "10.1109/iciprob69625.2026.11497792",
   "cited": 1,
@@ -16167,6 +16167,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.20109456",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -16177,7 +16178,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.20109456",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.20109456",
   "pdf": "https://zenodo.org/records/20109457/files/Soumya%20Ranjan%20Jena%203rd.pdf",
@@ -16193,6 +16193,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-0467-8.ch011",
   "authors": [
    {
     "name": "Peter Schlecht",
@@ -16217,7 +16218,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-0467-8.ch011",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-2600-0467-8.ch011",
   "lang": "en"
@@ -16232,6 +16232,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-0467-8.ch013",
   "authors": [
    {
     "name": "Sovannaroth Chheang",
@@ -16302,7 +16303,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-0467-8.ch013",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-2600-0467-8.ch013",
   "lang": "en"
@@ -16317,6 +16317,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1109/cpeee69412.2026.11521619",
   "authors": [
    {
     "name": "Nop Phorn Nara",
@@ -16341,7 +16342,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/cpeee69412.2026.11521619",
   "doi": "10.1109/cpeee69412.2026.11521619",
   "cited": 1,
   "lang": "en"
@@ -16356,6 +16356,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.20365288",
   "authors": [
    {
     "name": "Dileep Kumar M.",
@@ -16371,7 +16372,6 @@
     "openalex": "A5076184581"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.20365288",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.20365288",
   "lang": "en"
@@ -16386,6 +16386,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.20364567",
   "authors": [
    {
     "name": "Soumya Ranjan Jena",
@@ -16402,7 +16403,6 @@
     "openalex": "A5040444558"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.20364567",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.20364567",
   "pdf": "https://zenodo.org/records/20364568/files/Patent-1.pdf",
@@ -16418,6 +16418,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3373-7467-3.ch003",
   "authors": [
    {
     "name": "Enrio Moch",
@@ -16442,7 +16443,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3373-7467-3.ch003",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3373-7467-3.ch003",
   "lang": "en"
@@ -16457,6 +16457,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1108/ijqrm-02-2025-0082",
   "authors": [
    {
     "name": "Subhodeep Mukherjee",
@@ -16500,7 +16501,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1108/ijqrm-02-2025-0082",
   "venue": "International Journal of Quality & Reliability Management",
   "doi": "10.1108/ijqrm-02-2025-0082",
   "cited": 5,
@@ -16517,6 +16517,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.20944/preprints202606.0106.v1",
   "authors": [
    {
     "name": "Suntei Leang",
@@ -16534,7 +16535,6 @@
     "openalex": "A5053963524"
    }
   ],
-  "url": "https://doi.org/10.20944/preprints202606.0106.v1",
   "venue": "Preprints.org",
   "doi": "10.20944/preprints202606.0106.v1",
   "lang": "en"
@@ -16549,6 +16549,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.63381/jeilt.v2i1.86",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -16567,7 +16568,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.63381/jeilt.v2i1.86",
   "venue": "Journal of Education Innovation and Language Teaching (JEILT)",
   "doi": "10.63381/jeilt.v2i1.86",
   "pdf": "https://jeilt.org/index.php/jeilt/article/download/86/54",
@@ -16586,6 +16586,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.1109/icciaa68481.2026.11544038",
   "authors": [
    {
     "name": "Sokroeurn Ang",
@@ -16663,7 +16664,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/icciaa68481.2026.11544038",
   "venue": "International Conference on Computational Intelligence Approaches and Applications (ICCIAA)",
   "doi": "10.1109/icciaa68481.2026.11544038",
   "cited": 1,
@@ -16679,6 +16679,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1016/j.array.2026.101135",
   "authors": [
    {
     "name": "Sokheang Chan",
@@ -16745,7 +16746,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.array.2026.101135",
   "venue": "Array",
   "doi": "10.1016/j.array.2026.101135",
   "pdf": "https://www.sciencedirect.com/science/article/pii/S2590005626004583/pdf",
@@ -16762,6 +16762,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1109/defi67526.2025.11551611",
   "authors": [
    {
     "name": "Natt Korat",
@@ -16810,7 +16811,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/defi67526.2025.11551611",
   "tasks": [
    "Language models"
   ],
@@ -16829,6 +16829,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3373-9883-9",
   "authors": [
    {
     "name": "Jan Vrba",
@@ -16846,7 +16847,6 @@
     "openalex": "A5100036796"
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3373-9883-9",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3373-9883-9",
   "cited": 2,
@@ -16862,6 +16862,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.60026/ijpamed.v11i1.260",
   "authors": [
    {
     "name": "Enrico Moch",
@@ -16875,7 +16876,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.60026/ijpamed.v11i1.260",
   "venue": "International Journal of Public Administration, Management and Economic Development",
   "doi": "10.60026/ijpamed.v11i1.260",
   "pdf": "https://www.ijpamed.eu/index.php/journal/article/download/260/208",
@@ -16891,6 +16891,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.56977/jicce.2026.24.2.165",
   "authors": [
    {
     "name": "Chea Senghuy",
@@ -16959,7 +16960,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.56977/jicce.2026.24.2.165",
   "venue": "Journal of information and communication convergence engineering",
   "doi": "10.56977/jicce.2026.24.2.165",
   "pdf": "https://www.jicce.org/journal/download_pdf.php?doi=10.56977/jicce.2026.24.2.165",
@@ -16975,6 +16975,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.osn.2026.100876",
   "authors": [
    {
     "name": "Vindula L. Jayaweera",
@@ -17021,7 +17022,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.osn.2026.100876",
   "venue": "Optical Switching and Networking",
   "doi": "10.1016/j.osn.2026.100876",
   "lang": "en"
@@ -17036,6 +17036,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.32674/fq333m72",
   "authors": [
    {
     "name": "Borey Be",
@@ -17065,7 +17066,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.32674/fq333m72",
   "venue": "Interdisciplinary Journal of Innovation in Nepalese Academia",
   "doi": "10.32674/fq333m72",
   "pdf": "https://www.ojed.org/jina/article/download/9244/4106",
@@ -17082,6 +17082,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1038/s41598-026-68118-0",
   "authors": [
    {
     "name": "Keonvin Park",
@@ -17127,7 +17128,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1038/s41598-026-68118-0",
   "venue": "Scientific Reports",
   "doi": "10.1038/s41598-026-68118-0",
   "pdf": "https://www.nature.com/articles/s41598-026-68118-0_reference.pdf",
@@ -17145,6 +17145,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.1109/fet68771.2026.11601664",
   "authors": [
    {
     "name": "Norith Chealy",
@@ -17196,7 +17197,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/fet68771.2026.11601664",
   "venue": "International Conference on Frontiers of Engineering and Emerging Technologies (FET)",
   "doi": "10.1109/fet68771.2026.11601664",
   "lang": "en"
@@ -17211,6 +17211,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1109/aicconf69182.2026.11600696",
   "authors": [
    {
     "name": "Kaneeka Vidanage",
@@ -17269,7 +17270,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/aicconf69182.2026.11600696",
   "venue": "Cognitive Models and Artificial Intelligence Conference (AICCONF)",
   "doi": "10.1109/aicconf69182.2026.11600696",
   "lang": "en"
@@ -17284,6 +17284,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1038/s41598-026-62147-5",
   "authors": [
    {
     "name": "L. Mohana Sundari",
@@ -17328,7 +17329,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1038/s41598-026-62147-5",
   "venue": "Scientific Reports",
   "doi": "10.1038/s41598-026-62147-5",
   "pdf": "https://www.nature.com/articles/s41598-026-62147-5_reference.pdf",
@@ -17345,6 +17345,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.64701/ijrc/345/9116",
   "authors": [
    {
     "name": "Chanaka Lasantha",
@@ -17375,7 +17376,6 @@
     "openalex": "A5143531023"
    }
   ],
-  "url": "https://doi.org/10.64701/ijrc/345/9116",
   "venue": "International Journal of Research in Computing",
   "doi": "10.64701/ijrc/345/9116",
   "cited": 2,
@@ -17391,6 +17391,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.3390/electronics15153244",
   "authors": [
    {
     "name": "Makara Mao",
@@ -17412,7 +17413,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/electronics15153244",
   "venue": "Electronics",
   "doi": "10.3390/electronics15153244",
   "pdf": "https://www.mdpi.com/2079-9292/15/15/3244/pdf?version=1784796501",
@@ -17429,6 +17429,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.54389/ykyh2312",
   "authors": [
    {
     "name": "R.w Kalupahana",
@@ -17452,7 +17453,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.54389/ykyh2312",
   "venue": "Proceedings of the sliit international conference on engineering and technology",
   "doi": "10.54389/ykyh2312",
   "pdf": "https://rda.sliit.lk/bitstreams/be10f47f-11a1-4f30-b4a6-1e12833361c7/download",
@@ -17468,6 +17468,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1016/j.icte.2026.07.018",
   "authors": [
    {
     "name": "Sokheang Chan",
@@ -17514,7 +17515,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.icte.2026.07.018",
   "venue": "ICT Express",
   "doi": "10.1016/j.icte.2026.07.018",
   "pdf": "https://www.sciencedirect.com/science/article/pii/S2405959526001335/pdf",
@@ -17531,6 +17531,7 @@
    "nlp",
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.iot.2026.102047",
   "authors": [
    {
     "name": "Ruzat Ullah",
@@ -17629,7 +17630,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.iot.2026.102047",
   "venue": "Internet of Things",
   "doi": "10.1016/j.iot.2026.102047",
   "cited": 3,
@@ -17645,6 +17645,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1109/wacvw68408.2026.00082",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -17723,7 +17724,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/wacvw68408.2026.00082",
   "tasks": [
    "Scene text"
   ],
@@ -17742,6 +17742,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1007/978-981-92-2732-7_8",
   "authors": [
    {
     "name": "Saed Adnan Mustafa",
@@ -17777,7 +17778,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-981-92-2732-7_8",
   "venue": "Springer eBooks",
   "doi": "10.1007/978-981-92-2732-7_8",
   "lang": "en"
@@ -17792,6 +17792,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947296",
   "authors": [
    {
     "name": "Thon Ly",
@@ -17806,7 +17807,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947296",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947296",
   "pdf": "https://zenodo.org/records/23955521/files/cakkavatti-alignment-charter.pdf",
@@ -17822,6 +17822,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947323",
   "authors": [
    {
     "name": "Thon Ly",
@@ -17836,7 +17837,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947323",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947323",
   "pdf": "https://zenodo.org/records/24026048/files/four-body-architecture.pdf",
@@ -17852,6 +17852,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947298",
   "authors": [
    {
     "name": "Thon Ly",
@@ -17866,7 +17867,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947298",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947298",
   "pdf": "https://zenodo.org/records/23931685/files/capacity-funded-human-disbursed-ai-alignment.pdf",
@@ -17882,6 +17882,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947310",
   "authors": [
    {
     "name": "Thon Ly",
@@ -17896,7 +17897,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947310",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947310",
   "lang": "en"
@@ -17911,6 +17911,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947279",
   "authors": [
    {
     "name": "Thon Ly",
@@ -17925,7 +17926,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947279",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947279",
   "pdf": "https://zenodo.org/records/24245371/files/b-poh-humanity-layer-ai-native-internet.pdf",
@@ -17942,6 +17942,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947424",
   "authors": [
    {
     "name": "Thon Ly",
@@ -17956,7 +17957,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947424",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947424",
   "lang": "en"
@@ -17971,6 +17971,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947281",
   "authors": [
    {
     "name": "Thon Ly",
@@ -17985,7 +17986,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947281",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947281",
   "lang": "en"
@@ -18000,6 +18000,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947318",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18014,7 +18015,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947318",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947318",
   "lang": "en"
@@ -18029,6 +18029,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947372",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18043,7 +18044,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947372",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947372",
   "lang": "en"
@@ -18058,6 +18058,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947422",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18072,7 +18073,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947422",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947422",
   "pdf": "https://zenodo.org/records/23933598/files/tipitaka-alignment-substrate.pdf",
@@ -18088,6 +18088,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947306",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18102,7 +18103,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947306",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947306",
   "pdf": "https://zenodo.org/records/23955532/files/constituting-an-artificial-person.pdf",
@@ -18118,6 +18118,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947395",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18132,7 +18133,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947395",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947395",
   "lang": "en"
@@ -18147,6 +18147,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947349",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18161,7 +18162,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947349",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947349",
   "pdf": "https://zenodo.org/records/24026049/files/manufactured-universal-giving.pdf",
@@ -18177,6 +18177,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947356",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18191,7 +18192,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947356",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947356",
   "lang": "en"
@@ -18206,6 +18206,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.21947364",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18220,7 +18221,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.21947364",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.21947364",
   "pdf": "https://zenodo.org/records/25586145/files/patthana-typed-causation-vocabulary.pdf",
@@ -18236,6 +18236,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.22060618",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18250,7 +18251,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.22060618",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.22060618",
   "pdf": "https://zenodo.org/records/23931692/files/what-a-vow-must-cost.pdf",
@@ -18266,6 +18266,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-36039-7_40",
   "authors": [
    {
     "name": "Marry Kong",
@@ -18326,7 +18327,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-36039-7_40",
   "khmer": true,
   "venue": "Lecture Notes in Computer Science",
   "doi": "10.1007/978-3-032-36039-7_40",
@@ -18344,6 +18344,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-28478-5_33",
   "authors": [
    {
     "name": "Waam Wanniarachchi",
@@ -18384,7 +18385,6 @@
     "openalex": "A5148445814"
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-28478-5_33",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-3-032-28478-5_33",
   "lang": "en"
@@ -18399,6 +18399,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1007/978-3-032-28478-5_34",
   "authors": [
    {
     "name": "W. M. S. R. B. Wijayarathne",
@@ -18439,7 +18440,6 @@
     "openalex": "A5148445814"
    }
   ],
-  "url": "https://doi.org/10.1007/978-3-032-28478-5_34",
   "venue": "Communications in Computer and Information Science",
   "doi": "10.1007/978-3-032-28478-5_34",
   "lang": "en"
@@ -18454,6 +18454,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.1155/ancp/9281281",
   "authors": [
    {
     "name": "J H Shazia Fathima",
@@ -18523,7 +18524,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1155/ancp/9281281",
   "venue": "Analytical Cellular Pathology",
   "doi": "10.1155/ancp/9281281",
   "pdf": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1155/ancp/9281281",
@@ -18539,6 +18539,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.22123174",
   "authors": [
    {
     "name": "Thon Ly",
@@ -18553,7 +18554,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.22123174",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.22123174",
   "pdf": "https://zenodo.org/records/23931689/files/the-referee-not-the-governor.pdf",
@@ -18569,6 +18569,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-1735-7.ch001",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -18598,7 +18599,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-1735-7.ch001",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-2600-1735-7.ch001",
   "lang": "en"
@@ -18613,6 +18613,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://doi.org/10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
   "authors": [
    {
     "name": "Sotheara Leang",
@@ -18626,7 +18627,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
   "venue": "theses.fr (ABES)",
   "doi": "10.70675/5ca0d7eaz5cd8z4d29z98d7zdf9169ada359",
   "pdf": "https://theses.hal.science/tel-05732862v1/file/LEANG_2025_archivage.pdf",
@@ -18643,6 +18643,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.32479/ijefi.24660",
   "authors": [
    {
     "name": "Mara Mong",
@@ -18661,7 +18662,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.32479/ijefi.24660",
   "venue": "International Journal of Economics and Financial Issues",
   "doi": "10.32479/ijefi.24660",
   "pdf": "https://econjournals.com/index.php/ijefi/article/download/24660/10385",
@@ -18678,6 +18678,7 @@
    "nlp",
    "vision"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2608.30213",
   "authors": [
    {
     "name": "Marry Kong",
@@ -18738,7 +18739,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2608.30213",
   "tasks": [
    "Text recognition (OCR)",
    "Word segmentation"
@@ -18760,6 +18760,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.24729/0002001315",
   "authors": [
    {
     "name": "Rina Buoy",
@@ -18773,7 +18774,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.24729/0002001315",
   "venue": "Institutional Repositories DataBase (IRDB)",
   "doi": "10.24729/0002001315",
   "cited": 1,
@@ -18789,6 +18789,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.01",
   "authors": [
    {
     "name": "Hourpheng Hort",
@@ -18818,7 +18819,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.01",
   "venue": "Techno-Science Research Journal",
   "doi": "10.64702/techno-srj.2026.v14.si.01",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/1-Comparison Analysis of Deep Learning and Tree-Based Homogeneous Ensemble Learning Predictive Models on the KHRUSD Daily Official Exchange Rate.pdf",
@@ -18834,6 +18834,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.08",
   "authors": [
    {
     "name": "Kimlong Ngin",
@@ -18889,7 +18890,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.08",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -18909,6 +18909,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.09",
   "authors": [
    {
     "name": "Tong Ly",
@@ -18942,7 +18943,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.09",
   "venue": "Techno-Science Research Journal",
   "doi": "10.64702/techno-srj.2026.v14.si.09",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/9-An Explainable Hybrid Machine Learning Framework for Student Profiling and Feature Attribution in Mathematics Achievement Analysis of Cambodian High Schools.pdf",
@@ -18959,6 +18959,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.07",
   "authors": [
    {
     "name": "Kimlong Ngin",
@@ -19019,7 +19020,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.07",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -19039,6 +19039,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.02",
   "authors": [
    {
     "name": "Phirum Leng",
@@ -19070,7 +19071,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.02",
   "venue": "Techno-Science Research Journal",
   "doi": "10.64702/techno-srj.2026.v14.si.02",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/2-Comparing Time Series, Machine Learning, and Deep Learning Models for Paddy Rice Price Forecasting in Battambang Province, Cambodia.pdf",
@@ -19086,6 +19086,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.05",
   "authors": [
    {
     "name": "Siuphing Seun",
@@ -19118,7 +19119,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.05",
   "venue": "Techno-Science Research Journal",
   "doi": "10.64702/techno-srj.2026.v14.si.05",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/5-Analysis on Machine Learning Models for Imbalanced Data Problem in.pdf",
@@ -19136,6 +19136,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.10",
   "authors": [
    {
     "name": "Chentra Pen",
@@ -19169,7 +19170,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.10",
   "venue": "Techno-Science Research Journal",
   "doi": "10.64702/techno-srj.2026.v14.si.10",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/10-A Recall-Oriented Learning Analytics Framework for Early Identification of At-Risk Students in Blended Learning Environments Toward Sustainable Education.pdf",
@@ -19185,6 +19185,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.3390/economies14090399",
   "authors": [
    {
     "name": "Tepwinuth Chhim",
@@ -19202,7 +19203,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.3390/economies14090399",
   "venue": "Economies",
   "doi": "10.3390/economies14090399",
   "cited": 3,
@@ -19218,6 +19218,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-1413-4.ch007",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -19242,7 +19243,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-1413-4.ch007",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-2600-1413-4.ch007",
   "lang": "en"
@@ -19257,6 +19257,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.22735470",
   "authors": [
    {
     "name": "Thon Ly",
@@ -19267,7 +19268,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.22735470",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.22735470",
   "pdf": "https://zenodo.org/records/23969087/files/two-singularities.pdf",
@@ -19283,6 +19283,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://orbi.uliege.be/handle/2268/349009",
   "authors": [
    {
     "name": "Phearun Ol",
@@ -19330,7 +19331,6 @@
     ]
    }
   ],
-  "url": "https://orbi.uliege.be/handle/2268/349009",
   "venue": "ORBi (University of Liège)",
   "pdf": "https://orbi.uliege.be/bitstream/2268/349009/1/_paper_Posters_Demos_157.pdf",
   "lang": "en"
@@ -19346,6 +19346,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.1109/access.2026.3734643",
   "authors": [
    {
     "name": "Vungsovanreach Kong",
@@ -19385,7 +19386,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/access.2026.3734643",
   "venue": "IEEE Access",
   "doi": "10.1109/access.2026.3734643",
   "pdf": "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11695143.pdf?arnumber=11695143",
@@ -19401,6 +19401,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.23020668",
   "authors": [
    {
     "name": "Thon Ly",
@@ -19415,7 +19416,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.23020668",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.23020668",
   "lang": "en"
@@ -19430,6 +19430,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.23084970",
   "authors": [
    {
     "name": "Thon Ly",
@@ -19444,7 +19445,6 @@
     "openalex": "A5147246094"
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.23084970",
   "heritage": true,
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.23084970",
@@ -19461,6 +19461,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.23084922",
   "authors": [
    {
     "name": "Thon Ly",
@@ -19471,7 +19472,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.23084922",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.23084922",
   "lang": "en"
@@ -19486,6 +19486,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.47836/jimc.1.1.09",
   "authors": [
    {
     "name": "Lymonyratanak Hiek",
@@ -19512,7 +19513,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.47836/jimc.1.1.09",
   "venue": "Journal of Intelligent Media Computing",
   "doi": "10.47836/jimc.1.1.09",
   "lang": "en"
@@ -19527,6 +19527,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.5703/1288284318701",
   "authors": [
    {
     "name": "Jiansong Zhang",
@@ -19583,7 +19584,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5703/1288284318701",
   "venue": "Purdue e-Pubs (Purdue University System)",
   "doi": "10.5703/1288284318701",
   "pdf": "https://docs.lib.purdue.edu/context/jtrp/article/3521/viewcontent/SPR_4927_Technical_Report.pdf",
@@ -19599,6 +19599,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.13140/rg.2.2.15668.00640",
   "authors": [
    {
     "name": "Vantha Chhoeum",
@@ -19614,7 +19615,6 @@
     "openalex": "A5158966399"
    }
   ],
-  "url": "https://doi.org/10.13140/rg.2.2.15668.00640",
   "doi": "10.13140/rg.2.2.15668.00640",
   "lang": "en"
  },
@@ -19628,6 +19628,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.rineng.2026.113700",
   "authors": [
    {
     "name": "Menghay Phoeuk",
@@ -19663,7 +19664,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.rineng.2026.113700",
   "venue": "Results in Engineering",
   "doi": "10.1016/j.rineng.2026.113700",
   "lang": "en"
@@ -19678,6 +19678,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1016/j.enconman.2026.122301",
   "authors": [
    {
     "name": "Ratnak Sok",
@@ -19706,7 +19707,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.enconman.2026.122301",
   "venue": "Energy Conversion and Management",
   "doi": "10.1016/j.enconman.2026.122301",
   "cited": 1,
@@ -19722,6 +19722,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.67126/ishe.2026.002",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -19783,7 +19784,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.67126/ishe.2026.002",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -19801,6 +19801,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.59324/ejmeb.2026.3(5).17",
   "authors": [
    {
     "name": "Sereyratana Leng",
@@ -19851,7 +19852,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.59324/ejmeb.2026.3(5).17",
   "venue": "European Journal of Management, Economics and Business",
   "doi": "10.59324/ejmeb.2026.3(5).17",
   "lang": "en"
@@ -19866,6 +19866,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.67126/i2026.001",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -19927,7 +19928,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.67126/i2026.001",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -19946,6 +19946,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.56394/aris2.v6i1.77",
   "authors": [
    {
     "name": "Waam Wanniarachchi",
@@ -19991,7 +19992,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.56394/aris2.v6i1.77",
   "venue": "ARIS2 - Advanced Research on Information Systems Security",
   "doi": "10.56394/aris2.v6i1.77",
   "pdf": "https://aris-journal.com/aris/index.php/journal/article/download/77/57",
@@ -20009,6 +20009,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-1227-7.ch008",
   "authors": [
    {
     "name": "Mangubek Urazmetov",
@@ -20073,7 +20074,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-1227-7.ch008",
   "venue": "IGI Global eBooks",
   "doi": "10.4018/979-8-2600-1227-7.ch008",
   "lang": "en"
@@ -20088,6 +20088,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3373-9469-5.ch006",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -20136,7 +20137,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3373-9469-5.ch006",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3373-9469-5.ch006",
   "lang": "en"
@@ -20151,6 +20151,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.83095/ceurws_04293_017",
   "authors": [
    {
     "name": "Phearun Ol",
@@ -20176,7 +20177,6 @@
     "openalex": "A5095039716"
    }
   ],
-  "url": "https://doi.org/10.83095/ceurws_04293_017",
   "venue": "CEUR Workshop Proceedings",
   "doi": "10.83095/ceurws_04293_017",
   "lang": "en"
@@ -20192,6 +20192,7 @@
    "nlp",
    "ml"
   ],
+  "url": "https://doi.org/10.67126/ishe2026.009",
   "authors": [
    {
     "name": "Bunheng Un",
@@ -20238,7 +20239,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.67126/ishe2026.009",
   "tasks": [
    "Summarisation"
   ],
@@ -20257,6 +20257,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.67126/ishe2026.007",
   "authors": [
    {
     "name": "Haksrun Lao",
@@ -20271,7 +20272,6 @@
     "openalex": "A5160667155"
    }
   ],
-  "url": "https://doi.org/10.67126/ishe2026.007",
   "doi": "10.67126/ishe2026.007",
   "pdf": "https://ojs.paragoniu.edu.kh/index.php/ishe/article/download/17/14",
   "lang": "en"
@@ -20286,6 +20286,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.32479/ijefi.24858",
   "authors": [
    {
     "name": "Tepwinuth Chhim",
@@ -20303,7 +20304,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.32479/ijefi.24858",
   "venue": "International Journal of Economics and Financial Issues",
   "doi": "10.32479/ijefi.24858",
   "pdf": "https://econjournals.com/index.php/ijefi/article/download/24858/10530",
@@ -20319,6 +20319,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5281/zenodo.24087934",
   "authors": [
    {
     "name": "Yong Ann Voeurn",
@@ -20353,7 +20354,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5281/zenodo.24087934",
   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
   "doi": "10.5281/zenodo.24087934",
   "lang": "en"
@@ -20368,6 +20368,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.32604/cmc.2026.092467",
   "authors": [
    {
     "name": "Keovichear Ouk",
@@ -20424,7 +20425,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.32604/cmc.2026.092467",
   "venue": "Computers, Materials & Continua",
   "doi": "10.32604/cmc.2026.092467",
   "pdf": "https://www.techscience.com/cmc/online/detail/28980/TSP_CMC_92467.pdf",
@@ -20440,6 +20440,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://rosap.ntl.bts.gov/view/dot/94145",
   "authors": [
    {
     "name": "Jiansong Zhang",
@@ -20494,7 +20495,6 @@
     ]
    }
   ],
-  "url": "https://rosap.ntl.bts.gov/view/dot/94145",
   "venue": "ROSA P",
   "pdf": "https://rosap.ntl.bts.gov/view/dot/94145/dot_94145_DS1.pdf",
   "lang": "en"
@@ -20509,6 +20509,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://doi.org/10.1038/s41598-026-80525-x",
   "authors": [
    {
     "name": "Chanaka Lasantha",
@@ -20555,7 +20556,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1038/s41598-026-80525-x",
   "venue": "Scientific Reports",
   "doi": "10.1038/s41598-026-80525-x",
   "pdf": "https://www.nature.com/articles/s41598-026-80525-x_reference.pdf",
@@ -20571,6 +20571,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.5772/acrt.20250243",
   "authors": [
    {
     "name": "Hajra Sultana",
@@ -20626,7 +20627,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.5772/acrt.20250243",
   "venue": "AI Computer Science and Robotics Technology",
   "doi": "10.5772/acrt.20250243",
   "pdf": "https://cdnintech.com/articles/1179/1795471761-1623068859/acrt20250243-r12026-11-23%2022%3A35%3A05.pdf",
@@ -20642,6 +20642,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.21203/rs.3.rs-11737743/v1",
   "authors": [
    {
     "name": "Marry Kong",
@@ -20704,7 +20705,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.21203/rs.3.rs-11737743/v1",
   "tasks": [
    "Text recognition (OCR)",
    "Handwriting and manuscripts"
@@ -20725,6 +20725,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-1940-5.ch003",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -20746,7 +20747,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-1940-5.ch003",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-2600-1940-5.ch003",
   "lang": "en"
@@ -20761,6 +20761,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-1940-5.ch008",
   "authors": [
    {
     "name": "Sovanna Huot",
@@ -20785,7 +20786,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-1940-5.ch008",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-2600-1940-5.ch008",
   "lang": "en"
@@ -20800,6 +20800,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-3373-8342-2.ch006",
   "authors": [
    {
     "name": "Sovannaroth Chheang",
@@ -20859,7 +20860,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-3373-8342-2.ch006",
   "khmer": true,
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-3373-8342-2.ch006",
@@ -20875,6 +20875,7 @@
   "areas": [
    "ai"
   ],
+  "url": "https://doi.org/10.4018/979-8-2600-1781-4.ch011",
   "authors": [
    {
     "name": "Sereyrath Em",
@@ -20925,7 +20926,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.4018/979-8-2600-1781-4.ch011",
   "venue": "Advances in computational intelligence and robotics book series",
   "doi": "10.4018/979-8-2600-1781-4.ch011",
   "lang": "en"
@@ -20940,6 +20940,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.36498/kbigdt.2025.10.2.319",
   "authors": [
    {
     "name": "Vungsovanreach Kong",
@@ -20973,7 +20974,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.36498/kbigdt.2025.10.2.319",
   "venue": "The Korea Journal of BigData",
   "doi": "10.36498/kbigdt.2025.10.2.319",
   "lang": "en"
@@ -20989,6 +20989,7 @@
    "nlp",
    "ml"
   ],
+  "url": "https://doi.org/10.48550/arxiv.2612.14865",
   "authors": [
    {
     "name": "Sothea Has",
@@ -21022,7 +21023,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.48550/arxiv.2612.14865",
   "venue": "arXiv",
   "doi": "10.48550/arxiv.2612.14865",
   "arxiv": "2612.14865",
@@ -21039,6 +21039,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://doi.org/10.1016/j.imavis.2026.106321",
   "authors": [
    {
     "name": "Rotanakkosal Chhun",
@@ -21100,7 +21101,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1016/j.imavis.2026.106321",
   "venue": "Image and Vision Computing",
   "doi": "10.1016/j.imavis.2026.106321",
   "lang": "en"
@@ -21116,6 +21116,7 @@
    "nlp",
    "ai"
   ],
+  "url": "https://doi.org/10.70675/8fd4944cz8915z42cdza2dez190fd93da569",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -21123,7 +21124,6 @@
     "openalex": "A5005673302"
    }
   ],
-  "url": "https://doi.org/10.70675/8fd4944cz8915z42cdza2dez190fd93da569",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -21142,6 +21142,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://doi.org/10.1109/cais71779.2026.11832707",
   "authors": [
    {
     "name": "Pov Sorn",
@@ -21174,7 +21175,6 @@
     ]
    }
   ],
-  "url": "https://doi.org/10.1109/cais71779.2026.11832707",
   "khmer": true,
   "doi": "10.1109/cais71779.2026.11832707",
   "lang": "en"

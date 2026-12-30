@@ -231,7 +231,7 @@ def assign_slugs(people: list[dict], history: dict[str, str]) -> None:
     for person in people:
         tags = [f"orcid:{person['orcid']}"] if person["orcid"] else []
         tags.append(f"name:{name_key(person['name'])}")
-        name = next((history[t] for t in tags if t in history and history[t] not in taken), "")
+        name = next((history[t] for t in tags if t in history and history[t] not in taken and history[t] != "item"), "")
         if not name:
             base = slug(person["name"])
             name, n = base, 2
@@ -241,4 +241,4 @@ def assign_slugs(people: list[dict], history: dict[str, str]) -> None:
         taken.add(name)
         person["id"] = name
         for tag in tags:
-            history.setdefault(tag, name)
+            history[tag] = name

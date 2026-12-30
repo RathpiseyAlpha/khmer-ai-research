@@ -9,6 +9,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://hal.science/hal-00959172v1",
   "authors": [
    {
     "name": "Sereysethy Touch"
@@ -23,7 +24,6 @@
     "name": "Christian Boitet"
    }
   ],
-  "url": "https://hal.science/hal-00959172v1",
   "tasks": [
    "Speech recognition"
   ],
@@ -41,6 +41,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-00959194v1",
   "authors": [
    {
     "name": "Mathieu Mangeot"
@@ -49,7 +50,6 @@
     "name": "Sereysethy Touch"
    }
   ],
-  "url": "https://hal.science/hal-00959194v1",
   "venue": "Second International Workshop on Spoken Languages Technologies for Under-Resourced Languages",
   "pdf": "https://hal.science/hal-00959194/document",
   "lang": "en"
@@ -64,6 +64,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-00959229v2",
   "authors": [
    {
     "name": "Mathieu Mangeot"
@@ -72,7 +73,6 @@
     "name": "Chantal Enguehard"
    }
   ],
-  "url": "https://hal.science/hal-00959229v2",
   "doi": "10.1075/lis.30.08man",
   "pdf": "https://hal.science/hal-00959229/document",
   "lang": "fr"
@@ -87,12 +87,12 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-00983696v1",
   "authors": [
    {
     "name": "Brigitte Bigi"
    }
   ],
-  "url": "https://hal.science/hal-00983696v1",
   "pdf": "https://hal.science/hal-00983696/document",
   "lang": "en"
  },
@@ -106,12 +106,12 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-00994800v1",
   "authors": [
    {
     "name": "Mathieu Mangeot"
    }
   ],
-  "url": "https://hal.science/hal-00994800v1",
   "khmer": true,
   "venue": "Languages Resources and Evaluation Conference",
   "arxiv": "1405.5674",
@@ -128,6 +128,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-01389856v1",
   "authors": [
    {
     "name": "Jean-Christophe Burie"
@@ -157,7 +158,6 @@
     "name": "Dona Valy"
    }
   ],
-  "url": "https://hal.science/hal-01389856v1",
   "venue": "15th International Conference on Frontiers in Handwriting Recognition 2016",
   "doi": "10.1109/icfhr.2016.107",
   "pdf": "https://hal.science/hal-01389856/document",
@@ -173,6 +173,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://hal.science/hal-01392526v1",
   "authors": [
    {
     "name": "Sopheap Seng"
@@ -190,7 +191,6 @@
     "name": "Laurent Besacier"
    }
   ],
-  "url": "https://hal.science/hal-01392526v1",
   "tasks": [
    "Speech recognition"
   ],
@@ -209,6 +209,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://hal.science/hal-01392538v1",
   "authors": [
    {
     "name": "Sopheap Seng"
@@ -226,7 +227,6 @@
     "name": "Eric Castelli '"
    }
   ],
-  "url": "https://hal.science/hal-01392538v1",
   "khmer": true,
   "venue": "Sixth International Conference on Language Resources and Evaluation",
   "pdf": "https://hal.science/hal-01392538/document",
@@ -242,6 +242,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-01393605v1",
   "authors": [
    {
     "name": "Sopheap Seng"
@@ -256,7 +257,6 @@
     "name": "Eric Castelli"
    }
   ],
-  "url": "https://hal.science/hal-01393605v1",
   "venue": "Interspeech",
   "pdf": "https://hal.science/hal-01393605/document",
   "lang": "en"
@@ -271,6 +271,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-01439908v1",
   "authors": [
    {
     "name": "Michel Rithy Antelme"
@@ -279,7 +280,6 @@
     "name": "Joseph Deth Thach"
    }
   ],
-  "url": "https://hal.science/hal-01439908v1",
   "khmer": true,
   "venue": "Bulletin de la Société de Linguistique de Paris",
   "pdf": "https://hal.science/hal-01439908/document",
@@ -295,6 +295,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-02056905v1",
   "authors": [
    {
     "name": "Mathieu Mangeot"
@@ -303,7 +304,6 @@
     "name": "Chantal Enguehard"
    }
   ],
-  "url": "https://hal.science/hal-02056905v1",
   "pdf": "https://hal.science/hal-02056905/document",
   "lang": "en",
   "school": {
@@ -321,6 +321,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-02889820v1",
   "authors": [
    {
     "name": "Made Kesiman"
@@ -350,7 +351,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-02889820v1",
   "venue": "Journal of Imaging",
   "doi": "10.3390/jimaging4020043",
   "lang": "en"
@@ -365,6 +365,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-02889824v1",
   "authors": [
    {
     "name": "Made Windu Antara Kesiman"
@@ -391,7 +392,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-02889824v1",
   "venue": "Journal of Electronic Imaging",
   "doi": "10.1117/1.jei.26.1.011011",
   "lang": "en"
@@ -406,6 +406,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-02889916v1",
   "authors": [
    {
     "name": "Made Windu Antara Kesiman"
@@ -435,7 +436,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-02889916v1",
   "venue": "2018 16th International Conference on Frontiers in Handwriting Recognition (ICFHR)",
   "doi": "10.1109/icfhr-2018.2018.00090",
   "lang": "en"
@@ -450,6 +450,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-02889919v1",
   "authors": [
    {
     "name": "Dona Valy"
@@ -464,7 +465,6 @@
     "name": "Jean-Christophe Burie"
    }
   ],
-  "url": "https://hal.science/hal-02889919v1",
   "tasks": [
    "Text recognition (OCR)",
    "Handwriting and manuscripts"
@@ -484,6 +484,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-02889937v1",
   "authors": [
    {
     "name": "Dona Valy"
@@ -498,7 +499,6 @@
     "name": "Jean-Christophe Burie"
    }
   ],
-  "url": "https://hal.science/hal-02889937v1",
   "tasks": [
    "Handwriting and manuscripts"
   ],
@@ -517,6 +517,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://hal.science/hal-03857012v1",
   "authors": [
    {
     "name": "Rottana Ly",
@@ -537,7 +538,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-03857012v1",
   "venue": "The ASEAN Conference On Emerging Technologies 2022",
   "pdf": "https://hal.science/hal-03857012/document",
   "lang": "en"
@@ -553,6 +553,7 @@
    "speech",
    "ml"
   ],
+  "url": "https://univ-grenoble-alpes.hal.science/hal-03865538v1",
   "authors": [
    {
     "name": "Nalin Srun",
@@ -579,7 +580,6 @@
     ]
    }
   ],
-  "url": "https://univ-grenoble-alpes.hal.science/hal-03865538v1",
   "tasks": [
    "Speech recognition"
   ],
@@ -598,6 +598,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://hal.science/hal-03871289v1",
   "authors": [
    {
     "name": "Sotheara Leang",
@@ -618,7 +619,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-03871289v1",
   "venue": "ACET 2022",
   "arxiv": "2212.01245",
   "pdf": "https://hal.science/hal-03871289/document",
@@ -635,6 +635,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-04706818v1",
   "authors": [
    {
     "name": "Rottana Ly",
@@ -655,7 +656,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-04706818v1",
   "venue": "The 13th Conference on Information Technology and its Applications (CITA2024)",
   "lang": "en"
  },
@@ -669,6 +669,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://inria.hal.science/hal-04706860v1",
   "authors": [
    {
     "name": "Sotheara Leang",
@@ -695,7 +696,6 @@
     "name": "Dominique Vaufreydaz"
    }
   ],
-  "url": "https://inria.hal.science/hal-04706860v1",
   "venue": "Voice Privacy Challenge 2024 at INTERSPEECH 2024",
   "pdf": "https://inria.hal.science/hal-04706860/document",
   "lang": "en"
@@ -710,6 +710,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-04739808v2",
   "authors": [
    {
     "name": "Nimol Thuon",
@@ -718,7 +719,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-04739808v2",
   "tasks": [
    "Search and question answering"
   ],
@@ -738,6 +738,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-04789869v1",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -755,7 +756,6 @@
     "name": "Sébastien Iksal"
    }
   ],
-  "url": "https://hal.science/hal-04789869v1",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -777,6 +777,7 @@
    "nlp",
    "vision"
   ],
+  "url": "https://hal.science/hal-04789871v1",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -798,7 +799,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-04789871v1",
   "tasks": [
    "Text recognition (OCR)",
    "Handwriting and manuscripts",
@@ -820,6 +820,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-04841682v1",
   "authors": [
    {
     "name": "Nimol Thuon",
@@ -834,7 +835,6 @@
     "name": "Sada Thuon"
    }
   ],
-  "url": "https://hal.science/hal-04841682v1",
   "tasks": [
    "Search and question answering"
   ],
@@ -854,6 +854,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://hal.science/hal-04847527v1",
   "authors": [
    {
     "name": "Kimlang So",
@@ -898,7 +899,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-04847527v1",
   "heritage": true,
   "venue": "The ASEAN Conference On Emerging Technologies 2024",
   "pdf": "https://hal.science/hal-04847527/document",
@@ -914,6 +914,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://hal.science/hal-04922518v1",
   "authors": [
    {
     "name": "Nhem Darayut",
@@ -943,7 +944,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-04922518v1",
   "venue": "The ASEAN Conference On Emerging Technologies 2024",
   "pdf": "https://hal.science/hal-04922518/document",
   "lang": "en"
@@ -959,6 +959,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-05116123v1",
   "authors": [
    {
     "name": "Nimol Thuon",
@@ -967,7 +968,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05116123v1",
   "lang": "en"
  },
  {
@@ -980,6 +980,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05120511v1",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -1009,7 +1010,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-05120511v1",
   "tasks": [
    "Scene text"
   ],
@@ -1028,6 +1028,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05140081v1",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -1048,7 +1049,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-05140081v1",
   "tasks": [
    "Scene text"
   ],
@@ -1069,6 +1069,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-05157225v1",
   "authors": [
    {
     "name": "Saly Keo",
@@ -1086,7 +1087,6 @@
     "name": "Marçal Rossinyol"
    }
   ],
-  "url": "https://hal.science/hal-05157225v1",
   "tasks": [
    "Text recognition (OCR)"
   ],
@@ -1105,6 +1105,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://hal.science/hal-05178406v2",
   "authors": [
    {
     "name": "Saly Keo",
@@ -1131,7 +1132,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-05178406v2",
   "khmer": true,
   "venue": "The 19th International Conference on Document Analysis and Recognition",
   "pdf": "https://hal.science/hal-05178406/document",
@@ -1147,6 +1147,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05188567v1",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -1167,7 +1168,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-05188567v1",
   "tasks": [
    "Text recognition (OCR)"
   ],
@@ -1186,6 +1186,7 @@
   "areas": [
    "speech"
   ],
+  "url": "https://univ-grenoble-alpes.hal.science/hal-05190765v1",
   "authors": [
    {
     "name": "Sotheara Leang",
@@ -1206,7 +1207,6 @@
     ]
    }
   ],
-  "url": "https://univ-grenoble-alpes.hal.science/hal-05190765v1",
   "venue": "The 14th Conference on Information Technology and Its Applications (CITA 2025)",
   "pdf": "https://univ-grenoble-alpes.hal.science/hal-05190765/document",
   "lang": "en"
@@ -1222,6 +1222,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-05191219v1",
   "authors": [
    {
     "name": "Vannkinh Nom",
@@ -1248,7 +1249,6 @@
     "name": "Jean-Marc Ogier"
    }
   ],
-  "url": "https://hal.science/hal-05191219v1",
   "tasks": [
    "Scene text"
   ],
@@ -1267,6 +1267,7 @@
   "areas": [
    "ml"
   ],
+  "url": "https://hal.science/hal-05211136v2",
   "authors": [
    {
     "name": "Hiroshi Horii"
@@ -1278,7 +1279,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05211136v2",
   "venue": "IEEE Transactions on Neural Networks and Learning Systems",
   "doi": "10.1109/tnnls.2026.3721153",
   "arxiv": "2508.12834",
@@ -1295,6 +1295,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05220442v1",
   "authors": [
    {
     "name": "Nimol Thuon"
@@ -1309,7 +1310,6 @@
     "name": "Ratana Thuon"
    }
   ],
-  "url": "https://hal.science/hal-05220442v1",
   "venue": "International Conference on Document Analysis and Recognition Workshops",
   "pdf": "https://hal.science/hal-05220442/document",
   "lang": "en"
@@ -1324,6 +1324,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-05249392v1",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -1341,7 +1342,6 @@
     "name": "Sébastien Iksal"
    }
   ],
-  "url": "https://hal.science/hal-05249392v1",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -1361,6 +1361,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-05366651v1",
   "authors": [
    {
     "name": "Ponleur Veng",
@@ -1399,7 +1400,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05366651v1",
   "tasks": [
    "Sign language"
   ],
@@ -1419,6 +1419,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-05366661v1",
   "authors": [
    {
     "name": "Sokleap Som",
@@ -1439,7 +1440,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05366661v1",
   "tasks": [
    "Sign language"
   ],
@@ -1458,6 +1458,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-05366668v1",
   "authors": [
    {
     "name": "Cheaminh Chiep",
@@ -1484,7 +1485,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05366668v1",
   "tasks": [
    "Tagging, parsing and entities"
   ],
@@ -1503,6 +1503,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05406491v1",
   "authors": [
    {
     "name": "Nimol Thuon"
@@ -1511,7 +1512,6 @@
     "name": "Jun Du"
    }
   ],
-  "url": "https://hal.science/hal-05406491v1",
   "khmer": true,
   "venue": "The 17th Asia Pacific Signal and Information Processing Association Annual Summit and Conference",
   "pdf": "https://hal.science/hal-05406491/document",
@@ -1527,6 +1527,7 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-05429497v1",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -1544,7 +1545,6 @@
     "name": "Sébastien Iksal"
    }
   ],
-  "url": "https://hal.science/hal-05429497v1",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -1565,6 +1565,7 @@
    "nlp",
    "ai"
   ],
+  "url": "https://hal.science/hal-05429502v1",
   "authors": [
    {
     "name": "Seanghort Born",
@@ -1582,7 +1583,6 @@
     "name": "Sébastien Iksal"
    }
   ],
-  "url": "https://hal.science/hal-05429502v1",
   "tasks": [
    "Spelling and normalisation"
   ],
@@ -1601,12 +1601,12 @@
   "areas": [
    "nlp"
   ],
+  "url": "https://hal.science/hal-05672989v1",
   "authors": [
    {
     "name": "Nimol Thuon"
    }
   ],
-  "url": "https://hal.science/hal-05672989v1",
   "tasks": [
    "Search and question answering",
    "Language models"
@@ -1626,6 +1626,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05700563v1",
   "authors": [
    {
     "name": "Ponleur Veng",
@@ -1643,7 +1644,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05700563v1",
   "venue": "The 15th Conference on Information Technology and its Applications (CITA2026)",
   "arxiv": "2607.22731",
   "pdf": "https://hal.science/hal-05700563/document",
@@ -1660,6 +1660,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-05717003v1",
   "authors": [
    {
     "name": "Erick Paulus"
@@ -1671,7 +1672,6 @@
     "name": "Fons Verbeek"
    }
   ],
-  "url": "https://hal.science/hal-05717003v1",
   "venue": "Pattern Recognition",
   "doi": "10.1016/j.patcog.2025.112616",
   "lang": "en"
@@ -1686,6 +1686,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05717052v1",
   "authors": [
    {
     "name": "Erick Paulus"
@@ -1697,7 +1698,6 @@
     "name": "Fons Verbeek"
    }
   ],
-  "url": "https://hal.science/hal-05717052v1",
   "venue": "Pattern Recognition Letters",
   "doi": "10.1016/j.patrec.2023.08.007",
   "lang": "en"
@@ -1713,6 +1713,7 @@
    "nlp",
    "vision"
   ],
+  "url": "https://hal.science/hal-05724476v1",
   "authors": [
    {
     "name": "Nimol Thuon"
@@ -1721,7 +1722,6 @@
     "name": "Panhapin Theang"
    }
   ],
-  "url": "https://hal.science/hal-05724476v1",
   "tasks": [
    "Language models"
   ],
@@ -1742,6 +1742,7 @@
    "ml",
    "ai"
   ],
+  "url": "https://hal.science/hal-05724484v1",
   "authors": [
    {
     "name": "Nimol Thuon"
@@ -1750,7 +1751,6 @@
     "name": "Panhapin Theang"
    }
   ],
-  "url": "https://hal.science/hal-05724484v1",
   "heritage": true,
   "venue": "International Conference on Pattern Recognition 2026",
   "pdf": "https://hal.science/hal-05724484/document",
@@ -1767,6 +1767,7 @@
    "nlp",
    "vision"
   ],
+  "url": "https://hal.science/hal-05757754v1",
   "authors": [
    {
     "name": "Nimol Thuon"
@@ -1778,7 +1779,6 @@
     "name": "Panhapin Theang"
    }
   ],
-  "url": "https://hal.science/hal-05757754v1",
   "arxiv": "2609.31651",
   "pdf": "https://hal.science/hal-05757754/document",
   "lang": "en"
@@ -1793,6 +1793,7 @@
   "areas": [
    "vision"
   ],
+  "url": "https://hal.science/hal-05820829v1",
   "authors": [
    {
     "name": "Sophin Chheng",
@@ -1801,7 +1802,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/hal-05820829v1",
   "venue": "Doctoral Consortium at the 28th International Conference on Multimodal Interaction (ICMI '26)",
   "doi": "10.1145/3776574.3828967",
   "pdf": "https://hal.science/hal-05820829/document",
@@ -1818,6 +1818,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/hal-05917589v1",
   "authors": [
    {
     "name": "Erick Paulus"
@@ -1832,7 +1833,6 @@
     "name": "Fons J. Verbeek"
    }
   ],
-  "url": "https://hal.science/hal-05917589v1",
   "venue": "3rd International Conference On Informatics, Computing, and Applied Mathematics (ICICAM 2024)",
   "lang": "en"
  },
@@ -1847,12 +1847,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.hal.science/tel-00081061v1",
   "authors": [
    {
     "name": "Viet Bac Le"
    }
   ],
-  "url": "https://theses.hal.science/tel-00081061v1",
   "title_original": "Reconnaissance automatique de la parole pour des langues peu dotées",
   "tasks": [
    "Speech recognition"
@@ -1878,12 +1878,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.hal.science/tel-00646236v1",
   "authors": [
    {
     "name": "Sopheap Seng"
    }
   ],
-  "url": "https://theses.hal.science/tel-00646236v1",
   "title_original": "Vers une modélisation statistique multi-niveau du langage, application aux langues peu dotées",
   "pdf": "https://theses.hal.science/tel-00646236/document",
   "lang": "fr",
@@ -1905,6 +1905,7 @@
    "vision",
    "ml"
   ],
+  "url": "https://hal.science/tel-04854310v1",
   "authors": [
    {
     "name": "Rottana Ly",
@@ -1913,7 +1914,6 @@
     ]
    }
   ],
-  "url": "https://hal.science/tel-04854310v1",
   "pdf": "https://hal.science/tel-04854310/document",
   "lang": "en",
   "level": "phd",
@@ -1934,12 +1934,12 @@
    "ml",
    "ai"
   ],
+  "url": "https://theses.hal.science/tel-05178432v1",
   "authors": [
    {
     "name": "Dynil Duch"
    }
   ],
-  "url": "https://theses.hal.science/tel-05178432v1",
   "doi": "10.70675/3ccee9f4zf1d3z4955z8c20zc5a0f7efdfd8",
   "pdf": "https://theses.hal.science/tel-05178432/document",
   "lang": "en",
@@ -1961,12 +1961,12 @@
    "nlp",
    "speech"
   ],
+  "url": "https://theses.hal.science/tel-05732862v1",
   "authors": [
    {
     "name": "Sotheara Leang"
    }
   ],
-  "url": "https://theses.hal.science/tel-05732862v1",
   "tasks": [
    "Speech recognition"
   ],
@@ -1991,12 +1991,12 @@
    "nlp",
    "ai"
   ],
+  "url": "https://theses.hal.science/tel-05913981v1",
   "authors": [
    {
     "name": "Seanghort Born"
    }
   ],
-  "url": "https://theses.hal.science/tel-05913981v1",
   "tasks": [
    "Spelling and normalisation"
   ],
