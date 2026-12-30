@@ -24,8 +24,8 @@ export const STRINGS: Record<string, [string, string]> = {
   'foot.report': ['Report a mistake or ask to be removed', 'រាយការណ៍កំហុស ឬស្នើសុំលុបឈ្មោះចេញ'],
 
   // Home
-  'home.title': ['Khmer language technology, AI and computer vision research, in Cambodia and abroad', 'ការស្រាវជ្រាវអំពីបច្ចេកវិទ្យាភាសាខ្មែរ បញ្ញាសិប្បនិម្មិត និងចក្ខុវិស័យកុំព្យូទ័រ នៅកម្ពុជា និងក្រៅប្រទេស'],
-  'home.desc': ['Papers, theses and people in Khmer language technology, AI, machine learning and computer vision, in Cambodia and abroad.', 'អត្ថបទ និក្ខេបបទ និងអ្នកស្រាវជ្រាវផ្នែកបច្ចេកវិទ្យាភាសាខ្មែរ បញ្ញាសិប្បនិម្មិត ម៉ាស៊ីនស្វ័យសិក្សា និងចក្ខុវិស័យកុំព្យូទ័រ នៅកម្ពុជា និងក្រៅប្រទេស។'],
+  'home.title': ['Khmer language technology, AI and computer vision research, in Cambodia and abroad', 'ការស្រាវជ្រាវអំពីបច្ចេកវិទ្យាភាសាខ្មែរ បញ្ញាសិប្បនិម្មិត និងគំហើញកុំព្យូទ័រ នៅកម្ពុជា និងក្រៅប្រទេស'],
+  'home.desc': ['Papers, theses and people in Khmer language technology, AI, machine learning and computer vision, in Cambodia and abroad.', 'អត្ថបទ និក្ខេបបទ និងអ្នកស្រាវជ្រាវផ្នែកបច្ចេកវិទ្យាភាសាខ្មែរ បញ្ញាសិប្បនិម្មិត ម៉ាស៊ីនស្វ័យសិក្សា និងគំហើញកុំព្យូទ័រ នៅកម្ពុជា និងក្រៅប្រទេស។'],
   'home.latest': ['Latest work on Khmer', 'ស្នាដៃថ្មីៗអំពីភាសាខ្មែរ'],
   'home.all': ['All {n} papers on Khmer', 'មើលអត្ថបទអំពីភាសាខ្មែរទាំង {n}'],
   'home.tasks': ['Khmer papers by task', 'អត្ថបទអំពីភាសាខ្មែរ តាមប្រភេទការងារ'],
@@ -137,10 +137,10 @@ export const STRINGS: Record<string, [string, string]> = {
 
   // Papers, theses
   'papers.title': ['Papers', 'អត្ថបទស្រាវជ្រាវ'],
-  'papers.desc': ['Search papers on Khmer NLP, speech, computer vision, machine learning and AI.', 'ស្វែងរកអត្ថបទអំពី NLP ភាសាខ្មែរ សំឡេងនិយាយ ចក្ខុវិស័យកុំព្យូទ័រ ម៉ាស៊ីនស្វ័យសិក្សា និង AI។'],
+  'papers.desc': ['Search papers on Khmer NLP, speech, computer vision, machine learning and AI.', 'ស្វែងរកអត្ថបទអំពី NLP ភាសាខ្មែរ សំឡេងនិយាយ គំហើញកុំព្យូទ័រ ម៉ាស៊ីនស្វ័យសិក្សា និង AI។'],
   'papers.note': ['marks work about the Khmer language, script or speech.', 'សម្គាល់ស្នាដៃអំពីភាសា អក្សរ ឬសំឡេងនិយាយខ្មែរ។'],
   'theses.title': ['Theses', 'និក្ខេបបទ'],
-  'theses.desc': ["PhD and master's theses on Khmer NLP, AI and computer vision, finished and in progress.", 'និក្ខេបបទថ្នាក់បណ្ឌិត និងបរិញ្ញាបត្រជាន់ខ្ពស់ អំពី NLP ភាសាខ្មែរ AI និងចក្ខុវិស័យកុំព្យូទ័រ ទាំងដែលបានចប់ និងកំពុងធ្វើ។'],
+  'theses.desc': ["PhD and master's theses on Khmer NLP, AI and computer vision, finished and in progress.", 'និក្ខេបបទថ្នាក់បណ្ឌិត និងបរិញ្ញាបត្រជាន់ខ្ពស់ អំពី NLP ភាសាខ្មែរ AI និងគំហើញកុំព្យូទ័រ ទាំងដែលបានចប់ និងកំពុងធ្វើ។'],
   'theses.lead': ["Few universities in Cambodia publish their master's theses online, so this list is far from complete.", 'មានសាកលវិទ្យាល័យតិចតួចប៉ុណ្ណោះនៅកម្ពុជា ដែលផ្សាយនិក្ខេបបទថ្នាក់បរិញ្ញាបត្រជាន់ខ្ពស់លើអ៊ីនធឺណិត ដូច្នេះបញ្ជីនេះនៅខ្វះច្រើន។'],
   'theses.programmes': ['Graduate programmes in Cambodia', 'កម្មវិធីសិក្សាក្រោយបរិញ្ញាបត្រនៅកម្ពុជា'],
   'theses.degrees': ['Degrees people list on ORCID', 'សញ្ញាបត្រដែលអ្នកស្រាវជ្រាវចុះក្នុង ORCID'],
@@ -149,7 +149,7 @@ export const STRINGS: Record<string, [string, string]> = {
 
   // People
   'people.title': ['People', 'អ្នកស្រាវជ្រាវ'],
-  'people.desc': ['Researchers in Khmer NLP, AI, machine learning and computer vision: in Cambodia, abroad with a link to Cambodia, and international researchers working on Khmer.', 'អ្នកស្រាវជ្រាវផ្នែក NLP ភាសាខ្មែរ AI ម៉ាស៊ីនស្វ័យសិក្សា និងចក្ខុវិស័យកុំព្យូទ័រ៖ នៅកម្ពុជា នៅក្រៅប្រទេសដែលមានទំនាក់ទំនងនឹងកម្ពុជា និងអ្នកស្រាវជ្រាវអន្តរជាតិអំពីភាសាខ្មែរ។'],
+  'people.desc': ['Researchers in Khmer NLP, AI, machine learning and computer vision: in Cambodia, abroad with a link to Cambodia, and international researchers working on Khmer.', 'អ្នកស្រាវជ្រាវផ្នែក NLP ភាសាខ្មែរ AI ម៉ាស៊ីនស្វ័យសិក្សា និងគំហើញកុំព្យូទ័រ៖ នៅកម្ពុជា នៅក្រៅប្រទេសដែលមានទំនាក់ទំនងនឹងកម្ពុជា និងអ្នកស្រាវជ្រាវអន្តរជាតិអំពីភាសាខ្មែរ។'],
   'people.lead': ['Listed for what they published and where they studied or worked, never for their name.', 'ត្រូវបានជ្រើសតាមស្នាដៃដែលបានផ្សាយ និងកន្លែងដែលធ្លាប់រៀន ឬធ្វើការ មិនមែនតាមឈ្មោះឡើយ។'],
   'people.how': ['How people are chosen', 'របៀបជ្រើសរើស'],
   'people.unknown': ['Not recorded', 'មិនមានកត់ត្រា'],
@@ -225,7 +225,7 @@ export const STRINGS: Record<string, [string, string]> = {
   // Institutions
   'inst.title': ['Institutions', 'គ្រឹះស្ថាន'],
   'inst.head': ['Universities and institutes in Cambodia', 'សាកលវិទ្យាល័យ និងវិទ្យាស្ថាននៅកម្ពុជា'],
-  'inst.desc': ['Cambodian universities and institutes with AI, machine learning, NLP and computer vision research.', 'សាកលវិទ្យាល័យ និងវិទ្យាស្ថាននៅកម្ពុជា ដែលមានការស្រាវជ្រាវអំពី AI ម៉ាស៊ីនស្វ័យសិក្សា NLP និងចក្ខុវិស័យកុំព្យូទ័រ។'],
+  'inst.desc': ['Cambodian universities and institutes with AI, machine learning, NLP and computer vision research.', 'សាកលវិទ្យាល័យ និងវិទ្យាស្ថាននៅកម្ពុជា ដែលមានការស្រាវជ្រាវអំពី AI ម៉ាស៊ីនស្វ័យសិក្សា NLP និងគំហើញកុំព្យូទ័រ។'],
   'inst.lead': ['A paper counts once for every Cambodian institution its authors sign from.', 'អត្ថបទមួយរាប់ម្ដង សម្រាប់គ្រឹះស្ថានកម្ពុជានីមួយៗដែលអ្នកនិពន្ធបានដាក់ឈ្មោះ។'],
   'inst.col.name': ['Institution', 'គ្រឹះស្ថាន'],
   'inst.col.city': ['City', 'ទីតាំង'],
@@ -234,7 +234,7 @@ export const STRINGS: Record<string, [string, string]> = {
   'inst.col.people': ['People', 'អ្នកស្រាវជ្រាវ'],
   'inst.col.away': ['Now abroad', 'នៅក្រៅប្រទេស'],
   'inst.labs': ['Labs and research teams', 'មន្ទីរពិសោធន៍ និងក្រុមស្រាវជ្រាវ'],
-  'inst.page.desc': ['AI, machine learning, NLP and computer vision research at {name}.', 'ការស្រាវជ្រាវអំពី AI ម៉ាស៊ីនស្វ័យសិក្សា NLP និងចក្ខុវិស័យកុំព្យូទ័រ នៅ {name}។'],
+  'inst.page.desc': ['AI, machine learning, NLP and computer vision research at {name}.', 'ការស្រាវជ្រាវអំពី AI ម៉ាស៊ីនស្វ័យសិក្សា NLP និងគំហើញកុំព្យូទ័រ នៅ {name}។'],
   'inst.site': ['Website', 'គេហទំព័រ'],
   'inst.all-papers': ['All {n} papers', 'មើលអត្ថបទទាំង {n}'],
   'inst.all-people': ['All {n} people', 'មើលអ្នកស្រាវជ្រាវទាំង {n} នាក់'],
@@ -310,7 +310,7 @@ export const STRINGS: Record<string, [string, string]> = {
   'about.desc': ['Where the data comes from, how papers and people are chosen, and what is missing.', 'ប្រភពទិន្នន័យ របៀបជ្រើសរើសអត្ថបទ និងអ្នកស្រាវជ្រាវ និងអ្វីដែលនៅខ្វះ។'],
   'about.head': ['How this index is made', 'របៀបបង្កើតបញ្ជីនេះ'],
   'about.covers': ['What it covers', 'អ្វីដែលមានក្នុងបញ្ជី'],
-  'about.covers.1': ['{works} papers and theses in natural language processing, speech, computer vision, machine learning and AI. {khmer} of them are about the Khmer language. A program collects them every week from open databases, and rules decide what to keep.', 'អត្ថបទ និងនិក្ខេបបទ {works} អំពីការដំណើរការភាសាធម្មជាតិ សំឡេងនិយាយ ចក្ខុវិស័យកុំព្យូទ័រ ម៉ាស៊ីនស្វ័យសិក្សា និង AI ក្នុងនោះ {khmer} អំពីភាសាខ្មែរ។ កម្មវិធីកុំព្យូទ័រប្រមូលទិន្នន័យទាំងនេះរៀងរាល់សប្តាហ៍ពីមូលដ្ឋានទិន្នន័យបើកចំហ ហើយជ្រើសរើសតាមច្បាប់ដែលបានកំណត់។'],
+  'about.covers.1': ['{works} papers and theses in natural language processing, speech, computer vision, machine learning and AI. {khmer} of them are about the Khmer language. A program collects them every week from open databases, and rules decide what to keep.', 'អត្ថបទ និងនិក្ខេបបទ {works} អំពីការដំណើរការភាសាធម្មជាតិ សំឡេងនិយាយ គំហើញកុំព្យូទ័រ ម៉ាស៊ីនស្វ័យសិក្សា និង AI ក្នុងនោះ {khmer} អំពីភាសាខ្មែរ។ កម្មវិធីកុំព្យូទ័រប្រមូលទិន្នន័យទាំងនេះរៀងរាល់សប្តាហ៍ពីមូលដ្ឋានទិន្នន័យបើកចំហ ហើយជ្រើសរើសតាមច្បាប់ដែលបានកំណត់។'],
   'about.covers.2': ['A paper is included when one of these is true:', 'អត្ថបទមួយត្រូវបានដាក់ចូល ពេលត្រូវនឹងលក្ខខណ្ឌណាមួយខាងក្រោម៖'],
   'about.rule.1': ['It is about Khmer text, speech or script, wherever it was written.', 'និយាយអំពីអត្ថបទ សំឡេងនិយាយ ឬអក្សរខ្មែរ ទោះសរសេរនៅទីណាក៏ដោយ។'],
   'about.rule.2': ['It is AI research signed from a Cambodian institution. This address is not enough by itself for a university whose papers show no other link to Cambodia.', 'ជាការស្រាវជ្រាវ AI ដែលអ្នកនិពន្ធដាក់ឈ្មោះគ្រឹះស្ថាននៅកម្ពុជា។ អាសយដ្ឋាននេះតែមួយមុខមិនគ្រប់គ្រាន់ទេ សម្រាប់សាកលវិទ្យាល័យដែលអត្ថបទរបស់ខ្លួនមិនបង្ហាញទំនាក់ទំនងផ្សេងទៀតនឹងកម្ពុជា។'],
@@ -357,7 +357,7 @@ export const STRINGS: Record<string, [string, string]> = {
  * so a new task or city in the weekly refresh never stops the site.
  */
 export const AREAS: Record<string, [string, string]> = {
-  nlp: ['Language (NLP)', 'ភាសា (NLP)'], speech: ['Speech', 'សំឡេងនិយាយ'], vision: ['Computer vision', 'ចក្ខុវិស័យកុំព្យូទ័រ'],
+  nlp: ['Language (NLP)', 'ភាសា (NLP)'], speech: ['Speech', 'សំឡេងនិយាយ'], vision: ['Computer vision', 'គំហើញកុំព្យូទ័រ'],
   ml: ['Machine learning', 'ម៉ាស៊ីនស្វ័យសិក្សា'], ai: ['AI, general', 'AI ទូទៅ'],
 };
 export const KINDS: Record<string, [string, string]> = {
