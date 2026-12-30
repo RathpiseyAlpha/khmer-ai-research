@@ -5,7 +5,7 @@ import Pick from '../../../components/Pick.astro';
 import Views from '../../../components/Views.astro';
 import { institutions, safe } from '../../../lib/data';
 import { routes, tools } from '../../../lib/lang';
-import { knots, lines, places as spots } from '../../../lib/topics';
+import { knots, lines, physics, places as spots } from '../../../lib/topics';
 export const getStaticPaths = () => routes();
 const L = tools(Astro.url);
 const { t } = L;
@@ -34,6 +34,7 @@ const keep = { n: '{n}', m: '{m}' };
 const data = {
   nodes: knots.map((k, i) => [spots[i].x, spots[i].y, k.z, k.r, k.id, ...card(k)]),
   links: lines.map((l) => [l.a, l.b, l.khmer ? 1 : 0, l.strong ? 1 : 0]),
+  physics,
   people: L.href('people/'),
   text: Object.fromEntries([...['papers', 'papers.one', 'khmer', 'more'].map((k) => [k, t(`map.${k}`, keep)]), ...['found', 'people', 'new', 'all', 'all.one', 'data', 'data.one', 'on'].map((k) => [k, t(`topics.${k}`, keep)])]),
 };

@@ -7,10 +7,13 @@ const L = tools(Astro.url);
 const { t } = L;
 ---
 <div class="map" id="map">
-  <canvas class="deep" aria-hidden="true"></canvas>
+  <canvas class="deep" aria-hidden="true" hidden></canvas>
   <canvas class="flat" role="img" aria-label={alt}></canvas>
   <noscript><p>{t('map.noscript')} <a href={list}>{t('view.list')}</a></p></noscript>
-  <p class="hint" hidden><span class="mouse">{t('map.hint.mouse')}</span><span class="touch">{t('map.hint.touch')}</span></p>
+  <p class="hint" hidden>
+    <span class="flat-hint"><span class="mouse">{t('map.hint.flat.mouse')}</span><span class="touch">{t('map.hint.flat.touch')}</span></span>
+    <span class="deep-hint"><span class="mouse">{t('map.hint.mouse')}</span><span class="touch">{t('map.hint.touch')}</span></span>
+  </p>
   <ul class="key"><slot name="key" /><li class="found" aria-live="polite">{found}</li></ul>
   <div class="zoom">
     <button type="button" data-zoom="deep" title={t('map.deep')} aria-label={t('map.deep')} aria-pressed="false">3D</button>

@@ -166,6 +166,8 @@ export const STRINGS: Record<string, [string, string]> = {
   'map.key.line': ['wrote a paper together', 'បានសរសេរអត្ថបទជាមួយគ្នា'],
   'map.key.depth': ['nearer: newer work', 'ជិតជាង៖ ស្នាដៃថ្មីជាង'],
   'map.deep': ['3D view', 'ទិដ្ឋភាព 3D'],
+  'map.hint.flat.mouse': ['Drag a dot to pull it, drag anywhere to pan, scroll to zoom', 'អូសចំណុចដើម្បីទាញ អូសផ្ទៃទទេដើម្បីរំកិល រមូរដើម្បីពង្រីក-បង្រួម'],
+  'map.hint.flat.touch': ['Drag a dot to pull it, drag to pan, pinch to zoom', 'អូសចំណុចដើម្បីទាញ អូសដើម្បីរំកិល ប្រើម្រាមដៃពីរដើម្បីពង្រីក-បង្រួម'],
   'map.hint.mouse': ['Drag to turn, scroll to zoom, drag with the right button to move', 'អូសដើម្បីបង្វិល រមូរដើម្បីពង្រីក-បង្រួម អូសដោយប៊ូតុងស្ដាំដើម្បីរំកិល'],
   'map.hint.touch': ['Drag to turn, use two fingers to move and zoom', 'អូសដើម្បីបង្វិល ប្រើម្រាមដៃពីរដើម្បីរំកិល និងពង្រីក-បង្រួម'],
   'topics.title': ['What the research is about', 'ការស្រាវជ្រាវនិយាយអំពីអ្វី'],

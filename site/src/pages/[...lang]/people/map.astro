@@ -5,7 +5,7 @@ import Pick from '../../../components/Pick.astro';
 import Views from '../../../components/Views.astro';
 import { institutions, type Person } from '../../../lib/data';
 import { routes, tools } from '../../../lib/lang';
-import { links, nodes } from '../../../lib/network';
+import { links, nodes, physics } from '../../../lib/network';
 export const getStaticPaths = () => routes();
 const L = tools(Astro.url);
 const { t } = L;
@@ -16,6 +16,7 @@ const keep = { n: '{n}' };
 const data = {
   nodes: nodes.map(({ person: p, x, y, z, r }) => [x, y, z, r, p.works.length, p.khmer_works, p.id, p.name, p.kh.join(' '), where(p)]),
   links: links.map((l) => [l.a, l.b, l.papers, l.khmer ? 1 : 0]),
+  physics,
   page: L.href('people/'),
   text: Object.fromEntries(['papers', 'papers.one', 'khmer', 'with', 'with.one', 'more', 'found'].map((k) => [k, t(`map.${k}`, keep)])),
 };

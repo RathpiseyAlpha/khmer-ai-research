@@ -28,7 +28,8 @@ const newest = (p: Person) => p.works.map((id) => workById.get(id)!.date).sort()
 const order = [...new Set(shown.map(newest))].sort();
 const DEEP = 95;
 const size = (p: Person) => +(3 + 2.1 * Math.sqrt(p.works.length)).toFixed(1);
-const spots = layout(shown.map((p) => ({ r: size(p) })), links.map((l) => ({ a: l.a, b: l.b, long: 30 })), { push: 46 });
+export const physics = { push: 48, wide: 0.048, tall: 0.072, long: 30 };
+const spots = layout(shown.map((p) => ({ r: size(p) })), links.map((l) => ({ a: l.a, b: l.b, long: physics.long })), physics);
 export const nodes = shown.map((person, i) => ({
   person, r: size(person), x: spots[i][0], y: spots[i][1], z: Math.round((order.indexOf(newest(person)) / (order.length - 1)) * 2 * DEEP - DEEP),
 }));

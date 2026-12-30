@@ -1,8 +1,8 @@
 /** The map of people. */
-import { el, plain, startMap } from './map';
+import { el, plain, startMap, type Physics } from './map';
 type Raw = [x: number, y: number, z: number, r: number, papers: number, khmer: number, id: string, name: string, inst: string, place: string];
 const data = JSON.parse(document.getElementById('map-data')!.textContent!) as {
-  nodes: Raw[]; links: [number, number, number, number][]; page: string; text: Record<string, string>;
+  nodes: Raw[]; links: [number, number, number, number][]; physics: Physics & { long: number }; page: string; text: Record<string, string>;
 };
 const say = (key: string, n: number) => ((n === 1 && data.text[`${key}.one`]) || data.text[key]).replace('{n}', n.toLocaleString('en'));
 const many = data.nodes.map(() => new Map<number, number>());        // co-author -> papers together
@@ -14,8 +14,13 @@ const dots = data.nodes.map(([x, y, z, r, papers, khmer, id, name], i) => ({
 }));
 
 const { choose } = startMap({
-  dots, key: 'who',
-  fibres: data.links.map(([a, b, papers, khmer]) => ({ a, b, width: Math.min(3.5, 0.7 + 0.45 * (papers - 1)), colour: khmer ? 'lotus' : 'line', alpha: khmer ? 0.42 : 0.75 })),
+  dots, physics: data.physics, key: 'who',
+  fibres: data.links.map(([a, b, papers, khmer]) => ({
+    a, b, long: data.physics.long,
+    width: Math.min(2.6, 0.75 + 0.35 * (papers - 1)),
+    colour: khmer ? 'lotus' : 'line',
+    alpha: khmer ? 0.34 : 0.48,
+  })),
   card(i, head, body) {
     const { papers, khmer, place } = of(i), { id, mates } = dots[i], list = el('ul', '', { className: 'mates' });
     head.href = `${data.page}${id}/`;

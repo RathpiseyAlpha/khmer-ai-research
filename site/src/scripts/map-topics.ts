@@ -1,11 +1,11 @@
 /** The map of topics. */
-import { el, isKhmer, plain, startMap, type Dot } from './map';
+import { el, plain, startMap, type Dot, type Physics } from './map';
 interface HubCard { k: 'area' | 'topic'; label: string; papers: number; khmer: number; things: number; people: [string, string, number][]; all: string; data: string }
 interface WorkCard { y: number; kh: 0 | 1; v: string; by: [string, string?][]; more: number; u: string; in: number[]; at: string }
 interface ThingCard { t: string; o: string; u: string }
 type Raw = [x: number, y: number, z: number, r: number, id: string, name: string, card: HubCard | WorkCard | ThingCard];
 const data = JSON.parse(document.getElementById('map-data')!.textContent!) as {
-  nodes: Raw[]; links: [number, number, number, number][]; people: string; text: Record<string, string>;
+  nodes: Raw[]; links: [number, number, number, number][]; physics: Physics; people: string; text: Record<string, string>;
 };
 const say = (key: string, n: number, m = 0) => ((n === 1 && data.text[`${key}.one`]) || data.text[key]).replace('{n}', n.toLocaleString('en')).replace('{m}', m.toLocaleString('en'));
 const hub = (i: number) => { const c = data.nodes[i][6]; return 'k' in c ? c : null; };
@@ -23,7 +23,9 @@ data.nodes.forEach((_, i) => work(i)?.in.forEach((f) => inField.set(f, [...(inFi
 const dots: Dot[] = data.nodes.map(([x, y, z, r, id, name], i) => {
   const h = hub(i), w = work(i);
   return {
-    x, y, z, r, id, name, box: !!thing(i), colour: h?.k === 'area' ? 'ink' : w && !w.kh ? 'grey' : 'lotus',
+    x, y, z, r, id, name, box: !!thing(i),
+    push: h?.k === 'area' ? 420 : h?.k === 'topic' ? 330 : undefined,
+    colour: h?.k === 'area' ? 'ink' : w && !w.kh ? 'grey' : 'lotus',
     plain: plain(`${name} ${w ? w.by.map(([who]) => who).join(' ') : thing(i)?.o ?? ''}`), rank: weight(i), mates: mates[i],
   };
 });
@@ -32,8 +34,15 @@ const around = (i: number) => [i, ...mates[i], ...(inField.get(i) ?? [])];
 const papers = (i: number) => [...new Set(around(i))].filter((k) => work(k)).sort((a, b) => work(b)!.y - work(a)!.y);
 
 const { choose } = startMap({
-  dots, key: 'at', around, shy: (i) => !hub(i),
-  fibres: data.links.map(([a, b, khmer, strong]) => ({ a, b, width: strong ? 2 : 0.8, colour: strong ? 'grey' : khmer ? 'lotus' : 'line', alpha: strong ? 0.55 : khmer ? 0.3 : 0.6 })),
+  dots, physics: data.physics, key: 'at', around, shy: (i) => !hub(i),
+  fibres: data.links.map(([a, b, khmer, strong]) => ({
+    a, b,
+    long: strong ? 105 : thing(b) ? 44 : hub(a)?.k === 'area' ? 34 : 30,
+    pull: strong ? 0.12 : undefined,
+    width: strong ? 1.6 : 0.75,
+    colour: strong ? 'grey' : khmer ? 'lotus' : 'line',
+    alpha: strong ? 0.44 : khmer ? 0.28 : 0.45,
+  })),
   named: (i) => (hub(i) ? [...mates[i].filter((k) => hub(k)), ...papers(i).slice(0, 7), ...mates[i].filter((k) => thing(k)).slice(0, 5)] : mates[i]),
   card(i, head, body) {
     const h = hub(i), w = work(i), s = thing(i);

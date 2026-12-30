@@ -49,5 +49,6 @@ knots.forEach((k, i) => {
     if (part >= 1 / 3) lines.push({ a: at.get(`field-${area.key}`)!, b: i, long: 105, pull: 0.12, khmer: false, strong: true });
   }
 });
-const spots = layout(knots.map((k) => ({ r: k.r, push: k.push })), lines, { push: 13, calm: 460, wide: 0.022, tall: 0.075 });
+export const physics = { push: 13, wide: 0.028, tall: 0.068 };
+const spots = layout(knots.map((k) => ({ r: k.r, push: k.push })), lines, { ...physics, calm: 460 });
 export const places = knots.map((_, i) => ({ x: spots[i][0], y: spots[i][1] }));
