@@ -21,9 +21,9 @@
   --edge: light-dark(#8b8194, #7d7389);
   --mark: light-dark(#c6bfcc, #544b5f);
   --wash: light-dark(#f8f5f9, #211b27);
-  /* Latin letters come first; Khmer letters are only in Kantumruy Pro, so they always fall through to it. */
-  --sans: 'Instrument Sans Variable', 'Kantumruy Pro Variable', 'Noto Sans Khmer', system-ui, sans-serif;
-  --serif: 'Source Serif 4 Variable', 'Kantumruy Pro Variable', 'Noto Serif Khmer', Georgia, serif;
+  /* Latin letters come first; Khmer letters are only in Inter Khmer, so they always fall through to it. */
+  --sans: 'Instrument Sans Variable', 'Inter Khmer Looped Variable', 'Noto Sans Khmer', system-ui, sans-serif;
+  --serif: 'Source Serif 4 Variable', 'Inter Khmer Looped Variable', 'Noto Serif Khmer', Georgia, serif;
   --gutter: clamp(1rem, 4vw, 4rem);
   --gap: clamp(1rem, 2.5vw, 2.5rem);
 }

@@ -21,7 +21,7 @@ const study = ['phd-abroad', 'phd-now', 'phd-cambodia', 'master-abroad', 'master
   <form class="controls" data-list="#people" role="search">
     <input type="search" name="q" aria-label={t('find.people')} placeholder={t('hint.people')} autocomplete="off" />
     <Pick name="group" label={t('pick.group')} all={t('pick.group.all')} w={8} options={['cambodia', 'abroad', 'international'].map((k) => [k, t(`pick.group.${k}`)])} />
-    <Pick name="study" label={t('pick.study')} all={t('pick.study.all')} w={8} options={study.map((k) => [k, t(`study.${k}`)])} />
+    <Pick name="study" label={t('pick.study')} all={t('pick.study.all')} w={8.4} options={study.map((k) => [k, t(`study.${k}`)])} />
     <Pick name="inst" label={t('pick.inst')} all={t('pick.inst.all')} w={9.75} options={places.map(([k, v]) => [k, v])} />
     <Pick name="country" label={t('pick.country')} all={t('pick.country.all')} w={9} options={[['KH', L.country('KH')], ...countries.map((c): [string, string] => [c, L.country(c)])]} />
     <Pick name="area" label={t('pick.area')} all={t('pick.area.all')} w={7.5} options={L.areas.map((k) => [k, L.area(k)])} />

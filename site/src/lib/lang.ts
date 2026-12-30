@@ -18,6 +18,8 @@ for (const [key, pair] of Object.entries(STRINGS)) {
 }
 
 const BASE = import.meta.env.BASE_URL.replace(/\/$/, '');
+/** Browsers split the Khmer word for "artificial" at the end of a line; a word joiner keeps it whole. */
+export const whole = (s: string) => s.replaceAll('សិប្បនិម្មិត', 'សិប្ប\u2060និម្មិត');
 const inKhmer = (s: string) => (s.match(/[\u1780-\u17ff]/g)?.length ?? 0) > s.length / 3;
 
 function make(lang: Lang) {
@@ -31,7 +33,7 @@ function make(lang: Lang) {
   const t = (key: string, vars: Vars = {}) => {
     const pair = STRINGS[key];
     if (!pair) throw new Error(`strings.ts has no text for "${key}"`);
-    return pair[at].replace(/\{(\w+)\}/g, (_, name) => {
+    return whole(pair[at]).replace(/\{(\w+)\}/g, (_, name) => {
       if (!(name in vars)) throw new Error(`"${key}" needs {${name}}`);
       return String(vars[name]);
     });

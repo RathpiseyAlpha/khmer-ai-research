@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^6.0.0",
-    "@fontsource-variable/kantumruy-pro": "^6.0.0",
+    "@fontsource-variable/inter-khmer-looped": "^6.0.0",
     "@fontsource-variable/source-serif-4": "^6.0.2",
     "astro": "^7.4.1"
   }
