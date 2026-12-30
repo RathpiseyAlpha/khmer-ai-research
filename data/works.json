@@ -29503,6 +29503,35 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "199b0a0a65",
+  "title": "Historical document image retrieval and pattern spotting",
+  "title_original": "Détection de patterns dans les documents anciens",
+  "year": 2016,
+  "date": "2016",
+  "kind": "thesis",
+  "areas": [
+   "vision"
+  ],
+  "basis": "person",
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en"
+   }
+  ],
+  "url": "https://theses.fr/2016ROUES050",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "Université de Rouen",
+   "country": "FR"
+  },
+  "sources": [
+   "curated"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "4e26eb4aeb",
   "title": "Research on the Extraction of Wikipedia-Based Chinese-Khmer Named Entity Equivalents",
   "year": 2015,
@@ -30154,6 +30183,7 @@
  {
   "id": "433803191c",
   "title": "Towards autonomous adaptation of multilingual acoustic models for automatic speech processing",
+  "title_original": "Vers une adaptation autonome des modèles acoustiques multilingues pour le traitement automatique de la parole",
   "year": 2011,
   "date": "2011-06-07",
   "kind": "thesis",

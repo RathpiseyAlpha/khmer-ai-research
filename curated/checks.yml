@@ -23,3 +23,6 @@ elsewhere_present:
   - The improvement of ground truth annotation in public datasets for human detection
   - Human pose feature enhancement for human anomaly detection and tracking
   - Vehicle classification using neural network
+  # Confirmed by the site's owner in curated/people.yml
+  - Solving the Phoneme Conflict in Grapheme-to-Phoneme Conversion
+  - Region Proposal for Pattern Spotting in Historical Document Images

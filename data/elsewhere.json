@@ -3692,6 +3692,46 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "d128607214",
+  "title": "RPNet: An End-to-End Network for Relative Camera Pose Estimation",
+  "year": 2019,
+  "date": "2019-01-23",
+  "kind": "conference",
+  "venue": "Lecture Notes in Computer Science",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Alexis Lechervy",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Frédéric Jurie",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1007/978-3-030-11009-3_46",
+  "doi": "10.1007/978-3-030-11009-3_46",
+  "pdf": "https://arxiv.org/pdf/1809.08402",
+  "cited": 80,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "cb177776ad",
   "title": "Review of Car Make & Model Recognition Systems",
   "year": 2018,
@@ -3736,6 +3776,47 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "a067a2b6ee",
+  "title": "Unsupervised deep hashing with stacked convolutional autoencoders",
+  "year": 2017,
+  "date": "2017-09-01",
+  "kind": "conference",
+  "venue": "Proceedings - International Conference on Image Processing",
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Bruno Crémilleux",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Frédéric Jurie",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icip.2017.8296917",
+  "doi": "10.1109/icip.2017.8296917",
+  "pdf": "https://hal.science/hal-01528097v1/file/icip-17-hashing.pdf",
+  "cited": 15,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "875730ca54",
@@ -3846,6 +3927,159 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "277754d440",
+  "title": "Pattern localization in historical document images via template matching",
+  "year": 2016,
+  "date": "2016-12-01",
+  "kind": "conference",
+  "venue": "Proceedings - International Conference on Pattern Recognition/Proceedings/International Conference on Pattern Recognition",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Caroline Petitjean",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Stephane Nicolas",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Heutte",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Frédéric Jurie",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icpr.2016.7899938",
+  "doi": "10.1109/icpr.2016.7899938",
+  "cited": 15,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "f045d57102",
+  "title": "New public dataset for spotting patterns in medieval document images",
+  "year": 2016,
+  "date": "2016-11-23",
+  "kind": "article",
+  "venue": "Journal of Electronic Imaging",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Stéphane Nicolas",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Caroline Petitjean",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Frédéric Jurie",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Heutte",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1117/1.jei.26.1.011010",
+  "doi": "10.1117/1.jei.26.1.011010",
+  "cited": 22,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "b952743d11",
+  "title": "Region Proposal for Pattern Spotting in Historical Document Images",
+  "year": 2016,
+  "date": "2016-10-01",
+  "kind": "conference",
+  "venue": "International Conference on Frontiers in Handwriting Recognition",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Caroline Petitjean",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Stephane Nicolas",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Heutte",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Frédéric Jurie",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icfhr.2016.0075",
+  "doi": "10.1109/icfhr.2016.0075",
+  "cited": 5,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "a7f70ecc7a",
   "title": "Fusion of Explicit Segmentation Based System and Segmentation-Free Based System for On-Line Arabic Handwritten Word Recognition",
   "year": 2016,
@@ -3896,6 +4130,52 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "d58db75170",
+  "title": "Using Reversed Sequences and Grapheme Generation Rules to Extend the Feasibility of a Phoneme Transition Network-Based Grapheme-to-Phoneme Conversion",
+  "year": 2016,
+  "date": "2016-01-01",
+  "kind": "article",
+  "venue": "IEICE Transactions on Information and Systems",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Kouichi Katsurada",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Yurie Iribe",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tsuneo Nitta",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1587/transinf.2015edp7349",
+  "doi": "10.1587/transinf.2015edp7349",
+  "pdf": "https://www.jstage.jst.go.jp/article/transinf/E99.D/4/E99.D_2015EDP7349/_pdf",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "03ab35eb13",
@@ -4005,6 +4285,51 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "5ee07752c0",
+  "title": "Segmentation-free pattern spotting in historical document images",
+  "year": 2015,
+  "date": "2015-08-01",
+  "kind": "conference",
+  "venue": "IAPR International Conference on Document Analysis and Recognition (ICDAR)",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Caroline Petitjean",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Stephane Nicolas",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Heutte",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icdar.2015.7333833",
+  "doi": "10.1109/icdar.2015.7333833",
+  "cited": 4,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "93506259c0",
@@ -4132,6 +4457,276 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "786f545402",
+  "title": "Linear Discriminant Analysis for Zero-shot Learning Image Retrieval",
+  "year": 2015,
+  "date": "2015-01-01",
+  "kind": "conference",
+  "venue": "International Conference on Computer Vision Theory and Applications",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Frédéric Jurie",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Stéphane Nicolas",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Caroline Petitjean",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Heutte",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.5220/0005300200700077",
+  "doi": "10.5220/0005300200700077",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "db1448721d",
+  "title": "Détection de motifs graphiques dans des images de documents anciens",
+  "year": 2015,
+  "date": "2015-01-01",
+  "kind": "conference",
+  "venue": "HAL",
+  "areas": [
+   "vision"
+  ],
+  "authors": [
+   {
+    "name": "Sovann En",
+    "person": "sovann-en",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Caroline Petitjean",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Stéphane Nicolas",
+    "abroad": [
+     "FR"
+    ]
+   },
+   {
+    "name": "Laurent Heutte",
+    "abroad": [
+     "FR"
+    ]
+   }
+  ],
+  "url": "https://hal.science/hal-02114004",
+  "pdf": "https://hal.science/hal-02114004v1/file/GretsiFinal.pdf",
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "a55ae1af70",
+  "title": "New Grapheme Generation Rules for Two-Stage Modelbased Grapheme-to-Phoneme Conversion",
+  "year": 2014,
+  "date": "2014-12-01",
+  "kind": "article",
+  "venue": "Journal of ICT Research and Applications",
+  "areas": [
+   "nlp",
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Kouichi Katsurada",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Yurie Iribe",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tsuneo Nitta",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.5614/itbj.ict.res.appl.2014.8.2.6",
+  "doi": "10.5614/itbj.ict.res.appl.2014.8.2.6",
+  "pdf": "http://journal.itb.ac.id/download.php?file=C14329.pdf&id=2271&up=536",
+  "cited": 3,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "fd7f9a0ac1",
+  "title": "Novel two-stage model for grapheme-to-phoneme conversion using new grapheme generation rules",
+  "year": 2014,
+  "date": "2014-08-01",
+  "kind": "conference",
+  "venue": "International Conference on Advanced Informatics: Concepts, Theory and Applications (ICAICTA)",
+  "areas": [
+   "nlp"
+  ],
+  "authors": [
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Kouichi Katsurada",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Yurie Iribe",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tsuneo Nitta",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1109/icaicta.2014.7005922",
+  "doi": "10.1109/icaicta.2014.7005922",
+  "cited": 5,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "78cd75222a",
+  "title": "Solving the Phoneme Conflict in Grapheme-to-Phoneme Conversion Using a Two-Stage Neural Network-Based Approach",
+  "year": 2014,
+  "date": "2014-01-01",
+  "kind": "article",
+  "venue": "IEICE Transactions on Information and Systems",
+  "areas": [
+   "nlp",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Kouichi Katsurada",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Yurie Iribe",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tsuneo Nitta",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.1587/transinf.e97.d.901",
+  "doi": "10.1587/transinf.e97.d.901",
+  "pdf": "https://www.jstage.jst.go.jp/article/transinf/E97.D/4/E97.D_901/_pdf",
+  "cited": 12,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "51dc0d82e7",
+  "title": "Acceleration of spoken term detection using a suffix array by assigning optimal threshold values to sub-keywords",
+  "year": 2013,
+  "date": "2013-08-25",
+  "kind": "conference",
+  "venue": "Interspeech (USB)",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Kouichi Katsurada"
+   },
+   {
+    "name": "Seiichi Miura"
+   },
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng"
+   },
+   {
+    "name": "Yurie Iribe"
+   },
+   {
+    "name": "Tsuneo Nitta"
+   }
+  ],
+  "url": "https://doi.org/10.21437/interspeech.2013-3",
+  "doi": "10.21437/interspeech.2013-3",
+  "cited": 5,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "b8cf63856c",
   "title": "A Discriminative Approach to On-Line Handwriting Recognition Using Bi-character Models",
   "year": 2013,
@@ -4175,6 +4770,89 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "cb4c0a03f2",
+  "title": "Using Multiple Speech Recognition Results to Enhance STD with Suffix Array on the NTCIR-10 SpokenDoc-2 Task",
+  "year": 2013,
+  "date": "2013-01-01",
+  "kind": "article",
+  "venue": "NTCIR",
+  "areas": [
+   "speech"
+  ],
+  "authors": [
+   {
+    "name": "Kouichi Katsurada",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Koudai Katsuura",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Yurie Iribe",
+    "abroad": [
+     "JP"
+    ]
+   },
+   {
+    "name": "Tsuneo Nitta",
+    "abroad": [
+     "JP"
+    ]
+   }
+  ],
+  "url": "https://research.nii.ac.jp/ntcir/workshop/OnlineProceedings10/pdf/NTCIR/SpokenDoc/02-NTCIR10-SPOKENDOC-KatsuradaK.pdf",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
+  "id": "b4b63de814",
+  "title": "Improving the performance of Letter-To-Phoneme conversion by using Two-Stage Neural Network",
+  "year": 2012,
+  "date": "2012-12-13",
+  "kind": "article",
+  "venue": "情報処理学会研究報告. SLP, 音声言語情報処理",
+  "areas": [
+   "speech",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng"
+   },
+   {
+    "name": "Kouichi Katsurada"
+   },
+   {
+    "name": "Yurie Iribe"
+   },
+   {
+    "name": "Tsuneo Nitta"
+   }
+  ],
+  "url": "https://www.researchgate.net/profile/Seng_Kheang2/publication/235407987_Improving_the_performance_of_Letter-To-Phoneme_conversion_by_using_Two-Stage_Neural_Network/links/0912f5114e018f2eac000000.pdf",
+  "cited": 2,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "c99e4aee57",
@@ -4254,6 +4932,37 @@
    "openalex"
   ],
   "seen": "2026-12-30"
+ },
+ {
+  "id": "b419cc7e2f",
+  "title": "Letter-to-phoneme conversion based on two-stage neural network focusing on letter and phoneme contexts",
+  "year": 2011,
+  "date": "2011-08-27",
+  "kind": "conference",
+  "venue": "Interspeech (USB)",
+  "areas": [
+   "speech",
+   "ml"
+  ],
+  "authors": [
+   {
+    "name": "Kheang Seng",
+    "person": "kheang-seng"
+   },
+   {
+    "name": "Yurie Iribe"
+   },
+   {
+    "name": "Tsuneo Nitta"
+   }
+  ],
+  "url": "https://doi.org/10.21437/interspeech.2011-512",
+  "doi": "10.21437/interspeech.2011-512",
+  "cited": 10,
+  "sources": [
+   "openalex"
+  ],
+  "seen": "2026-12-31"
  },
  {
   "id": "cdfd141808",

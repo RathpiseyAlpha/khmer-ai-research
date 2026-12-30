@@ -28,7 +28,7 @@ def _yaml(name: str) -> list[dict]:
 def _curated_theses() -> list[dict]:
     records = []
     for item in _yaml("theses.yml"):
-        record = make_work("curated", item["url"], item["title"], extra=item.get("topic", ""), subfield="1702", year=item["year"],
+        record = make_work("curated", item["url"], item.get("title_original") or item["title"], title_en=item["title"], extra=item.get("topic", ""), subfield="1702", year=item["year"],
                            date=str(item.get("date") or item["year"]), kind="thesis", level=item["level"], status=item.get("status", "completed"),
                            url=item["url"], school=item["school"], authors=[author(item["author"], raw=item.get("linked_to") or [])])
         if record:
@@ -191,15 +191,16 @@ def run() -> int:
                 works[i]["basis"] = "person"
                 kept.add(i)
 
+    newest = lambda i: (works[i].get("date") or "", works[i]["title"])     # the title keeps the order the same from build to build
     chosen = []
     for (group, person), more, found in zip(people, further, rest):
-        mine = sorted(({n["work"] for n in group["mentions"]} | found) & kept, key=lambda i: works[i].get("date") or "", reverse=True)
+        mine = sorted(({n["work"] for n in group["mentions"]} | found) & kept, key=newest, reverse=True)
         about_khmer = sum(works[i]["khmer"] for i in mine)
         if not mine or notes.get(group["key"], {}).get("hide") or not (person["linked"] or about_khmer >= 2):
             continue
         person["_mine"] = mine
         # What does not belong in the index is shown on their own page only, and counted nowhere.
-        person["_other"] = sorted(found - kept, key=lambda i: works[i].get("date") or "", reverse=True)
+        person["_other"] = sorted(found - kept, key=newest, reverse=True)
         # Somebody who signed one paper here in passing keeps that paper, and no more is added.
         if all(e["type"] == "paper" for e in person["evidence"]) and visited([works[i].get("date") or "" for i in mine], [works[i].get("date") or "" for i in person["_other"]]):
             person["_other"] = []

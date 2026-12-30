@@ -50,6 +50,7 @@
   url: "https://doi.org/10.18720/spbpu/3/2026/vr/vr26-5575"
 # On theses.fr, but the register's own search words do not reach them. Each supervisor also wrote papers with the same person.
 - title: Towards autonomous adaptation of multilingual acoustic models for automatic speech processing
+  title_original: Vers une adaptation autonome des modèles acoustiques multilingues pour le traitement automatique de la parole
   author: Sethserey Sam
   level: phd
   year: 2011
@@ -65,3 +66,13 @@
   topic: handwriting recognition
   school: {name: La Rochelle Université, country: FR}
   url: "https://theses.fr/2013LAROS418"
+# On theses.fr too; the site's owner confirmed that the author is the person listed at CADT.
+- title: Historical document image retrieval and pattern spotting
+  title_original: Détection de patterns dans les documents anciens
+  author: Sovann En
+  level: phd
+  year: 2016
+  date: "2016"
+  topic: document image retrieval
+  school: {name: Université de Rouen, country: FR}
+  url: "https://theses.fr/2016ROUES050"

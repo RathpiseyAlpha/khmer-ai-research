@@ -13103,6 +13103,206 @@
   "title:False:thedualedgedswordofgenerativeaiincambodianhighereducationmodelingtheinfluenceofperceivedbenefitsandrisksonstrategicwriti": [
    "15212a3b0a",
    "2026-12-31"
+  ],
+  "curated:https://theses.fr/2016ROUES050": [
+   "199b0a0a65",
+   "2026-12-31"
+  ],
+  "title:True:historicaldocumentimageretrievalandpatternspotting": [
+   "199b0a0a65",
+   "2026-12-31"
+  ],
+  "doi:10.21437/interspeech.2011-512": [
+   "b419cc7e2f",
+   "2026-12-31"
+  ],
+  "openalex:W2404547477": [
+   "b419cc7e2f",
+   "2026-12-31"
+  ],
+  "title:False:lettertophonemeconversionbasedontwostageneuralnetworkfocusingonletterandphonemecontexts": [
+   "b419cc7e2f",
+   "2026-12-31"
+  ],
+  "openalex:W2228488327": [
+   "b4b63de814",
+   "2026-12-31"
+  ],
+  "openalex:W560062385": [
+   "b4b63de814",
+   "2026-12-31"
+  ],
+  "title:False:improvingtheperformanceoflettertophonemeconversionbyusingtwostageneuralnetwork": [
+   "b4b63de814",
+   "2026-12-31"
+  ],
+  "openalex:W2395225574": [
+   "cb4c0a03f2",
+   "2026-12-31"
+  ],
+  "title:False:usingmultiplespeechrecognitionresultstoenhancestdwithsuffixarrayonthentcir10spokendoc2task": [
+   "cb4c0a03f2",
+   "2026-12-31"
+  ],
+  "doi:10.21437/interspeech.2013-3": [
+   "51dc0d82e7",
+   "2026-12-31"
+  ],
+  "openalex:W2404759873": [
+   "51dc0d82e7",
+   "2026-12-31"
+  ],
+  "title:False:accelerationofspokentermdetectionusingasuffixarraybyassigningoptimalthresholdvaluestosubkeywords": [
+   "51dc0d82e7",
+   "2026-12-31"
+  ],
+  "doi:10.1587/transinf.e97.d.901": [
+   "78cd75222a",
+   "2026-12-31"
+  ],
+  "openalex:W2094468746": [
+   "78cd75222a",
+   "2026-12-31"
+  ],
+  "title:False:solvingthephonemeconflictingraphemetophonemeconversionusingatwostageneuralnetworkbasedapproach": [
+   "78cd75222a",
+   "2026-12-31"
+  ],
+  "doi:10.1109/icaicta.2014.7005922": [
+   "fd7f9a0ac1",
+   "2026-12-31"
+  ],
+  "openalex:W2538595192": [
+   "fd7f9a0ac1",
+   "2026-12-31"
+  ],
+  "title:False:noveltwostagemodelforgraphemetophonemeconversionusingnewgraphemegenerationrules": [
+   "fd7f9a0ac1",
+   "2026-12-31"
+  ],
+  "doi:10.5614/itbj.ict.res.appl.2014.8.2.6": [
+   "a55ae1af70",
+   "2026-12-31"
+  ],
+  "openalex:W1922709485": [
+   "a55ae1af70",
+   "2026-12-31"
+  ],
+  "title:False:newgraphemegenerationrulesfortwostagemodelbasedgraphemetophonemeconversion": [
+   "a55ae1af70",
+   "2026-12-31"
+  ],
+  "doi:10.5220/0005300200700077": [
+   "786f545402",
+   "2026-12-31"
+  ],
+  "openalex:W2400954384": [
+   "786f545402",
+   "2026-12-31"
+  ],
+  "title:False:lineardiscriminantanalysisforzeroshotlearningimageretrieval": [
+   "786f545402",
+   "2026-12-31"
+  ],
+  "openalex:W4299587905": [
+   "db1448721d",
+   "2026-12-31"
+  ],
+  "title:False:detectiondemotifsgraphiquesdansdesimagesdedocumentsanciens": [
+   "db1448721d",
+   "2026-12-31"
+  ],
+  "doi:10.1109/icdar.2015.7333833": [
+   "5ee07752c0",
+   "2026-12-31"
+  ],
+  "openalex:W2169096710": [
+   "5ee07752c0",
+   "2026-12-31"
+  ],
+  "title:False:segmentationfreepatternspottinginhistoricaldocumentimages": [
+   "5ee07752c0",
+   "2026-12-31"
+  ],
+  "doi:10.1587/transinf.2015edp7349": [
+   "d58db75170",
+   "2026-12-31"
+  ],
+  "openalex:W2335200603": [
+   "d58db75170",
+   "2026-12-31"
+  ],
+  "title:False:usingreversedsequencesandgraphemegenerationrulestoextendthefeasibilityofaphonemetransitionnetworkbasedgraphemetophonemec": [
+   "d58db75170",
+   "2026-12-31"
+  ],
+  "openalex:W2563313816": [
+   "c7c6d3c7a2",
+   "2026-12-31"
+  ],
+  "title:True:detectiondepatternsdanslesdocumentsanciens": [
+   "c7c6d3c7a2",
+   "2026-12-31"
+  ],
+  "doi:10.1109/icfhr.2016.0075": [
+   "b952743d11",
+   "2026-12-31"
+  ],
+  "openalex:W2573288937": [
+   "b952743d11",
+   "2026-12-31"
+  ],
+  "title:False:regionproposalforpatternspottinginhistoricaldocumentimages": [
+   "b952743d11",
+   "2026-12-31"
+  ],
+  "doi:10.1117/1.jei.26.1.011010": [
+   "f045d57102",
+   "2026-12-31"
+  ],
+  "openalex:W2552666852": [
+   "f045d57102",
+   "2026-12-31"
+  ],
+  "title:False:newpublicdatasetforspottingpatternsinmedievaldocumentimages": [
+   "f045d57102",
+   "2026-12-31"
+  ],
+  "doi:10.1109/icpr.2016.7899938": [
+   "277754d440",
+   "2026-12-31"
+  ],
+  "openalex:W2609849722": [
+   "277754d440",
+   "2026-12-31"
+  ],
+  "title:False:patternlocalizationinhistoricaldocumentimagesviatemplatematching": [
+   "277754d440",
+   "2026-12-31"
+  ],
+  "doi:10.1109/icip.2017.8296917": [
+   "a067a2b6ee",
+   "2026-12-31"
+  ],
+  "openalex:W2700609278": [
+   "a067a2b6ee",
+   "2026-12-31"
+  ],
+  "title:False:unsuperviseddeephashingwithstackedconvolutionalautoencoders": [
+   "a067a2b6ee",
+   "2026-12-31"
+  ],
+  "doi:10.1007/978-3-030-11009-3_46": [
+   "d128607214",
+   "2026-12-31"
+  ],
+  "openalex:W2890097289": [
+   "d128607214",
+   "2026-12-31"
+  ],
+  "title:False:rpnetanendtoendnetworkforrelativecameraposeestimation": [
+   "d128607214",
+   "2026-12-31"
   ]
  },
  "people": {
