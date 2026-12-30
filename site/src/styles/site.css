@@ -137,8 +137,8 @@
     .fit .top nav ul { flex-wrap: nowrap; column-gap: 0.8rem; }
     @media (min-width: 48rem) { .fit .top nav { font-size: 0.9375rem; } }
     .fit .top .name, .fit .top nav a { white-space: nowrap; }
-    .fit .controls { flex-wrap: nowrap; }
-    .fit .controls input[type='search'] { flex: 1 1 8rem; padding-inline: 0.5rem; }
+    .fit .controls { flex-wrap: nowrap; column-gap: 0.4rem; }
+    .fit .controls input[type='search'] { flex: 1 1 8.25rem; padding-inline: 0.4rem; }
     .fit .controls select { flex: 1 1 9.5rem; max-inline-size: 14rem; }
     .fit .views a { padding-inline: 0.7rem; }
     .fit .controls label.check { white-space: nowrap; gap: 0.35rem; }

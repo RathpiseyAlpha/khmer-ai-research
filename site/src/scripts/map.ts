@@ -92,7 +92,8 @@ function paint(now: number) {
   }
 
   // Names, the most connected people first, only where there is room.
-  const taken: [number, number, number, number][] = [];
+  const taken: [number, number, number, number][] = [card, find('.zoom'), find('.key')].filter((el) => el.offsetWidth)
+    .map((el) => [el.offsetLeft - 4, el.offsetTop - 2, el.offsetLeft + el.offsetWidth + 4, el.offsetTop + el.offsetHeight + 2]);     // never under the card or the buttons
   const order = star >= 0 ? [star, ...nodes[star].mates.map((m) => m.to)] : near ? rank.filter((i) => near.has(i)) : rank;
   const most = star >= 0 || near ? 60 : Math.round((wide * high) / 26000 * Math.max(1, (scale / fitted) ** 1.6));
   pen.textBaseline = 'middle'; pen.lineJoin = 'round';
@@ -105,7 +106,7 @@ function paint(now: number) {
     pen.font = `${i === star ? 650 : 500} ${i === star ? 14 : 12.5}px ${type}`;
     const w = pen.measureText(nodes[i].name).width, h = 17;
     const spot = ([[x + r + 5, y - h / 2], [x - r - 5 - w, y - h / 2], [x - w / 2, y + r + 3], [x - w / 2, y - r - 3 - h]] as const)
-      .find(([l, t]) => l > 4 && t > 4 && l + w < wide - 4 && t + h < high - 30 && !taken.some(([a, b, c, d]) => l < c && l + w > a && t < d && t + h > b));
+      .find(([l, t]) => l > 4 && t > 4 && l + w < wide - 4 && t + h < high - 4 && !taken.some(([a, b, c, d]) => l < c && l + w > a && t < d && t + h > b));
     if (!spot) continue;
     taken.push([spot[0] - 3, spot[1], spot[0] + w + 3, spot[1] + h]);
     pen.globalAlpha = 0.88; pen.strokeStyle = paper; pen.lineWidth = 4; pen.strokeText(nodes[i].name, spot[0], spot[1] + h / 2);
