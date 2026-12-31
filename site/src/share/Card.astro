@@ -1,22 +1,23 @@
 ---
 /**
  * The pictures that social media shows for a pasted link, drawn from the same texts and data as the pages.
- * This route exists only while developing: `npm run share` photographs it into src/share/.
+ * astro.config.mjs gives it an address only while developing, at share/<card>/: `npm run share` photographs it from there.
+ * It stays out of the published site, and so do its styles.
  */
 import '@fontsource-variable/instrument-sans/index.css';
 import '@fontsource-variable/source-serif-4/index.css';
 import '@fontsource-variable/inter-khmer-looped/index.css';
-import * as papers from '../../../blog/khmer-ai-2026';
-import * as papersText from '../../../blog/khmer-ai-2026/article';
-import * as makers from '../../../blog/khmer-ai-startups-2026';
-import { ENTRIES } from '../../../blog/khmer-ai-startups-2026/list';
-import * as makersText from '../../../blog/khmer-ai-startups-2026/article';
-import { routes, tools } from '../../../lib/lang';
-import { links, nodes } from '../../../lib/network';
-import { CARDS } from '../../../share/cards';
-import Dots from '../../../share/Dots.astro';
-import Title from '../../../share/Title.astro';
-export const getStaticPaths = () => (import.meta.env.DEV ? routes().flatMap(({ params }) => CARDS.map((card) => ({ params: { ...params, card } }))) : []);
+import * as papers from '../blog/khmer-ai-2026';
+import * as papersText from '../blog/khmer-ai-2026/article';
+import * as makers from '../blog/khmer-ai-startups-2026';
+import { ENTRIES } from '../blog/khmer-ai-startups-2026/list';
+import * as makersText from '../blog/khmer-ai-startups-2026/article';
+import { routes, tools } from '../lib/lang';
+import { links, nodes } from '../lib/network';
+import { CARDS } from './cards';
+import Dots from './Dots.astro';
+import Title from './Title.astro';
+export const getStaticPaths = () => routes().flatMap(({ params }) => CARDS.map((card) => ({ params: { ...params, card } })));
 const L = tools(Astro.url);
 const { t } = L;
 const card = Astro.params.card as typeof CARDS[number];

@@ -1,5 +1,5 @@
 /**
- * npm run share: photographs the preview pictures (src/pages/[...lang]/share/) into src/share/, 1200 by 630.
+ * npm run share: photographs the preview pictures (src/share/Card.astro) into src/share/, 1200 by 630.
  * Needs Google Chrome, because it shapes Khmer letters correctly. Set CHROME when it is not in the usual place.
  */
 import { spawn } from 'node:child_process';
@@ -64,7 +64,6 @@ try {
 } finally {
   chrome.kill();
   await server.stop();
-  await sleep(500);
-  try { rmSync(profile, { recursive: true, force: true }); } catch { /* Chrome may hold it a moment longer */ }
+  rmSync(profile, { recursive: true, force: true, maxRetries: 25, retryDelay: 200 });   // Chrome holds it a moment longer
 }
 process.exit(problems.length ? 1 : 0);

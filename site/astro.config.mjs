@@ -26,11 +26,21 @@ const sitemap = {
   },
 };
 
+/** The preview pictures (src/share/Card.astro) are pages only while developing: nothing of them reaches the published site. */
+const share = {
+  name: 'share',
+  hooks: {
+    'astro:config:setup': ({ command, injectRoute }) => {
+      if (command === 'dev') injectRoute({ pattern: '/[...lang]/share/[card]', entrypoint: './src/share/Card.astro' });
+    },
+  },
+};
+
 export default defineConfig({
   site,
   base,
   trailingSlash: 'always',
   build: { inlineStylesheets: 'never' },
   devToolbar: { enabled: false },
-  integrations: [sitemap],
+  integrations: [sitemap, share],
 });
