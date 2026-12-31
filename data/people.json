@@ -3667,6 +3667,46 @@
   "id": "panhapin-theang"
  },
  {
+  "name": "Phannet Pov",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2025,
+    "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.06"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "org": "Chungbuk National University",
+   "country": "KR",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "international",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 2,
+  "areas": [
+   "nlp",
+   "speech",
+   "ml"
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "works": [
+   "4179d2fdb3",
+   "b25aa012a4",
+   "cf72a28631"
+  ],
+  "id": "phannet-pov-2"
+ },
+ {
   "name": "Tharoeun Thap",
   "orcid": "",
   "evidence": [
@@ -4210,35 +4250,6 @@
    "cc8ead7dcc"
   ],
   "id": "norphealey-eang"
- },
- {
-  "name": "Phannet Pov",
-  "orcid": "",
-  "evidence": [],
-  "degrees": [],
-  "now": {
-   "org": "Chungbuk National University",
-   "country": "KR",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "international",
-  "kh": [],
-  "pages": [],
-  "khmer_works": 2,
-  "areas": [
-   "nlp",
-   "speech"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "works": [
-   "4179d2fdb3",
-   "b25aa012a4"
-  ],
-  "id": "phannet-pov-2"
  },
  {
   "name": "Pov Sorn",
@@ -10214,6 +10225,61 @@
   ]
  },
  {
+  "name": "Sarom Mok",
+  "orcid": "0009-0007-4605-0790",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "University of Cambodia",
+    "start": 2023,
+    "url": "https://orcid.org/0009-0007-4605-0790"
+   },
+   {
+    "type": "paper",
+    "kh": "uc",
+    "start": 2025,
+    "url": "https://doi.org/10.4018/979-8-3693-7873-1.ch011"
+   },
+   {
+    "type": "paper",
+    "kh": "rupp",
+    "start": 2026,
+    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "org": "University of Cambodia",
+   "country": "KH",
+   "role": "Professor and PhD Supervisor",
+   "kh": "uc",
+   "since": 2023,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "uc",
+   "rupp"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ai",
+   "nlp"
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "works": [
+   "1a9d80ef42",
+   "6a49ef3eec",
+   "9e0459bd9e",
+   "1f34664456"
+  ],
+  "id": "sarom-mok"
+ },
+ {
   "name": "Siddharthan Selvaraj",
   "orcid": "0000-0002-7776-3335",
   "evidence": [
@@ -11137,53 +11203,6 @@
    "b32aac1cbc"
   ],
   "id": "sambath-khoem"
- },
- {
-  "name": "Sarom Mok",
-  "orcid": "0009-0007-4605-0790",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "University of Cambodia",
-    "start": 2023,
-    "url": "https://orcid.org/0009-0007-4605-0790"
-   },
-   {
-    "type": "paper",
-    "kh": "rupp",
-    "start": 2026,
-    "url": "https://doi.org/10.26877/eternal.v17i2.4047"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "org": "University of Cambodia",
-   "country": "KH",
-   "role": "Professor and PhD Supervisor",
-   "kh": "uc",
-   "since": 2023,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "uc",
-   "rupp"
-  ],
-  "pages": [],
-  "khmer_works": 0,
-  "areas": [
-   "ai"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "works": [
-   "1a9d80ef42",
-   "6a49ef3eec",
-   "9e0459bd9e"
-  ],
-  "id": "sarom-mok"
  },
  {
   "name": "Senghuy Chea",
@@ -18063,42 +18082,6 @@
   "id": "phannet-hor"
  },
  {
-  "name": "Phannet Pov",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2025,
-    "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.06"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "itc",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "works": [
-   "cf72a28631"
-  ],
-  "id": "phannet-pov"
- },
- {
   "name": "Pheakdey Nguonphan",
   "orcid": "",
   "evidence": [
@@ -20152,48 +20135,6 @@
    "62cdffbc9c"
   ],
   "id": "saren-sovann"
- },
- {
-  "name": "Sarom Mok",
-  "orcid": "0009-0006-4748-4788",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "University of Cambodia",
-    "url": "https://orcid.org/0009-0006-4748-4788"
-   },
-   {
-    "type": "paper",
-    "kh": "uc",
-    "start": 2025,
-    "url": "https://doi.org/10.4018/979-8-3693-7873-1.ch011"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "org": "University of Cambodia",
-   "country": "KH",
-   "kh": "uc",
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "uc"
-  ],
-  "pages": [],
-  "khmer_works": 0,
-  "areas": [
-   "nlp",
-   "ai"
-  ],
-  "years": [
-   2025,
-   2025
-  ],
-  "works": [
-   "1f34664456"
-  ],
-  "id": "sarom-mok-2"
  },
  {
   "name": "Sathiarany Vong",
