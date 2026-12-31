@@ -7,8 +7,11 @@ import latin from '@fontsource-variable/instrument-sans/files/instrument-sans-la
 import khmer from '@fontsource-variable/inter-khmer-looped/files/inter-khmer-looped-khmer-wght-normal.woff2?url';
 import { meta, REPO } from '../lib/data';
 import { file, tools, twin } from '../lib/lang';
-interface Props { title: string; description: string; here?: string; oneLanguage?: boolean; /** One window, no scrolling: the page is a tool. */ fit?: boolean }
-const { title, description, here, oneLanguage, fit } = Astro.props;
+import { HEIGHT, picture, WIDTH } from '../share';
+import type { Card } from '../share/cards';
+interface Props { title: string; description: string; here?: string; oneLanguage?: boolean;
+  /** The page's own preview picture, for a link pasted on social media. */ share?: Card; /** The day an article came out. */ day?: string; /** One window, no scrolling: the page is a tool. */ fit?: boolean }
+const { title, description, here, oneLanguage, share = 'site', day, fit } = Astro.props;
 const L = tools(Astro.url);
 const nav = ['papers', 'theses', 'people', 'institutions', 'resources', 'blog', 'about'];
 const name = L.t('site.name');
@@ -24,10 +27,19 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
     <script is:inline>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('khmer-ai-research:color-scheme') || 'light dark'; } catch {}</script>
     <title>{full}</title>
     <meta name="description" content={description} />
-    <meta property="og:title" content={full} />
+    <meta property="og:site_name" content={name} />
+    <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={day ? 'article' : 'website'} />
+    {day && <meta property="article:published_time" content={day} />}
     <meta property="og:locale" content={L.lang === 'km' ? 'km_KH' : 'en_GB'} />
+    {!oneLanguage && <meta property="og:url" content={url(L.lang)} />}
+    <meta property="og:image" content={new URL(picture(L.lang, share), Astro.site)} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content={`${WIDTH}`} />
+    <meta property="og:image:height" content={`${HEIGHT}`} />
+    <meta property="og:image:alt" content={share === 'site' ? name : title} />
+    <meta name="twitter:card" content="summary_large_image" />
     {!oneLanguage && <Fragment>
       <link rel="canonical" href={url(L.lang)} />
       <link rel="alternate" hreflang="en" href={url('en')} />

@@ -8,22 +8,23 @@ import Page from '../../layouts/Page.astro';
 import Rich from './Rich.astro';
 import type { Pair, Piece } from '../../blog/text';
 import { tools, type Tools } from '../../lib/lang';
+import type { Card } from '../../share/cards';
 interface Part { id: string; title: Pair; text: Pair[]; list?: Pair[]; beside?: number }
 interface Props {
-  title: Pair; summary: Pair; lead: Pair; day: string; parts: Part[];
+  title: Pair; summary: Pair; lead: Pair; day: string; share: Card; parts: Part[];
   /** A page that belongs to the article, linked in the head and at the end. */
   more: { href: string; text: string };
   /** The figure before all parts, for the contents. */
   first?: { id: string; text: string };
   plain: (pair: Pair, L: Tools) => string; rich: (pair: Pair, L: Tools) => Piece[];
 }
-const { title, summary, lead, day, parts, more, first, plain, rich } = Astro.props;
+const { title, summary, lead, day, share, parts, more, first, plain, rich } = Astro.props;
 const L = tools(Astro.url);
 const fill = async (place: 'first' | 'beside' | 'after', part?: Part) => (await Astro.slots.render('default', [place, part]))?.trim();
 const opening = await fill('first');
 const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await fill('beside', s), after: await fill('after', s) })));
 ---
-<Page title={plain(title, L)} here="blog/" description={plain(summary, L)}>
+<Page title={plain(title, L)} here="blog/" description={plain(summary, L)} {share} {day}>
   <article class="story">
     <header class="head">
       <h1>{plain(title, L)}</h1>

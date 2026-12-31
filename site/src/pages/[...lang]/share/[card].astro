@@ -1,0 +1,130 @@
+---
+/**
+ * The pictures that social media shows for a pasted link, drawn from the same texts and data as the pages.
+ * This route exists only while developing: `npm run share` photographs it into src/share/.
+ */
+import '@fontsource-variable/instrument-sans/index.css';
+import '@fontsource-variable/source-serif-4/index.css';
+import '@fontsource-variable/inter-khmer-looped/index.css';
+import * as papers from '../../../blog/khmer-ai-2026';
+import * as papersText from '../../../blog/khmer-ai-2026/article';
+import * as makers from '../../../blog/khmer-ai-startups-2026';
+import { ENTRIES } from '../../../blog/khmer-ai-startups-2026/list';
+import * as makersText from '../../../blog/khmer-ai-startups-2026/article';
+import { routes, tools } from '../../../lib/lang';
+import { links, nodes } from '../../../lib/network';
+import { CARDS } from '../../../share/cards';
+import Dots from '../../../share/Dots.astro';
+import Title from '../../../share/Title.astro';
+export const getStaticPaths = () => (import.meta.env.DEV ? routes().flatMap(({ params }) => CARDS.map((card) => ({ params: { ...params, card } }))) : []);
+const L = tools(Astro.url);
+const { t } = L;
+const card = Astro.params.card as typeof CARDS[number];
+const papersTitle = papers.plain(papersText.TITLE, L), makersTitle = makers.plain(makersText.TITLE, L);
+const text = {
+  site: { title: t('site.name'), under: t('home.title') },
+  blog: { title: t('blog.title'), under: '' },
+  papers: { title: papersTitle, under: '' },
+  catalogue: { title: t('cat.title'), under: '' },
+  makers: { title: makersTitle, under: '' },
+  list: { title: t('firm.title'), under: '' },
+}[card];
+
+// The year of the makers: one dot for each new name, stacked on its month.
+const month = new Intl.DateTimeFormat(L.lang, { month: 'long', timeZone: 'UTC' });
+const months = [...Array(12)].map((_, i) => makers.fresh.filter((e) => Number(e.date!.slice(5, 7)) === i + 1).length);
+const year = { stacks: months.map((n, i) => ({ n, x: i * 89.3, rows: 99 })), step: 31, r: 12.5, wide: 11 * 89.3 + 31 };
+// The year of the research: one dot for each work.
+const STEP = 14.4, GAP = 34;
+const kinds = (['dataset', 'model', 'code'] as const).map((k) => ({ label: t({ dataset: 'res.datasets', model: 'res.models', code: 'res.code' }[k]), n: papers.made.filter((x) => x.kind === k).length }));
+const inRows = (rows: number) => {
+  let from = 0;
+  const stacks = [...kinds, { label: t('nav.papers'), n: papers.papers.length }].map((b) => {
+    const x = from;
+    from += Math.ceil(b.n / rows) * STEP + GAP;
+    return { ...b, x, rows };
+  });
+  return { stacks, step: STEP, r: 5, wide: from - GAP };
+};
+const works = inRows(13), small = inRows(20);
+/** The map of people beside the title: what would lie behind the words is left out. */
+const LEFT = -225, place = (i: number) => nodes[i].x > LEFT;
+const names = [...ENTRIES].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));
+---
+<!doctype html>
+<html lang={L.lang}>
+  <head><meta charset="utf-8" /><title>{text.title}</title></head>
+  <body class={card}>
+    {card !== 'site' && <p class="from">{t('site.name')}</p>}
+    <div class="words"><h1><Title text={text.title} /></h1>{text.under && <p>{text.under}</p>}</div>
+    {card === 'site' && (
+      <svg class="art" viewBox="0 0 760 630" aria-hidden="true">
+        <g transform="translate(395 315) scale(0.98)">
+          {links.filter((l) => place(l.a) && place(l.b)).map((l) => <line x1={nodes[l.a].x} y1={nodes[l.a].y} x2={nodes[l.b].x} y2={nodes[l.b].y} class:list={{ khmer: l.khmer }} />)}
+          {nodes.filter((_, i) => place(i)).map((n) => <circle cx={n.x} cy={n.y} r={n.r} class:list={{ khmer: n.person.khmer_works > 0 }} />)}
+        </g>
+      </svg>
+    )}
+    {(card === 'papers' || card === 'catalogue') && (
+      <div class="art">
+        <Dots {...works} />
+        <ul class="kinds">{works.stacks.map((b, i, all) => <li style={i < all.length - 1 ? `left:${(100 * b.x) / works.wide}%` : 'right:0'}>{b.label}</li>)}</ul>
+      </div>
+    )}
+    {card === 'makers' && <div class="art"><Dots {...year} /><ol class="months">{months.map((_, i) => <li>{[0, 6, 11].includes(i) && month.format(Date.UTC(2026, i, 1))}</li>)}</ol></div>}
+    {card === 'blog' && <ul class="art posts"><li><Dots {...year} /><p><Title text={makersTitle} /></p></li><li><Dots {...small} /><p><Title text={papersTitle} /></p></li></ul>}
+    {card === 'list' && <ul class="art names">{names.map((e) => <li lang={L.as(e.name)}>{e.name.replace(/ \(.*\)$|:.*$/, '')}</li>)}</ul>}
+  </body>
+</html>
+<style is:global>
+  :root { --lotus: #ff8db8; --paper: #1c1622; --ink: #f6f1f9; --quiet: #b9afc2; --line: #574c62; --side: 64px; }
+  * { margin: 0; padding: 0; box-sizing: border-box; list-style: none; }
+  html { -webkit-font-smoothing: antialiased; }
+  body { position: relative; width: 1200px; height: 630px; overflow: hidden; background: var(--paper); color: var(--ink);
+    font-family: 'Instrument Sans Variable', 'Inter Khmer Looped Variable'; }
+  .from { position: absolute; left: var(--side); top: 46px; font-size: 30px; font-weight: 600; line-height: 1.4; color: var(--quiet); }
+  .words { position: absolute; left: var(--side); right: var(--side); top: 108px; }
+  h1 { font-size: 88px; font-weight: 650; line-height: 1.06; letter-spacing: -0.02em; text-wrap: balance; }
+  html:lang(km) h1 { font-size: 72px; line-height: 1.42; letter-spacing: 0; font-weight: 600; }
+  .art:not(svg) { position: absolute; left: var(--side); right: var(--side); bottom: 46px; }
+  svg { display: block; width: 100%; }
+  circle { fill: #6d6079; }
+  circle.khmer { fill: var(--lotus); }
+
+  .site .art { position: absolute; right: 0; top: 0; width: 760px; height: 630px; }
+  .site line { stroke: #453b50; stroke-width: 1.2; }
+  .site line.khmer { stroke: #8a4a6b; }
+  .site .words { top: 0; bottom: 0; right: auto; width: 520px; display: flex; flex-direction: column; justify-content: center; gap: 28px; }
+  .site h1 { font-size: 100px; line-height: 0.98; }
+  html:lang(km) .site h1 { font-size: 72px; line-height: 1.4; }
+  .site .words p { font-size: 31px; line-height: 1.4; color: var(--quiet); font-family: 'Source Serif 4 Variable', 'Inter Khmer Looped Variable'; width: 430px; text-wrap: balance; }
+  html:lang(km) .site .words p { font-size: 27px; line-height: 1.7; width: 372px; text-wrap: wrap; }
+
+  .posts li { display: grid; grid-template-columns: 300px 1fr; gap: 48px; align-items: center; height: 178px; border-top: 2px solid var(--line); }
+  .posts li:last-child { margin-bottom: -20px; }
+  .posts p { font-size: 48px; line-height: 1.14; font-weight: 600; letter-spacing: -0.015em; text-wrap: balance; }
+  html:lang(km) .posts p { font-size: 38px; line-height: 1.5; letter-spacing: 0; }
+  .posts svg { max-height: 126px; }
+  .blog h1 { font-size: 76px; }
+  html:lang(km) .blog h1 { font-size: 60px; }
+
+  .kinds, .months { height: 42px; margin-top: 12px; font-size: 28px; line-height: 42px; color: var(--quiet); }
+  .kinds { position: relative; }
+  .kinds li { position: absolute; white-space: nowrap; }
+  .papers h1 { font-size: 75px; line-height: 1.12; }
+  html:lang(km) .papers h1 { font-size: 58px; }
+  .catalogue h1 { font-size: 114px; }
+  html:lang(km) .catalogue h1 { font-size: 104px; }
+
+  .months { position: relative; }
+  .months li { position: absolute; white-space: nowrap; }
+  .months li:nth-child(7) { left: calc(6 * 100% * 89.3 / 1013.3); }
+  .months li:last-child { right: 0; }
+  .makers .words { right: 300px; }
+
+  .names { display: flex; flex-wrap: wrap; gap: 0 21px; font-size: 25px; line-height: 35.5px; font-weight: 500; color: var(--lotus); }
+  .list .words { top: 84px; }
+  .list .from { top: 36px; }
+  .list h1 { font-size: 80px; }
+  html:lang(km) .list h1 { font-size: 64px; }
+</style>

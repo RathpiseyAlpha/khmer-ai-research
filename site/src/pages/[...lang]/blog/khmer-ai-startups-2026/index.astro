@@ -9,6 +9,6 @@ export const getStaticPaths = () => routes();
 const L = tools(Astro.url);
 const more = { href: L.href(`${PATH}list/`), text: L.t('firm.list', { n: counts.total }) };
 ---
-<Story title={TITLE} summary={SUMMARY} lead={LEAD} day={FROZEN} parts={SECTIONS} {more} {plain} {rich}>
+<Story title={TITLE} summary={SUMMARY} lead={LEAD} day={FROZEN} share="makers" parts={SECTIONS} {more} {plain} {rich}>
   {(place: string, s: typeof SECTIONS[number]) => s?.id === 'why' && (place === 'beside' ? <Fields /> : <Arrivals />)}
 </Story>

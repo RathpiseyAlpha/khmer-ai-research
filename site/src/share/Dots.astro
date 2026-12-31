@@ -1,0 +1,9 @@
+---
+/** One dot for each thing counted, stacked from the bottom in blocks of `rows`. */
+interface Props { stacks: { n: number; x: number; rows: number }[]; step: number; r: number; wide: number }
+const { stacks, step, r, wide } = Astro.props;
+const tall = Math.max(...stacks.map((s) => Math.min(s.n, s.rows))) * step;
+---
+<svg viewBox={`0 0 ${wide} ${tall}`} aria-hidden="true">
+  {stacks.map((s) => [...Array(s.n)].map((_, i) => <circle cx={s.x + Math.floor(i / s.rows) * step + step / 2} cy={tall - (i % s.rows) * step - step / 2} r={r} class="khmer" />))}
+</svg>

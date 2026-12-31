@@ -1,0 +1,10 @@
+---
+/** A title breaks after its colon, and never inside the words for "the Khmer language". */
+interface Props { text: string }
+const lines = Astro.props.text.split(/(?<=[:៖]) /).map((line) => line.split(/((?:AI )?ភាសាខ្មែរ)/));
+---
+{lines.map((line) => <span class="line">{line.map((s) => (s.endsWith('ភាសាខ្មែរ') ? <Fragment><span class="whole">{s}</span><wbr /></Fragment> : s))}</span>)}
+<style>
+  .line { display: block; }
+  .whole { white-space: nowrap; }
+</style>

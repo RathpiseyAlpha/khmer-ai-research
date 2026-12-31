@@ -14,7 +14,7 @@ const { t } = L;
 const name = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
 const rows = [...ENTRIES].sort(name);
 ---
-<Page title={t('firm.title')} here="blog/" description={t('firm.desc')}>
+<Page title={t('firm.title')} here="blog/" description={t('firm.desc')} share="list">
   <header class="head">
     <h1>{t('firm.title')}</h1>
     <p>{t('firm.desc')} {t('firm.lead', { day: L.day(FROZEN) })} <a href={L.href(PATH)}>{t('cat.back')}</a></p>

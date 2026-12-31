@@ -11,6 +11,6 @@ const L = tools(Astro.url);
 const { t } = L;
 const more = { href: L.href(`${PATH}catalogue/`), text: t('blog.all', { n: L.n(works.length + things.length) }) };
 ---
-<Story title={TITLE} summary={SUMMARY} lead={LEAD} day={FROZEN} parts={SECTIONS} {more} first={{ id: 'months', text: t('blog.months') }} {plain} {rich}>
+<Story title={TITLE} summary={SUMMARY} lead={LEAD} day={FROZEN} share="papers" parts={SECTIONS} {more} first={{ id: 'months', text: t('blog.months') }} {plain} {rich}>
   {(place: string, s: typeof SECTIONS[number]) => place === 'first' ? <Months /> : place === 'beside' ? s.figure && <Bars of={s.figure} /> : <Credits papers={s.papers} things={s.things} />}
 </Story>

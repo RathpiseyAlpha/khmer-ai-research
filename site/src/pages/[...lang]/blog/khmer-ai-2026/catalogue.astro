@@ -17,7 +17,7 @@ const rows = [
   ...things.map((x) => ({ paper: undefined, thing: x, date: x.date })),
 ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
 ---
-<Page title={t('cat.title')} here="blog/" description={t('cat.desc')}>
+<Page title={t('cat.title')} here="blog/" description={t('cat.desc')} share="catalogue">
   <header class="head">
     <h1>{t('cat.title')}</h1>
     <p>{t('cat.desc')} {t('cat.lead', { day: L.day(FROZEN) })} <a href={L.href(PATH)}>{t('cat.back')}</a></p>
