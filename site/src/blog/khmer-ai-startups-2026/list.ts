@@ -65,7 +65,7 @@ export const ENTRIES: Entry[] = [
     id: 'onesolution', name: 'OneSolutionKH AI', maker: 'OneSolutionKH', field: 'speech', kind: 'company', place: PP,
     url: 'https://forwhatai.com/use-case/onesolutionkh-ai-offers-khmer-chat-voice-clone-and-talking-avatars',
     what: ['Khmer voice copying, speech to text, talking avatars and chat on the company’s own computers.', 'ចម្លងសំឡេងខ្មែរ បម្លែងសំឡេងទៅជាអក្សរ រូបតំណាងចេះនិយាយ និងការជជែក ដោយប្រើកុំព្យូទ័ររបស់ក្រុមហ៊ុនផ្ទាល់។'],
-    note: ['The site worked on 26 October, says the directory FORWHAT. It did not answer us on 31 December.', 'បញ្ជី FORWHAT ថាគេហទំព័រដំណើរការនៅថ្ងៃទី 26 ខែតុលា។ នៅថ្ងៃទី 31 ខែធ្នូ យើងបើកមិនបានទេ។'],
+    note: ['The site worked on 26 October, says the directory FORWHAT. On 31 December its address showed only an error page.', 'បញ្ជី FORWHAT ថាគេហទំព័រដំណើរការនៅថ្ងៃទី 26 ខែតុលា។ នៅថ្ងៃទី 31 ខែធ្នូ អាសយដ្ឋាននេះបង្ហាញតែទំព័រកំហុស។'],
   },
   {
     id: 'lynx', name: 'LynxTTS', maker: 'Zhihao Wu', field: 'speech', kind: 'person',
@@ -386,6 +386,7 @@ export const ENTRIES: Entry[] = [
     url: 'https://math-vision.com', date: '2026-08-06', event: 'seen',
     what: ['Solves a photographed maths problem step by step in Khmer.', 'ដោះស្រាយលំហាត់គណិតវិទ្យាពីរូបថត ដោយពន្យល់ម្ដងមួយជំហានៗជាភាសាខ្មែរ។'],
     price: FREE, claim: ['85 to 95% correct on the Cambodian curriculum.', 'ត្រឹមត្រូវពី 85 ទៅ 95% តាមកម្មវិធីសិក្សាកម្ពុជា។'],
+    note: ['Built with a team of students.', 'បង្កើតជាមួយក្រុមនិស្សិត។'],
     sources: [['AMS', 'https://ams.com.kh/news/education/cambodian-students-create-ai-math-vision-to-solve-math-exercises-in-khmer'], tc('the-founder-of-math-vision-')],
   },
   {

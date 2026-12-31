@@ -312,7 +312,7 @@ export const STRINGS: Record<string, [string, string]> = {
 
   'firm.list': ['The full list: {n} tools and projects, with makers and sources', 'បញ្ជីពេញលេញ៖ ឧបករណ៍ និងគម្រោង {n} ព្រមទាំងអ្នកបង្កើត និងប្រភព'],
   'firm.months': ['When they appeared', 'ពេលដែលពួកគេលេចចេញ'],
-  'firm.months.note': ['Each name stands in the month of its opening, first app or first code in 2026.', 'ឈ្មោះនីមួយៗស្ថិតក្នុងខែដែលវាបើកជាសាធារណៈ ចេញកម្មវិធីដំបូង ឬផ្សាយកូដដំបូងក្នុងឆ្នាំ 2026។'],
+  'firm.months.note': ['Each name stands in the month of its start, opening, first app or first code in 2026.', 'ឈ្មោះនីមួយៗស្ថិតក្នុងខែដែលវាចាប់ផ្ដើម បើកជាសាធារណៈ ចេញកម្មវិធីដំបូង ឬផ្សាយកូដដំបូងក្នុងឆ្នាំ 2026។'],
   'firm.months.trace': ['Open dot: only the first trace we found.', 'ចំណុចប្រហោង៖ គ្រាន់តែជាដានដំបូងដែលយើងរកឃើញ។'],
   'firm.fields': ['What they work on', 'ពួកគេធ្វើការលើអ្វី'],
   'firm.fields.note': ['All {n} entries, those from before 2026 too. Striped: open-source projects. Solid: companies and independent developers.', 'ឈ្មោះទាំង {n} រួមទាំងអ្វីដែលមានមុនឆ្នាំ 2026។ ឆ្នូតៗ៖ គម្រោងកូដបើកចំហ។ ពេញ៖ ក្រុមហ៊ុន និងអ្នកអភិវឌ្ឍឯករាជ្យ។'],
