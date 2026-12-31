@@ -144,6 +144,21 @@ export const ENTRIES: Entry[] = [
     price: FREE, sources: [git('HELMAB/khmer-xtts')],
   },
   {
+    id: 'sota', name: 'Sota (សោតៈ)', maker: 'Ing Muyleang', field: 'speech', kind: 'person', place: PP,
+    url: 'https://muyleanging.github.io/sota-web/', date: '2026-11-10', event: 'code',
+    what: ['Writes down spoken Khmer and English with a model small enough for a phone without internet. Still in development, with a demo to try.', 'សរសេរសំឡេងនិយាយខ្មែរ និងអង់គ្លេសជាអក្សរ ដោយប្រើគំរូតូចល្មមសម្រាប់ទូរសព្ទដែលគ្មានអ៊ីនធឺណិត។ កំពុងអភិវឌ្ឍនៅឡើយ ហើយមានកំណែសាកល្បង។'],
+    price: FREE, claim: ['7.81% of characters wrong on FLEURS, a public test.', 'ខុសតួអក្សរ 7.81% លើ FLEURS ដែលជាការសាកល្បងសាធារណៈ។'],
+    note: ['To download the model you must sign in to Hugging Face and accept its terms.', 'ដើម្បីទាញយកគំរូ អ្នកត្រូវចូលគណនី Hugging Face ហើយយល់ព្រមតាមលក្ខខណ្ឌ។'],
+    sources: [['Hugging Face', 'https://huggingface.co/muyleanging/Sota-ASR-Khmer-26M-ONNX'], git('MuyleangIng/sota-web')],
+  },
+  {
+    id: 'voxpocket', name: 'VoxPocket', maker: 'Ing Muyleang', field: 'speech', kind: 'code', place: PP,
+    url: 'https://muyleanging.github.io/voxpocket-web/', date: '2026-11-08', event: 'code',
+    what: ['Reads Khmer aloud, also when English words are mixed in. It copies a voice from a short clip or designs a new one from a description.', 'អានភាសាខ្មែរឮៗ ទោះមានពាក្យអង់គ្លេសលាយក៏ដោយ។ វាចម្លងសំឡេងពីឃ្លីបខ្លីមួយ ឬបង្កើតសំឡេងថ្មីតាមការពិពណ៌នា។'],
+    price: FREE, note: ['The maker asks users never to imitate real people with it.', 'អ្នកបង្កើតសុំកុំឱ្យប្រើវាត្រាប់តាមមនុស្សពិត។'],
+    sources: [['Hugging Face', 'https://huggingface.co/muyleanging/VoxPocket-TTS-Khmer'], git('MuyleangIng/voxpocket-web')],
+  },
+  {
     id: 'khmertts-open', name: 'KhmerTTS-OpenSource', maker: 'Ing Muyleang', field: 'speech', kind: 'code', place: PP,
     url: 'https://github.com/MuyleangIng/KhmerTTS-OpenSource', date: '2026-04-23', event: 'code',
     what: ['Khmer text to speech with voice copying and subtitles.', 'បម្លែងអត្ថបទខ្មែរទៅជាសំឡេង ព្រមទាំងចម្លងសំឡេង និងអក្សររត់។'], price: FREE,
@@ -221,6 +236,13 @@ export const ENTRIES: Entry[] = [
     id: 'cambotix', name: 'Cambotix OCR', maker: 'Yoeurn Yan', field: 'reading', kind: 'code', place: KH,
     url: 'https://github.com/Alujack/cambotix.ocr', date: '2026-10-24', event: 'code',
     what: ['Reads Khmer and English text and Cambodian identity cards, offline. An early version, trained on made-up cards only.', 'អានអក្សរខ្មែរ និងអង់គ្លេស ព្រមទាំងអត្តសញ្ញាណប័ណ្ណកម្ពុជា ដោយគ្មានអ៊ីនធឺណិត។ ជាកំណែដំបូង បង្ហាត់លើកាតសិប្បនិម្មិតប៉ុណ្ណោះ។'], price: FREE,
+  },
+  {
+    id: 'tossana', name: 'Tossana (ទស្សនៈ)', maker: 'Ing Muyleang', field: 'reading', kind: 'person', place: PP,
+    url: 'https://muyleanging.github.io/tossana-web/', date: '2026-11-11', event: 'code',
+    what: ['Describes a photo in Khmer, in one line or in detail, for people who cannot see the screen. A preview.', 'ពិពណ៌នារូបថតជាភាសាខ្មែរ ដោយខ្លី ឬលម្អិត សម្រាប់អ្នកដែលមើលអេក្រង់មិនឃើញ។ ជាកំណែសាកល្បង។'],
+    price: FREE, note: ['The maker warns that it can name things that are not in the photo.', 'អ្នកបង្កើតព្រមានថា វាអាចនិយាយអំពីវត្ថុដែលមិនមានក្នុងរូបថត។'],
+    sources: [['Hugging Face', 'https://huggingface.co/muyleanging/Tossana-Caption-Khmer'], git('MuyleangIng/tossana-web')],
   },
   {
     id: 'chakkhu', name: 'Chakkhu (ចក្ខុ)', maker: 'Ing Muyleang', field: 'reading', kind: 'code', place: PP,
@@ -364,6 +386,12 @@ export const ENTRIES: Entry[] = [
     what: ['A chat assistant in Khmer and English that also makes pictures.', 'ជំនួយការជជែកជាភាសាខ្មែរ និងអង់គ្លេស ដែលបង្កើតរូបភាពបានដែរ។'],
     price: ['100 free messages a day, then $4.99 a month', 'ឥតគិតថ្លៃ 100 សារក្នុងមួយថ្ងៃ បន្ទាប់មក $4.99 ក្នុងមួយខែ'],
     note: ['Not the same as Angkor Intelligence.', 'មិនមែន Angkor Intelligence ទេ។'],
+  },
+  {
+    id: 'citta', name: 'Citta NPC (ចិត្ត)', maker: 'Ing Muyleang', field: 'assistant', kind: 'code', place: PP,
+    url: 'https://github.com/MuyleangIng/Citta-NPC-Khmer', date: '2026-12-11', event: 'code',
+    what: ['Lets the characters of a game talk in Khmer, on the player’s own device.', 'ឱ្យតួអង្គក្នុងហ្គេមនិយាយភាសាខ្មែរ លើឧបករណ៍របស់អ្នកលេងផ្ទាល់។'],
+    price: FREE, sources: [['Hugging Face', 'https://huggingface.co/muyleanging/Citta-NPC-Khmer']],
   },
   {
     id: 'iany', name: 'iAny', maker: 'E-KHMER Technology, Sengtha Chay', field: 'assistant', kind: 'company', place: KH,
