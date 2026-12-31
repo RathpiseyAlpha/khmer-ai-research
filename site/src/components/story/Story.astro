@@ -1,0 +1,91 @@
+---
+/**
+ * One article: its head, its contents beside it, and its parts in two columns of text.
+ * The page fills in its figures and credits with one function as its only child, called for each place:
+ * ("first") before all parts, ("beside", part) next to the first paragraphs, ("after", part) under the text.
+ */
+import Page from '../../layouts/Page.astro';
+import Rich from './Rich.astro';
+import type { Pair, Piece } from '../../blog/text';
+import { tools, type Tools } from '../../lib/lang';
+interface Part { id: string; title: Pair; text: Pair[]; list?: Pair[]; beside?: number }
+interface Props {
+  title: Pair; summary: Pair; lead: Pair; day: string; parts: Part[];
+  /** A page that belongs to the article, linked in the head and at the end. */
+  more: { href: string; text: string };
+  /** The figure before all parts, for the contents. */
+  first?: { id: string; text: string };
+  plain: (pair: Pair, L: Tools) => string; rich: (pair: Pair, L: Tools) => Piece[];
+}
+const { title, summary, lead, day, parts, more, first, plain, rich } = Astro.props;
+const L = tools(Astro.url);
+const fill = async (place: 'first' | 'beside' | 'after', part?: Part) => (await Astro.slots.render('default', [place, part]))?.trim();
+const opening = await fill('first');
+const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await fill('beside', s), after: await fill('after', s) })));
+---
+<Page title={plain(title, L)} here="blog/" description={plain(summary, L)}>
+  <article class="story">
+    <header class="head">
+      <h1>{plain(title, L)}</h1>
+      <p class="lead">{plain(lead, L)}</p>
+      <p class="under"><time datetime={day}>{L.day(day)}</time> <a href={more.href}>{more.text}</a></p>
+    </header>
+    <nav class="contents" aria-labelledby="contents" data-contents>
+      <h2 id="contents">{L.t('blog.contents')}</h2>
+      <ul>{first && <li><a href={`#${first.id}`}>{first.text}</a></li>}{parts.map((s) => <li><a href={`#${s.id}`}>{plain(s.title, L)}</a></li>)}</ul>
+    </nav>
+    <div class="parts">
+      <Fragment set:html={opening} />
+      {filled.map((s) => (
+        <section id={s.id} class="part" tabindex="-1">
+          <h2>{plain(s.title, L)}</h2>
+          {s.text.length > 0 && <div class="text">
+            {s.figure && <div class="beside">{s.text.slice(0, s.beside).map((p) => <p><Rich of={rich(p, L)} /></p>)}</div>}
+            <Fragment set:html={s.figure} />
+            {s.text.slice(s.figure ? s.beside : 0).map((p) => <p><Rich of={rich(p, L)} /></p>)}
+          </div>}
+          {s.list && <ul class="text points">{s.list.map((p) => <li><Rich of={rich(p, L)} /></li>)}</ul>}
+          <Fragment set:html={s.after} />
+        </section>
+      ))}
+      <p class="end"><a href={more.href}>{more.text}</a></p>
+    </div>
+  </article>
+</Page>
+<script>import '../../scripts/contents';</script>
+<style>
+  .story { display: grid; gap: 0 var(--gap); }
+  .head .lead { color: var(--ink); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem); }
+  .head .under { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-family: var(--sans); font-size: 1rem; }
+  .under a { color: var(--ink); }
+  .contents { margin-bottom: 2rem; scroll-target-group: auto; }
+  .contents h2 { font-size: 1rem; margin-bottom: 0.4rem; }
+  .contents ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+  .contents a { display: inline-block; padding-block: 0.3rem; color: var(--quiet); text-decoration: none; }
+  .contents a:hover { color: var(--ink); }
+  .parts { display: grid; gap: 3.5rem; min-width: 0; }
+  .part { min-width: 0; scroll-margin-top: 1rem; }
+  .part:focus { outline: none; }
+  .part > h2 { font-size: clamp(1.4rem, 1.2rem + 0.7vw, 1.9rem); margin-bottom: 1rem; }
+  .text, .beside { display: grid; gap: 1.25rem var(--gap); align-content: start; }
+  .text p, .points li { font-family: var(--serif); font-size: 1.125rem; line-height: 1.6; min-width: 0; text-wrap: pretty; }
+  :lang(km) .text p, :lang(km) .points li { line-height: 1.95; }
+  .text strong { font-family: var(--sans); font-weight: 600; font-size: 0.97em; }
+  .points { list-style: disc; padding-inline-start: 1.25rem; }
+  .points li::marker { color: var(--quiet); }
+  .end { font-size: 1.125rem; }
+  /* Two paragraphs side by side: the page stays full and the lines stay short. */
+  @media (min-width: 56rem) { .text { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } .points { column-gap: calc(var(--gap) + 1.25rem); } }
+  @media (min-width: 80rem) {
+    .story { grid-template-columns: 12rem minmax(0, 1fr); }
+    .story > .head { grid-column: 1 / -1; }
+    .contents { position: sticky; top: calc(var(--bar) + 1.5rem); align-self: start; margin: 0; max-block-size: calc(100dvh - var(--bar) - 3rem); overflow-y: auto; }
+    .contents ul { display: grid; }
+    .contents li { border-inline-start: 2px solid var(--line); }
+    .contents a { display: block; padding-inline-start: 0.9rem; margin-inline-start: -2px; border-inline-start: 2px solid transparent; }
+    /* The browser knows the current part itself, or the script marks it: never both. */
+    @supports not (scroll-target-group: auto) { .contents a[aria-current] { color: var(--ink); font-weight: 600; border-color: currentColor; } }
+    .contents a:target-current { color: var(--ink); font-weight: 600; border-color: currentColor; }
+  }
+  @media (min-width: 110rem) { .story { grid-template-columns: 16rem minmax(0, 1fr); } .text p, .points li { font-size: 1.25rem; } }
+</style>

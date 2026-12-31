@@ -1,9 +1,8 @@
 ---
-/** One paragraph of the article: text, links, and a short first sentence in bold. */
-import type { Pair } from '../../blog/khmer-ai-2026/article';
-import { rich } from '../../blog/khmer-ai-2026';
+/** One paragraph of an article: text, links, and a short first sentence in bold. */
+import type { Piece } from '../../blog/text';
 import { tools } from '../../lib/lang';
-interface Props { of: Pair }
+interface Props { of: Piece[] }
 const L = tools(Astro.url);
 ---
-{rich(Astro.props.of, L).map((p) => p.href ? <a href={p.href} lang={L.as(p.text)}>{p.text}</a> : p.strong ? <strong>{p.text}</strong> : p.text)}
+{Astro.props.of.map((p) => p.href ? <a href={p.href} lang={L.as(p.text)}>{p.text}</a> : p.strong ? <strong>{p.text}</strong> : p.text)}

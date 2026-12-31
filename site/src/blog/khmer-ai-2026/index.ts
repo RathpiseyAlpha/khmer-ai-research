@@ -1,8 +1,8 @@
 /** The 2026 article put together: its catalogue, its counts, and its links checked. */
 import data from './catalogue.json';
-import { LEAD, LINES, SECTIONS, SPEECH, type Pair } from './article';
-import { REPO, safe, workById } from '../../lib/data';
-import { whole, type Tools } from '../../lib/lang';
+import { LEAD, LINES, SECTIONS, SPEECH } from './article';
+import { workById } from '../../lib/data';
+import { alike, reader } from '../text';
 
 export interface Credit { id: string; title: string; authors: string[]; date: string; kind: string; venue: string; url: string; topic: Topic; tier: 'khmer' | 'near' }
 export interface Thing { kind: 'dataset' | 'model' | 'code'; name: string; owner: string; by: string; url: string; date: string; topic: Topic; licence?: string; used?: number; likes?: number; gated?: boolean; copy?: boolean; tier?: 'wide' }
@@ -40,41 +40,13 @@ export const authorsOf = (w: Credit) => {
 };
 export const hostOf = (t: Thing) => (t.url.includes('huggingface.co') ? 'Hugging Face' : t.url.includes('github.com') ? 'GitHub' : 'Zenodo');
 
-const LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
-const target = (ref: string, L: Tools) => {
-  if (ref === 'issue') return `${REPO}/issues/new`;
-  if (ref.startsWith('w:')) return safe(getWork(ref.slice(2)).url);
-  if (ref.startsWith('t:')) return safe(getThing(ref.slice(2)).url);
-  if (ref.startsWith('p:')) return L.href(ref.slice(2));
-  if (!safe(ref)) throw new Error(`Not an address: ${ref}`);
-  return ref;
-};
-export const plain = (pair: Pair, L: Tools) => whole(pair[L.lang === 'km' ? 1 : 0]).replace(/\{(\w+)\}/g, (_, k) => {
-  if (!(k in counts)) throw new Error(`Nothing counts {${k}}`);
-  return L.n(counts[k]);
+export const { plain, rich } = reader({
+  counts, bold: true,
+  own: (ref) => (ref.startsWith('w:') ? getWork(ref.slice(2)).url : ref.startsWith('t:') ? getThing(ref.slice(2)).url : undefined),
 });
-/** One paragraph as pieces: a short first sentence, links, and the text between them. */
-export function rich(pair: Pair, L: Tools): { text: string; href?: string; strong?: boolean }[] {
-  let text = plain(pair, L);
-  const out: ReturnType<typeof rich> = [];
-  if (/^[^.[]{3,40}\.\s/.test(pair[0])) {
-    const end = text.search(L.lang === 'km' ? /។/ : /\./) + 1;
-    out.push({ text: text.slice(0, end), strong: true });
-    text = text.slice(end);
-  }
-  let at = 0;
-  for (const m of text.matchAll(LINK)) {
-    out.push({ text: text.slice(at, m.index) }, { text: m[1], href: target(m[2], L) });
-    at = m.index + m[0].length;
-  }
-  out.push({ text: text.slice(at) });
-  return out.filter((p) => p.text);
-}
 
 // Both languages say the same thing about the same work, and nobody is left out.
-const refs = (s: string, rx: RegExp) => [...s.matchAll(rx)].map((m) => m[m.length - 1]).sort().join(' ');
-for (const [en, km] of [LEAD, ...SECTIONS.flatMap((s) => [s.title, ...s.text, ...(s.list ?? [])])])
-  for (const rx of [LINK, /\{(\w+)\}/g]) if (refs(en, rx) !== refs(km, rx)) throw new Error(`The two languages differ in links or numbers: ${en.slice(0, 80)}`);
+alike([LEAD, ...SECTIONS.flatMap((s) => [s.title, ...s.text, ...(s.list ?? [])])]);
 const credited = new Set(SECTIONS.flatMap((s) => s.papers?.split(' ') ?? []));
 const missed = works.filter((w) => !credited.has(w.id));
 if (missed.length) throw new Error(`Credited nowhere in the 2026 article: ${missed.map((w) => w.title).join('; ')}`);

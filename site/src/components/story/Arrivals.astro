@@ -1,0 +1,32 @@
+---
+/** The year as twelve rows of names, each in the month it opened or first came out. */
+import { dated } from '../../blog/khmer-ai-startups-2026';
+import { tools } from '../../lib/lang';
+const L = tools(Astro.url);
+const { t } = L;
+const month = new Intl.DateTimeFormat(L.lang, { month: 'long', timeZone: 'UTC' });
+const rows = [...Array(12)].map((_, i) => ({ name: month.format(Date.UTC(2026, i, 1)), all: dated.filter((e) => Number(e.date!.slice(5, 7)) === i + 1) }));
+---
+<figure class="arrivals">
+  <figcaption><h3>{t('firm.months')}</h3><p>{t('firm.months.note')} {t('firm.months.trace')}</p></figcaption>
+  <ol>{rows.map((r) => (
+    <li>
+      <p class="month">{r.name} <span class="quiet num">{r.all.length}</span></p>
+      <ul>{r.all.map((e) => <li class:list={{ trace: e.event === 'seen' }}><a href={e.url} lang={L.as(e.name)}>{e.name}</a></li>)}</ul>
+    </li>
+  ))}</ol>
+</figure>
+<style>
+  .arrivals { display: grid; gap: 1rem; margin-top: 2.5rem; }
+  figcaption { display: grid; gap: 0.35rem; }
+  figcaption p { color: var(--quiet); }
+  ol > li { display: grid; gap: 0.15rem var(--gap); padding-block: 0.7rem; border-top: 1px solid var(--line); align-items: baseline; }
+  .month { font-weight: 600; }
+  .month span { font-weight: 400; margin-inline-start: 0.35rem; }
+  ol ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1.4rem; min-width: 0; }
+  ol ul li { position: relative; padding-inline-start: 1rem; min-width: 0; }
+  ol ul li::before { content: ''; position: absolute; inset-inline-start: 0; inset-block-start: calc(0.5lh - 0.3rem); inline-size: 0.6rem; block-size: 0.6rem; border: 2px solid var(--lotus); border-radius: 50%; background: var(--lotus); }
+  ol ul .trace::before { background: none; }
+  @media (min-width: 40rem) { ol > li { grid-template-columns: 9rem minmax(0, 1fr); } }
+  @media (forced-colors: active) { ol ul li::before { forced-color-adjust: none; } }
+</style>

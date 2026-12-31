@@ -1,0 +1,31 @@
+---
+/** How many entries work in each field: solid for companies and developers, striped for open-source projects. */
+import { ENTRIES } from '../../blog/khmer-ai-startups-2026/list';
+import { FIELDS, PATH } from '../../blog/khmer-ai-startups-2026';
+import { tools } from '../../lib/lang';
+const L = tools(Astro.url);
+const { t } = L;
+const rows = FIELDS.map((field) => { const all = ENTRIES.filter((e) => e.field === field); const open = all.filter((e) => e.kind === 'code').length; return { field, n: all.length, firm: all.length - open, open }; });
+const top = Math.max(...rows.map((r) => r.n));
+---
+<figure class="chart">
+  <figcaption><h3>{t('firm.fields')}</h3></figcaption>
+  <ul>{rows.map((r) => (
+    <li>
+      <p><a href={L.href(`${PATH}list/?field=${r.field}`)}>{t(`field.${r.field}`)}</a> <span class="num">{r.n}</span></p>
+      <div class="bar" style={`--w:${(100 * r.n / top).toFixed(2)}%`} aria-hidden="true">{r.firm > 0 && <b style={`flex-grow:${r.firm}`}></b>}{r.open > 0 && <b class="striped" style={`flex-grow:${r.open}`}></b>}</div>
+      <p class="quiet num">{t('firm.split', { a: r.firm, b: r.open })}</p>
+    </li>
+  ))}</ul>
+  <p class="quiet">{t('firm.fields.note', { n: ENTRIES.length })}</p>
+</figure>
+<style>
+  .chart { display: grid; gap: 0.9rem; align-content: start; padding: 1.25rem; background: var(--wash); border-radius: 4px; font-size: 0.9375rem; min-width: 0; }
+  ul { display: grid; gap: 0.8rem; }
+  li { min-width: 0; }
+  .bar { display: flex; gap: 2px; inline-size: var(--w); block-size: 0.75rem; margin-block: 0.3rem 0.15rem; }
+  b { display: block; flex: 1 1 0; background: var(--quiet); }
+  b:last-child { border-radius: 0 3px 3px 0; }
+  .striped { background: repeating-linear-gradient(135deg, var(--quiet) 0 2px, transparent 2px 6px); box-shadow: inset 0 0 0 1px var(--quiet); }
+  @media (forced-colors: active) { b { forced-color-adjust: none; } }
+</style>

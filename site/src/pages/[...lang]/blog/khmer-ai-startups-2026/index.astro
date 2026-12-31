@@ -1,0 +1,14 @@
+---
+import Arrivals from '../../../../components/story/Arrivals.astro';
+import Fields from '../../../../components/story/Fields.astro';
+import Story from '../../../../components/story/Story.astro';
+import { FROZEN, PATH, counts, plain, rich } from '../../../../blog/khmer-ai-startups-2026';
+import { LEAD, SECTIONS, SUMMARY, TITLE } from '../../../../blog/khmer-ai-startups-2026/article';
+import { routes, tools } from '../../../../lib/lang';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const more = { href: L.href(`${PATH}list/`), text: L.t('firm.list', { n: counts.total }) };
+---
+<Story title={TITLE} summary={SUMMARY} lead={LEAD} day={FROZEN} parts={SECTIONS} {more} {plain} {rich}>
+  {(place: string, s: typeof SECTIONS[number]) => s?.id === 'why' && (place === 'beside' ? <Fields /> : <Arrivals />)}
+</Story>

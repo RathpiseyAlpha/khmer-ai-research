@@ -1,7 +1,7 @@
 ---
 /** The tally, and what to do when nothing matches. */
 import { tools } from '../lib/lang';
-interface Props { count: number; of: 'papers' | 'theses' | 'people' | 'institutions' | 'resources' | 'catalogue' }
+interface Props { count: number; of: 'papers' | 'theses' | 'people' | 'institutions' | 'resources' | 'catalogue' | 'makers' }
 const { count, of } = Astro.props;
 const L = tools(Astro.url);
 ---

@@ -1,0 +1,62 @@
+---
+import Page from '../../../../layouts/Page.astro';
+import ListTools from '../../../../components/ListTools.astro';
+import Pages from '../../../../components/Pages.astro';
+import Pick from '../../../../components/Pick.astro';
+import Term from '../../../../components/Term.astro';
+import { FIELDS, FROZEN, KINDS, PATH, plain } from '../../../../blog/khmer-ai-startups-2026';
+import { ENTRIES } from '../../../../blog/khmer-ai-startups-2026/list';
+import { routes, seek, tools } from '../../../../lib/lang';
+import { STRINGS } from '../../../../lib/strings';
+export const getStaticPaths = () => routes();
+const L = tools(Astro.url);
+const { t } = L;
+const name = (a: { name: string }, b: { name: string }) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' });
+const rows = [...ENTRIES].sort(name);
+---
+<Page title={t('firm.title')} here="blog/" description={t('firm.desc')}>
+  <header class="head">
+    <h1>{t('firm.title')}</h1>
+    <p>{t('firm.desc')} {t('firm.lead', { day: L.day(FROZEN) })} <a href={L.href(PATH)}>{t('cat.back')}</a></p>
+  </header>
+  <form class="controls" data-list="#makers" role="search">
+    <input type="search" name="q" aria-label={t('firm.find')} placeholder={t('firm.hint')} autocomplete="off" />
+    <Pick name="field" label={t('firm.field')} all={t('pick.area.all')} w={11} options={FIELDS.map((k) => [k, t(`field.${k}`)])} />
+    <Pick name="kind" label={t('firm.kind')} all={t('firm.kind.all')} w={11} options={KINDS.map((k) => [k, t(`firm.kind.${k}`)])} />
+    <Pick name="sort" label={t('sort')} w={9} options={[['name-up', t('sort.name')], ['date-down', t('sort.date')]]} />
+  </form>
+  <ListTools count={rows.length} of="makers" />
+  <ul class="rows" id="makers">
+    {rows.map((e) => (
+      <li data-words={seek([e.name, e.maker, ...e.what, ...(e.place ?? []), STRINGS[`field.${e.field}`].join(' '), STRINGS[`firm.kind.${e.kind}`].join(' ')])} data-field={e.field} data-kind={e.kind} data-name={e.name.toLowerCase()} data-date={e.date ?? ''}>
+        <div class="who">
+          <h3 class="title"><a href={e.url} lang={L.as(e.name)}>{e.name}</a></h3>
+          <p class="by">{e.maker ? <Term of={L.words(e.maker)} /> : t('firm.unnamed')}</p>
+          {e.place && <p class="by">{plain(e.place, L)}</p>}
+        </div>
+        <div class="what">
+          <p>{plain(e.what, L)}</p>
+          {e.claim && <p class="by">{t('firm.claim')} {plain(e.claim, L)}</p>}
+          {e.note && <p class="by">{plain(e.note, L)}</p>}
+          {e.sources && <p class="by">{t('firm.sources')} {e.sources.map(([from, url], i) => <>{i > 0 && ', '}<a href={url} lang={L.as(from)}>{from}</a></>)}</p>}
+        </div>
+        <div class="by">
+          <p>{t(`field.${e.field}`)}</p>
+          <p>{t(`firm.kind.${e.kind}`)}</p>
+        </div>
+        <div class="by num">
+          <p>{e.date ? t(`firm.${e.event}`, { day: L.day(e.date) }) : t('firm.nodate')}</p>
+          {e.price && <p>{plain(e.price, L)}</p>}
+        </div>
+      </li>
+    ))}
+  </ul>
+  <Pages />
+</Page>
+<script>import '../../../../scripts/list';</script>
+<style>
+  .who, .what { display: grid; gap: 0.25rem; min-width: 0; }
+  .what { max-width: none; }
+  @media (max-width: 61.99rem) { #makers > li { gap: 0.6rem; } }
+  @media (min-width: 62rem) { #makers > li { grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) minmax(0, 12rem) minmax(0, 13rem); align-items: start; } }
+</style>
