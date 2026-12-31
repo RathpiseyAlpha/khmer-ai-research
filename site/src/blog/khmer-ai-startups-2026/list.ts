@@ -35,8 +35,8 @@ export const ENTRIES: Entry[] = [
       'សរសេរកិច្ចប្រជុំ បទសម្ភាសន៍ និងការហៅទូរសព្ទជាភាសាខ្មែរ និងអង់គ្លេស រួចសង្ខេប និងបកប្រែ។ ក៏ធ្វើអក្សររត់ផ្ទាល់ពេលនិយាយ អក្សររត់លើវីដេអូ និងសំឡេងខ្មែរ ហើយមាន API ផងដែរ។'],
     price: ['From $5 for 30 days', 'ចាប់ពី $5 សម្រាប់ 30 ថ្ងៃ'],
     claim: ['98% accuracy on clear audio, 3.26% character errors on phone calls.', 'ត្រឹមត្រូវ 98% លើសំឡេងច្បាស់ និងខុសតួអក្សរ 3.26% លើការហៅទូរសព្ទ។'],
-    note: ['Founded in early 2025.', 'បង្កើតនៅដើមឆ្នាំ 2025។'],
-    sources: [['Kiripost', 'https://kiripost.com/stories/making-ai-listen-to-khmer-the-problem-smean-ai-is-trying-to-solve'], ['AUPP', 'https://www.aupp.edu.kh/introducing-aupps-eagle-of-the-month-san-sethisak/'], ['Plug and Play', 'https://www.plugandplayapac.com/post/cambodia-batch3-announcement']],
+    note: ['Founded in early 2025. Its live translation, Smean Prism, was used at FrancoTech in November 2026.', 'បង្កើតនៅដើមឆ្នាំ 2025។ ប្រព័ន្ធបកប្រែផ្ទាល់ Smean Prism របស់ខ្លួន ត្រូវបានប្រើក្នុង FrancoTech នៅខែវិច្ឆិកា ឆ្នាំ 2026។'],
+    sources: [['CC Times', 'https://kh.cc-times.com/posts/32084'], ['Kiripost', 'https://kiripost.com/stories/making-ai-listen-to-khmer-the-problem-smean-ai-is-trying-to-solve'], ['AUPP', 'https://www.aupp.edu.kh/introducing-aupps-eagle-of-the-month-san-sethisak/'], ['Plug and Play', 'https://www.plugandplayapac.com/post/cambodia-batch3-announcement']],
   },
   {
     id: 'brachum', name: 'Brachum', maker: 'Khov Ty Victor, Pen Pichponleur', field: 'speech', kind: 'company', place: PP,
