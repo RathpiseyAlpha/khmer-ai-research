@@ -13,7 +13,7 @@ export interface Work {
   cited?: number; level?: 'phd' | 'master'; status?: string; school?: { name: string; country?: string }; sources: string[]; seen: string;
 }
 export interface Degree { degree: string; org: string; country?: string; start?: number; end?: number; status: string; thesis?: string; unit?: string }
-export interface Evidence { type: string; org?: string; kh?: string; start?: number; end?: number; url?: string }
+export interface Evidence { type: string; org?: string; kh?: string; start?: number; end?: number; url?: string; by?: 'hand' }
 export interface Person {
   id: string; name: string; orcid?: string; evidence: Evidence[]; degrees: Degree[]; group: 'cambodia' | 'abroad' | 'international';
   now: { org?: string; kh?: string; country?: string; role?: string; since?: number; basis?: string };

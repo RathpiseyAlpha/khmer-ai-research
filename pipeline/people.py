@@ -166,7 +166,7 @@ def _from_cambodia(profile: dict, mentions: list[dict], works: list[dict], note:
     A visiting title or one shared address does not count, and nor does a remote
     doctorate on its own. The person's name is never looked at.
     """
-    if note.get("link"):
+    if note.get("links"):
         return True
     school = profile["education"]
     here = [r for r in school if r.get("kh")]
@@ -221,8 +221,7 @@ def describe(person: dict, works: list[dict], profiles: dict[str, dict], curated
         for org, found in by_org.items():
             work = works[found[0]["work"]]
             evidence.append({"type": "paper", "kh": org, "start": work.get("year"), "url": work["url"]})
-    if note.get("link"):
-        evidence.append({"type": "curated", **note["link"]})
+    evidence += [{**row, "by": "hand"} for row in note.get("links") or []]
     out["evidence"] = [{k: v for k, v in e.items() if v} for e in evidence]
     out["linked"] = bool(evidence)
 
@@ -256,7 +255,7 @@ def describe(person: dict, works: list[dict], profiles: dict[str, dict], curated
     if out["group"] == "abroad" and not out["from_cambodia"]:
         out["group"], out["linked"] = "international", False
     out["kh"] = list(dict.fromkeys([r["kh"] for r in profile["education"] + profile["employment"] if r.get("kh") and r["kh"] not in UNNAMED]
-                                   + [o for n in alone for o in n["author"]["kh"] if o not in UNNAMED] + (note.get("kh") or [])))
+                                   + [o for n in alone for o in n["author"]["kh"] if o not in UNNAMED] + [r["kh"] for r in note.get("links") or []]))
     out["pages"] = note.get("pages") or []
     return out
 

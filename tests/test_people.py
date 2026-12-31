@@ -49,6 +49,15 @@ def test_listed_papers_join_one_person_and_nobody_else_of_that_name():
     assert found == [[0, 1], [2]]
 
 
+def test_what_somebody_confirmed_makes_a_link_and_says_so():
+    works = [work("A", authors=[{"name": "Dara Sok", "abroad": [FR]}])]
+    note = {"name": "Dara Sok", "links": [{"type": "education", "kh": "itc"}, {"type": "employment", "kh": "cadt"}]}
+    (group,) = group_mentions(works, {}, [])
+    assert describe(group, works, {}, {})["group"] == "international"
+    found = describe(group, works, {}, {group["key"]: note})
+    assert found["group"] == "abroad" and found["kh"] == ["itc", "cadt"] and all(e["by"] == "hand" for e in found["evidence"])
+
+
 def test_studied_in_cambodia_then_abroad():
     who = person([work(authors=[ME])], profile([row("ITC", "KH", "bachelor", 2012, 2017, "itc"), row("Pusan", "KR", "phd", 2024)]))
     assert who["group"] == "abroad" and who["now"]["role"] == "PhD student" and who["evidence"][0]["type"] == "education"

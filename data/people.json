@@ -3675,18 +3675,36 @@
     "kh": "itc",
     "start": 2025,
     "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.06"
+   },
+   {
+    "type": "education",
+    "kh": "itc",
+    "by": "hand"
+   },
+   {
+    "type": "employment",
+    "kh": "cadt",
+    "by": "hand"
    }
   ],
-  "degrees": [],
+  "degrees": [
+   {
+    "degree": "master",
+    "org": "Institute of Technology of Cambodia",
+    "country": "KH",
+    "status": "completed"
+   }
+  ],
   "now": {
    "org": "Chungbuk National University",
    "country": "KR",
    "since": 2026,
    "basis": "paper"
   },
-  "group": "international",
+  "group": "abroad",
   "kh": [
-   "itc"
+   "itc",
+   "cadt"
   ],
   "pages": [],
   "khmer_works": 2,

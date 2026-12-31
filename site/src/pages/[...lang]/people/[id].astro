@@ -61,7 +61,7 @@ const says = p.evidence.map((e) => ({ e, org: orgOf(e), text: SAY[e.type] ? L.ar
         <ul class="facts">
           {says.length ? says.map(({ e, org, text }) => {
             const url = safe(e.url);
-            return <li><p>{text ? <>{url ? <a href={url}>{text[0]}<Term of={org} />{text[1]}</a> : <>{text[0]}<Term of={org} />{text[1]}</>}</> : url ? <a href={url}>{e.org ?? t('person.hand')}</a> : e.org ?? t('person.hand')}</p><p class="quiet num">{when(e)}</p></li>;
+            return <li><p>{text ? <>{url ? <a href={url}>{text[0]}<Term of={org} />{text[1]}</a> : <>{text[0]}<Term of={org} />{text[1]}</>}</> : url ? <a href={url}>{e.org ?? t('person.hand')}</a> : e.org ?? t('person.hand')}</p><p class="quiet num">{e.by ? t('person.hand') : when(e)}</p></li>;
           }) : <li>{t('person.wrote', { n: p.khmer_works })}</li>}
         </ul>
         <p class="ask"><a href={`${REPO}/issues/new?title=${encodeURIComponent(`Correct or remove: ${p.name}`)}`}>{t('person.fix')}</a></p>
