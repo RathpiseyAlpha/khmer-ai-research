@@ -1,0 +1,5 @@
+# Open models and datasets whose names do not say Khmer, so the weekly search for that word misses them.
+# Everything whose name holds "search" and that belongs to "owner" is listed, whatever its downloads and likes.
+- search: TrorYong
+  owner: KrorngAI
+  reason: Speech recognition for Khmer and English, and text recognition for Khmer. Asked for by the site's owner on 31 December 2026

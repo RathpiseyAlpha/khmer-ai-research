@@ -9,10 +9,25 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 201,
-  "stars": 107,
+  "downloads": 203,
+  "stars": 136,
   "licence": "cc-by-nc-4.0",
   "updated": "2026-11-30"
+ },
+ {
+  "id": "hf:dataset:CADT-IDRI/Khmer_News_classification",
+  "kind": "dataset",
+  "name": "Khmer_News_classification",
+  "owner": "CADT-IDRI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/CADT-IDRI/Khmer_News_classification",
+  "tasks": [
+   "Classification and sentiment"
+  ],
+  "downloads": 100,
+  "stars": 1,
+  "licence": "",
+  "updated": "2024-10-14"
  },
  {
   "id": "hf:dataset:CADT-IDRI/khmer-sala-ocr-16k",
@@ -24,7 +39,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 176,
+  "downloads": 168,
   "stars": 4,
   "licence": "cc-by-nc-4.0",
   "updated": "2026-11-30"
@@ -39,7 +54,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 360,
+  "downloads": 379,
   "stars": 1,
   "licence": "cc-by-4.0",
   "updated": "2026-01-22"
@@ -55,7 +70,7 @@
    "Speech recognition",
    "Classification and sentiment"
   ],
-  "downloads": 1301,
+  "downloads": 1434,
   "stars": 38,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-06-30"
@@ -68,7 +83,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/Kimang18/compact-DDD-Cambodia-khmer-speech-dataset-v0-2-0",
   "tasks": [],
-  "downloads": 152,
+  "downloads": 157,
   "stars": 0,
   "licence": "",
   "updated": "2026-10-14"
@@ -83,7 +98,7 @@
   "tasks": [
    "Word segmentation"
   ],
-  "downloads": 418,
+  "downloads": 389,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-08"
@@ -98,7 +113,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 151,
+  "downloads": 145,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-07-05"
@@ -113,7 +128,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 308,
+  "downloads": 314,
   "stars": 0,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-07-15"
@@ -126,7 +141,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/KrorngAI/KhmerST",
   "tasks": [],
-  "downloads": 441,
+  "downloads": 457,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-06-06"
@@ -139,10 +154,25 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/KrorngAI/fineweb-2-khmer-filter",
   "tasks": [],
-  "downloads": 281,
+  "downloads": 287,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-06"
+ },
+ {
+  "id": "hf:dataset:LazyGreed/khmer_img2txt_200K",
+  "kind": "dataset",
+  "name": "khmer_img2txt_200K",
+  "owner": "LazyGreed",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/LazyGreed/khmer_img2txt_200K",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 100,
+  "stars": 0,
+  "licence": "mit",
+  "updated": "2026-03-09"
  },
  {
   "id": "hf:dataset:Mariya987/DDD-Cambodia-khmer-speech-dataset-f-adt2-0002",
@@ -152,7 +182,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/Mariya987/DDD-Cambodia-khmer-speech-dataset-f-adt2-0002",
   "tasks": [],
-  "downloads": 112,
+  "downloads": 115,
   "stars": 0,
   "licence": "",
   "updated": "2026-07-03"
@@ -167,7 +197,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 315,
+  "downloads": 334,
   "stars": 0,
   "licence": "cc-by-4.0",
   "updated": "2026-11-10"
@@ -182,7 +212,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 19337,
+  "downloads": 21382,
   "stars": 0,
   "licence": "other",
   "updated": "2026-12-21"
@@ -197,10 +227,26 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 152,
+  "downloads": 154,
   "stars": 0,
   "licence": "apache-2.0",
   "updated": "2026-11-10"
+ },
+ {
+  "id": "hf:dataset:Panhapich/khmer-english-codeswitch-tts-llm",
+  "kind": "dataset",
+  "name": "khmer-english-codeswitch-tts-llm",
+  "owner": "Panhapich",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/Panhapich/khmer-english-codeswitch-tts-llm",
+  "tasks": [
+   "Speech recognition",
+   "Speech synthesis"
+  ],
+  "downloads": 101,
+  "stars": 0,
+  "licence": "cc-by-4.0",
+  "updated": "2026-08-13"
  },
  {
   "id": "hf:dataset:Panhapich/khmer-llada-shards",
@@ -210,7 +256,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/Panhapich/khmer-llada-shards",
   "tasks": [],
-  "downloads": 155,
+  "downloads": 158,
   "stars": 0,
   "licence": "other",
   "updated": "2026-09-14"
@@ -226,7 +272,7 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 107,
+  "downloads": 103,
   "stars": 2,
   "licence": "other",
   "updated": "2026-07-07"
@@ -239,7 +285,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/S-Sethisak/Khmer_English_Speech_Corpus",
   "tasks": [],
-  "downloads": 119,
+  "downloads": 127,
   "stars": 0,
   "licence": "",
   "updated": "2025-07-28"
@@ -252,7 +298,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/SeyhaLite/Godot-Docs-English-Khmer-Translation-Memory",
   "tasks": [],
-  "downloads": 113,
+  "downloads": 115,
   "stars": 1,
   "licence": "cc-by-3.0",
   "updated": "2026-12-15"
@@ -267,7 +313,7 @@
   "tasks": [
    "Machine translation"
   ],
-  "downloads": 148,
+  "downloads": 141,
   "stars": 2,
   "licence": "apache-2.0",
   "updated": "2026-02-13"
@@ -282,7 +328,7 @@
   "tasks": [
    "Machine translation"
   ],
-  "downloads": 34,
+  "downloads": 40,
   "stars": 3,
   "licence": "apache-2.0",
   "updated": "2026-02-13"
@@ -297,7 +343,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 136,
+  "downloads": 141,
   "stars": 0,
   "licence": "cc-by-4.0",
   "updated": "2026-05-26"
@@ -313,7 +359,7 @@
    "Speech recognition",
    "Classification and sentiment"
   ],
-  "downloads": 546,
+  "downloads": 524,
   "stars": 0,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-08-19"
@@ -328,7 +374,7 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 207,
+  "downloads": 211,
   "stars": 2,
   "licence": "mit",
   "updated": "2025-02-27"
@@ -343,7 +389,7 @@
   "tasks": [
    "Scene text"
   ],
-  "downloads": 300,
+  "downloads": 305,
   "stars": 0,
   "licence": "",
   "updated": "2026-02-25"
@@ -358,7 +404,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 120,
+  "downloads": 125,
   "stars": 1,
   "licence": "apache-2.0",
   "updated": "2026-02-01"
@@ -371,7 +417,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/SoyVitou/KhmerSynthetic1M",
   "tasks": [],
-  "downloads": 284,
+  "downloads": 311,
   "stars": 5,
   "licence": "apache-2.0",
   "updated": "2026-02-01"
@@ -386,7 +432,7 @@
   "tasks": [
    "Handwriting and manuscripts"
   ],
-  "downloads": 470,
+  "downloads": 482,
   "stars": 6,
   "licence": "mit",
   "updated": "2025-03-20"
@@ -402,7 +448,7 @@
    "Handwriting and manuscripts",
    "Text recognition (OCR)"
   ],
-  "downloads": 5204,
+  "downloads": 5199,
   "stars": 1,
   "licence": "mit",
   "updated": "2026-10-28"
@@ -418,7 +464,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 258,
+  "downloads": 253,
   "stars": 0,
   "licence": "other",
   "updated": "2026-10-28"
@@ -434,7 +480,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 101,
+  "downloads": 100,
   "stars": 0,
   "licence": "other",
   "updated": "2026-11-27"
@@ -447,7 +493,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/chantysothy/khmer-yt-pseudo-asr-v2",
   "tasks": [],
-  "downloads": 975,
+  "downloads": 976,
   "stars": 0,
   "licence": "other",
   "updated": "2026-11-27"
@@ -462,7 +508,7 @@
   "tasks": [
    "Tagging, parsing and entities"
   ],
-  "downloads": 30005,
+  "downloads": 30007,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-09"
@@ -475,7 +521,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/cheahour/khmer-eng-translated",
   "tasks": [],
-  "downloads": 45528,
+  "downloads": 44860,
   "stars": 1,
   "licence": "",
   "updated": "2026-12-03"
@@ -491,7 +537,7 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 3776,
+  "downloads": 3816,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-03"
@@ -506,7 +552,7 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 3723,
+  "downloads": 3725,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-03"
@@ -522,7 +568,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 266,
+  "downloads": 279,
   "stars": 0,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-02-24"
@@ -538,7 +584,7 @@
    "Speech recognition",
    "Machine translation"
   ],
-  "downloads": 111,
+  "downloads": 117,
   "stars": 6,
   "licence": "",
   "updated": "2026-03-17"
@@ -554,7 +600,7 @@
    "Speech synthesis",
    "Speech recognition"
   ],
-  "downloads": 400,
+  "downloads": 404,
   "stars": 1,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-04-06"
@@ -569,7 +615,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 821,
+  "downloads": 823,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -585,7 +631,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 1458,
+  "downloads": 1460,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-01"
@@ -600,7 +646,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 10670,
+  "downloads": 10673,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -616,7 +662,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 30043,
+  "downloads": 30047,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -632,7 +678,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 33508,
+  "downloads": 33511,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -648,7 +694,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 28604,
+  "downloads": 28607,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-15"
@@ -664,7 +710,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 17381,
+  "downloads": 17385,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-14"
@@ -679,7 +725,7 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 129,
+  "downloads": 132,
   "stars": 0,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-12-20"
@@ -692,10 +738,10 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/gtm08/khmer-ocr-results",
   "tasks": [],
-  "downloads": 170,
+  "downloads": 194,
   "stars": 0,
   "licence": "mit",
-  "updated": "2026-12-25"
+  "updated": "2026-12-30"
  },
  {
   "id": "hf:dataset:jonny122/khmer-newspaper-layout-dataset",
@@ -705,7 +751,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/jonny122/khmer-newspaper-layout-dataset",
   "tasks": [],
-  "downloads": 170,
+  "downloads": 178,
   "stars": 1,
   "licence": "cc-by-4.0",
   "updated": "2026-02-14"
@@ -722,7 +768,7 @@
    "Tagging, parsing and entities",
    "Classification and sentiment"
   ],
-  "downloads": 68,
+  "downloads": 74,
   "stars": 6,
   "licence": "cc-by-4.0",
   "updated": "2025-08-19"
@@ -738,7 +784,7 @@
    "Search and question answering",
    "Language models"
   ],
-  "downloads": 126,
+  "downloads": 129,
   "stars": 1,
   "licence": "apache-2.0",
   "updated": "2025-08-15"
@@ -755,7 +801,7 @@
    "Summarisation",
    "Search and question answering"
   ],
-  "downloads": 97,
+  "downloads": 99,
   "stars": 7,
   "licence": "apache-2.0",
   "updated": "2024-11-01"
@@ -786,7 +832,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 509,
+  "downloads": 491,
   "stars": 1,
   "licence": "apache-2.0",
   "updated": "2026-10-17"
@@ -801,7 +847,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 173,
+  "downloads": 164,
   "stars": 0,
   "licence": "apache-2.0",
   "updated": "2026-11-01"
@@ -816,7 +862,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 21943,
+  "downloads": 22356,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-11-25"
@@ -831,7 +877,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 100,
+  "downloads": 107,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-11-01"
@@ -844,7 +890,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/krotreaksmey/synthetic_khmer_math",
   "tasks": [],
-  "downloads": 116,
+  "downloads": 118,
   "stars": 0,
   "licence": "apache-2.0",
   "updated": "2026-07-10"
@@ -857,7 +903,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/lkhapple/KhmerOCR-Dataset",
   "tasks": [],
-  "downloads": 302,
+  "downloads": 310,
   "stars": 2,
   "licence": "",
   "updated": "2025-05-31"
@@ -872,7 +918,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 3913,
+  "downloads": 4060,
   "stars": 2,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-04-19"
@@ -887,7 +933,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 293,
+  "downloads": 302,
   "stars": 1,
   "licence": "mit",
   "updated": "2026-12-16"
@@ -902,7 +948,7 @@
   "tasks": [
    "Machine translation"
   ],
-  "downloads": 147,
+  "downloads": 148,
   "stars": 1,
   "licence": "cc-by-4.0",
   "updated": "2026-02-28"
@@ -917,7 +963,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 254,
+  "downloads": 248,
   "stars": 4,
   "licence": "cc-by-4.0",
   "updated": "2026-01-19"
@@ -933,7 +979,7 @@
    "Language models",
    "Machine translation"
   ],
-  "downloads": 139,
+  "downloads": 127,
   "stars": 3,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-11-11"
@@ -949,7 +995,7 @@
    "Language models",
    "Search and question answering"
   ],
-  "downloads": 1065,
+  "downloads": 1204,
   "stars": 0,
   "licence": "other",
   "updated": "2026-12-21"
@@ -964,7 +1010,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 192,
+  "downloads": 211,
   "stars": 3,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-11-27"
@@ -979,7 +1025,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 223,
+  "downloads": 220,
   "stars": 0,
   "licence": "other",
   "updated": "2026-11-19"
@@ -994,7 +1040,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 102,
+  "downloads": 101,
   "stars": 0,
   "licence": "other",
   "updated": "2026-11-27"
@@ -1009,7 +1055,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 189,
+  "downloads": 179,
   "stars": 2,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-11-28"
@@ -1024,7 +1070,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 583,
+  "downloads": 567,
   "stars": 1,
   "licence": "other",
   "updated": "2026-11-19"
@@ -1037,7 +1083,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/namae101/edmt-dictionary-english-khmer-llm-translated",
   "tasks": [],
-  "downloads": 104,
+  "downloads": 110,
   "stars": 1,
   "licence": "apache-2.0",
   "updated": "2026-08-27"
@@ -1053,7 +1099,7 @@
    "Speech synthesis",
    "Speech recognition"
   ],
-  "downloads": 397,
+  "downloads": 511,
   "stars": 0,
   "licence": "cc-by-nc-sa-4.0",
   "updated": "2026-12-26"
@@ -1070,7 +1116,7 @@
    "Summarisation",
    "Search and question answering"
   ],
-  "downloads": 126,
+  "downloads": 130,
   "stars": 2,
   "licence": "mit",
   "updated": "2026-04-26"
@@ -1085,7 +1131,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 369,
+  "downloads": 378,
   "stars": 1,
   "licence": "cc-by-4.0",
   "updated": "2026-12-14"
@@ -1101,7 +1147,7 @@
    "Summarisation",
    "Language models"
   ],
-  "downloads": 269,
+  "downloads": 262,
   "stars": 0,
   "licence": "cc-by-4.0",
   "updated": "2026-12-02"
@@ -1118,7 +1164,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 402,
+  "downloads": 401,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1131,10 +1177,10 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/phonsobon/khmer-fonts",
   "tasks": [],
-  "downloads": 118,
+  "downloads": 119,
   "stars": 0,
   "licence": "other",
-  "updated": "2026-12-11"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-gov-leaders",
@@ -1144,10 +1190,10 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/phonsobon/khmer-gov-leaders",
   "tasks": [],
-  "downloads": 109,
+  "downloads": 162,
   "stars": 0,
   "licence": "other",
-  "updated": "2026-12-04"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-gov-news",
@@ -1160,10 +1206,10 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 623,
+  "downloads": 710,
   "stars": 0,
   "licence": "",
-  "updated": "2026-12-27"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-name-people",
@@ -1173,7 +1219,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/phonsobon/khmer-name-people",
   "tasks": [],
-  "downloads": 1053,
+  "downloads": 1055,
   "stars": 0,
   "licence": "other",
   "updated": "2026-12-06"
@@ -1186,10 +1232,10 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/phonsobon/khmer-name-people-full",
   "tasks": [],
-  "downloads": 734,
+  "downloads": 742,
   "stars": 0,
   "licence": "other",
-  "updated": "2026-12-04"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-name-sentences",
@@ -1202,7 +1248,7 @@
    "Speech synthesis",
    "Speech recognition"
   ],
-  "downloads": 1059,
+  "downloads": 1062,
   "stars": 0,
   "licence": "other",
   "updated": "2026-12-04"
@@ -1218,7 +1264,7 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 1117,
+  "downloads": 1101,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1234,7 +1280,7 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 1075,
+  "downloads": 1043,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1250,10 +1296,40 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 406,
+  "downloads": 404,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-plate-ocr",
+  "kind": "dataset",
+  "name": "khmer-plate-ocr",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-plate-ocr",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 2535,
+  "stars": 1,
+  "licence": "",
+  "updated": "2026-12-31"
+ },
+ {
+  "id": "hf:dataset:phonsobon/khmer-plate-real-camera",
+  "kind": "dataset",
+  "name": "khmer-plate-real-camera",
+  "owner": "phonsobon",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/phonsobon/khmer-plate-real-camera",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 373,
+  "stars": 1,
+  "licence": "",
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-speech-dataset",
@@ -1266,7 +1342,7 @@
    "Speech recognition",
    "Classification and sentiment"
   ],
-  "downloads": 645,
+  "downloads": 630,
   "stars": 0,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-12-02"
@@ -1281,10 +1357,10 @@
   "tasks": [
    "Spelling and normalisation"
   ],
-  "downloads": 5829,
+  "downloads": 5831,
   "stars": 0,
   "licence": "",
-  "updated": "2026-12-10"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-tag-suggestion",
@@ -1294,7 +1370,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/phonsobon/khmer-tag-suggestion",
   "tasks": [],
-  "downloads": 987,
+  "downloads": 956,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1310,10 +1386,10 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 580,
+  "downloads": 649,
   "stars": 0,
   "licence": "",
-  "updated": "2026-12-27"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-text-cleaned-tts",
@@ -1326,7 +1402,7 @@
    "Speech synthesis",
    "Speech recognition"
   ],
-  "downloads": 12884,
+  "downloads": 10688,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1341,7 +1417,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 993,
+  "downloads": 995,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1357,10 +1433,10 @@
    "Language models",
    "Language models"
   ],
-  "downloads": 566,
+  "downloads": 618,
   "stars": 0,
   "licence": "",
-  "updated": "2026-12-27"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:phonsobon/khmer-text-summarization-v2",
@@ -1373,7 +1449,7 @@
    "Summarisation",
    "Language models"
   ],
-  "downloads": 274,
+  "downloads": 267,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-12-02"
@@ -1389,7 +1465,7 @@
    "Summarisation",
    "Language models"
   ],
-  "downloads": 1277,
+  "downloads": 1249,
   "stars": 0,
   "licence": "other",
   "updated": "2026-12-02"
@@ -1404,7 +1480,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 11501,
+  "downloads": 11503,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1420,7 +1496,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 34632,
+  "downloads": 32769,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1433,7 +1509,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/phonsobon/khmer_tag_recommedation-v3",
   "tasks": [],
-  "downloads": 1310,
+  "downloads": 1267,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1446,7 +1522,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/phonsobon/khmer_tag_recommendations",
   "tasks": [],
-  "downloads": 1009,
+  "downloads": 974,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-02"
@@ -1462,7 +1538,7 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 58946,
+  "downloads": 57943,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-15"
@@ -1478,10 +1554,10 @@
    "Speech recognition",
    "Speech synthesis"
   ],
-  "downloads": 16271,
+  "downloads": 16274,
   "stars": 0,
   "licence": "",
-  "updated": "2026-12-10"
+  "updated": "2026-12-31"
  },
  {
   "id": "hf:dataset:rinabuoy/khmer-speech-dataset",
@@ -1494,7 +1570,7 @@
    "Speech recognition",
    "Classification and sentiment"
   ],
-  "downloads": 996,
+  "downloads": 1000,
   "stars": 2,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-06-28"
@@ -1507,7 +1583,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/rinabuoy/khmer_math",
   "tasks": [],
-  "downloads": 136,
+  "downloads": 148,
   "stars": 0,
   "licence": "",
   "updated": "2026-08-08"
@@ -1520,7 +1596,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/rinabuoy/khmerpolarity_reasoning",
   "tasks": [],
-  "downloads": 56,
+  "downloads": 60,
   "stars": 3,
   "licence": "",
   "updated": "2025-09-04"
@@ -1533,7 +1609,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/rinabuoy/layout-data-khmer-standardized",
   "tasks": [],
-  "downloads": 2849,
+  "downloads": 3147,
   "stars": 0,
   "licence": "",
   "updated": "2026-08-18"
@@ -1546,7 +1622,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/seanghay/khmer-dictionary-44k",
   "tasks": [],
-  "downloads": 386,
+  "downloads": 427,
   "stars": 12,
   "licence": "",
   "updated": "2024-07-29"
@@ -1559,7 +1635,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/seanghay/khmer-hanuman-100k",
   "tasks": [],
-  "downloads": 71,
+  "downloads": 82,
   "stars": 3,
   "licence": "",
   "updated": "2024-11-18"
@@ -1575,7 +1651,7 @@
    "Spelling and normalisation",
    "Language models"
   ],
-  "downloads": 116,
+  "downloads": 120,
   "stars": 2,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-08-17"
@@ -1588,7 +1664,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/seanghay/khmer_grkpp_speech",
   "tasks": [],
-  "downloads": 130,
+  "downloads": 136,
   "stars": 9,
   "licence": "",
   "updated": "2023-07-03"
@@ -1603,7 +1679,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 113,
+  "downloads": 125,
   "stars": 11,
   "licence": "",
   "updated": "2023-06-22"
@@ -1618,7 +1694,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 2883,
+  "downloads": 2893,
   "stars": 4,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-07-19"
@@ -1631,7 +1707,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/siliconwat/khmer-tipitaka-transcription",
   "tasks": [],
-  "downloads": 614,
+  "downloads": 567,
   "stars": 1,
   "licence": "cc0-1.0",
   "updated": "2026-12-14"
@@ -1644,7 +1720,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/somnangveth/Khmer-IPA",
   "tasks": [],
-  "downloads": 1170,
+  "downloads": 1412,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-24"
@@ -1659,7 +1735,7 @@
   "tasks": [
    "Spelling and normalisation"
   ],
-  "downloads": 2673,
+  "downloads": 3066,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-24"
@@ -1675,7 +1751,7 @@
    "Search and question answering",
    "Classification and sentiment"
   ],
-  "downloads": 178,
+  "downloads": 174,
   "stars": 0,
   "licence": "other",
   "updated": "2026-11-23"
@@ -1688,7 +1764,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/sovannpanhaseng/khmer-pile",
   "tasks": [],
-  "downloads": 179,
+  "downloads": 177,
   "stars": 2,
   "licence": "odc-by",
   "updated": "2026-09-14"
@@ -1701,7 +1777,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/datasets/sovannpanhaseng/khmer-pile-raw",
   "tasks": [],
-  "downloads": 219,
+  "downloads": 244,
   "stars": 0,
   "licence": "odc-by",
   "updated": "2026-09-14"
@@ -1716,7 +1792,7 @@
   "tasks": [
    "Handwriting and manuscripts"
   ],
-  "downloads": 150,
+  "downloads": 151,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-05"
@@ -1731,10 +1807,25 @@
   "tasks": [
    "Classification and sentiment"
   ],
-  "downloads": 4523,
+  "downloads": 4526,
   "stars": 0,
   "licence": "",
   "updated": "2026-02-19"
+ },
+ {
+  "id": "hf:dataset:vichetkao/wild_khmer",
+  "kind": "dataset",
+  "name": "wild_khmer",
+  "owner": "vichetkao",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/datasets/vichetkao/wild_khmer",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 216,
+  "stars": 0,
+  "licence": "cc-by-nc-4.0",
+  "updated": "2026-01-11"
  },
  {
   "id": "hf:model:AnTrc2/khmer_to_vi",
@@ -1744,7 +1835,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/AnTrc2/khmer_to_vi",
   "tasks": [],
-  "downloads": 103,
+  "downloads": 107,
   "stars": 0,
   "licence": "",
   "updated": "2025-06-28"
@@ -1759,7 +1850,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 160,
+  "downloads": 165,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-09-22"
@@ -1774,7 +1865,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 70,
+  "downloads": 69,
   "stars": 7,
   "licence": "mit",
   "updated": "2026-10-25"
@@ -1790,7 +1881,7 @@
    "Language models"
   ],
   "downloads": 113,
-  "stars": 0,
+  "stars": 1,
   "licence": "",
   "updated": "2021-07-31"
  },
@@ -1805,8 +1896,8 @@
    "Word segmentation",
    "Language models"
   ],
-  "downloads": 133,
-  "stars": 1,
+  "downloads": 135,
+  "stars": 2,
   "licence": "",
   "updated": "2021-07-31"
  },
@@ -1820,8 +1911,8 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 109,
-  "stars": 0,
+  "downloads": 110,
+  "stars": 1,
   "licence": "",
   "updated": "2021-07-31"
  },
@@ -1836,8 +1927,8 @@
    "Word segmentation",
    "Language models"
   ],
-  "downloads": 132,
-  "stars": 0,
+  "downloads": 134,
+  "stars": 1,
   "licence": "",
   "updated": "2021-07-31"
  },
@@ -1851,8 +1942,8 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 140,
-  "stars": 0,
+  "downloads": 142,
+  "stars": 1,
   "licence": "",
   "updated": "2021-07-31"
  },
@@ -1867,8 +1958,8 @@
    "Word segmentation",
    "Language models"
   ],
-  "downloads": 161,
-  "stars": 0,
+  "downloads": 163,
+  "stars": 1,
   "licence": "",
   "updated": "2021-07-31"
  },
@@ -1882,8 +1973,8 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 133,
-  "stars": 0,
+  "downloads": 135,
+  "stars": 1,
   "licence": "",
   "updated": "2021-07-31"
  },
@@ -1898,10 +1989,85 @@
    "Word segmentation",
    "Language models"
   ],
-  "downloads": 155,
-  "stars": 0,
+  "downloads": 158,
+  "stars": 1,
   "licence": "",
   "updated": "2021-07-31"
+ },
+ {
+  "id": "hf:model:KrorngAI/TrorYongASR-small",
+  "kind": "model",
+  "name": "TrorYongASR-small",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/KrorngAI/TrorYongASR-small",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 18,
+  "stars": 2,
+  "licence": "other",
+  "updated": "2026-07-11"
+ },
+ {
+  "id": "hf:model:KrorngAI/TrorYongASR-tiny",
+  "kind": "model",
+  "name": "TrorYongASR-tiny",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/KrorngAI/TrorYongASR-tiny",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 20,
+  "stars": 1,
+  "licence": "other",
+  "updated": "2026-07-11"
+ },
+ {
+  "id": "hf:model:KrorngAI/TrorYongASR2-small",
+  "kind": "model",
+  "name": "TrorYongASR2-small",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/KrorngAI/TrorYongASR2-small",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 98,
+  "stars": 2,
+  "licence": "other",
+  "updated": "2026-10-21"
+ },
+ {
+  "id": "hf:model:KrorngAI/TrorYongASR2-tiny",
+  "kind": "model",
+  "name": "TrorYongASR2-tiny",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/KrorngAI/TrorYongASR2-tiny",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 34,
+  "stars": 0,
+  "licence": "other",
+  "updated": "2026-10-21"
+ },
+ {
+  "id": "hf:model:KrorngAI/TrorYongOCR",
+  "kind": "model",
+  "name": "TrorYongOCR",
+  "owner": "KrorngAI",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/KrorngAI/TrorYongOCR",
+  "tasks": [
+   "Text recognition (OCR)"
+  ],
+  "downloads": 32,
+  "stars": 3,
+  "licence": "",
+  "updated": "2026-07-12"
  },
  {
   "id": "hf:model:Nukthean/embeddinggemma-2-khmer-asr",
@@ -1913,7 +2079,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 25,
+  "downloads": 24,
   "stars": 3,
   "licence": "apache-2.0",
   "updated": "2026-11-26"
@@ -1943,7 +2109,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 951,
+  "downloads": 769,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-11-21"
@@ -1956,7 +2122,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/Soklang11/gemma3-khmer-qa",
   "tasks": [],
-  "downloads": 203,
+  "downloads": 204,
   "stars": 0,
   "licence": "",
   "updated": "2026-12-15"
@@ -1971,7 +2137,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 744,
+  "downloads": 762,
   "stars": 2,
   "licence": "apache-2.0",
   "updated": "2026-11-10"
@@ -1986,7 +2152,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 117,
+  "downloads": 115,
   "stars": 0,
   "licence": "apache-2.0",
   "updated": "2026-06-06"
@@ -2001,7 +2167,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 265,
+  "downloads": 276,
   "stars": 1,
   "licence": "mit",
   "updated": "2024-11-05"
@@ -2016,7 +2182,7 @@
   "tasks": [
    "Summarisation"
   ],
-  "downloads": 116,
+  "downloads": 117,
   "stars": 0,
   "licence": "",
   "updated": "2025-10-28"
@@ -2029,7 +2195,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/byumatrixlab/khmer-ipa",
   "tasks": [],
-  "downloads": 153,
+  "downloads": 151,
   "stars": 0,
   "licence": "apache-2.0",
   "updated": "2026-06-22"
@@ -2044,7 +2210,7 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 107,
+  "downloads": 111,
   "stars": 0,
   "licence": "mit",
   "updated": "2024-07-23"
@@ -2074,8 +2240,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 36729,
-  "stars": 2,
+  "downloads": 31394,
+  "stars": 3,
   "licence": "apache-2.0",
   "updated": "2021-07-06"
  },
@@ -2087,7 +2253,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/khmerttsopensource/khmer-tts",
   "tasks": [],
-  "downloads": 340,
+  "downloads": 348,
   "stars": 4,
   "licence": "cc-by-nc-4.0",
   "updated": "2026-05-01"
@@ -2100,7 +2266,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/krotreaksmey/Yolo_Detect_khmer_math",
   "tasks": [],
-  "downloads": 270,
+  "downloads": 274,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-10-18"
@@ -2115,8 +2281,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 191,
-  "stars": 3,
+  "downloads": 187,
+  "stars": 4,
   "licence": "apache-2.0",
   "updated": "2023-01-31"
  },
@@ -2130,7 +2296,7 @@
   "tasks": [
    "Text recognition (OCR)"
   ],
-  "downloads": 111,
+  "downloads": 107,
   "stars": 2,
   "licence": "apache-2.0",
   "updated": "2026-11-19"
@@ -2145,8 +2311,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 14,
-  "stars": 7,
+  "downloads": 12,
+  "stars": 8,
   "licence": "other",
   "updated": "2026-12-24"
  },
@@ -2160,7 +2326,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 1526,
+  "downloads": 1580,
   "stars": 12,
   "licence": "apache-2.0",
   "updated": "2026-12-22"
@@ -2175,7 +2341,7 @@
   "tasks": [
    "Search and question answering"
   ],
-  "downloads": 769,
+  "downloads": 763,
   "stars": 0,
   "licence": "mit",
   "updated": "2026-03-31"
@@ -2190,7 +2356,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 896,
+  "downloads": 904,
   "stars": 1,
   "licence": "apache-2.0",
   "updated": "2026-04-25"
@@ -2203,7 +2369,7 @@
   "host": "Hugging Face",
   "url": "https://huggingface.co/sannimith/llama-3.1-khmer-law-chapter4",
   "tasks": [],
-  "downloads": 608,
+  "downloads": 1017,
   "stars": 0,
   "licence": "apache-2.0",
   "updated": "2024-08-03"
@@ -2218,7 +2384,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 7684,
+  "downloads": 7984,
   "stars": 20,
   "licence": "apache-2.0",
   "updated": "2026-07-03"
@@ -2248,10 +2414,25 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 134,
+  "downloads": 136,
   "stars": 6,
   "licence": "apache-2.0",
   "updated": "2026-03-20"
+ },
+ {
+  "id": "hf:model:seanghay/w2v-bert-2.0-khmer",
+  "kind": "model",
+  "name": "w2v-bert-2.0-khmer",
+  "owner": "seanghay",
+  "host": "Hugging Face",
+  "url": "https://huggingface.co/seanghay/w2v-bert-2.0-khmer",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "downloads": 112,
+  "stars": 1,
+  "licence": "mit",
+  "updated": "2024-07-19"
  },
  {
   "id": "hf:model:seanghay/wav2vec2-base-khmer-phonetisaurus",
@@ -2263,7 +2444,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 655,
+  "downloads": 684,
   "stars": 2,
   "licence": "cc-by-4.0",
   "updated": "2026-08-10"
@@ -2278,8 +2459,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 746,
-  "stars": 0,
+  "downloads": 741,
+  "stars": 1,
   "licence": "",
   "updated": "2023-04-12"
  },
@@ -2293,8 +2474,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 333,
-  "stars": 2,
+  "downloads": 330,
+  "stars": 3,
   "licence": "apache-2.0",
   "updated": "2023-04-19"
  },
@@ -2308,8 +2489,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 2907,
-  "stars": 11,
+  "downloads": 3053,
+  "stars": 12,
   "licence": "apache-2.0",
   "updated": "2025-01-10"
  },
@@ -2323,7 +2504,7 @@
   "tasks": [
    "Language models"
   ],
-  "downloads": 319,
+  "downloads": 322,
   "stars": 2,
   "licence": "apache-2.0",
   "updated": "2024-07-22"
@@ -2338,7 +2519,7 @@
   "tasks": [
    "Speech synthesis"
   ],
-  "downloads": 241,
+  "downloads": 255,
   "stars": 1,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-07-16"
@@ -2366,7 +2547,7 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 680,
+  "downloads": 681,
   "stars": 3,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-07-20"
@@ -2381,8 +2562,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 36,
-  "stars": 3,
+  "downloads": 38,
+  "stars": 4,
   "licence": "apache-2.0",
   "updated": "2022-05-16"
  },
@@ -2396,8 +2577,8 @@
   "tasks": [
    "Speech recognition"
   ],
-  "downloads": 1187,
-  "stars": 6,
+  "downloads": 1339,
+  "stars": 7,
   "licence": "apache-2.0",
   "updated": "2023-05-13"
  }

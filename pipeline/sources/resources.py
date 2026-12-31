@@ -4,6 +4,9 @@ from __future__ import annotations
 import os
 import re
 
+import yaml
+
+from ..affiliations import CURATED
 from ..classify import TASKS
 
 HF = "https://huggingface.co/api/"
@@ -22,19 +25,29 @@ def _tasks(text: str, tags: list[str]) -> list[str]:
     return found[:3]
 
 
+def _named() -> list[dict]:
+    """Models and datasets that somebody added by hand."""
+    return yaml.safe_load((CURATED / "resources.yml").read_text(encoding="utf-8")) or []
+
+
 def fetch_huggingface(client) -> list[dict]:
-    items = []
-    for kind, path in (("model", "models"), ("dataset", "datasets")):
-        for row in client.json(HF + path, {"search": "khmer", "sort": "downloads", "direction": -1, "limit": 300, "full": "true"}):
-            name, downloads, likes = row["id"], row.get("downloads") or 0, row.get("likes") or 0
-            if MIRROR.search(name) or row.get("private") or (downloads < 100 and likes < 3):
-                continue
-            tags = [t.split(":", 1)[-1] for t in row.get("tags") or [] if t.startswith("task_categories:")] + [row.get("pipeline_tag") or ""]
-            licence = next((t.split(":", 1)[1] for t in row.get("tags") or [] if t.startswith("license:")), "")
-            items.append({"id": f"hf:{kind}:{name}", "kind": kind, "name": name.split("/")[-1], "owner": name.split("/")[0], "host": "Hugging Face",
-                          "url": f"https://huggingface.co/{'datasets/' if kind == 'dataset' else ''}{name}", "tasks": _tasks(name, tags),
-                          "downloads": downloads, "stars": likes, "licence": licence, "updated": (row.get("lastModified") or "")[:10]})
-    return items
+    items = {}
+    searches = [("khmer", None)] + [(n["search"], n["owner"]) for n in _named()]
+    for word, owner in searches:
+        for kind, path in (("model", "models"), ("dataset", "datasets")):
+            for row in client.json(HF + path, {"search": word, "sort": "downloads", "direction": -1, "limit": 300, "full": "true"}):
+                name, downloads, likes = row["id"], row.get("downloads") or 0, row.get("likes") or 0
+                # An entry by hand is about one owner, and stands in for the limit on downloads and likes.
+                wanted = name.split("/")[0] == owner if owner else downloads >= 100 or likes >= 3
+                if MIRROR.search(name) or row.get("private") or not wanted:
+                    continue
+                tags = [t.split(":", 1)[-1] for t in row.get("tags") or [] if t.startswith("task_categories:")] + [row.get("pipeline_tag") or ""]
+                licence = next((t.split(":", 1)[1] for t in row.get("tags") or [] if t.startswith("license:")), "")
+                item = {"id": f"hf:{kind}:{name}", "kind": kind, "name": name.split("/")[-1], "owner": name.split("/")[0], "host": "Hugging Face",
+                        "url": f"https://huggingface.co/{'datasets/' if kind == 'dataset' else ''}{name}", "tasks": _tasks(name, tags),
+                        "downloads": downloads, "stars": likes, "licence": licence, "updated": (row.get("lastModified") or "")[:10]}
+                items[item["id"]] = item
+    return list(items.values())
 
 
 def _about_khmer(repo: dict) -> bool:
