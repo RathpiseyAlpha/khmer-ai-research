@@ -779,6 +779,7 @@
   "works": [
    "2ea30d8625",
    "253f3c70a3",
+   "cc533b0a37",
    "53087d42f1",
    "77dc07e970",
    "ae6960d4ff",
@@ -3106,6 +3107,68 @@
   "id": "yuanyuan-mo"
  },
  {
+  "name": "Sothea Has",
+  "orcid": "0000-0001-9733-4573",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "Institute of Technology of Cambodia",
+    "start": 2024,
+    "url": "https://orcid.org/0000-0001-9733-4573"
+   },
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2026,
+    "url": "https://doi.org/10.1109/cpeee69412.2026.11521619"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "org": "Institute of Technology of Cambodia",
+   "country": "KH",
+   "role": "Senior lecturer researcher",
+   "kh": "itc",
+   "since": 2024,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 2,
+  "areas": [
+   "ml",
+   "nlp",
+   "ai"
+  ],
+  "years": [
+   2024,
+   2026
+  ],
+  "works": [
+   "a712c928fd",
+   "2ea30d8625",
+   "253f3c70a3",
+   "fa991c9f5b",
+   "cc533b0a37",
+   "b25ce2af66",
+   "4444272d6e",
+   "e7f24136a4",
+   "16bd0b01a1",
+   "c9b861f2f9",
+   "6c4f7679a0"
+  ],
+  "id": "sothea-has",
+  "elsewhere": [
+   "337a186cda",
+   "b16af881a9",
+   "2f57961337",
+   "f81ec1f7f3"
+  ]
+ },
+ {
   "name": "Chheangkhy Hok",
   "orcid": "0009-0000-6431-527X",
   "evidence": [
@@ -3155,67 +3218,6 @@
    "f2cf13e576"
   ],
   "id": "chheangkhy-hok"
- },
- {
-  "name": "Sothea Has",
-  "orcid": "0000-0001-9733-4573",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "Institute of Technology of Cambodia",
-    "start": 2024,
-    "url": "https://orcid.org/0000-0001-9733-4573"
-   },
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2026,
-    "url": "https://doi.org/10.1109/cpeee69412.2026.11521619"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "org": "Institute of Technology of Cambodia",
-   "country": "KH",
-   "role": "Senior lecturer researcher",
-   "kh": "itc",
-   "since": 2024,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "khmer_works": 2,
-  "areas": [
-   "ml",
-   "nlp",
-   "ai"
-  ],
-  "years": [
-   2024,
-   2026
-  ],
-  "works": [
-   "a712c928fd",
-   "2ea30d8625",
-   "253f3c70a3",
-   "fa991c9f5b",
-   "b25ce2af66",
-   "4444272d6e",
-   "e7f24136a4",
-   "16bd0b01a1",
-   "c9b861f2f9",
-   "6c4f7679a0"
-  ],
-  "id": "sothea-has",
-  "elsewhere": [
-   "337a186cda",
-   "b16af881a9",
-   "2f57961337",
-   "f81ec1f7f3"
-  ]
  },
  {
   "name": "Eric Castelli",
@@ -20845,6 +20847,42 @@
    "8b52e2faa6"
   ],
   "id": "sieng-sokmney"
+ },
+ {
+  "name": "Sithach Thong",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2026,
+    "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.03"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "itc",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml"
+  ],
+  "years": [
+   2026,
+   2026
+  ],
+  "works": [
+   "cc533b0a37"
+  ],
+  "id": "sithach-thong"
  },
  {
   "name": "Siuphing Seun",

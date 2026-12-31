@@ -13351,6 +13351,18 @@
   "curated:https://doi.org/10.64702/technosrj.2025.v13.i2.05": [
    "7fc27204d7",
    "2026-12-30"
+  ],
+  "doi:10.64702/techno-srj.2026.v14.si.03": [
+   "cc533b0a37",
+   "2026-12-31"
+  ],
+  "curated:https://doi.org/10.64702/techno-srj.2026.v14.si.03": [
+   "cc533b0a37",
+   "2026-12-31"
+  ],
+  "title:False:theforecastingforcambodiasriceproductionusingmultiplelinearregressionandtreebasedensemblelearningmethods": [
+   "cc533b0a37",
+   "2026-12-31"
   ]
  },
  "people": {
@@ -14137,7 +14149,8 @@
   "orcid:0009-0004-4994-8123": "sam-onn-pich",
   "name:onn pich sam": "sam-onn-pich",
   "name:pec rothna": "rothna-pec",
-  "name:ol say": "say-ol"
+  "name:ol say": "say-ol",
+  "name:sithach thong": "sithach-thong"
  },
  "started": "2026-12-30"
 }

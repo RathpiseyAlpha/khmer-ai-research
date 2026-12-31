@@ -59,10 +59,10 @@ export const ENTRIES: Entry[] = [
   {
     id: 'kiri-s2s', name: 'Kiri-S2S', maker: 'Blizzer', field: 'speech', kind: 'company', place: PP,
     url: 'https://www.blizzer.tech/blog/introducing-kiri-s2s', date: '2026-07-23', event: 'opened',
-    what: ['An assistant to talk with: it hears spoken Khmer or English and answers aloud, without writing the words down in between. A test version for research.',
-      'ជំនួយការសម្រាប់ជជែកដោយសំឡេង៖ វាស្ដាប់ភាសាខ្មែរ ឬអង់គ្លេស រួចឆ្លើយតបជាសំឡេង ដោយមិនបម្លែងជាអក្សរនៅចន្លោះទេ។ ជាកំណែសាកល្បងសម្រាប់ការស្រាវជ្រាវ។'],
-    claim: ['The first real-time speech-to-speech AI model for Khmer.', 'គំរូ AI ដំបូងគេសម្រាប់ភាសាខ្មែរ ដែលស្ដាប់សំឡេង ហើយឆ្លើយជាសំឡេងភ្លាមៗ។'],
-    note: ['The model itself is given only to those who ask for access.', 'គំរូនេះផ្ដល់ជូនតែអ្នកដែលស្នើសុំប៉ុណ្ណោះ។'],
+    what: ['An assistant to talk with: it hears spoken Khmer or English and answers aloud. A test version for research.',
+      'ជំនួយការសម្រាប់ជជែកដោយសំឡេង៖ វាស្ដាប់ភាសាខ្មែរ ឬអង់គ្លេស រួចឆ្លើយតបជាសំឡេង។ ជាកំណែសាកល្បងសម្រាប់ការស្រាវជ្រាវ។'],
+    claim: ['The first real-time speech-to-speech AI model for Khmer, with no written step in between.', 'គំរូ AI ដំបូងគេសម្រាប់ភាសាខ្មែរ ដែលស្ដាប់សំឡេង ហើយឆ្លើយជាសំឡេងភ្លាមៗ ដោយមិនបម្លែងជាអក្សរនៅចន្លោះ។'],
+    note: ['The model itself is given only to those who ask for access. The demo page showed only an error on 31 December 2026.', 'គំរូនេះផ្ដល់ជូនតែអ្នកដែលស្នើសុំប៉ុណ្ណោះ។ ទំព័រសាកល្បងបង្ហាញតែកំហុសនៅថ្ងៃទី 31 ខែធ្នូ ឆ្នាំ 2026។'],
     sources: [['Hugging Face', 'https://huggingface.co/kiritts/kiri-s2s']],
   },
   {

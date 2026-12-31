@@ -4824,6 +4824,47 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "cc533b0a37",
+  "title": "The Forecasting for Cambodia’s Rice Production Using Multiple Linear Regression and Tree-Based Ensemble Learning Methods",
+  "year": 2026,
+  "date": "2026-07-31",
+  "kind": "article",
+  "venue": "Techno-Science Research Journal",
+  "areas": [
+   "ml"
+  ],
+  "basis": "affiliation",
+  "authors": [
+   {
+    "name": "Sithach Thong",
+    "person": "sithach-thong",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Sokkhey Phauk",
+    "person": "sokkhey-phauk",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Sothea Has",
+    "person": "sothea-has",
+    "kh": [
+     "itc"
+    ]
+   }
+  ],
+  "url": "https://doi.org/10.64702/techno-srj.2026.v14.si.03",
+  "doi": "10.64702/techno-srj.2026.v14.si.03",
+  "sources": [
+   "curated"
+  ],
+  "seen": "2026-12-31"
+ },
+ {
   "id": "0ef583d0a3",
   "title": "Recognizing Khmer Handwritten Digits with the Power of Sequential RNNs",
   "year": 2026,

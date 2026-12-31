@@ -158,3 +158,15 @@
   venue: "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications"
   doi: 10.58346/jowua.2023.i1.002
   url: "https://doi.org/10.58346/jowua.2023.i1.002"
+# In the journal's special issue of July 2026, but missing from the indexes as an AI paper.
+- title: "The Forecasting for Cambodia’s Rice Production Using Multiple Linear Regression and Tree-Based Ensemble Learning Methods"
+  authors:
+    - {name: Sithach Thong, at: "Institute of Technology of Cambodia"}
+    - {name: Sokkhey Phauk, at: "Institute of Technology of Cambodia"}
+    - {name: Sothea Has, at: "Institute of Technology of Cambodia"}
+  date: "2026-07-31"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/techno-srj.2026.v14.si.03
+  url: "https://doi.org/10.64702/techno-srj.2026.v14.si.03"
+  topic: machine learning
