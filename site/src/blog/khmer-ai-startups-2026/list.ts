@@ -94,6 +94,12 @@ export const ENTRIES: Entry[] = [
     price: ['2,000 free credits to start', 'ឥណទានឥតគិតថ្លៃ 2,000 សម្រាប់ចាប់ផ្ដើម'], sources: [ios('lynxtts-text-to-speech/id6810887821')],
   },
   {
+    id: 'live-interpreter', name: 'Live Interpreter', maker: 'Eng Kimhour, Techversed', field: 'speech', kind: 'person',
+    url: 'https://apps.apple.com/us/app/live-interpreter-by-techversed/id6844901359', date: '2026-12-10', event: 'app',
+    what: ['Listens to a television or a speaker in one of 29 languages and says each sentence in Khmer moments later. It also interprets a conversation both ways.', 'ស្ដាប់ទូរទស្សន៍ ឬអ្នកនិយាយក្នុងភាសាណាមួយក្នុងចំណោម 29 ភាសា រួចនិយាយប្រយោគនីមួយៗជាភាសាខ្មែរបន្ទាប់ពីនោះបន្តិច។ វាក៏បកប្រែការសន្ទនាទៅមកបានដែរ។'],
+    price: ['From $4.99 a month', 'ចាប់ពី $4.99 ក្នុងមួយខែ'],
+  },
+  {
     id: 'somleng', name: 'Somleng AI', maker: 'Moek Thona', field: 'speech', kind: 'person',
     url: 'https://apps.apple.com/us/app/somleng-ai/id6798907659', date: '2026-08-25', event: 'app',
     what: ['Writes down what is said in a video, translates it into Khmer subtitles and mixes in a Khmer voice track.', 'សរសេរអ្វីដែលគេនិយាយក្នុងវីដេអូ បកប្រែជាអក្សររត់ខ្មែរ និងបញ្ចូលសំឡេងខ្មែរ។'],
@@ -227,8 +233,8 @@ export const ENTRIES: Entry[] = [
     id: 'khmerlang', name: 'KhmerLang', maker: 'Sreang Rathanak', field: 'writing', kind: 'person',
     url: 'https://khmerlang.com', date: '2021-12-12', event: 'app',
     what: ['Checks Khmer spelling on the web, in Word, Chrome, Edge and Firefox. Its phone keyboard turns Latin letters into Khmer.', 'ពិនិត្យអក្ខរាវិរុទ្ធខ្មែរលើវេបសាយ ក្នុង Word, Chrome, Edge និង Firefox។ ក្ដារចុចទូរសព្ទរបស់វាបម្លែងអក្សរឡាតាំងទៅជាអក្សរខ្មែរ។'],
-    price: FREE, note: ['The code of the iPhone keyboard was opened in July 2026.', 'កូដក្ដារចុច iPhone ត្រូវបានបើកនៅខែកក្កដា ឆ្នាំ 2026។'],
-    sources: [git('khmerlang'), play('com.rathanak.khmerroman')],
+    price: FREE, note: ['The iPhone keyboard came out on 30 July 2026, published by Nexoft. Its code is open.', 'ក្ដារចុច iPhone ចេញនៅថ្ងៃទី 30 ខែកក្កដា ឆ្នាំ 2026 ដោយ Nexoft ជាអ្នកចេញផ្សាយ។ កូដរបស់វាបើកចំហ។'],
+    sources: [git('khmerlang'), play('com.rathanak.khmerroman'), ios('khmerlang-keyboard/id6792233688')],
   },
   {
     id: 'nextspell', name: 'NextSpell', maker: 'Danh Hong, E-KHMER Technology', field: 'writing', kind: 'company', place: KH,
@@ -244,6 +250,29 @@ export const ENTRIES: Entry[] = [
     url: 'https://apps.apple.com/us/app/akhara-ai-spellcheck-ocr/id6758337109', date: '2026-03-24', event: 'app',
     what: ['Checks Khmer spelling and reads Khmer text from the camera, photos and PDF files.', 'ពិនិត្យអក្ខរាវិរុទ្ធខ្មែរ និងអានអក្សរខ្មែរពីកាមេរ៉ា រូបថត និងឯកសារ PDF។'],
     price: ['Free, with paid plans', 'ឥតគិតថ្លៃ និងមានគម្រោងបង់ប្រាក់'],
+  },
+  {
+    id: 'khemera', name: 'Khemera Keyboard', maker: 'Sokphouthon Ourn', field: 'writing', kind: 'person',
+    url: 'https://apps.apple.com/us/app/khemera-keyboard/id6759240414', date: '2026-02-18', event: 'app',
+    what: ['An iPhone keyboard for Khmer and English that suggests the next word.', 'ក្ដារចុច iPhone សម្រាប់ភាសាខ្មែរ និងអង់គ្លេស ដែលណែនាំពាក្យបន្ទាប់។'], price: FREE,
+  },
+  {
+    id: 'angkor-keyboard', name: 'Angkor Keyboard', maker: '30th Orbit, Ratanak Sien', field: 'writing', kind: 'company', place: KH,
+    url: 'https://angkorkeyboard.com/', date: '2026-07-20', event: 'app',
+    what: ['Turns Khmer typed in Latin letters into Khmer script and learns as you type. It does not send what you type anywhere.', 'បម្លែងភាសាខ្មែរវាយជាអក្សរឡាតាំងទៅជាអក្សរខ្មែរ ហើយរៀនពីការវាយរបស់អ្នក។ វាមិនផ្ញើអ្វីដែលអ្នកវាយទៅណាទេ។'],
+    price: ['Free, extras from $2.99 a month', 'ឥតគិតថ្លៃ មុខងារបន្ថែមចាប់ពី $2.99 ក្នុងមួយខែ'],
+    sources: [ios('angkor-keyboard/id6776907276'), play('com.angkorkeyboard')],
+  },
+  {
+    id: 'kkeyboard', name: 'KKeyboard', maker: 'Somara AB', field: 'writing', kind: 'company', place: ['Sweden', 'ស៊ុយអែត'],
+    url: 'https://www.somara-ab.com/sv/products/kkeyboard', date: '2026-10-30', event: 'app',
+    what: ['Types Khmer from Latin letters or from finger writing, on phones and computers, without the internet.', 'វាយភាសាខ្មែរពីអក្សរឡាតាំង ឬពីអក្សរសរសេរដោយម្រាមដៃ លើទូរសព្ទ និងកុំព្យូទ័រ ដោយមិនបាច់មានអ៊ីនធឺណិត។'],
+    price: FREE, sources: [play('com.somaraab.kkeyboard.android'), ios('kkeyboard-khmer/id6826589597')],
+  },
+  {
+    id: 'khmer-keyboard-smart', name: 'Khmer Keyboard Smart', maker: 'Sopheak Chheng', field: 'writing', kind: 'person',
+    url: 'https://apps.apple.com/us/app/khmer-keyboard-smart/id6838344032', date: '2026-11-25', event: 'app',
+    what: ['An iPhone keyboard that turns the sound of a word, typed in Latin letters, into Khmer, fixes common misspellings and predicts the next word.', 'ក្ដារចុច iPhone ដែលបម្លែងសូរពាក្យវាយជាអក្សរឡាតាំងទៅជាអក្សរខ្មែរ កែកំហុសអក្ខរាវិរុទ្ធដែលជួបញឹកញាប់ និងទាយពាក្យបន្ទាប់។'], price: FREE,
   },
   {
     id: 'aksar', name: 'Aksar', maker: 'Tomnerb', field: 'writing', kind: 'company', place: PP,
@@ -416,6 +445,14 @@ export const ENTRIES: Entry[] = [
     sources: [['Kiripost', 'https://kiripost.com/stories/three-homegrown-ai-startups-win-top-spots-in-digital-solutions-contest']],
   },
   {
+    id: 'penpal', name: 'Khmer PenPal', maker: 'Dona Valy, ViLa Lab', field: 'learning', kind: 'company', place: PP,
+    url: 'https://khmerpenpal.com', date: '2026-06-03', event: 'app',
+    what: ['Teaches children and other beginners to write Khmer letters, with feedback from AI on what they write. It has maths games too.', 'បង្រៀនកុមារ និងអ្នកទើបចាប់ផ្ដើមរៀនឱ្យសរសេរអក្សរខ្មែរ ដោយមាន AI ផ្ដល់មតិលើអក្សរដែលពួកគេសរសេរ។ វាក៏មានល្បែងគណិតវិទ្យាដែរ។'],
+    price: ['Free, with in-app purchases from $2.99 to $19.99', 'ឥតគិតថ្លៃ ដោយមានការទិញក្នុងកម្មវិធីពី $2.99 ដល់ $19.99'],
+    note: ['From a research lab at the Institute of Technology of Cambodia. The iPhone version came out on 8 July 2026.', 'មកពីមន្ទីរពិសោធន៍ស្រាវជ្រាវមួយនៅវិទ្យាស្ថានបច្ចេកវិទ្យាកម្ពុជា។ កំណែសម្រាប់ iPhone ចេញនៅថ្ងៃទី 8 ខែកក្កដា ឆ្នាំ 2026។'],
+    sources: [play('app.khmerpenpal.mobilepenpal'), ios('khmer-penpal/id6783854806'), ['ITC', 'https://itc.edu.kh/computer-vision-and-nlp-lab-vila-lab/'], ['CADT', 'https://t.me/cadt_official/2252']],
+  },
+  {
     id: 'mathvision', name: 'Math Vision', maker: 'Hong Sovannarith', field: 'learning', kind: 'person', place: ['India', 'ឥណ្ឌា'],
     url: 'https://math-vision.com', date: '2026-08-06', event: 'seen',
     what: ['Solves a photographed maths problem step by step in Khmer.', 'ដោះស្រាយលំហាត់គណិតវិទ្យាពីរូបថត ដោយពន្យល់ម្ដងមួយជំហានៗជាភាសាខ្មែរ។'],
@@ -436,6 +473,13 @@ export const ENTRIES: Entry[] = [
     claim: ['In daily use at its own academy, with 200+ students.', 'ប្រើប្រាស់រាល់ថ្ងៃនៅសាលារបស់ខ្លួន ដែលមានសិស្ស 200+ នាក់។'],
   },
   {
+    id: 'camemis', name: 'CAMEMIS', maker: 'CAMIS Solutions', field: 'learning', kind: 'company',
+    url: 'https://apps.apple.com/us/app/student-app-camemis/id6843624611', date: '2016-10-31', event: 'app',
+    what: ['Runs a school’s timetable, marks and homework. The AI in its new student app translates and explains step by step in Khmer or English.', 'គ្រប់គ្រងកាលវិភាគ ពិន្ទុ និងកិច្ចការផ្ទះរបស់សាលា។ AI ក្នុងកម្មវិធីថ្មីសម្រាប់សិស្សបកប្រែ និងពន្យល់ម្ដងមួយជំហានៗជាភាសាខ្មែរ ឬអង់គ្លេស។'],
+    note: ['The new student app came out on 15 December 2026.', 'កម្មវិធីថ្មីសម្រាប់សិស្សចេញនៅថ្ងៃទី 15 ខែធ្នូ ឆ្នាំ 2026។'],
+    sources: [ios('camemis-campus/id1168519434')],
+  },
+  {
     id: 'reankhmer', name: 'ReanKhmer', maker: 'Chea Chankrisna', field: 'learning', kind: 'person', place: ['United States', 'សហរដ្ឋអាមេរិក'],
     url: 'https://reankhmer.org', date: '2026-02-28', event: 'opened',
     what: ['Teaches children of Khmer families abroad to speak, read and write Khmer, with AI pronunciation coaching.', 'បង្រៀនកូនចៅគ្រួសារខ្មែរនៅបរទេសឱ្យចេះនិយាយ អាន និងសរសេរភាសាខ្មែរ ដោយមាន AI ជួយកែការបញ្ចេញសំឡេង។'],
@@ -445,6 +489,13 @@ export const ENTRIES: Entry[] = [
     id: 'khmenglish', name: 'Khmenglish', maker: 'Sonux, Inc.', field: 'learning', kind: 'company',
     url: 'https://apps.apple.com/us/app/khmenglish-learn-english/id6819848019', date: '2026-10-30', event: 'app',
     what: ['Teaches English, Chinese and French with every explanation in Khmer. An AI coach explains mistakes.', 'បង្រៀនភាសាអង់គ្លេស ចិន និងបារាំង ដោយពន្យល់ជាភាសាខ្មែរទាំងអស់។ គ្រូជំនួយ AI ពន្យល់កំហុស។'],
+  },
+  {
+    id: 'khmer-french', name: 'Khmer French Translator', maker: 'Titya Eng, Kode4U Tech', field: 'learning', kind: 'person',
+    url: 'https://play.google.com/store/apps/details?id=com.kode4u.khfrtran', date: '2018-03-07', event: 'app',
+    what: ['Translates between Khmer and French, and teaches French. An AI tutor explains words and grammar in Khmer.', 'បកប្រែរវាងភាសាខ្មែរ និងបារាំង ព្រមទាំងបង្រៀនភាសាបារាំង។ គ្រូជំនួយ AI ពន្យល់ពាក្យ និងវេយ្យាករណ៍ជាភាសាខ្មែរ។'],
+    price: ['Free, with ads', 'ឥតគិតថ្លៃ មានពាណិជ្ជកម្ម'], note: ['The iPhone version came out on 3 December 2026.', 'កំណែសម្រាប់ iPhone ចេញនៅថ្ងៃទី 3 ខែធ្នូ ឆ្នាំ 2026។'],
+    sources: [ios('khmer-french-translator/id6836636966')],
   },
   {
     id: 'technoract', name: 'Technoract', maker: 'Vey Sreypich', field: 'learning', kind: 'person',
