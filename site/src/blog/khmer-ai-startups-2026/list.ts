@@ -144,6 +144,17 @@ export const ENTRIES: Entry[] = [
     price: FREE, sources: [git('HELMAB/khmer-xtts')],
   },
   {
+    id: 'troryong', name: 'TrorYong ASR (ត្រយ៉ង)', maker: 'Khun Kimang, KrorngAI', field: 'speech', kind: 'code',
+    url: 'https://huggingface.co/KrorngAI/TrorYongASR2-small', date: '2026-02-20', event: 'code',
+    what: ['Writes down Khmer and English speech, and translates it from one language to the other. For developers, who can also train it further.',
+      'សរសេរសំឡេងនិយាយខ្មែរ និងអង់គ្លេសជាអក្សរ ព្រមទាំងបកប្រែពីភាសាមួយទៅភាសាមួយទៀត។ សម្រាប់អ្នកអភិវឌ្ឍ ដែលអាចបង្ហាត់វាបន្តបានផងដែរ។'],
+    price: FREE,
+    claim: ['36.70% of Khmer words wrong for the small model, on the public FLEURS recordings.', 'ខុសពាក្យខ្មែរ 36.70% សម្រាប់គំរូតូច លើសំឡេងថតសាធារណៈ FLEURS។'],
+    note: ['The figure is for the second version, described on 19 October 2026. It counts words, not characters. The model may be used for business.',
+      'តួលេខនេះសម្រាប់កំណែទីពីរ ដែលបានពិពណ៌នានៅថ្ងៃទី 19 ខែតុលា ឆ្នាំ 2026។ វារាប់ជាពាក្យ មិនមែនជាតួអក្សរទេ។ គំរូនេះអាចប្រើសម្រាប់អាជីវកម្មបាន។'],
+    sources: [['PyPI', 'https://pypi.org/project/tror-yong-asr/#history'], git('Kimang18/KrorngAI'), ['KrorngAI', 'https://kimang18.github.io/krorngai-blog/TrorYongASR2/']],
+  },
+  {
     id: 'sota', name: 'Sota (សោតៈ)', maker: 'Ing Muyleang', field: 'speech', kind: 'person', place: PP,
     url: 'https://muyleanging.github.io/sota-web/', date: '2026-11-10', event: 'code',
     what: ['Writes down spoken Khmer and English with a model small enough for a phone without internet. Still in development, with a demo to try.', 'សរសេរសំឡេងនិយាយខ្មែរ និងអង់គ្លេសជាអក្សរ ដោយប្រើគំរូតូចល្មមសម្រាប់ទូរសព្ទដែលគ្មានអ៊ីនធឺណិត។ កំពុងអភិវឌ្ឍនៅឡើយ ហើយមានកំណែសាកល្បង។'],
