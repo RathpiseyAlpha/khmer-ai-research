@@ -1,6 +1,7 @@
 # Corrections and additions about people. Keep a reason or a source for each.
 #   also: other spellings of the same person
 #   openalex: [A123] all papers under this OpenAlex author number are theirs, checked by somebody who knows them
+#   papers: [DOI, DOI] papers by one and the same person, where the name is the only thing they share
 #   hide: true leaves the person off the People page (also used for removal requests)
 - {name: Kak Soky, also: [カーク ソキー]}
 - {name: Yoshinori Shiga, hide: true, reason: "OpenAlex attached a Cambodian co-author's address to this author on one 2019 paper"}
@@ -8,3 +9,4 @@
 - {name: Kheang Seng, openalex: [A5057044344], reason: "the papers from Toyohashi University of Technology are theirs, confirmed by the site's owner on 31 December 2026"}
 - {name: Sovann En, openalex: [A5006028215], reason: "the papers from Rouen and Caen are theirs, confirmed by the site's owner on 31 December 2026"}
 - {name: Dinesh Kumar Karthikeyan, also: [K. Dinesh Kumar], reason: "the ORCID record 0009-0001-5586-7723 lists the papers signed K. Dinesh Kumar"}
+- {name: Kimleang Ly, papers: [10.64702/technosrj.2025.v13.i1.09, 10.48550/arxiv.2605.22099], reason: "the papers signed from the Institute of Technology of Cambodia and from the ministry are by one person, confirmed by the site's owner on 31 December 2026"}

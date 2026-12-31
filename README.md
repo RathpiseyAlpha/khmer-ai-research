@@ -58,7 +58,7 @@ Everything a person decides is in `curated/`, and it wins over the sources.
 | `theses.yml` | Add a thesis no source has. Open the record first and link to it |
 | `works.yml` | Add a paper no source has, or correct a record that a source has wrong, such as a journal that registered only the first author. An author is a name, or a name with the address printed on the paper |
 | `logos.yml` | Say where an institution's logo was taken from |
-| `people.yml` | Join two spellings of one person, hide someone (`hide: true`), or confirm that all papers under an OpenAlex author number are theirs (`openalex: [A123]`) |
+| `people.yml` | Join two spellings of one person, join two people of one name by a paper of each (`papers: [DOI, DOI]`), hide someone (`hide: true`), or confirm that all papers under an OpenAlex author number are theirs (`openalex: [A123]`) |
 | `labs.yml` | Add a lab or graduate programme, with the date its page was read |
 | `excludes.yml` | Leave out a work, with the reason |
 | `schools.yml` | Give the country of a foreign university |

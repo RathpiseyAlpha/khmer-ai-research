@@ -11,7 +11,7 @@ from datetime import date
 
 from .affiliations import UNNAMED, vouches
 from .merge import Groups
-from .text import fold, name_key, slug, tidy_name, title_key
+from .text import fold, name_key, norm_doi, slug, tidy_name, title_key
 
 THIS_YEAR = date.today().year
 
@@ -50,6 +50,15 @@ def group_mentions(works: list[dict], profiles: dict[str, dict], curated: list[d
                 groups.join(first[tag], i)
             else:
                 first[tag] = i
+
+    # Papers that curated/people.yml ties to one person. A paper by somebody else of that name stays apart.
+    for entry in curated:
+        listed, key = {norm_doi(d) for d in entry.get("papers") or []}, name_key(entry["name"])
+        mine = [i for i, n in enumerate(nodes) if n["key"] == key and listed and works[n["work"]].get("doi") in listed]
+        if len({works[nodes[i]["work"]]["doi"] for i in mine}) < len(listed):
+            raise SystemExit(f"curated/people.yml: not every paper listed for '{entry['name']}' is in the index under that name.")
+        for i in mine[1:]:
+            groups.join(mine[0], i)
 
     # Same name, and something else in common.
     changed = True

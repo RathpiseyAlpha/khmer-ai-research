@@ -41,6 +41,14 @@ def test_same_name_with_nothing_in_common_is_two_people():
     assert len([p for p in group_mentions(works, {}, []) if p["key"] == "dara sok"]) == 2
 
 
+def test_listed_papers_join_one_person_and_nobody_else_of_that_name():
+    works = [work(t, authors=[{"name": "Dara Sok", "kh": [k]}, {"name": other}], doi=d) for t, k, other, d in
+             (("A", "itc", "X Y", "10.1/a"), ("B", "mptc", "P Q", "10.1/b"), ("C", "num", "R S", "10.1/c"))]
+    curated = [{"name": "Sok Dara", "papers": ["10.1/a", "https://doi.org/10.1/B"]}]
+    found = sorted(sorted(n["work"] for n in p["mentions"]) for p in group_mentions(works, {}, curated) if p["key"] == "dara sok")
+    assert found == [[0, 1], [2]]
+
+
 def test_studied_in_cambodia_then_abroad():
     who = person([work(authors=[ME])], profile([row("ITC", "KH", "bachelor", 2012, 2017, "itc"), row("Pusan", "KR", "phd", 2024)]))
     assert who["group"] == "abroad" and who["now"]["role"] == "PhD student" and who["evidence"][0]["type"] == "education"

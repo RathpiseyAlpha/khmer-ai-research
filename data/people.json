@@ -2704,6 +2704,51 @@
   "id": "kimhuoy-yann"
  },
  {
+  "name": "Kimleang Ly",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2024,
+    "url": "https://doi.org/10.1109/iiai-aai-winter65925.2024.00039"
+   },
+   {
+    "type": "paper",
+    "kh": "mptc",
+    "start": 2026,
+    "url": "https://doi.org/10.48550/arxiv.2605.22099"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "mptc",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc",
+   "mptc"
+  ],
+  "pages": [],
+  "khmer_works": 3,
+  "areas": [
+   "nlp"
+  ],
+  "years": [
+   2024,
+   2026
+  ],
+  "works": [
+   "b25aa012a4",
+   "032a2f4081",
+   "ba32e9bf0c"
+  ],
+  "id": "kimleang-ly-2"
+ },
+ {
   "name": "Knot Pipatsrisawat",
   "orcid": "",
   "evidence": [],
@@ -4032,43 +4077,6 @@
    "9eaef31f20"
   ],
   "id": "jianyi-guo"
- },
- {
-  "name": "Kimleang Ly",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2024,
-    "url": "https://doi.org/10.1109/iiai-aai-winter65925.2024.00039"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "itc",
-   "country": "KH",
-   "since": 2025,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "khmer_works": 2,
-  "areas": [
-   "nlp"
-  ],
-  "years": [
-   2024,
-   2025
-  ],
-  "works": [
-   "032a2f4081",
-   "ba32e9bf0c"
-  ],
-  "id": "kimleang-ly-2"
  },
  {
   "name": "Masato Mimura",
@@ -6806,42 +6814,6 @@
    "0ef583d0a3"
   ],
   "id": "kimhor-phoeurn"
- },
- {
-  "name": "Kimleang Ly",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "mptc",
-    "start": 2026,
-    "url": "https://doi.org/10.48550/arxiv.2605.22099"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "mptc",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "mptc"
-  ],
-  "pages": [],
-  "khmer_works": 1,
-  "areas": [
-   "nlp"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "works": [
-   "b25aa012a4"
-  ],
-  "id": "kimleang-ly"
  },
  {
   "name": "Kimseng Lor",
