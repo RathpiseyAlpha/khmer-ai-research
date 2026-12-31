@@ -36,13 +36,24 @@ def _curated_theses() -> list[dict]:
     return records
 
 
+def _signed(entry: str | dict) -> dict:
+    """An author of works.yml: a name, or a name with the address printed on the paper."""
+    if isinstance(entry, str):
+        return author(entry)
+    foreign = [{"name": entry["abroad"], "country": entry["country"]}] if entry.get("abroad") else None
+    signed = author(entry["name"], raw=[entry["at"]] if entry.get("at") else None, foreign=foreign)
+    if entry.get("at") and not signed.get("kh"):
+        raise SystemExit(f"curated/works.yml: no institution in Cambodia is known as '{entry['at']}'.")
+    return signed
+
+
 def _curated_works() -> list[dict]:
     """Papers no source brings, or that a source lists without its published version."""
     records = []
     for item in _yaml("works.yml"):
         date_ = str(item["date"])
         records.append(make_work("curated", item["url"], item["title"], extra=item.get("topic", ""), subfield="1702", year=int(date_[:4]), date=date_,
-                                 kind=item["kind"], venue=item["venue"], doi=item.get("doi", ""), url=item["url"], authors=[author(n) for n in item["authors"]]))
+                                 kind=item["kind"], venue=item["venue"], doi=item.get("doi", ""), url=item["url"], authors=[_signed(a) for a in item["authors"]]))
         if not records[-1]:
             raise SystemExit(f"curated/works.yml: the rules see no AI topic in '{item['title']}'. Add a topic.")
     return records

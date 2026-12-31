@@ -1,5 +1,6 @@
 # Papers that no source brings by itself, or that a source lists without the published version.
 # Each was read on the publisher's own record. "topic" is only needed when the title does not say it.
+# An author is a name, or {name, at: address in Cambodia}, or {name, abroad: university, country: code}.
 - title: "Angkorian-KSI: A Multi-task Benchmark for Khmer Stone Inscription Analysis"
   authors: [Nimol Thuon, Jun Du, Ranysakol Thuon, Panhapin Theang]
   date: "2026-08-24"
@@ -30,3 +31,130 @@
   kind: conference
   venue: "IJCNLP-AACL 2026, Student Research Workshop"
   url: "https://aclanthology.org/2026.aacl-srw.24/"
+
+# The journals below registered only the first author of these papers, so every index repeats one name.
+# The authors and their addresses are copied from the first page of each paper.
+- title: "Word Spotting on Khmer Printed Documents"
+  authors:
+    - {name: Hengly Em, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+    - {name: Bernard Gosselin, abroad: University of Mons, country: BE}
+    - {name: Phutphalla Kong, at: "Institute of Technology of Cambodia"}
+  date: "2025-08-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/technosrj.2025.v13.i2.05
+  url: "https://doi.org/10.64702/technosrj.2025.v13.i2.05"
+  topic: document image analysis
+- title: "Undergraduate Student Dropout Prediction with Class Balancing Techniques"
+  authors:
+    - {name: Lyheng Sam, at: "Institute of Technology of Cambodia"}
+    - {name: Sokkhey Phauk, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+  date: "2025-08-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/techno-srj.2025.v13.i2.02
+  url: "https://doi.org/10.64702/techno-srj.2025.v13.i2.02"
+  topic: machine learning
+- title: "Tuning Hyperparameters Learning Rate and Gamma in Gym Environment Inverted Pendulum"
+  authors:
+    - {name: Nita Chek, at: "Institute of Technology of Cambodia"}
+    - {name: Rothna Pec, at: "Institute of Technology of Cambodia"}
+    - {name: Sokchenda Sreng, at: "Institute of Technology of Cambodia"}
+  date: "2025-08-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/techno-srj.2025.v13.i2.06
+  url: "https://doi.org/10.64702/techno-srj.2025.v13.i2.06"
+  topic: machine learning
+- title: "Empowering Education with Online Khmer Handwritten Text Recognition for Teaching and Learning Assistance"
+  authors:
+    - {name: Heng Ham, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+    - {name: Phutphalla Kong, at: "Institute of Technology of Cambodia"}
+  date: "2025-08-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/techno-srj.2025.v13.i2.01
+  url: "https://doi.org/10.64702/techno-srj.2025.v13.i2.01"
+- title: "Utilizing Data Mining And AI To Enhance Cambodian High School Student Performance And Stakeholder Success"
+  authors:
+    - {name: Chhunheng Seirey, at: "Institute of Technology of Cambodia"}
+    - {name: Sokkhey Phauk, at: "Institute of Technology of Cambodia"}
+    - {name: Say Ol, at: "Institute of Technology of Cambodia"}
+  date: "2025-04-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/technosrj.2025.v13.i1.08
+  url: "https://doi.org/10.64702/technosrj.2025.v13.i1.08"
+- title: "Khmer Question-Answering Model by Fine-tuning Pre-trained Model"
+  authors:
+    - {name: Kimleang Ly, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+    - {name: Phutphalla Kong, at: "Institute of Technology of Cambodia"}
+  date: "2025-04-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/technosrj.2025.v13.i1.09
+  url: "https://doi.org/10.64702/technosrj.2025.v13.i1.09"
+- title: "CNN-based Reinforcement Learning with Policy Gradient for Khmer Chess"
+  authors:
+    - {name: Both Chan, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+    - {name: Phutphalla Kong, at: "Institute of Technology of Cambodia"}
+  date: "2025-04-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/technosrj.2025.v13.i1.10
+  url: "https://doi.org/10.64702/technosrj.2025.v13.i1.10"
+- title: "Bus Arrival Time Prediction Using Machine Learning Approaches"
+  authors:
+    - {name: Phannet Pov, at: "Institute of Technology of Cambodia"}
+    - {name: Sokkhey Phauk, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+    - {name: Narith Saum, at: "Institute of Technology of Cambodia"}
+  date: "2025-04-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/technosrj.2025.v13.i1.06
+  url: "https://doi.org/10.64702/technosrj.2025.v13.i1.06"
+- title: "A Deep Learning Approach for Identifying Individuals Based on Their Handwriting"
+  authors:
+    - {name: Kimlong Ngin, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+    - {name: Vannaro Pin, at: "University of Heng Samrin Thbongkhmum, Cambodia"}
+  date: "2025-04-30"
+  kind: article
+  venue: "Techno-Science Research Journal"
+  doi: 10.64702/technosrj.2025.v13.i1.07
+  url: "https://doi.org/10.64702/technosrj.2025.v13.i1.07"
+- title: "Visual Storytelling: A Generative Adversarial Networks (GANs) and Graph Embedding Framework"
+  authors:
+    - {name: K. Dinesh Kumar, at: "Institute of Technology of Cambodia"}
+    - {name: Sarot Srang, at: "Institute of Technology of Cambodia"}
+    - {name: Dona Valy, at: "Institute of Technology of Cambodia"}
+  date: "2023-11-05"
+  kind: article
+  venue: "International Journal on Recent and Innovation Trends in Computing and Communication"
+  doi: 10.17762/ijritcc.v11i9.9184
+  url: "https://doi.org/10.17762/ijritcc.v11i9.9184"
+- title: "Determining Individual Intelligence Types and Cognitive Styles Using AI-Based Automated Text Analysis"
+  authors:
+    - {name: Vasily Kashkin, at: "American University of Phnom Penh, Cambodia"}
+    - {name: Robert Guang Tian, abroad: Huaihua University, country: CN}
+  date: "2025-04-21"
+  kind: article
+  venue: "Journal of Information Systems Engineering & Management"
+  doi: 10.52783/jisem.v10i38s.6974
+  url: "https://doi.org/10.52783/jisem.v10i38s.6974"
+- title: "A Novel Video-on-Demand Caching Scheme using Hybrid Fuzzy Logic Least Frequency and Recently Used with Support Vector Machine"
+  authors:
+    - {name: Sovannarith Heng, abroad: Khon Kaen University, country: TH}
+    - {name: Phet Aimtongkham, abroad: Khon Kaen University, country: TH}
+    - {name: Chakchai So-In, abroad: Khon Kaen University, country: TH}
+  date: "2023-04-19"
+  kind: article
+  venue: "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications"
+  doi: 10.58346/jowua.2023.i1.002
+  url: "https://doi.org/10.58346/jowua.2023.i1.002"

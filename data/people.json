@@ -1,5 +1,90 @@
 [
  {
+  "name": "Dona Valy",
+  "orcid": "0009-0000-6181-5551",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2016,
+    "url": "https://doi.org/10.1109/icfhr.2016.0114"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Université Catholique de Louvain",
+    "country": "BE",
+    "end": 2020,
+    "status": "completed",
+    "thesis": "a187b8efa5"
+   }
+  ],
+  "now": {
+   "kh": "itc",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 22,
+  "areas": [
+   "vision",
+   "ml",
+   "nlp"
+  ],
+  "years": [
+   2015,
+   2026
+  ],
+  "works": [
+   "69480ebd7e",
+   "0ef583d0a3",
+   "53087d42f1",
+   "b25ce2af66",
+   "4444272d6e",
+   "e7f24136a4",
+   "93e25c26c7",
+   "696085749b",
+   "ec3df00541",
+   "1402376c2c",
+   "2f3e0d12c7",
+   "7fc27204d7",
+   "463216539d",
+   "c08aa7c538",
+   "032a2f4081",
+   "286ee83565",
+   "cf72a28631",
+   "c7e57f9e2e",
+   "ba32e9bf0c",
+   "a2c47415a0",
+   "507436d41e",
+   "484dc458fc",
+   "72be121f82",
+   "a023f2c9f4",
+   "5ead428d05",
+   "c3218b43f2",
+   "9a14c0850d",
+   "c7fd4e1ec3",
+   "a187b8efa5",
+   "38c1ba3153",
+   "f5f715618d",
+   "79ada34e66",
+   "28d3649734",
+   "cf407b32ad",
+   "58ba57af5a",
+   "3708dc5adc",
+   "3a2f0c88d6",
+   "ea1804919a",
+   "09d63efaa1"
+  ],
+  "id": "dona-valy"
+ },
+ {
   "name": "Nguonly Taing",
   "orcid": "0000-0002-3332-9465",
   "evidence": [
@@ -60,83 +145,6 @@
    "b154d9a278"
   ],
   "id": "nguonly-taing"
- },
- {
-  "name": "Dona Valy",
-  "orcid": "0009-0000-6181-5551",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2016,
-    "url": "https://doi.org/10.1109/icfhr.2016.0114"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "phd",
-    "org": "Université Catholique de Louvain",
-    "country": "BE",
-    "end": 2020,
-    "status": "completed",
-    "thesis": "a187b8efa5"
-   }
-  ],
-  "now": {
-   "kh": "itc",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "khmer_works": 17,
-  "areas": [
-   "vision",
-   "ml",
-   "nlp"
-  ],
-  "years": [
-   2015,
-   2026
-  ],
-  "works": [
-   "69480ebd7e",
-   "0ef583d0a3",
-   "53087d42f1",
-   "b25ce2af66",
-   "4444272d6e",
-   "e7f24136a4",
-   "93e25c26c7",
-   "696085749b",
-   "ec3df00541",
-   "1402376c2c",
-   "2f3e0d12c7",
-   "ba32e9bf0c",
-   "a2c47415a0",
-   "507436d41e",
-   "484dc458fc",
-   "a023f2c9f4",
-   "5ead428d05",
-   "c3218b43f2",
-   "9a14c0850d",
-   "c7fd4e1ec3",
-   "a187b8efa5",
-   "38c1ba3153",
-   "f5f715618d",
-   "79ada34e66",
-   "28d3649734",
-   "cf407b32ad",
-   "58ba57af5a",
-   "3708dc5adc",
-   "3a2f0c88d6",
-   "ea1804919a",
-   "09d63efaa1"
-  ],
-  "id": "dona-valy"
  },
  {
   "name": "Rina Buoy",
@@ -779,6 +787,9 @@
    "4444272d6e",
    "696085749b",
    "1402376c2c",
+   "463216539d",
+   "cf141d182f",
+   "cf72a28631",
    "a2c47415a0",
    "507436d41e",
    "985d952d45",
@@ -895,6 +906,63 @@
    "9eaef31f20"
   ],
   "id": "zhengtao-yu"
+ },
+ {
+  "name": "Phutphalla Kong",
+  "orcid": "0000-0003-1659-6745",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2018,
+    "url": "https://orbi.umons.ac.be/handle/20.500.12907/42100"
+   },
+   {
+    "type": "paper",
+    "kh": "cadt",
+    "start": 2025,
+    "url": "https://doi.org/10.1109/isai-nlp66160.2025.11320739"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "cadt",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc",
+   "cadt"
+  ],
+  "pages": [],
+  "khmer_works": 6,
+  "areas": [
+   "ml",
+   "vision",
+   "nlp"
+  ],
+  "years": [
+   2018,
+   2026
+  ],
+  "works": [
+   "b7679c2397",
+   "c8a5f406fb",
+   "536be526af",
+   "7fc27204d7",
+   "c08aa7c538",
+   "032a2f4081",
+   "286ee83565",
+   "ba32e9bf0c",
+   "c3218b43f2",
+   "f3e023e348",
+   "9b9d4135b1",
+   "1fef082a63",
+   "cfc8c89c34"
+  ],
+  "id": "phutphalla-kong"
  },
  {
   "name": "Rottana Ly",
@@ -2945,6 +3013,45 @@
   "id": "tran-van-nam"
  },
  {
+  "name": "Vannaro Pin",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "uhst",
+    "start": 2025,
+    "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.07"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "uhst",
+   "country": "KH",
+   "since": 2026,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "uhst"
+  ],
+  "pages": [],
+  "khmer_works": 3,
+  "areas": [
+   "vision",
+   "ml"
+  ],
+  "years": [
+   2025,
+   2026
+  ],
+  "works": [
+   "53087d42f1",
+   "696085749b",
+   "c7e57f9e2e"
+  ],
+  "id": "vannaro-pin"
+ },
+ {
   "name": "Yu Nuo",
   "orcid": "",
   "evidence": [],
@@ -3109,59 +3216,6 @@
    "2f57961337",
    "f81ec1f7f3"
   ]
- },
- {
-  "name": "Phutphalla Kong",
-  "orcid": "0000-0003-1659-6745",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2018,
-    "url": "https://orbi.umons.ac.be/handle/20.500.12907/42100"
-   },
-   {
-    "type": "paper",
-    "kh": "cadt",
-    "start": 2025,
-    "url": "https://doi.org/10.1109/isai-nlp66160.2025.11320739"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "cadt",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc",
-   "cadt"
-  ],
-  "pages": [],
-  "khmer_works": 2,
-  "areas": [
-   "ml",
-   "vision",
-   "nlp"
-  ],
-  "years": [
-   2018,
-   2026
-  ],
-  "works": [
-   "b7679c2397",
-   "c8a5f406fb",
-   "536be526af",
-   "ba32e9bf0c",
-   "c3218b43f2",
-   "f3e023e348",
-   "9b9d4135b1",
-   "1fef082a63",
-   "cfc8c89c34"
-  ],
-  "id": "phutphalla-kong"
  },
  {
   "name": "Eric Castelli",
@@ -4707,44 +4761,6 @@
   "id": "vanna-kruy"
  },
  {
-  "name": "Vannaro Pin",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "uhst",
-    "start": 2026,
-    "url": "https://doi.org/10.1109/access.2026.3666649"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "uhst",
-   "country": "KH",
-   "since": 2026,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "uhst"
-  ],
-  "pages": [],
-  "khmer_works": 2,
-  "areas": [
-   "vision",
-   "ml"
-  ],
-  "years": [
-   2026,
-   2026
-  ],
-  "works": [
-   "53087d42f1",
-   "696085749b"
-  ],
-  "id": "vannaro-pin"
- },
- {
   "name": "Worasait Suwannik",
   "orcid": "0000-0002-1063-9532",
   "evidence": [],
@@ -5447,6 +5463,7 @@
    "5bc8ff6714",
    "2f3e0d12c7",
    "484dc458fc",
+   "72be121f82",
    "a023f2c9f4",
    "5ead428d05"
   ],
@@ -8290,6 +8307,100 @@
   "id": "voneat-pen"
  },
  {
+  "name": "Dinesh Kumar Karthikeyan",
+  "orcid": "0009-0001-5586-7723",
+  "evidence": [
+   {
+    "type": "education",
+    "org": "Institute of Technology of Cambodia",
+    "start": 2020,
+    "end": 2024,
+    "url": "https://orcid.org/0009-0001-5586-7723"
+   },
+   {
+    "type": "employment",
+    "org": "Kirirom Institute of Technology, Cambodia",
+    "start": 2019,
+    "end": 2023,
+    "url": "https://orcid.org/0009-0001-5586-7723"
+   },
+   {
+    "type": "employment",
+    "org": "Kirirom Institute of Technology",
+    "start": 2016,
+    "end": 2019,
+    "url": "https://orcid.org/0009-0001-5586-7723"
+   },
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2022,
+    "url": "https://doi.org/10.1109/icacrs55517.2022.10029021"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Institute of Technology of Cambodia",
+    "country": "KH",
+    "start": 2020,
+    "end": 2024,
+    "unit": "Information Technology",
+    "status": "completed"
+   },
+   {
+    "degree": "master",
+    "org": "SASTRA University",
+    "country": "IN",
+    "start": 2012,
+    "end": 2014,
+    "unit": "Embedded Systems",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "University of Jyväskylä",
+   "country": "FI",
+   "role": "Postdoctoral Researcher",
+   "since": 2024,
+   "basis": "orcid"
+  },
+  "group": "abroad",
+  "kh": [
+   "itc",
+   "kit"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "nlp",
+   "vision"
+  ],
+  "years": [
+   2020,
+   2026
+  ],
+  "works": [
+   "32af8b18e0",
+   "e199d2f9bc",
+   "e9bdf969ef",
+   "52ad6cfdfe",
+   "af949c5bb1",
+   "c1bd62a7f6",
+   "76f7876a38",
+   "72be121f82",
+   "a023f2c9f4",
+   "5ead428d05",
+   "2c94b6cb28",
+   "2d00dbc706"
+  ],
+  "id": "dinesh-kumar-karthikeyan",
+  "elsewhere": [
+   "6fad579eff"
+  ]
+ },
+ {
   "name": "Chamroeun Se",
   "orcid": "0000-0002-5975-8989",
   "evidence": [
@@ -8359,92 +8470,6 @@
    "c49cc38449"
   ],
   "id": "chamroeun-se"
- },
- {
-  "name": "Dinesh Kumar Karthikeyan",
-  "orcid": "0009-0001-5586-7723",
-  "evidence": [
-   {
-    "type": "education",
-    "org": "Institute of Technology of Cambodia",
-    "start": 2020,
-    "end": 2024,
-    "url": "https://orcid.org/0009-0001-5586-7723"
-   },
-   {
-    "type": "employment",
-    "org": "Kirirom Institute of Technology, Cambodia",
-    "start": 2019,
-    "end": 2023,
-    "url": "https://orcid.org/0009-0001-5586-7723"
-   },
-   {
-    "type": "employment",
-    "org": "Kirirom Institute of Technology",
-    "start": 2016,
-    "end": 2019,
-    "url": "https://orcid.org/0009-0001-5586-7723"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "phd",
-    "org": "Institute of Technology of Cambodia",
-    "country": "KH",
-    "start": 2020,
-    "end": 2024,
-    "unit": "Information Technology",
-    "status": "completed"
-   },
-   {
-    "degree": "master",
-    "org": "SASTRA University",
-    "country": "IN",
-    "start": 2012,
-    "end": 2014,
-    "unit": "Embedded Systems",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "University of Jyväskylä",
-   "country": "FI",
-   "role": "Postdoctoral Researcher",
-   "since": 2024,
-   "basis": "orcid"
-  },
-  "group": "abroad",
-  "kh": [
-   "itc",
-   "kit"
-  ],
-  "pages": [],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "nlp",
-   "vision"
-  ],
-  "years": [
-   2020,
-   2026
-  ],
-  "works": [
-   "32af8b18e0",
-   "e199d2f9bc",
-   "e9bdf969ef",
-   "52ad6cfdfe",
-   "af949c5bb1",
-   "c1bd62a7f6",
-   "76f7876a38",
-   "72be121f82",
-   "2c94b6cb28",
-   "2d00dbc706"
-  ],
-  "id": "dinesh-kumar-karthikeyan",
-  "elsewhere": [
-   "6fad579eff"
-  ]
  },
  {
   "name": "Kimkong Heng",
@@ -11245,6 +11270,70 @@
   "id": "senghuy-chea"
  },
  {
+  "name": "Sokchenda Sreng",
+  "orcid": "0009-0009-2315-5201",
+  "evidence": [
+   {
+    "type": "employment",
+    "org": "Institute of Technology of Cambodia",
+    "start": 2018,
+    "url": "https://orcid.org/0009-0009-2315-5201"
+   },
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2022,
+    "url": "https://doi.org/10.23919/eecsi56542.2022.9946587"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Toulouse INP",
+    "country": "FR",
+    "start": 2009,
+    "end": 2012,
+    "status": "completed"
+   },
+   {
+    "degree": "phd",
+    "org": "Toulouse INP",
+    "country": "FR",
+    "start": 2009,
+    "end": 2012,
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "Institute of Technology of Cambodia",
+   "country": "KH",
+   "role": "Head of the department / Lecturer-Researcher",
+   "kh": "itc",
+   "since": 2018,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "vision"
+  ],
+  "years": [
+   2022,
+   2025
+  ],
+  "works": [
+   "8426bad82d",
+   "311c2bc450",
+   "9a14c0850d"
+  ],
+  "id": "sokchenda-sreng"
+ },
+ {
   "name": "Soriya Aok",
   "orcid": "",
   "evidence": [
@@ -11990,43 +12079,6 @@
   "id": "hun-le"
  },
  {
-  "name": "K. Dinesh Kumar",
-  "orcid": "",
-  "evidence": [
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2022,
-    "url": "https://doi.org/10.1109/icacrs55517.2022.10029021"
-   }
-  ],
-  "degrees": [],
-  "now": {
-   "kh": "itc",
-   "country": "KH",
-   "since": 2023,
-   "basis": "paper"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2022,
-   2023
-  ],
-  "works": [
-   "a023f2c9f4",
-   "5ead428d05"
-  ],
-  "id": "k-dinesh-kumar"
- },
- {
   "name": "Keo Vireak",
   "orcid": "0009-0001-1889-6939",
   "evidence": [
@@ -12430,6 +12482,95 @@
    "aaa36ff9cb"
   ],
   "id": "menghay-phoeuk"
+ },
+ {
+  "name": "Narith Saum",
+  "orcid": "0000-0001-7066-445X",
+  "evidence": [
+   {
+    "type": "education",
+    "org": "Institute of Technology of Cambodia",
+    "start": 2010,
+    "end": 2015,
+    "url": "https://orcid.org/0000-0001-7066-445X"
+   },
+   {
+    "type": "employment",
+    "org": "Institute of Technology of Cambodia",
+    "start": 2023,
+    "url": "https://orcid.org/0000-0001-7066-445X"
+   },
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2025,
+    "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.06"
+   }
+  ],
+  "degrees": [
+   {
+    "degree": "phd",
+    "org": "Sirindhorn International Institute of Technology, Thammasat University",
+    "country": "TH",
+    "start": 2019,
+    "end": 2023,
+    "unit": "Transportation Engineering in School of Civil Engineering and Technology",
+    "status": "completed"
+   },
+   {
+    "degree": "phd",
+    "org": "Hokkaido University",
+    "country": "JP",
+    "start": 2019,
+    "end": 2023,
+    "unit": "Transport Network Analysis (EPSE)",
+    "status": "completed"
+   },
+   {
+    "degree": "master",
+    "org": "Chulalongkorn University",
+    "country": "TH",
+    "start": 2015,
+    "end": 2017,
+    "unit": "Civil Engineering",
+    "status": "completed"
+   },
+   {
+    "degree": "bachelor",
+    "org": "Institute of Technology of Cambodia",
+    "country": "KH",
+    "start": 2010,
+    "end": 2015,
+    "unit": "Civil Engineering",
+    "status": "completed"
+   }
+  ],
+  "now": {
+   "org": "Institute of Technology of Cambodia",
+   "country": "KH",
+   "role": "Lecturer and Researcher",
+   "kh": "itc",
+   "since": 2023,
+   "basis": "orcid"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml"
+  ],
+  "years": [
+   2022,
+   2025
+  ],
+  "works": [
+   "cf72a28631",
+   "a3d30e1176"
+  ],
+  "id": "narith-saum"
  },
  {
   "name": "Nary Tao",
@@ -13179,69 +13320,6 @@
    "3c31c0498f"
   ],
   "id": "sokchan-lorn"
- },
- {
-  "name": "Sokchenda Sreng",
-  "orcid": "0009-0009-2315-5201",
-  "evidence": [
-   {
-    "type": "employment",
-    "org": "Institute of Technology of Cambodia",
-    "start": 2018,
-    "url": "https://orcid.org/0009-0009-2315-5201"
-   },
-   {
-    "type": "paper",
-    "kh": "itc",
-    "start": 2022,
-    "url": "https://doi.org/10.23919/eecsi56542.2022.9946587"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "phd",
-    "org": "Toulouse INP",
-    "country": "FR",
-    "start": 2009,
-    "end": 2012,
-    "status": "completed"
-   },
-   {
-    "degree": "phd",
-    "org": "Toulouse INP",
-    "country": "FR",
-    "start": 2009,
-    "end": 2012,
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "Institute of Technology of Cambodia",
-   "country": "KH",
-   "role": "Head of the department / Lecturer-Researcher",
-   "kh": "itc",
-   "since": 2018,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "khmer_works": 0,
-  "areas": [
-   "ml",
-   "vision"
-  ],
-  "years": [
-   2022,
-   2023
-  ],
-  "works": [
-   "311c2bc450",
-   "9a14c0850d"
-  ],
-  "id": "sokchenda-sreng"
  },
  {
   "name": "Sokhom Ma",
@@ -17485,88 +17563,6 @@
   "id": "muy-sengly"
  },
  {
-  "name": "Narith Saum",
-  "orcid": "0000-0001-7066-445X",
-  "evidence": [
-   {
-    "type": "education",
-    "org": "Institute of Technology of Cambodia",
-    "start": 2010,
-    "end": 2015,
-    "url": "https://orcid.org/0000-0001-7066-445X"
-   },
-   {
-    "type": "employment",
-    "org": "Institute of Technology of Cambodia",
-    "start": 2023,
-    "url": "https://orcid.org/0000-0001-7066-445X"
-   }
-  ],
-  "degrees": [
-   {
-    "degree": "phd",
-    "org": "Sirindhorn International Institute of Technology, Thammasat University",
-    "country": "TH",
-    "start": 2019,
-    "end": 2023,
-    "unit": "Transportation Engineering in School of Civil Engineering and Technology",
-    "status": "completed"
-   },
-   {
-    "degree": "phd",
-    "org": "Hokkaido University",
-    "country": "JP",
-    "start": 2019,
-    "end": 2023,
-    "unit": "Transport Network Analysis (EPSE)",
-    "status": "completed"
-   },
-   {
-    "degree": "master",
-    "org": "Chulalongkorn University",
-    "country": "TH",
-    "start": 2015,
-    "end": 2017,
-    "unit": "Civil Engineering",
-    "status": "completed"
-   },
-   {
-    "degree": "bachelor",
-    "org": "Institute of Technology of Cambodia",
-    "country": "KH",
-    "start": 2010,
-    "end": 2015,
-    "unit": "Civil Engineering",
-    "status": "completed"
-   }
-  ],
-  "now": {
-   "org": "Institute of Technology of Cambodia",
-   "country": "KH",
-   "role": "Lecturer and Researcher",
-   "kh": "itc",
-   "since": 2023,
-   "basis": "orcid"
-  },
-  "group": "cambodia",
-  "kh": [
-   "itc"
-  ],
-  "pages": [],
-  "khmer_works": 0,
-  "areas": [
-   "ml"
-  ],
-  "years": [
-   2022,
-   2022
-  ],
-  "works": [
-   "a3d30e1176"
-  ],
-  "id": "narith-saum"
- },
- {
   "name": "Nayheak Khun",
   "orcid": "0009-0006-9240-2235",
   "evidence": [
@@ -19280,6 +19276,42 @@
   "id": "rotanakkosal-chhun"
  },
  {
+  "name": "Rothna Pec",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2025,
+    "url": "https://doi.org/10.64702/techno-srj.2025.v13.i2.06"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "itc",
+   "country": "KH",
+   "since": 2025,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml"
+  ],
+  "years": [
+   2025,
+   2025
+  ],
+  "works": [
+   "8426bad82d"
+  ],
+  "id": "rothna-pec"
+ },
+ {
   "name": "Rothny Mom",
   "orcid": "0009-0000-3542-0548",
   "evidence": [
@@ -20256,6 +20288,43 @@
    "1a9d80ef42"
   ],
   "id": "satya-yen"
+ },
+ {
+  "name": "Say Ol",
+  "orcid": "",
+  "evidence": [
+   {
+    "type": "paper",
+    "kh": "itc",
+    "start": 2025,
+    "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.08"
+   }
+  ],
+  "degrees": [],
+  "now": {
+   "kh": "itc",
+   "country": "KH",
+   "since": 2025,
+   "basis": "paper"
+  },
+  "group": "cambodia",
+  "kh": [
+   "itc"
+  ],
+  "pages": [],
+  "khmer_works": 0,
+  "areas": [
+   "ml",
+   "ai"
+  ],
+  "years": [
+   2025,
+   2025
+  ],
+  "works": [
+   "cf141d182f"
+  ],
+  "id": "say-ol"
  },
  {
   "name": "Sean Sreyka",

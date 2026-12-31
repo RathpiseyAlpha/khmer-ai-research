@@ -1,5 +1,5 @@
 /** The map of topics. */
-import { el, plain, startMap, type Dot, type Physics } from './map';
+import { el, fits, plain, startMap, type Dot, type Physics } from './map';
 interface HubCard { k: 'area' | 'topic'; label: string; papers: number; khmer: number; things: number; people: [string, string, number][]; all: string; data: string }
 interface WorkCard { y: number; kh: 0 | 1; v: string; by: [string, string?][]; more: number; u: string; in: number[]; at: string }
 interface ThingCard { t: string; o: string; u: string }
@@ -75,11 +75,11 @@ const { choose } = startMap({
     const leaves = dots.flatMap((d, i) => {
       if (hub(i)) return [];
       const w = work(i);
-      return (!q || d.plain.includes(q)) && (!khmer || !w || w.kh) && (!inst || w?.at.split(' ').includes(inst)) ? [i] : [];
+      return (!q || fits(d.plain, q)) && (!khmer || !w || w.kh) && (!inst || w?.at.split(' ').includes(inst)) ? [i] : [];
     });
     const lit = new Set(leaves);
     // A topic stays bright when its own name fits, with all it holds, or when something on it does.
-    if (q && !inst) dots.forEach((d, i) => { if (hub(i) && d.plain.includes(q)) for (const k of around(i)) if (!khmer || !work(k) || work(k)!.kh) lit.add(k); });
+    if (q && !inst) dots.forEach((d, i) => { if (hub(i) && fits(d.plain, q)) for (const k of around(i)) if (!khmer || !work(k) || work(k)!.kh) lit.add(k); });
     dots.forEach((_, i) => { if (hub(i) && mates[i].some((k) => !hub(k) && lit.has(k))) lit.add(i); });
     const n = [...lit].filter((i) => work(i)).length, m = [...lit].filter((i) => thing(i)).length;
     return { lit: on ? lit : null, found: say('found', n, m), count: n + m };

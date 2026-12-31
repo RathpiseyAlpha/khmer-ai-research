@@ -39,6 +39,8 @@ interface SimNode extends SimulationNodeDatum { i: number; r: number; push?: num
 interface SimLink extends SimulationLinkDatum<SimNode> { long: number; pull?: number }
 
 export const plain = (s: string) => s.normalize('NFD').replace(/\p{M}(?<![\u1780-\u17ff])/gu, '').toLowerCase();
+/** Every word typed is there, in any order: a family name may come first or last. */
+export const fits = (text: string, q: string) => q.split(/\s+/).every((word) => text.includes(word));
 export const isKhmer = (s: string) => /[\u1780-\u17ff]/.test(s);
 /** A small element, for the cards. Text goes in as text, never as HTML. */
 export function el<K extends keyof HTMLElementTagNameMap>(tag: K, text = '', set: Partial<HTMLElementTagNameMap[K]> = {}) {

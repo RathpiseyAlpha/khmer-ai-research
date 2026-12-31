@@ -15213,12 +15213,33 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Bernard Gosselin",
+    "abroad": [
+     "BE"
+    ]
+   },
+   {
+    "name": "Phutphalla Kong",
+    "person": "phutphalla-kong",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/technosrj.2025.v13.i2.05",
   "doi": "10.64702/technosrj.2025.v13.i2.05",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/5-Word Spotting on Khmer Printed Documents.pdf",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -15241,12 +15262,27 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Sokkhey Phauk",
+    "person": "sokkhey-phauk",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/techno-srj.2025.v13.i2.02",
   "doi": "10.64702/techno-srj.2025.v13.i2.02",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/2-Undergraduate Student Dropout Prediction with Class Balancing Techniques.pdf",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -15269,11 +15305,26 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Rothna Pec",
+    "person": "rothna-pec",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Sokchenda Sreng",
+    "person": "sokchenda-sreng",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/techno-srj.2025.v13.i2.06",
   "doi": "10.64702/techno-srj.2025.v13.i2.06",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -15302,12 +15353,27 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Phutphalla Kong",
+    "person": "phutphalla-kong",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/techno-srj.2025.v13.i2.01",
   "doi": "10.64702/techno-srj.2025.v13.i2.01",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/1-Empowering Education with Online Khmer Handwritten Text Recognition for Teaching and Learning Assistance.pdf",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -16528,12 +16594,27 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Sokkhey Phauk",
+    "person": "sokkhey-phauk",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Say Ol",
+    "person": "say-ol",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.08",
   "doi": "10.64702/technosrj.2025.v13.i1.08",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/8- Utilizing Data Mining And AI To Enhance Cambodian High School Student  Performance And Stakeholder Success.pdf",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -16561,11 +16642,26 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Phutphalla Kong",
+    "person": "phutphalla-kong",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.09",
   "doi": "10.64702/technosrj.2025.v13.i1.09",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -16626,12 +16722,27 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Phutphalla Kong",
+    "person": "phutphalla-kong",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.10",
   "doi": "10.64702/technosrj.2025.v13.i1.10",
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/10-CNN-based Reinforcement Learning with Policy Gradient for Khmer Chess.pdf",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -16654,6 +16765,27 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Sokkhey Phauk",
+    "person": "sokkhey-phauk",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Narith Saum",
+    "person": "narith-saum",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.06",
@@ -16661,6 +16793,7 @@
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/6-Bus Arrival Time Prediction Using Machine Learning Approaches.pdf",
   "cited": 1,
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -16688,6 +16821,20 @@
     "kh": [
      "itc"
     ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Vannaro Pin",
+    "person": "vannaro-pin",
+    "kh": [
+     "uhst"
+    ]
    }
   ],
   "url": "https://doi.org/10.64702/technosrj.2025.v13.i1.07",
@@ -16695,6 +16842,7 @@
   "pdf": "https://techno-srj.itc.edu.kh/public/journal/document/7-A Deep Learning Approach for Identifying Individuals Based on Their Handwriting.pdf",
   "cited": 2,
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -16888,12 +17036,19 @@
     "kh": [
      "aupp"
     ]
+   },
+   {
+    "name": "Robert Guang Tian",
+    "abroad": [
+     "CN"
+    ]
    }
   ],
   "url": "https://doi.org/10.52783/jisem.v10i38s.6974",
   "doi": "10.52783/jisem.v10i38s.6974",
   "pdf": "https://jisem-journal.com/index.php/journal/article/download/6974/3234",
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -21948,11 +22103,28 @@
   "areas": [
    "ml"
   ],
-  "basis": "person",
+  "basis": "affiliation",
   "authors": [
    {
-    "name": "D Karthikeyan",
-    "person": "dinesh-kumar-karthikeyan"
+    "name": "K. Dinesh Kumar",
+    "person": "dinesh-kumar-karthikeyan",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Sarot Srang",
+    "person": "sarot-srang",
+    "kh": [
+     "itc"
+    ]
+   },
+   {
+    "name": "Dona Valy",
+    "person": "dona-valy",
+    "kh": [
+     "itc"
+    ]
    }
   ],
   "url": "https://doi.org/10.17762/ijritcc.v11i9.9184",
@@ -21960,6 +22132,7 @@
   "pdf": "https://ijritcc.org/index.php/ijritcc/article/download/9184/7082",
   "cited": 2,
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -22215,7 +22388,7 @@
   "authors": [
    {
     "name": "K. Dinesh Kumar",
-    "person": "k-dinesh-kumar",
+    "person": "dinesh-kumar-karthikeyan",
     "kh": [
      "itc"
     ]
@@ -22493,6 +22666,18 @@
     "abroad": [
      "TH"
     ]
+   },
+   {
+    "name": "Phet Aimtongkham",
+    "abroad": [
+     "TH"
+    ]
+   },
+   {
+    "name": "Chakchai So-In",
+    "abroad": [
+     "TH"
+    ]
    }
   ],
   "url": "https://doi.org/10.58346/jowua.2023.i1.002",
@@ -22500,6 +22685,7 @@
   "pdf": "https://doi.org/10.58346/jowua.2023.i1.002",
   "cited": 15,
   "sources": [
+   "curated",
    "openalex"
   ],
   "seen": "2026-12-30"
@@ -23131,7 +23317,7 @@
   "authors": [
    {
     "name": "K. Dinesh Kumar",
-    "person": "k-dinesh-kumar",
+    "person": "dinesh-kumar-karthikeyan",
     "kh": [
      "itc"
     ]

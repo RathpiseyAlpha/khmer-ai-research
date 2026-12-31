@@ -13303,6 +13303,54 @@
   "title:False:rpnetanendtoendnetworkforrelativecameraposeestimation": [
    "d128607214",
    "2026-12-31"
+  ],
+  "curated:https://doi.org/10.58346/jowua.2023.i1.002": [
+   "a9b1a6f341",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.17762/ijritcc.v11i9.9184": [
+   "72be121f82",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.52783/jisem.v10i38s.6974": [
+   "9b3e76d792",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/technosrj.2025.v13.i1.10": [
+   "286ee83565",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/technosrj.2025.v13.i1.07": [
+   "c7e57f9e2e",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/technosrj.2025.v13.i1.09": [
+   "032a2f4081",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/technosrj.2025.v13.i1.06": [
+   "cf72a28631",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/technosrj.2025.v13.i1.08": [
+   "cf141d182f",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/techno-srj.2025.v13.i2.06": [
+   "8426bad82d",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/techno-srj.2025.v13.i2.02": [
+   "463216539d",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/techno-srj.2025.v13.i2.01": [
+   "c08aa7c538",
+   "2026-12-30"
+  ],
+  "curated:https://doi.org/10.64702/technosrj.2025.v13.i2.05": [
+   "7fc27204d7",
+   "2026-12-30"
   ]
  },
  "people": {
@@ -14087,7 +14135,9 @@
   "name:mok sarom#2": "sarom-mok-2",
   "name:kimsreng lim": "kimsreng-lim",
   "orcid:0009-0004-4994-8123": "sam-onn-pich",
-  "name:onn pich sam": "sam-onn-pich"
+  "name:onn pich sam": "sam-onn-pich",
+  "name:pec rothna": "rothna-pec",
+  "name:ol say": "say-ol"
  },
  "started": "2026-12-30"
 }

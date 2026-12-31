@@ -1,5 +1,5 @@
 /** The map of people. */
-import { el, plain, startMap, type Physics } from './map';
+import { el, fits, plain, startMap, type Physics } from './map';
 type Raw = [x: number, y: number, z: number, r: number, papers: number, khmer: number, id: string, name: string, inst: string, place: string];
 const data = JSON.parse(document.getElementById('map-data')!.textContent!) as {
   nodes: Raw[]; links: [number, number, number, number][]; physics: Physics & { long: number }; page: string; text: Record<string, string>;
@@ -33,7 +33,7 @@ const { choose } = startMap({
   },
   sift(form) {
     const q = plain(form.q.value.trim()), khmer = form.khmer.checked, inst = form.inst.value;
-    const list = dots.flatMap((d, i) => ((!q || d.plain.includes(q)) && (!khmer || of(i).khmer) && (!inst || of(i).inst.includes(inst)) ? [i] : []));
+    const list = dots.flatMap((d, i) => ((!q || fits(d.plain, q)) && (!khmer || of(i).khmer) && (!inst || of(i).inst.includes(inst)) ? [i] : []));
     return { lit: q || khmer || inst ? new Set(list) : null, found: say('found', list.length), count: list.length };
   },
 });

@@ -56,7 +56,7 @@ Everything a person decides is in `curated/`, and it wins over the sources.
 | --- | --- |
 | `institutions.yml` | Add a Cambodian institution or another spelling |
 | `theses.yml` | Add a thesis no source has. Open the record first and link to it |
-| `works.yml` | Add a paper no source has, or correct a record that a source has wrong |
+| `works.yml` | Add a paper no source has, or correct a record that a source has wrong, such as a journal that registered only the first author. An author is a name, or a name with the address printed on the paper |
 | `logos.yml` | Say where an institution's logo was taken from |
 | `people.yml` | Join two spellings of one person, hide someone (`hide: true`), or confirm that all papers under an OpenAlex author number are theirs (`openalex: [A123]`) |
 | `labs.yml` | Add a lab or graduate programme, with the date its page was read |
