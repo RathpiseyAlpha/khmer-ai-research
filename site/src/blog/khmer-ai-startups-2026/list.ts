@@ -281,8 +281,9 @@ export const ENTRIES: Entry[] = [
   {
     id: 'angkor-keyboard', name: 'Angkor Keyboard', maker: '30th Orbit, Ratanak Sien', field: 'writing', kind: 'company', place: KH,
     url: 'https://angkorkeyboard.com/', date: '2026-07-20', event: 'app',
-    what: ['Turns Khmer typed in Latin letters into Khmer script and learns as you type. It does not send what you type anywhere.', 'បម្លែងភាសាខ្មែរវាយជាអក្សរឡាតាំងទៅជាអក្សរខ្មែរ ហើយរៀនពីការវាយរបស់អ្នក។ វាមិនផ្ញើអ្វីដែលអ្នកវាយទៅណាទេ។'],
+    what: ['Turns Khmer typed in Latin letters into Khmer script and learns as you type.', 'បម្លែងភាសាខ្មែរវាយជាអក្សរឡាតាំងទៅជាអក្សរខ្មែរ ហើយរៀនពីការវាយរបស់អ្នក។'],
     price: ['Free, extras from $2.99 a month', 'ឥតគិតថ្លៃ មុខងារបន្ថែមចាប់ពី $2.99 ក្នុងមួយខែ'],
+    claim: ['The keyboard makes no network connections.', 'ក្ដារចុចនេះមិនភ្ជាប់បណ្ដាញទេ។'],
     sources: [ios('angkor-keyboard/id6776907276'), play('com.angkorkeyboard')],
   },
   {
