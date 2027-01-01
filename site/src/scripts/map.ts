@@ -500,12 +500,18 @@ export function startMap({ dots, fibres, physics, key, card: write, around, name
   }
   new ResizeObserver(() => {
     const dpr = Math.min(2, devicePixelRatio || 1);
+    // What somebody zoomed in on stays in the middle when the map becomes larger or smaller.
+    const was = trip?.to ?? v, kept = moved && chosen < 0 && wide ? { x: (wide / 2 - was.left) / was.scale, y: (high / 2 - was.top) / was.scale, by: was.scale / fitted, tall } : null;
     wide = box.clientWidth; high = box.clientHeight;
     if (!wide || !high) return;
     canvas.width = Math.round(wide * dpr); canvas.height = Math.round(high * dpr);
     deep?.resize(wide, high, dpr);
     applyOrientation(high > wide * 1.1);
     show(undefined, Infinity, 0); moved = false;
+    if (kept) {
+      const [x, y] = kept.tall === tall ? [kept.x, kept.y] : [kept.y, kept.x];
+      v.scale = fitted * kept.by; v.left = wide / 2 - x * v.scale; v.top = high / 2 - y * v.scale; moved = true;
+    }
     if (!begun) {
       begun = true;
       const asked = new URLSearchParams(location.search).get(key), i = dots.findIndex((n) => n.id === asked);
@@ -582,13 +588,34 @@ export function startMap({ dots, fibres, physics, key, card: write, around, name
     show([i, ...(around ? around(i) : dots[i].mates)], Math.max(fitted * 3, 1.5), ms, look);
   }
   find('.shut').addEventListener('click', () => { choose(-1); form.q.focus(); });
-  addEventListener('keydown', (e) => { if (e.key === 'Escape' && chosen >= 0 && !document.querySelector(':popover-open')) choose(-1); });
+
+  // ---- full screen: the search, the filters and the map, without the rest of the page
+  const page = box.closest('main')!, full = find('[data-zoom=full]');
+  const filled = () => page.classList.contains('full');
+  function fill(on: boolean) {
+    page.classList.toggle('full', on);
+    for (const e of page.parentElement!.children) if (e !== page) (e as HTMLElement).inert = on;
+    full.title = full.dataset[on ? 'leave' : 'enter']!;
+    full.setAttribute('aria-label', full.title);
+  }
+  /** Where a browser has no full screen for a page (older iPhones, some apps), the map fills the window instead. */
+  async function toggleFull() {
+    if (document.fullscreenElement) await document.exitFullscreen();
+    else if (filled()) fill(false);
+    else try { await page.requestFullscreen(); } catch { fill(true); }
+  }
+  document.addEventListener('fullscreenchange', () => fill(document.fullscreenElement === page));
+
+  addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || document.querySelector(':popover-open')) return;
+    if (chosen >= 0) choose(-1); else if (filled() && !document.fullscreenElement) fill(false);
+  });
   for (const b of box.querySelectorAll<HTMLElement>('[data-zoom]')) b.addEventListener('click', () => {
     if (b.dataset.zoom === 'deep') {
       const on = !isDeep();
       try { if (on) localStorage.setItem(STORE, 'deep'); else localStorage.removeItem(STORE); } catch { /* storage is blocked */ }
       setDeep(on);
-    } else if (b.dataset.zoom === 'fit') { moved = false; show(undefined, Infinity, undefined, isDeep() ? TILT : {}); } else zoom(b.dataset.zoom === 'in' ? 1.5 : 1 / 1.5);
+    } else if (b.dataset.zoom === 'fit') { moved = false; show(undefined, Infinity, undefined, isDeep() ? TILT : {}); } else if (b.dataset.zoom === 'full') toggleFull(); else zoom(b.dataset.zoom === 'in' ? 1.5 : 1 / 1.5);
   });
 
   // ---- mouse, pen and fingers (drag any node with spring physics, drag background to pan, scroll/pinch to zoom)

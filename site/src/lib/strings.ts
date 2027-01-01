@@ -199,6 +199,8 @@ export const STRINGS: Record<string, [string, string]> = {
   'map.in': ['Zoom in', 'ពង្រីក'],
   'map.out': ['Zoom out', 'បង្រួម'],
   'map.fit': ['Show everything', 'បង្ហាញទាំងអស់'],
+  'map.full': ['Full screen', 'អេក្រង់ពេញ'],
+  'map.full.leave': ['Exit full screen', 'ចេញពីអេក្រង់ពេញ'],
   'map.close': ['Close', 'បិទ'],
   'map.noscript': ['The map needs JavaScript. The same people are in the', 'បណ្ដាញនេះត្រូវការ JavaScript។ អ្នកស្រាវជ្រាវដដែលមាននៅក្នុង'],
   'person.desc': ['{name}: papers on {areas}.', '{name}៖ អត្ថបទអំពី{areas}។'],

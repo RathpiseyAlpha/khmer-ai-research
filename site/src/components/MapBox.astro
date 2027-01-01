@@ -20,6 +20,7 @@ const { t } = L;
     <button type="button" data-zoom="in" title={t('map.in')} aria-label={t('map.in')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg></button>
     <button type="button" data-zoom="out" title={t('map.out')} aria-label={t('map.out')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg></button>
     <button type="button" data-zoom="fit" title={t('map.fit')} aria-label={t('map.fit')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2.5 2.5 0 0 1 2.5 2.5v11A2.5 2.5 0 0 1 19 20H5a2.5 2.5 0 0 1-2.5-2.5v-11A2.5 2.5 0 0 1 5 4ZM6.5 12h11M9 9.3 6.3 12 9 14.7M15 9.3l2.7 2.7-2.7 2.7" /></svg></button>
+    <button type="button" data-zoom="full" data-enter={t('map.full')} data-leave={t('map.full.leave')} title={t('map.full')} aria-label={t('map.full')}><svg class="enter" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /></svg><svg class="leave" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" /></svg></button>
   </div>
   <section class="who" aria-live="polite" hidden>
     <button type="button" class="shut" title={t('map.close')} aria-label={t('map.close')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg></button>

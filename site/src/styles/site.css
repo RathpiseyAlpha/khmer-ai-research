@@ -130,10 +130,10 @@
   .map button { display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--quiet); cursor: pointer; }
   .map button:hover { color: var(--ink); background: var(--wash); }
   .map button svg { inline-size: 1.2rem; block-size: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-  .map .who { position: absolute; inset: 0.6rem 0.6rem auto auto; inline-size: min(20rem, calc(100% - 1.2rem)); max-block-size: calc(100% - 13rem); overflow: auto; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
+  .map .who { position: absolute; inset: 0.6rem 0.6rem auto auto; inline-size: min(20rem, calc(100% - 1.2rem)); max-block-size: calc(100% - 15.75rem); overflow: auto; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
   .map .who[hidden] { display: none; }
   .map:has(.who:not([hidden])) .hint { display: none; }
-  @container map (max-height: 30rem) {
+  @container map (max-height: 32.75rem) {
     .map .who { inset-inline-end: 4.2rem; max-block-size: calc(100% - 1.2rem); }
     .map .key:has(~ .who:not([hidden])) { max-inline-size: calc(100% - 25rem); }
   }
@@ -142,6 +142,12 @@
   .map .who .with { margin-top: 0.5rem; }
   .map [data-zoom='deep'] { font-size: 0.875rem; font-weight: 600; }
   .map [data-zoom='deep'][aria-pressed='true'] { background: var(--ink); color: var(--paper); border-radius: 3px 3px 0 0; }
+  /* Full screen: the search, the filters and the map. The same rules fill the window where a browser has no full screen. */
+  .fit main.full { position: fixed; inset: 0; z-index: 4; inline-size: auto; max-inline-size: none; margin: 0; padding: 0.5rem; background: var(--paper); }
+  .fit main.full .head { display: none; }
+  .fit main.full .controls { grid-column: 1 / -1; }
+  .map .leave, .full .map .enter { display: none; }
+  .full .map .leave { display: block; }
   .map .shut { position: absolute; inset: 0.25rem 0.25rem auto auto; }
   .map .mates { display: flex; flex-wrap: wrap; gap: 0 0.9rem; }
   .map .mates button { inline-size: auto; block-size: auto; min-block-size: 1.9rem; color: var(--ink); text-align: start; text-decoration: underline; text-decoration-color: var(--mark); text-underline-offset: 0.22em; }
