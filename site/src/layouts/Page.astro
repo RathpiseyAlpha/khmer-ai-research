@@ -27,6 +27,8 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
     <script is:inline>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('khmer-ai-research:color-scheme') || 'light dark'; } catch {}</script>
     <title>{full}</title>
     <meta name="description" content={description} />
+    {/* Proves to Google Search Console whose site this is. Google looks again from time to time: keep it. */}
+    {here === 'home' && <meta name="google-site-verification" content="0aI403OH2pbBGRr4-5RTOnG30TFyhoma_PXR2o3JAww" />}
     <meta property="og:site_name" content={name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
