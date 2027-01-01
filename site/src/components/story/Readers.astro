@@ -1,0 +1,8 @@
+---
+/** A place for the number of readers: empty and hidden until the service has answered. */
+import { tools } from '../../lib/lang';
+interface Props { page?: string }
+const { t } = tools(Astro.url);
+---
+<span data-page={Astro.props.page} data-readers={t('talk.readers', { n: '{n}' })} data-one={t('talk.readers.one', { n: '{n}' })} hidden></span>
+<style>span[hidden] { display: none; }</style>

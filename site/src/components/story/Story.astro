@@ -6,7 +6,11 @@
  */
 import Page from '../../layouts/Page.astro';
 import Rich from './Rich.astro';
+import Comments from './Comments.astro';
+import Reactions from './Reactions.astro';
+import Readers from './Readers.astro';
 import ShareButton from '../ShareButton.astro';
+import { slug, TALK } from '../../lib/talk';
 import { posts } from '../../blog/posts';
 import type { Pair, Piece } from '../../blog/text';
 import { tools, type Tools } from '../../lib/lang';
@@ -26,6 +30,7 @@ const fill = async (place: 'first' | 'beside' | 'after', part?: Part) => (await 
 const all = posts(L);
 const self = all.find((p) => Astro.url.pathname === L.href(p.path));
 if (!self) throw new Error(`blog/posts.ts has no article at ${Astro.url.pathname}`);
+const page = slug(self.path);
 const others = all.filter((p) => p !== self).slice(0, 2);
 const opening = await fill('first');
 const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await fill('beside', s), after: await fill('after', s) })));
@@ -37,8 +42,8 @@ const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await f
       <h1>{plain(title, L)}</h1>
       <p class="lead">{plain(lead, L)}</p>
       <div class="under">
-        <p><time datetime={day}>{L.day(day)}</time> <span>{L.t('blog.minutes', { n: self.minutes })}</span> <a href={more.href}>{more.text}</a></p>
-        <ShareButton title={plain(title, L)} id="share-head" />
+        <p><time datetime={day}>{L.day(day)}</time> <span>{L.t('blog.minutes', { n: self.minutes })}</span>{TALK.api && <Readers />} <a href={more.href}>{more.text}</a></p>
+        <div class="acts">{TALK.api && <Reactions />}<ShareButton title={plain(title, L)} id="share-head" /></div>
       </div>
     </header>
     <nav class="contents" aria-labelledby="contents" data-contents>
@@ -62,7 +67,7 @@ const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await f
       <footer class="end">
         <div class="under">
           <p><a href={more.href}>{more.text}</a></p>
-          <ShareButton title={plain(title, L)} id="share-end" />
+          <div class="acts">{TALK.api && <Reactions />}<ShareButton title={plain(title, L)} id="share-end" /></div>
         </div>
         {others.length > 0 && <nav aria-labelledby="next">
           <h2 id="next">{L.t('blog.next')}</h2>
@@ -70,6 +75,7 @@ const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await f
         </nav>}
       </footer>
     </div>
+    {TALK.api && <Comments {page} />}
   </article>
 </Page>
 <script>import '../../scripts/contents';</script>
@@ -79,6 +85,7 @@ const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await f
   .under { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; }
   .under p { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-family: var(--sans); font-size: 1rem; }
   .under p a { color: var(--ink); }
+  .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.75rem; }
   /* How far the text is read: a line along the lower edge of the header. It follows the article, not what stands under it. */
   .read { display: none; }
   @supports (animation-timeline: view()) and (timeline-scope: --x) { @media (prefers-reduced-motion: no-preference) {

@@ -1,0 +1,57 @@
+---
+/** The comments of an article and the form for a new one. One conversation for both languages. Hidden until the service has answered. */
+import { tools } from '../../lib/lang';
+import { TALK } from '../../lib/talk';
+interface Props { page: string }
+const { page } = Astro.props;
+const L = tools(Astro.url);
+const { t } = L;
+/** Month names come from here: browsers do not know the Khmer ones. */
+const months = Array.from({ length: 12 }, (_, i) => L.day(`2026-${i + 1}-1`).replace(/\d+/g, '').trim()).join();
+const says = Object.fromEntries(['sent', 'failed', 'slow'].map((k) => [`data-${k}`, t(`talk.${k}`)]));
+---
+<section id="comments" class="talk" aria-labelledby="comments-title" data-talk={TALK.api} data-page={page} data-months={months} hidden>
+  <h2 id="comments-title">{t('talk.comments')}</h2>
+  <div class="both">
+    <div>
+      <p class="quiet" data-none>{t('talk.none')}</p>
+      <ol data-list></ol>
+      <button type="button" class="plain" data-more hidden>{t('talk.more')}</button>
+      <template><li><p class="by"><strong></strong> <time></time></p><p class="said"></p></li></template>
+    </div>
+    <form novalidate {...says}>
+      <p class="quiet">{t('talk.rule')}</p>
+      <div class="field"><label for="talk-name">{t('talk.name')}</label><input id="talk-name" name="name" autocomplete="name" maxlength="60" required data-error="talk-name-error" /><p id="talk-name-error" class="wrong" hidden>{t('talk.need.name')}</p></div>
+      <div class="field"><label for="talk-text">{t('talk.text')}</label><textarea id="talk-text" name="text" rows="4" maxlength="2000" required data-error="talk-text-error"></textarea><p id="talk-text-error" class="wrong" hidden>{t('talk.need.text')}</p></div>
+      <div class="trap" aria-hidden="true"><label for="talk-website">Website</label><input id="talk-website" name="website" tabindex="-1" autocomplete="off" /></div>
+      <button type="submit">{t('talk.send')}</button>
+      <p role="status"></p>
+    </form>
+  </div>
+</section>
+<script>import '../../scripts/talk';</script>
+<style>
+  .talk { min-width: 0; margin-top: 3.5rem; }
+  .talk[hidden], .talk [hidden] { display: none; }
+  .talk > h2 { font-size: clamp(1.4rem, 1.2rem + 0.7vw, 1.9rem); margin-bottom: 1rem; }
+  .both { display: grid; gap: 2rem var(--gap); align-items: start; }
+  .both > div { display: grid; gap: 1rem; justify-items: start; min-width: 0; }
+  ol { display: grid; gap: 1.25rem; inline-size: 100%; }
+  ol:empty { display: none; }
+  .talk :global(li) { border-block-start: 1px solid var(--line); padding-block-start: 1rem; }
+  .talk :global(li strong) { font-weight: 600; margin-inline-end: 0.75rem; overflow-wrap: anywhere; }
+  .talk :global(li time) { color: var(--quiet); }
+  .talk :global(.said) { font-family: var(--serif); font-size: 1.125rem; white-space: pre-line; overflow-wrap: anywhere; }
+  form { display: grid; gap: 1rem; justify-items: start; }
+  .field { display: grid; gap: 0.35rem; inline-size: 100%; }
+  label { font-weight: 600; }
+  input, textarea { inline-size: 100%; min-block-size: 2.75rem; padding: 0.5rem 0.75rem; background: var(--paper); color: inherit; border: 1px solid var(--edge); border-radius: 4px; font: inherit; line-height: inherit; }
+  textarea { field-sizing: content; min-block-size: 8rem; max-block-size: 60dvh; resize: vertical; }
+  [aria-invalid='true'] { border-color: var(--ink); border-width: 2px; }
+  .wrong { font-weight: 600; }
+  .trap { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
+  [type='submit'] { min-block-size: 2.75rem; padding-inline: 1.25rem; border: 0; border-radius: 4px; background: var(--ink); color: var(--paper); font-weight: 600; cursor: pointer; }
+  [type='submit'][aria-disabled='true'] { opacity: 0.6; cursor: progress; }
+  @media (min-width: 56rem) { .both { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 80rem) { .talk { grid-column: 2; } }
+</style>

@@ -1,0 +1,18 @@
+---
+/** The heart and the way to the comments. Hidden until the service has answered. */
+import { tools } from '../../lib/lang';
+const { t } = tools(Astro.url);
+---
+<button type="button" class="act" aria-pressed="false" title={t('talk.like')} data-like hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20S3.5 15 3.5 8.9A4.6 4.6 0 0 1 12 6.4a4.6 4.6 0 0 1 8.5 2.5C20.5 15 12 20 12 20Z" /></svg><span class="visually-hidden">{t('talk.like')}</span><span class="num" data-likes></span>
+</button>
+<a class="act" href="#comments" title={t('talk.go')} data-go hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11.5h-8.5L7 20.5v-4H4Z" /></svg><span class="visually-hidden">{t('talk.go')}</span><span class="num" data-comments></span>
+</a>
+<style>
+  [hidden] { display: none; }
+  /* A full heart in ink: lotus means "about Khmer" on this site. */
+  [aria-pressed='true'] { color: var(--ink); }
+  [aria-pressed='true'] svg { fill: currentColor; }
+  .num:empty { display: none; }
+</style>

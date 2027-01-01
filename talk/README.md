@@ -1,0 +1,41 @@
+# Likes, readers and comments
+
+A small service for the blog: one Cloudflare Worker with one D1 database, both on Cloudflare's free plan.
+The site works without it. While `api` in `site/src/lib/talk.ts` is empty, the pages carry no heart, no number of readers and no comments.
+
+## Switch it on (once)
+
+Run these in `talk/`. They need a free Cloudflare account; the free plan must not ask for a card.
+
+1. `npm install`
+2. `npx wrangler login --scopes account:read user:read workers_scripts:write d1:write` opens the browser to sign in.
+3. `npx wrangler d1 create khmer-ai-research-talk` prints a `database_id`. Put it in `wrangler.jsonc`.
+4. `npm run deploy` prepares the database and publishes the service. The first time it asks for a name for your `workers.dev` address, which everybody can see.
+5. Put the address it prints (`https://….workers.dev`, without a slash at the end) and today's date in `LIVE` in `site/src/lib/talk.ts`, and push.
+
+## Read the comments
+
+Nothing appears on the site before you have let it through, and nobody sends you a message when one arrives. Look every few days:
+
+    npm run comments
+    npm run comments -- shown
+
+The first goes through the waiting comments: show, delete or later. The second goes through those on the site, to hide or delete one again.
+
+## A new article
+
+Add its name to `pages.json` and run `npm run deploy`, before the site is pushed. The site does not build when an article is missing there.
+
+## What is stored, and what the numbers mean
+
+- A reader: the page was in view for 30 seconds and was scrolled. One browser counts once for each article; English and Khmer count together.
+- For hearts and readers: the article, a random number made by the browser for that article, and the day. For comments: the name, the words and the time.
+- The network address is used to stop floods (the limits are in `wrangler.jsonc`) and is not stored. Somebody who wants to cheat can still raise a number, so the numbers are a sign of interest and not a measurement.
+- At the daily limits of the free plan the service stops answering until 07:00 in Phnom Penh, and the pages look as if it did not exist.
+
+The About page tells readers the same (`about.talk` in `site/src/lib/strings.ts`). Change both together.
+
+## Test
+
+`npm test` starts the service on this computer with an empty database and needs no account.
+To see it in the pages, start `npx wrangler dev --var ORIGINS:http://localhost:4330` here, build the site with `TALK_API=http://localhost:8787`, and open the preview. Do not publish that build.
