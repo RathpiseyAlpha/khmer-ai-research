@@ -7,6 +7,7 @@ import latin from '@fontsource-variable/instrument-sans/files/instrument-sans-la
 import khmer from '@fontsource-variable/inter-khmer-looped/files/inter-khmer-looped-khmer-wght-normal.woff2?url';
 import { meta, REPO } from '../lib/data';
 import { file, tools, twin } from '../lib/lang';
+import { STATS } from '../lib/stats';
 import { HEIGHT, picture, WIDTH } from '../share';
 import type { Card } from '../share/cards';
 interface Props { title: string; description: string; here?: string; oneLanguage?: boolean;
@@ -83,6 +84,7 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
       <p><a href={file('feed.xml')}>{L.t('foot.feed')}</a></p>
       <p><a href={`${REPO}/issues/new`}>{L.t('foot.report')}</a></p>
     </footer></Fragment>}
+    {STATS && <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: STATS })} />}
   </body>
 </html>
 <script>import '../scripts/switches';</script>

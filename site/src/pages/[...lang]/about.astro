@@ -1,6 +1,7 @@
 ---
 import Page from '../../layouts/Page.astro';
 import { meta, REPO } from '../../lib/data';
+import { STATS } from '../../lib/stats';
 import { TALK } from '../../lib/talk';
 import { file, routes, tools } from '../../lib/lang';
 export const getStaticPaths = () => routes();
@@ -44,6 +45,10 @@ const issue = `${REPO}/issues/new`;
         <p set:html={t('about.talk.2', { issue })} />
         <p>{t('about.talk.3')}</p>
       </div>
+    </section>}
+    {STATS && <section id="statistics" class="wide">
+      <h2>{t('about.stats')}</h2>
+      <div class="prose"><p>{t('about.stats.1')}</p></div>
     </section>}
     <section class="wide">
       <h2>{t('about.sources')}</h2>
