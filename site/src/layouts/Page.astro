@@ -7,6 +7,7 @@ import latin from '@fontsource-variable/instrument-sans/files/instrument-sans-la
 import khmer from '@fontsource-variable/inter-khmer-looped/files/inter-khmer-looped-khmer-wght-normal.woff2?url';
 import { meta, REPO } from '../lib/data';
 import { file, tools, twin } from '../lib/lang';
+import { PAPER } from '../lib/paper';
 import { STATS } from '../lib/stats';
 import { HEIGHT, picture, WIDTH } from '../share';
 import type { Card } from '../share/cards';
@@ -25,7 +26,10 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <script is:inline>try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('khmer-ai-research:color-scheme') || 'light dark'; } catch {}</script>
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content={PAPER.light} />
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content={PAPER.dark} />
+    {/* Before the first picture: the visitor's own choice of bright or dark. scripts/switches.ts does the same when the choice changes. */}
+    <script is:inline define:vars={{ PAPER }}>try { const own = localStorage.getItem('khmer-ai-research:color-scheme'); document.querySelector('meta[name="color-scheme"]').content = own || 'light dark'; if (PAPER[own]) for (const m of document.querySelectorAll('meta[name="theme-color"]')) m.content = PAPER[own]; } catch {}</script>
     <title>{full}</title>
     <meta name="description" content={description} />
     {/* Proves to Google Search Console whose site this is. Google looks again from time to time: keep it. */}
@@ -50,6 +54,8 @@ const url = (lang: 'en' | 'km') => new URL(twin(Astro.url, lang), Astro.site);
       <link rel="alternate" hreflang="x-default" href={url('en')} />
     </Fragment>}
     <link rel="icon" href={file('icon.svg')} type="image/svg+xml" />
+    <link rel="manifest" href={file('manifest.webmanifest')} />
+    <link rel="apple-touch-icon" href={file('apple-touch-icon.png')} />
     <link rel="sitemap" href={file('sitemap.xml')} type="application/xml" />
     <link rel="alternate" type="application/atom+xml" title={L.t('foot.feed')} href={file('feed.xml')} />
     <link rel="preload" href={latin} as="font" type="font/woff2" crossorigin />

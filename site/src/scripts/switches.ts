@@ -1,17 +1,25 @@
 /** What every page has: bright or dark, English or Khmer, and the way back to the top. */
+import { PAPER } from '../lib/paper';
+
 const KEY = 'khmer-ai-research:color-scheme';   // every site of this GitHub account shares one storage, so the name says whose it is
 const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]')!;
 const dark = matchMedia('(prefers-color-scheme: dark)');
+
+/** 'light', 'dark', or 'light dark' to follow the device. The bar around the page (an installed app, a phone) takes the colour of the page. */
+function wear(choice: string) {
+  meta.content = choice;
+  for (const m of document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')) m.content = PAPER[choice === 'light dark' ? (m.media.includes('dark') ? 'dark' : 'light') : choice as 'light' | 'dark'];
+}
 
 document.querySelector('[data-theme-switch]')?.addEventListener('click', () => {
   const device = dark.matches ? 'dark' : 'light';
   const now = meta.content === 'light dark' ? device : meta.content;
   const next = now === 'dark' ? 'light' : 'dark';
   // Back to what the device uses means "follow the device" again.
-  meta.content = next === device ? 'light dark' : next;
+  wear(next === device ? 'light dark' : next);
   try { if (next === device) localStorage.removeItem(KEY); else localStorage.setItem(KEY, next); } catch { /* storage is blocked: the choice lasts for this page */ }
 });
-addEventListener('storage', (e) => { if (e.key === KEY) meta.content = e.newValue || 'light dark'; });
+addEventListener('storage', (e) => { if (e.key === KEY) wear(e.newValue || 'light dark'); });
 
 // The other language opens the same page with the same filters.
 const twin = document.querySelector<HTMLAnchorElement>('[data-twin]');
