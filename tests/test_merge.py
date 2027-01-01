@@ -36,3 +36,10 @@ def test_english_title_wins_and_the_original_is_kept():
     french, english = "Vers une modélisation statistique du langage khmer", "Toward a statistical model of the Khmer language"
     work = combine(cluster([rec(french, "thesis"), rec(english, "thesis", "hal", title_original=french)])[0])
     assert (work["title"], work["title_original"]) == (english, french)
+
+
+def test_a_thesis_confirmed_by_hand_is_finished_whatever_the_register_still_says():
+    english = "Khmer script as a representative of low-resource languages"
+    work = combine(cluster([rec(english, "thesis", "theses.fr", status="ongoing", year=2023, date="2023-11-01"),
+                            rec(english, "thesis", "curated", status="completed", year=2026, date="2026")])[0])
+    assert (work["status"], work["year"], work["date"]) == ("completed", 2026, "2026")

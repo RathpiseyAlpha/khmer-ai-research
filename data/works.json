@@ -2,8 +2,8 @@
  {
   "id": "6450dd1924",
   "title": "SHD-YOLO12: An Efficient Real-Time Detection Using Enhanced YOLO Architecture",
-  "year": 2026,
-  "date": "2026-12-30",
+  "year": 2027,
+  "date": "2027-01-01",
   "kind": "article",
   "venue": "Computers, Materials & Continua",
   "areas": [
@@ -12370,6 +12370,42 @@
   "seen": "2026-12-30"
  },
  {
+  "id": "9decf98570",
+  "title": "Toward End-to-End Scene Text Spotting: Khmer Script as a Representative of Low-Resource Languages",
+  "title_original": "Vers la détection et la reconnaissance de texte dans des scènes de bout en bout : l'écriture khmère comme représentante des langues à faibles ressources",
+  "year": 2026,
+  "date": "2026",
+  "kind": "thesis",
+  "areas": [
+   "nlp",
+   "vision"
+  ],
+  "tasks": [
+   "Text recognition (OCR)",
+   "Scene text"
+  ],
+  "khmer": true,
+  "basis": "khmer",
+  "authors": [
+   {
+    "name": "Vannkinh Nom",
+    "person": "vannkinh-nom"
+   }
+  ],
+  "url": "https://theses.fr/s395437",
+  "level": "phd",
+  "status": "completed",
+  "school": {
+   "name": "La Rochelle Université",
+   "country": "FR"
+  },
+  "sources": [
+   "curated",
+   "theses.fr"
+  ],
+  "seen": "2026-12-30"
+ },
+ {
   "id": "377ae6ba05",
   "title": "Research and development of a machine translation method for the low-resource Vietnamese – Khmer language pair using the SEA-LION large language model",
   "year": 2026,
@@ -20237,6 +20273,7 @@
    },
    {
     "name": "Edman Padilla Flores",
+    "person": "edman-flores",
     "kh": [
      "camed"
     ]
@@ -22175,41 +22212,6 @@
   "sources": [
    "curated",
    "openalex"
-  ],
-  "seen": "2026-12-30"
- },
- {
-  "id": "9decf98570",
-  "title": "Toward End-to-End Scene Text Spotting: Khmer Script as a Representative of Low-Resource Languages",
-  "title_original": "Vers la détection et la reconnaissance de texte dans des scènes de bout en bout : l'écriture khmère comme représentante des langues à faibles ressources",
-  "year": 2023,
-  "date": "2023-11-01",
-  "kind": "thesis",
-  "areas": [
-   "nlp",
-   "vision"
-  ],
-  "tasks": [
-   "Text recognition (OCR)",
-   "Scene text"
-  ],
-  "khmer": true,
-  "basis": "khmer",
-  "authors": [
-   {
-    "name": "Vannkinh Nom",
-    "person": "vannkinh-nom"
-   }
-  ],
-  "url": "https://theses.fr/s395437",
-  "level": "phd",
-  "status": "ongoing",
-  "school": {
-   "name": "La Rochelle Université",
-   "country": "FR"
-  },
-  "sources": [
-   "theses.fr"
   ],
   "seen": "2026-12-30"
  },

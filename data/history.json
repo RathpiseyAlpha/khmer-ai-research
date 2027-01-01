@@ -13363,6 +13363,10 @@
   "title:False:theforecastingforcambodiasriceproductionusingmultiplelinearregressionandtreebasedensemblelearningmethods": [
    "cc533b0a37",
    "2026-12-31"
+  ],
+  "curated:https://theses.fr/s395437": [
+   "9decf98570",
+   "2026-12-30"
   ]
  },
  "people": {
@@ -14150,7 +14154,9 @@
   "name:onn pich sam": "sam-onn-pich",
   "name:pec rothna": "rothna-pec",
   "name:ol say": "say-ol",
-  "name:sithach thong": "sithach-thong"
+  "name:sithach thong": "sithach-thong",
+  "orcid:0009-0003-2264-4640": "edman-flores",
+  "name:edman flores": "edman-flores"
  },
  "started": "2026-12-30"
 }

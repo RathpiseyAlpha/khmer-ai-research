@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "started": "2026-12-30",
  "sources": {
   "arxiv": {
@@ -74,8 +74,8 @@
   "elsewhere": 120,
   "khmer": 211,
   "theses": 33,
-  "people": 503,
-  "abroad": 30,
+  "people": 504,
+  "abroad": 28,
   "institutions": 44
  }
 }

@@ -9,8 +9,8 @@
   "url": "https://itc.edu.kh",
   "works": 95,
   "khmer_works": 26,
-  "people": 82,
-  "alumni": 10
+  "people": 83,
+  "alumni": 9
  },
  {
   "id": "cadt",
@@ -22,8 +22,8 @@
   "url": "https://www.cadt.edu.kh",
   "works": 46,
   "khmer_works": 29,
-  "people": 40,
-  "alumni": 4
+  "people": 41,
+  "alumni": 3
  },
  {
   "id": "paragon",
@@ -47,8 +47,8 @@
   "url": "https://www.rupp.edu.kh",
   "works": 35,
   "khmer_works": 11,
-  "people": 53,
-  "alumni": 8
+  "people": 54,
+  "alumni": 7
  },
  {
   "id": "up",
@@ -72,8 +72,8 @@
   "url": "https://nie.edu.kh",
   "works": 19,
   "khmer_works": 1,
-  "people": 4,
-  "alumni": 3
+  "people": 5,
+  "alumni": 2
  },
  {
   "id": "uhst",
@@ -135,7 +135,7 @@
   "url": "https://cam-ed.edu.kh",
   "works": 14,
   "khmer_works": 0,
-  "people": 8,
+  "people": 9,
   "alumni": 1
  },
  {

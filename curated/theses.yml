@@ -76,3 +76,12 @@
   topic: document image retrieval
   school: {name: Université de Rouen, country: FR}
   url: "https://theses.fr/2016ROUES050"
+# theses.fr still said "ongoing" on 30 December 2026. CADT announced the doctorate on 11 December 2026 (https://t.me/CADT_Official/2826),
+# without the day of the defence: add "date" when a record gives it.
+- title: "Toward End-to-End Scene Text Spotting: Khmer Script as a Representative of Low-Resource Languages"
+  title_original: "Vers la détection et la reconnaissance de texte dans des scènes de bout en bout : l'écriture khmère comme représentante des langues à faibles ressources"
+  author: Vannkinh Nom
+  level: phd
+  year: 2026
+  school: {name: La Rochelle Université, country: FR}
+  url: "https://theses.fr/s395437"
