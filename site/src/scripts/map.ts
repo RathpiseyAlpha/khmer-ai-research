@@ -239,8 +239,10 @@ export function startMap({ dots, fibres, physics, key, card: write, around, name
 
     place();
     const dpr = Math.min(2, devicePixelRatio || 1);
+    // Wiped in the canvas's own pixels: on a screen set to 125% its last row and column lie half outside wide and high, and old colours stayed there.
+    pen.setTransform(1, 0, 0, 1, 0, 0);
+    pen.clearRect(0, 0, canvas.width, canvas.height);
     pen.setTransform(dpr, 0, 0, dpr, 0, 0);
-    pen.clearRect(0, 0, wide, high);
 
     const star = dragged >= 0 ? dragged : over >= 0 ? over : chosen;
     const lights = star >= 0 ? new Set(around ? around(star) : [star, ...dots[star].mates]).add(star) : lit;
@@ -459,11 +461,11 @@ export function startMap({ dots, fibres, physics, key, card: write, around, name
     for (const i of list) { a = Math.min(a, px[i]); b = Math.min(b, py[i]); c = Math.max(c, px[i]); d = Math.max(d, py[i]); }
     return [a, b, c, d];
   }
-  /** The free part of the box: the key stands at the bottom, the hint at the top, and the card at the right (or bottom on phone). */
+  /** The free part of the box: the key stands at the bottom and the card at the right. On a phone the buttons and the hint stand at the top and the card at the bottom. */
   function inside() {
     const open = !card.hidden, below = open && card.offsetWidth > wide * 0.9, pad = Math.min(wide, high) < 460 ? 22 : 40;
-    const topPad = !hint.hidden && wide < 600 ? hint.offsetHeight + 8 : 0;
-    return { pad, topPad, room: high - topPad - (below ? card.offsetHeight : find('.key').offsetHeight) - 10, span: wide - (open && !below ? card.offsetWidth : 0) };
+    const topPad = wide < 600 ? [find('.zoom'), hint].reduce((low, e) => (e.offsetWidth ? Math.max(low, e.offsetTop + e.offsetHeight) : low), 0) : 0;
+    return { pad, topPad, room: high - topPad - (below ? card.offsetHeight : find('.key').offsetHeight) - 10, span: open && !below ? card.offsetLeft : wide };
   }
   function show(ids?: Iterable<number>, closest = Infinity, ms?: number, look: Partial<Look> = {}) {
     const list = ids ? [...ids] : dots.map((_, i) => i), { pad, topPad, room, span } = inside();

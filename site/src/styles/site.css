@@ -105,7 +105,7 @@
   .fit .head { margin-bottom: 1rem; }
   .fit h1 { font-size: clamp(1.375rem, 1.1rem + 1.2vw, 2rem); }
   .fit .controls { margin-bottom: 0.75rem; }
-  .map { position: relative; flex: 1; min-block-size: 0; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--map-bg); }
+  .map { position: relative; container: map / size; flex: 1; min-block-size: 0; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; background: var(--map-bg); }
   .map canvas.deep { pointer-events: none; }
   .map canvas { display: block; position: absolute; inset: 0; inline-size: 100%; block-size: 100%; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
   .map canvas[hidden] { display: none; }
@@ -125,13 +125,18 @@
   @media (pointer: coarse) { .map .hint .mouse { display: none; } .map .hint .touch { display: inline; } }
   .map .line { inline-size: 1.4rem; block-size: 0; border-block-start: 2px solid var(--mark); }
   .map .found { font-variant-numeric: tabular-nums; }
+  /* The buttons never move: on a wide map they stay at the bottom right and the card ends above them, or beside them when the map is low. */
   .map .zoom { position: absolute; inset: auto 0.6rem 0.6rem auto; display: grid; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
   .map button { display: grid; place-items: center; inline-size: 2.75rem; block-size: 2.75rem; padding: 0; border: 0; border-radius: 4px; background: none; color: var(--quiet); cursor: pointer; }
   .map button:hover { color: var(--ink); background: var(--wash); }
   .map button svg { inline-size: 1.2rem; block-size: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
-  .map .who { position: absolute; inset: 0.6rem 0.6rem auto auto; inline-size: min(20rem, calc(100% - 1.2rem)); max-block-size: calc(100% - 1.2rem); overflow: auto; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
+  .map .who { position: absolute; inset: 0.6rem 0.6rem auto auto; inline-size: min(20rem, calc(100% - 1.2rem)); max-block-size: calc(100% - 13rem); overflow: auto; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 4px; background: var(--paper); }
   .map .who[hidden] { display: none; }
-  .map:has(.who:not([hidden])) { .hint { display: none; } .zoom { inset-inline-end: 21.2rem; } .key { max-inline-size: calc(100% - 25rem); } }      /* they step aside for the card */
+  .map:has(.who:not([hidden])) .hint { display: none; }
+  @container map (max-height: 30rem) {
+    .map .who { inset-inline-end: 4.2rem; max-block-size: calc(100% - 1.2rem); }
+    .map .key:has(~ .who:not([hidden])) { max-inline-size: calc(100% - 25rem); }
+  }
   .map .who h2 { padding-inline-end: 2.25rem; }
   .map .who p { color: var(--quiet); }
   .map .who .with { margin-top: 0.5rem; }
@@ -146,9 +151,12 @@
     .fit .head { margin-bottom: 0.75rem; }
     /* The card takes the place of the key, and the chosen person stays in sight above it. */
     .map .who { inset: auto 0 0; inline-size: auto; max-block-size: 48%; padding-block: 0.6rem; border-width: 1px 0 0; border-radius: 0; }
-    .map:has(.who:not([hidden])) { .key { display: none; } .zoom { inset: 0.5rem 0.5rem auto auto; grid-auto-flow: column; } }
+    .map:has(.who:not([hidden])) .key { display: none; }
+    .map .zoom { inset: 0.5rem 0.5rem auto auto; grid-auto-flow: column; }
+    .map [data-zoom='deep'][aria-pressed='true'] { border-radius: 3px 0 0 3px; }
+    .map .hint { inset-block-start: 3.75rem; }
     @media (max-height: 40rem) { .map .hint { display: none; } }
-    .map .key { font-size: 0.8125rem; gap: 0 0.9rem; }
+    .map .key { max-inline-size: calc(100% - 0.7rem); font-size: 0.8125rem; gap: 0 0.9rem; }
     .map .key .depth { display: none; }
   }
   /* A phone held sideways: the switch and the controls share one row, the title is only read aloud. */
@@ -165,7 +173,7 @@
     .fit .map { grid-column: 1 / -1; }
     .map .zoom { inset: 0.5rem auto auto 0.5rem; }
     .map .who { inset: 0.5rem 0.5rem auto auto; inline-size: min(20rem, 50%); max-block-size: calc(100% - 1rem); border-width: 1px; border-radius: 4px; }
-    .map:has(.who:not([hidden])) { .key { display: none; } .zoom { inset: 0.5rem auto auto 0.5rem; } }
+    .map:has(.who:not([hidden])) .key { display: none; }
     .map .hint { display: none; }
     .map .zoom { grid-auto-flow: column; }
     .map [data-zoom='deep'][aria-pressed='true'] { border-radius: 3px 0 0 3px; }
