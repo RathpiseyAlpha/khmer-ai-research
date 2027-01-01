@@ -1,0 +1,39 @@
+---
+/**
+ * Share this page. A phone opens its own share sheet; elsewhere the button opens a short list of places.
+ * The places are plain links: nothing is loaded from them, and they work without JavaScript.
+ */
+import { tools, twin } from '../lib/lang';
+interface Props { title: string; /** One page may have two of these. */ id?: string }
+const { title, id = 'share' } = Astro.props;
+const L = tools(Astro.url);
+const { t } = L;
+const url = new URL(twin(Astro.url, L.lang), Astro.site).href;
+const u = encodeURIComponent(url);
+const places = [
+  ['Facebook', `https://www.facebook.com/sharer/sharer.php?u=${u}`],
+  ['Telegram', `https://t.me/share/url?url=${u}&text=${encodeURIComponent(title)}`],
+  ['LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+];
+---
+<div class="share" data-share data-url={url} data-title={title}>
+  <button type="button" class="act" popovertarget={id}>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5V3.5M7.5 7.5 12 3l4.5 4.5M5 12v7.5h14V12" /></svg>{t('share')}
+  </button>
+  <div id={id} popover="auto" class="sheet">
+    <ul>{places.map(([name, href]) => <li><a href={href} target="_blank" rel="noopener" lang={L.as(name)}>{name}</a></li>)}</ul>
+    <button type="button" data-copy>{t('share.copy')}</button>
+    <p role="status" data-copied={t('share.copied')} data-failed={t('share.failed')}></p>
+  </div>
+</div>
+<script>import '../scripts/share-button';</script>
+<style>
+  .sheet { inset: auto; margin: auto; inline-size: 13rem; padding: 0.4rem; border: 1px solid var(--edge); border-radius: 4px; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 1rem; }
+  /* Under its button; without support for that it opens in the middle of the window. */
+  .sheet:popover-open { inset: 0; block-size: fit-content; }
+  @supports (position-area: block-end) { .sheet:popover-open { inset: auto; margin: 0; position-area: block-end span-inline-start; position-try-fallbacks: flip-block, flip-inline, flip-block flip-inline; } }
+  .sheet a, .sheet button { display: flex; align-items: center; inline-size: 100%; min-block-size: 2.75rem; padding-inline: 0.75rem; border: 0; border-radius: 4px; background: none; color: inherit; text-align: start; text-decoration: none; cursor: pointer; }
+  .sheet a:hover, .sheet button:hover { background: var(--wash); }
+  .sheet [role='status']:not(:empty) { padding: 0.25rem 0.75rem 0.5rem; color: var(--quiet); font-size: 0.9375rem; }
+  @media (scripting: none) { .sheet button { display: none; } }
+</style>

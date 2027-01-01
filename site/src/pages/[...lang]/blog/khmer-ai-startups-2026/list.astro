@@ -3,6 +3,7 @@ import Page from '../../../../layouts/Page.astro';
 import ListTools from '../../../../components/ListTools.astro';
 import Pages from '../../../../components/Pages.astro';
 import Pick from '../../../../components/Pick.astro';
+import ShareButton from '../../../../components/ShareButton.astro';
 import Term from '../../../../components/Term.astro';
 import { FIELDS, FROZEN, KINDS, PATH, plain } from '../../../../blog/khmer-ai-startups-2026';
 import { ENTRIES } from '../../../../blog/khmer-ai-startups-2026/list';
@@ -16,7 +17,7 @@ const rows = [...ENTRIES].sort(name);
 ---
 <Page title={t('firm.title')} here="blog/" description={t('firm.desc')} share="list">
   <header class="head">
-    <h1>{t('firm.title')}</h1>
+    <div class="with-views"><h1>{t('firm.title')}</h1><ShareButton title={t('firm.title')} /></div>
     <p>{t('firm.desc')} {t('firm.lead', { day: L.day(FROZEN) })} <a href={L.href(PATH)}>{t('cat.back')}</a></p>
   </header>
   <form class="controls" data-list="#makers" role="search">

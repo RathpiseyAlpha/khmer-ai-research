@@ -47,6 +47,9 @@ export function reader({ counts, own, bold = false }: Options) {
   return { plain, rich };
 }
 
+/** Minutes to read, from the English words, so that both languages give the same number: Khmer does not put spaces between words. */
+export const minutes = (pairs: Pair[]) => Math.max(1, Math.round(pairs.reduce((n, [en]) => n + en.replace(LINK, '$1').split(/\s+/).filter(Boolean).length, 0) / 220));
+
 /** Both languages say the same thing about the same work: the same links and the same counted numbers, and on request the same digits. */
 export function alike(pairs: Pair[], digits = false) {
   const refs = (s: string, rx: RegExp) => [...s.matchAll(rx)].map((m) => m[m.length - 1]).sort().join(' ');

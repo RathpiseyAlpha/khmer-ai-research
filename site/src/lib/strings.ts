@@ -269,6 +269,12 @@ export const STRINGS: Record<string, [string, string]> = {
 
   'blog.title': ['Blog', 'ប្លុក'],
   'blog.desc': ['Longer reading about AI and the Khmer language.', 'អត្ថបទវែងៗអំពី AI និងភាសាខ្មែរ។'],
+  'blog.minutes': ['{n} min read', 'អាន {n} នាទី'],
+  'blog.next': ['More from the blog', 'អត្ថបទផ្សេងទៀតក្នុងប្លុក'],
+  'share': ['Share', 'ចែករំលែក'],
+  'share.copy': ['Copy link', 'ចម្លងតំណ'],
+  'share.copied': ['Link copied', 'បានចម្លងតំណ'],
+  'share.failed': ['Could not copy the link. Copy the address at the top of the browser.', 'ចម្លងតំណមិនបាន។ សូមចម្លងអាសយដ្ឋាននៅខាងលើកម្មវិធីរុករក។'],
   'blog.contents': ['In this article', 'ក្នុងអត្ថបទនេះ'],
   'blog.papers': ['Papers in this part, with all authors', 'អត្ថបទក្នុងផ្នែកនេះ ព្រមទាំងអ្នកនិពន្ធទាំងអស់'],
   'blog.things': ['Datasets, models and code in this part', 'សំណុំទិន្នន័យ គំរូ និងកូដក្នុងផ្នែកនេះ'],
