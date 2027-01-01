@@ -5,6 +5,8 @@
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "preview_urls": false,
+  // Off on purpose: request logs can hold network addresses, and the About page says that we store none.
+  "observability": { "enabled": false },
   // Only pages from these addresses may write, and only they may read from a browser.
   "vars": { "ORIGINS": "https://rathpiseyalpha.github.io" },
   // The id is filled in when the database is created: see README.md.

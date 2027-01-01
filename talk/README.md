@@ -11,6 +11,7 @@ Run these in `talk/`. They need a free Cloudflare account; the free plan must no
 2. `npx wrangler login --scopes account:read user:read workers_scripts:write d1:write` opens the browser to sign in.
 3. `npx wrangler d1 create khmer-ai-research-talk` prints a `database_id`. Put it in `wrangler.jsonc`.
 4. `npm run deploy` prepares the database and publishes the service. The first time it asks for a name for your `workers.dev` address, which everybody can see.
+   Then check the real database, because the tests use a local one: `npx wrangler d1 execute DB --remote --command "SELECT name FROM sqlite_master WHERE type='trigger'"` must list four names (without them every number stays at 0), and the service's address must open in the browser and show `{}`.
 5. Put the address it prints (`https://….workers.dev`, without a slash at the end) and today's date in `LIVE` in `site/src/lib/talk.ts`, and push.
 
 ## Read the comments
@@ -30,7 +31,7 @@ Add its name to `pages.json` and run `npm run deploy`, before the site is pushed
 
 - A reader: the page was in view for 30 seconds and was scrolled. One browser counts once for each article; English and Khmer count together.
 - For hearts and readers: the article, a random number made by the browser for that article, and the day. For comments: the name, the words and the time.
-- The network address is used to stop floods (the limits are in `wrangler.jsonc`) and is not stored. Somebody who wants to cheat can still raise a number, so the numbers are a sign of interest and not a measurement.
+- The network address is used to stop floods (the limits are in `wrangler.jsonc`) and is not stored. For the same reason the request logs of Cloudflare are switched off in `wrangler.jsonc`; keep them off. Somebody who wants to cheat can still raise a number, so the numbers are a sign of interest and not a measurement.
 - At the daily limits of the free plan the service stops answering until 07:00 in Phnom Penh, and the pages look as if it did not exist.
 
 The About page tells readers the same (`about.talk` in `site/src/lib/strings.ts`). Change both together.
