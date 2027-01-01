@@ -9,8 +9,7 @@
   "observability": { "enabled": false },
   // Only pages from these addresses may write, and only they may read from a browser.
   "vars": { "ORIGINS": "https://rathpiseyalpha.github.io" },
-  // The id is filled in when the database is created: see README.md.
-  "d1_databases": [{ "binding": "DB", "database_name": "khmer-ai-research-talk", "database_id": "not-created-yet", "migrations_dir": "migrations" }],
+  "d1_databases": [{ "binding": "DB", "database_name": "khmer-ai-research-talk", "database_id": "8a8b45f6-fa15-49bf-82fe-e1f7c37abde4", "migrations_dir": "migrations" }],
   // Per network address and minute. Whole classes share one address here, so the first limit is wide.
   "ratelimits": [
     { "name": "WRITES", "namespace_id": "2701", "simple": { "limit": 120, "period": 60 } },

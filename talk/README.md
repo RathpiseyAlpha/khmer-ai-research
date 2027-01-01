@@ -1,9 +1,9 @@
 # Likes, readers and comments
 
 A small service for the blog: one Cloudflare Worker with one D1 database, both on Cloudflare's free plan.
-The site works without it. While `api` in `site/src/lib/talk.ts` is empty, the pages carry no heart, no number of readers and no comments.
+On since 1 January 2027. The site works without it: when the service does not answer, or `api` in `site/src/lib/talk.ts` is empty, the pages carry no heart, no number of readers and no comments.
 
-## Switch it on (once)
+## Set it up again (done once, for another account)
 
 Run these in `talk/`. They need a free Cloudflare account; the free plan must not ask for a card.
 
