@@ -3,6 +3,7 @@ import Page from '../../../../layouts/Page.astro';
 import ListTools from '../../../../components/ListTools.astro';
 import Pages from '../../../../components/Pages.astro';
 import Pick from '../../../../components/Pick.astro';
+import ShareButton from '../../../../components/ShareButton.astro';
 import Term from '../../../../components/Term.astro';
 import { FROZEN, PATH, TOPICS, authorsOf, hostOf, things, works } from '../../../../blog/khmer-ai-2026';
 import { safe } from '../../../../lib/data';
@@ -19,7 +20,7 @@ const rows = [
 ---
 <Page title={t('cat.title')} here="blog/" description={t('cat.desc')} share="catalogue">
   <header class="head">
-    <h1>{t('cat.title')}</h1>
+    <div class="with-views"><h1>{t('cat.title')}</h1><ShareButton title={t('cat.title')} /></div>
     <p>{t('cat.desc')} {t('cat.lead', { day: L.day(FROZEN) })} <a href={L.href(PATH)}>{t('cat.back')}</a></p>
   </header>
   <form class="controls" data-list="#catalogue" role="search">

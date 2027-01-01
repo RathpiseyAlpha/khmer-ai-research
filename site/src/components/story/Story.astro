@@ -6,6 +6,8 @@
  */
 import Page from '../../layouts/Page.astro';
 import Rich from './Rich.astro';
+import ShareButton from '../ShareButton.astro';
+import { posts } from '../../blog/posts';
 import type { Pair, Piece } from '../../blog/text';
 import { tools, type Tools } from '../../lib/lang';
 import type { Card } from '../../share/cards';
@@ -21,15 +23,23 @@ interface Props {
 const { title, summary, lead, day, share, parts, more, first, plain, rich } = Astro.props;
 const L = tools(Astro.url);
 const fill = async (place: 'first' | 'beside' | 'after', part?: Part) => (await Astro.slots.render('default', [place, part]))?.trim();
+const all = posts(L);
+const self = all.find((p) => Astro.url.pathname === L.href(p.path));
+if (!self) throw new Error(`blog/posts.ts has no article at ${Astro.url.pathname}`);
+const others = all.filter((p) => p !== self).slice(0, 2);
 const opening = await fill('first');
 const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await fill('beside', s), after: await fill('after', s) })));
 ---
 <Page title={plain(title, L)} here="blog/" description={plain(summary, L)} {share} {day}>
   <article class="story">
+    <div class="read"></div>
     <header class="head">
       <h1>{plain(title, L)}</h1>
       <p class="lead">{plain(lead, L)}</p>
-      <p class="under"><time datetime={day}>{L.day(day)}</time> <a href={more.href}>{more.text}</a></p>
+      <div class="under">
+        <p><time datetime={day}>{L.day(day)}</time> <span>{L.t('blog.minutes', { n: self.minutes })}</span> <a href={more.href}>{more.text}</a></p>
+        <ShareButton title={plain(title, L)} id="share-head" />
+      </div>
     </header>
     <nav class="contents" aria-labelledby="contents" data-contents>
       <h2 id="contents">{L.t('blog.contents')}</h2>
@@ -49,7 +59,16 @@ const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await f
           <Fragment set:html={s.after} />
         </section>
       ))}
-      <p class="end"><a href={more.href}>{more.text}</a></p>
+      <footer class="end">
+        <div class="under">
+          <p><a href={more.href}>{more.text}</a></p>
+          <ShareButton title={plain(title, L)} id="share-end" />
+        </div>
+        {others.length > 0 && <nav aria-labelledby="next">
+          <h2 id="next">{L.t('blog.next')}</h2>
+          <ul>{others.map((p) => <li><a href={L.href(p.path)}>{p.title}</a> <span class="quiet">{L.t('blog.minutes', { n: p.minutes })}</span></li>)}</ul>
+        </nav>}
+      </footer>
     </div>
   </article>
 </Page>
@@ -57,8 +76,19 @@ const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await f
 <style>
   .story { display: grid; gap: 0 var(--gap); }
   .head .lead { color: var(--ink); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem); }
-  .head .under { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-family: var(--sans); font-size: 1rem; }
-  .under a { color: var(--ink); }
+  .under { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.25rem 1.5rem; }
+  .under p { display: flex; flex-wrap: wrap; gap: 0.25rem 1.5rem; font-family: var(--sans); font-size: 1rem; }
+  .under p a { color: var(--ink); }
+  /* How far the text is read: a line along the lower edge of the header. It follows the article, not what stands under it. */
+  .read { display: none; }
+  @supports (animation-timeline: view()) and (timeline-scope: --x) { @media (prefers-reduced-motion: no-preference) {
+    .story { timeline-scope: --text; }
+    .parts { view-timeline: --text block; view-timeline-inset: var(--bar) 0px; }
+    .read { display: block; position: fixed; inset: calc(var(--bar) - 2px) 0 auto; z-index: 4; block-size: 2px; background: var(--ink); transform-origin: 0 50%; pointer-events: none;
+      /* Not the short form: the build would fold the timeline into it, and browsers drop that whole line. */
+      animation-name: read; animation-timing-function: linear; animation-fill-mode: both; animation-timeline: --text; animation-range: contain; }
+  } }
+  @keyframes read { from { transform: scaleX(0); } }
   .contents { margin-bottom: 2rem; scroll-target-group: auto; }
   .contents h2 { font-size: 1rem; margin-bottom: 0.4rem; }
   .contents ul { display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
@@ -74,7 +104,12 @@ const filled = await Promise.all(parts.map(async (s) => ({ ...s, figure: await f
   .text strong { font-family: var(--sans); font-weight: 600; font-size: 0.97em; }
   .points { list-style: disc; padding-inline-start: 1.25rem; }
   .points li::marker { color: var(--quiet); }
-  .end { font-size: 1.125rem; }
+  .end { display: grid; gap: 1.5rem; }
+  .end .under { padding-block: 0.5rem; border-block: 1px solid var(--line); }
+  .end h2 { font-size: 1rem; margin-bottom: 0.5rem; }
+  .end li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1.5rem; font-size: 1.25rem; }
+  .end li a { font-weight: 600; }
+  .end li span { font-size: 1rem; }
   /* Two paragraphs side by side: the page stays full and the lines stay short. */
   @media (min-width: 56rem) { .text { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } .points { column-gap: calc(var(--gap) + 1.25rem); } }
   @media (min-width: 80rem) {
