@@ -74,6 +74,19 @@
 "tier":"khmer"
 },
 {
+"id":"9decf98570",
+"title":"Toward End-to-End Scene Text Spotting: Khmer Script as a Representative of Low-Resource Languages",
+"authors":[
+"Vannkinh Nom"
+],
+"date":"2026",
+"kind":"thesis",
+"venue":"La Rochelle Université",
+"url":"https://theses.fr/s395437",
+"topic":"reading",
+"tier":"khmer"
+},
+{
 "id":"cd46c7249e",
 "title":"KPTMA2026: A Real-World Bilingual Khmer-English OCR Benchmark with Lightweight CRNN Baselines",
 "authors":[
