@@ -2,6 +2,8 @@
 
 Read `README.md` first: it explains the pipeline, the curated files and publishing.
 
+Three skills in `.claude/skills/` hold the usual work step by step, with their scripts: `find-missing` (is it in a list, what did we miss), `correct-record` (a person, thesis or paper is wrong), `check-and-publish`. When a step changes, change the skill too.
+
 - `data/*.json` is generated. Never edit it by hand; change `curated/` or a rule, then run `python -m pipeline build`.
 - Run `pytest` and `python -m pipeline build` one after the other with nothing else writing to `data/`.
 - After tightening a rule, a source may shrink below the guard. Check why, then use `--accept-drop`.
