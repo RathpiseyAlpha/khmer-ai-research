@@ -8,7 +8,7 @@ On since 1 January 2027. The site works without it: when the service does not an
 Run these in `talk/`. They need a free Cloudflare account; the free plan must not ask for a card.
 
 1. `npm install`
-2. `npx wrangler login --scopes account:read user:read workers_scripts:write d1:write` opens the browser to sign in.
+2. `npx wrangler login --device --scopes account:read user:read workers_scripts:write d1:write` opens the browser to sign in; there are 5 minutes to approve the code. In "missing scopes" it later lists what was left out on purpose.
 3. `npx wrangler d1 create khmer-ai-research-talk` prints a `database_id`. Put it in `wrangler.jsonc`.
 4. `npm run deploy` prepares the database and publishes the service. The first time it asks for a name for your `workers.dev` address, which everybody can see.
    Then check the real database, because the tests use a local one: `npx wrangler d1 execute DB --remote --command "SELECT name FROM sqlite_master WHERE type='trigger'"` must list four names (without them every number stays at 0), and the service's address must open in the browser and show `{}`.
@@ -21,6 +21,7 @@ Nothing appears on the site before you have let it through, and nobody sends you
     npm run comments
     npm run comments -- shown
 
+If it says that you are not signed in, run the line of step 2 above again.
 The first goes through the waiting comments: show, delete or later. The second goes through those on the site, to hide or delete one again.
 
 ## A new article
