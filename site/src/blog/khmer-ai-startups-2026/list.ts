@@ -105,6 +105,12 @@ export const ENTRIES: Entry[] = [
     what: ['Writes down what is said in a video, translates it into Khmer subtitles and mixes in a Khmer voice track.', 'សរសេរអ្វីដែលគេនិយាយក្នុងវីដេអូ បកប្រែជាអក្សររត់ខ្មែរ និងបញ្ចូលសំឡេងខ្មែរ។'],
   },
   {
+    id: 'somlengsrt', name: 'SomlengSRT', maker: 'Tep Sothea', field: 'speech', kind: 'person',
+    url: 'https://khmercoder.com/showcase/somlengsrtbot',
+    what: ['A bot that writes down Khmer speech as a subtitle file, ready for video editors such as CapCut and DaVinci Resolve.', 'Bot ដែលសរសេរសំឡេងនិយាយខ្មែរជាឯកសារអក្សររត់ សម្រាប់យកទៅប្រើក្នុងកម្មវិធីកាត់តវីដេអូ ដូចជា CapCut និង DaVinci Resolve។'],
+    sources: [['Khmer Coders', 'https://khmercoder.com/@sophasum/articles/39790649']],
+  },
+  {
     id: 'aihub', name: 'AI Hub', maker: 'Sunnguon Taing', field: 'speech', kind: 'person',
     url: 'https://apps.apple.com/kh/app/ai-hub-remote/id6817760737', date: '2026-11-05', event: 'app',
     what: ['Interprets live between Khmer and six other languages, takes meeting notes and answers questions about your documents. The iPhone app works together with a program on a computer.', 'បកប្រែផ្ទាល់មាត់រវាងភាសាខ្មែរ និងភាសាប្រាំមួយទៀត កត់ត្រាកិច្ចប្រជុំ និងឆ្លើយសំណួរអំពីឯកសាររបស់អ្នក។ កម្មវិធីលើ iPhone ដំណើរការជាមួយកម្មវិធីក្នុងកុំព្យូទ័រ។'],

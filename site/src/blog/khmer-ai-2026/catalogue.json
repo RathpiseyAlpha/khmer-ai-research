@@ -10456,6 +10456,17 @@
 },
 {
 "kind":"code",
+"name":"claws",
+"owner":"Socret360",
+"by":"Socret Lee",
+"url":"https://github.com/Socret360/claws",
+"date":"2026-08-19",
+"topic":"language",
+"licence":"MIT",
+"likes":9
+},
+{
+"kind":"code",
 "name":"typer",
 "owner":"Bayon-Labs",
 "by":"Bayon-Labs",
