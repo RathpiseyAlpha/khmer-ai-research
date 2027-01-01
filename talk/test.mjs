@@ -122,7 +122,7 @@ const tests = {
     inside = r.set.split(';')[0];
     assert.match((await see('/review', inside)).text, /Waiting \(4\)[^]*On the site \(2\)/);
   },
-  'guessing is stopped after five tries in a minute': async () => {
+  'guessing is slowed down': async () => {   // exact only here: the published service counts roughly (README)
     const seen = [];
     for (let i = 0; i < 6; i++) seen.push((await press({ do: 'enter', password: `guess ${i}` }, { ip: '10.8.8.8' })).status);
     assert.deepEqual(seen, [401, 401, 401, 401, 401, 429]);

@@ -21,7 +21,8 @@ Nothing appears on the site before you have let it through, and nobody sends you
 On a phone or a computer, open `/review` at the address of the service and sign in with the password. A device stays signed in for 30 days.
 
 - Set the password, or a new one: `npm run password` in `talk/`. A new one signs out every device, so use it when a phone is lost.
-- The address is not secret, the password is. Cloudflare keeps a random key and a fingerprint of the password, never the password (`src/review.js`, `password.mjs`). Without a password the page stays shut.
+- The address is not secret, the password is, so choose one that nobody can guess. The limit on tries only slows guessing: Cloudflare counts roughly, and on 2027-01-01 a program that opened a new connection for each try got 83 of 120 wrong passwords looked at. An exact count would have to store network addresses, or let a stranger lock you out.
+- Cloudflare keeps a random key and a fingerprint of the password, never the password (`src/review.js`, `password.mjs`). Without a password the page stays shut.
 
 Without the page, on this computer:
 
