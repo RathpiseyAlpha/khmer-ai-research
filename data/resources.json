@@ -1,5 +1,18 @@
 [
  {
+  "id": "gh:seanghay/awesome-khmer-language",
+  "kind": "code",
+  "name": "awesome-khmer-language",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/awesome-khmer-language",
+  "about": "A large collection of Khmer language resources. Khmer is a language used by Cambodia.",
+  "tasks": [],
+  "stars": 213,
+  "licence": "",
+  "updated": "2026-12-08"
+ },
+ {
   "id": "hf:dataset:CADT-IDRI/KhmerEduDoc",
   "kind": "dataset",
   "name": "KhmerEduDoc",
@@ -26,9 +39,25 @@
    "Word segmentation",
    "Tagging, parsing and entities"
   ],
-  "stars": 88,
+  "stars": 89,
   "licence": "Apache-2.0",
   "updated": "2026-03-17"
+ },
+ {
+  "id": "gh:back-kh/SADA-Ancient-Palm-Leaf-Manuscripts-Recognitions",
+  "kind": "code",
+  "name": "SADA-Ancient-Palm-Leaf-Manuscripts-Recognitions",
+  "owner": "back-kh",
+  "host": "GitHub",
+  "url": "https://github.com/back-kh/SADA-Ancient-Palm-Leaf-Manuscripts-Recognitions",
+  "about": "[PRL 2025, APSIPA 2022] Syllable Analysis Data Augmentation (SADA), This project introduces a glyph dictionary and grammar-aware augmentation strategy designed ",
+  "tasks": [
+   "Text recognition (OCR)",
+   "Handwriting and manuscripts"
+  ],
+  "stars": 73,
+  "licence": "CC0-1.0",
+  "updated": "2026-08-26"
  },
  {
   "id": "gh:seanghay/KhmerOCR",
@@ -44,6 +73,19 @@
   "stars": 61,
   "licence": "MIT",
   "updated": "2026-02-12"
+ },
+ {
+  "id": "gh:zhaoshiyu/SEANLP",
+  "kind": "code",
+  "name": "SEANLP",
+  "owner": "zhaoshiyu",
+  "host": "GitHub",
+  "url": "https://github.com/zhaoshiyu/SEANLP",
+  "about": "Southeast Asia Natural Language Processing [Thai Vietnamese Khmer Lao Burmese(Myanmar) ]",
+  "tasks": [],
+  "stars": 56,
+  "licence": "Apache-2.0",
+  "updated": "2022-01-20"
  },
  {
   "id": "gh:EKYCSolutions/khmer-ocr-benchmark-dataset",
@@ -74,6 +116,36 @@
   "stars": 44,
   "licence": "Apache-2.0",
   "updated": "2026-02-16"
+ },
+ {
+  "id": "gh:veer66/chamkho",
+  "kind": "code",
+  "name": "chamkho",
+  "owner": "veer66",
+  "host": "GitHub",
+  "url": "https://github.com/veer66/chamkho",
+  "about": "Khmer, Lao, Myanmar, and Thai word segmentation/breaking library and command line",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 42,
+  "licence": "Apache-2.0",
+  "updated": "2023-10-22"
+ },
+ {
+  "id": "gh:silnrsi/khmerlbdict",
+  "kind": "code",
+  "name": "khmerlbdict",
+  "owner": "silnrsi",
+  "host": "GitHub",
+  "url": "https://github.com/silnrsi/khmerlbdict",
+  "about": "Khmer wordlist for line and word breaking",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 40,
+  "licence": "MIT",
+  "updated": "2021-07-27"
  },
  {
   "id": "gh:Sovichea/khmer_segmenter",
@@ -122,6 +194,49 @@
   "updated": "2024-03-03"
  },
  {
+  "id": "gh:phylypo/segmentation-crf-khmer",
+  "kind": "code",
+  "name": "segmentation-crf-khmer",
+  "owner": "phylypo",
+  "host": "GitHub",
+  "url": "https://github.com/phylypo/segmentation-crf-khmer",
+  "about": "Word segmentation using Conditional Random Fields (CRF) for Khmer document",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 35,
+  "licence": "",
+  "updated": "2025-10-04"
+ },
+ {
+  "id": "gh:rinabuoy/KhmerNLP",
+  "kind": "code",
+  "name": "KhmerNLP",
+  "owner": "rinabuoy",
+  "host": "GitHub",
+  "url": "https://github.com/rinabuoy/KhmerNLP",
+  "about": "Various experimental NLP tasks for Khmer language",
+  "tasks": [],
+  "stars": 34,
+  "licence": "",
+  "updated": "2020-09-27"
+ },
+ {
+  "id": "gh:khmerlang/Khmerlang-Keyboard",
+  "kind": "code",
+  "name": "Khmerlang-Keyboard",
+  "owner": "khmerlang",
+  "host": "GitHub",
+  "url": "https://github.com/khmerlang/Khmerlang-Keyboard",
+  "about": "New and modern Khmer keyboard with new re-design layout and local word segmentation",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 30,
+  "licence": "GPL-3.0",
+  "updated": "2026-08-02"
+ },
+ {
   "id": "gh:phylypo/khmer-text-data",
   "kind": "code",
   "name": "khmer-text-data",
@@ -130,12 +245,24 @@
   "url": "https://github.com/phylypo/khmer-text-data",
   "about": "Khmer unicode text data for unsupervised learning language model",
   "tasks": [
-   "Spelling and normalisation",
    "Language models"
   ],
   "stars": 27,
   "licence": "",
   "updated": "2021-02-06"
+ },
+ {
+  "id": "gh:khmerlang/elasticsearch-analysis-khmerlang",
+  "kind": "code",
+  "name": "elasticsearch-analysis-khmerlang",
+  "owner": "khmerlang",
+  "host": "GitHub",
+  "url": "https://github.com/khmerlang/elasticsearch-analysis-khmerlang",
+  "about": "Khmer Analysis Plugin for Elasticsearch",
+  "tasks": [],
+  "stars": 24,
+  "licence": "GPL-3.0",
+  "updated": "2026-12-23"
  },
  {
   "id": "gh:seanghay/betterkhmer",
@@ -153,6 +280,36 @@
   "updated": "2026-12-28"
  },
  {
+  "id": "gh:seanghay/KLEA",
+  "kind": "code",
+  "name": "KLEA",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/KLEA",
+  "about": "An open-source Khmer Word to Speech Model. Just single word not sentence!",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "stars": 22,
+  "licence": "MIT",
+  "updated": "2025-12-31"
+ },
+ {
+  "id": "gh:chomroeun123/voxcpm2-khmer-tts-",
+  "kind": "code",
+  "name": "voxcpm2-khmer-tts-",
+  "owner": "chomroeun123",
+  "host": "GitHub",
+  "url": "https://github.com/chomroeun123/voxcpm2-khmer-tts-",
+  "about": "",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "stars": 21,
+  "licence": "",
+  "updated": "2026-12-01"
+ },
+ {
   "id": "hf:model:seanghay/Qwen3-ASR-0.6B-Khmer",
   "kind": "model",
   "name": "Qwen3-ASR-0.6B-Khmer",
@@ -166,6 +323,36 @@
   "stars": 20,
   "licence": "apache-2.0",
   "updated": "2026-07-03"
+ },
+ {
+  "id": "gh:seanghay/split-khmer",
+  "kind": "code",
+  "name": "split-khmer",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/split-khmer",
+  "about": "Split Khmer sentence into an array of words.",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 20,
+  "licence": "MIT",
+  "updated": "2022-07-05"
+ },
+ {
+  "id": "gh:seanghay/khmer-neural-segmenter",
+  "kind": "code",
+  "name": "khmer-neural-segmenter",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmer-neural-segmenter",
+  "about": "Khmer Neural Segmenter",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 15,
+  "licence": "MIT",
+  "updated": "2026-02-05"
  },
  {
   "id": "gh:netra-ai-lab/Netra-OCR",
@@ -183,6 +370,94 @@
   "updated": "2026-12-26"
  },
  {
+  "id": "gh:IDRI-LAB/Khmer-NLP-Tools",
+  "kind": "code",
+  "name": "Khmer-NLP-Tools",
+  "owner": "IDRI-LAB",
+  "host": "GitHub",
+  "url": "https://github.com/IDRI-LAB/Khmer-NLP-Tools",
+  "about": "khnlp is a library for advanced Khmer Natural Language Processing in Python. It is developed by a research team of Cambodia Academy of Digital Technology (CADT)",
+  "tasks": [],
+  "stars": 14,
+  "licence": "",
+  "updated": "2024-07-31"
+ },
+ {
+  "id": "gh:sillsdev/khmer-normalizer",
+  "kind": "code",
+  "name": "khmer-normalizer",
+  "owner": "sillsdev",
+  "host": "GitHub",
+  "url": "https://github.com/sillsdev/khmer-normalizer",
+  "about": "Normalize Khmer strings according to https://www.unicode.org/L2/L2022/22290-khmer-encoding.pdf",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 14,
+  "licence": "",
+  "updated": "2024-08-11"
+ },
+ {
+  "id": "gh:RathanakSreang/KhmerWordSegmentation",
+  "kind": "code",
+  "name": "KhmerWordSegmentation",
+  "owner": "RathanakSreang",
+  "host": "GitHub",
+  "url": "https://github.com/RathanakSreang/KhmerWordSegmentation",
+  "about": "Separate Khmer words from given sentences.",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 14,
+  "licence": "",
+  "updated": "2020-02-10"
+ },
+ {
+  "id": "gh:seanghay/tha",
+  "kind": "code",
+  "name": "tha",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/tha",
+  "about": "📢 Tha (ថា) - A Khmer Text Normalization and Verbalization Toolkit",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 14,
+  "licence": "Apache-2.0",
+  "updated": "2026-09-28"
+ },
+ {
+  "id": "gh:seanghay/khmernormalizer",
+  "kind": "code",
+  "name": "khmernormalizer",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmernormalizer",
+  "about": "A missing toolkit for Khmer Natural Language Processing.",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 13,
+  "licence": "MIT",
+  "updated": "2026-04-22"
+ },
+ {
+  "id": "gh:Socret360/jaws",
+  "kind": "code",
+  "name": "jaws",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/jaws",
+  "about": "Just Another Word Segmenter (JAWS): A Graph Neural Network Model for Khmer Word Segmentation",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 12,
+  "licence": "",
+  "updated": "2024-10-09"
+ },
+ {
   "id": "hf:dataset:seanghay/khmer-dictionary-44k",
   "kind": "dataset",
   "name": "khmer-dictionary-44k",
@@ -194,6 +469,36 @@
   "stars": 12,
   "licence": "",
   "updated": "2024-07-29"
+ },
+ {
+  "id": "gh:Chhunneng/khmer-text-transliteration",
+  "kind": "code",
+  "name": "khmer-text-transliteration",
+  "owner": "Chhunneng",
+  "host": "GitHub",
+  "url": "https://github.com/Chhunneng/khmer-text-transliteration",
+  "about": "",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 12,
+  "licence": "MIT",
+  "updated": "2025-02-17"
+ },
+ {
+  "id": "gh:seanghay/khmercut",
+  "kind": "code",
+  "name": "khmercut",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmercut",
+  "about": "A (fast) Khmer word segmentation toolkit.",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 12,
+  "licence": "",
+  "updated": "2026-08-14"
  },
  {
   "id": "hf:model:muyleanging/VoxPocket-TTS-Khmer",
@@ -257,6 +562,51 @@
   "updated": "2023-06-22"
  },
  {
+  "id": "gh:back-kh/KSWv2-Stop-Word-Dictionary-for-Khmer-Document",
+  "kind": "code",
+  "name": "KSWv2-Stop-Word-Dictionary-for-Khmer-Document",
+  "owner": "back-kh",
+  "host": "GitHub",
+  "url": "https://github.com/back-kh/KSWv2-Stop-Word-Dictionary-for-Khmer-Document",
+  "about": "Khmer Stop Word Dictionary for Keyword Extraction and Semantic Search Engine",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "stars": 11,
+  "licence": "MIT",
+  "updated": "2026-10-20"
+ },
+ {
+  "id": "gh:Socret360/claws",
+  "kind": "code",
+  "name": "claws",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/claws",
+  "about": "Fast and lightweight Khmer word segmentation using GNN",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 9,
+  "licence": "MIT",
+  "updated": "2026-08-19"
+ },
+ {
+  "id": "gh:khmerlang/khmer-text-summarizer",
+  "kind": "code",
+  "name": "khmer-text-summarizer",
+  "owner": "khmerlang",
+  "host": "GitHub",
+  "url": "https://github.com/khmerlang/khmer-text-summarizer",
+  "about": "",
+  "tasks": [
+   "Summarisation"
+  ],
+  "stars": 9,
+  "licence": "",
+  "updated": "2023-02-10"
+ },
+ {
   "id": "hf:dataset:seanghay/khmer_grkpp_speech",
   "kind": "dataset",
   "name": "khmer_grkpp_speech",
@@ -268,6 +618,51 @@
   "stars": 9,
   "licence": "",
   "updated": "2023-07-03"
+ },
+ {
+  "id": "gh:VatanaChhorn/KhmerCoreMLSMSClassifier",
+  "kind": "code",
+  "name": "KhmerCoreMLSMSClassifier",
+  "owner": "VatanaChhorn",
+  "host": "GitHub",
+  "url": "https://github.com/VatanaChhorn/KhmerCoreMLSMSClassifier",
+  "about": "A Swift package for on-device classification of Khmer SMS messages using CoreML. Features lightweight, offline processing with specialized Khmer language text p",
+  "tasks": [
+   "Classification and sentiment"
+  ],
+  "stars": 9,
+  "licence": "MIT",
+  "updated": "2025-05-10"
+ },
+ {
+  "id": "gh:Bayon-Labs/typer",
+  "kind": "code",
+  "name": "typer",
+  "owner": "Bayon-Labs",
+  "host": "GitHub",
+  "url": "https://github.com/Bayon-Labs/typer",
+  "about": "Sing Khmer input engine (romanized Khmer -> Khmer), Rust core + macOS IME",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 9,
+  "licence": "MIT",
+  "updated": "2026-12-18"
+ },
+ {
+  "id": "gh:seanghay/kfa",
+  "kind": "code",
+  "name": "kfa",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/kfa",
+  "about": "A fast Khmer Forced Aligner powered by Wav2Vec2CTC and Phonetisaurus",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "stars": 8,
+  "licence": "",
+  "updated": "2024-05-02"
  },
  {
   "id": "gh:seanghay/khmertagger",
@@ -301,6 +696,21 @@
   "updated": "2026-12-24"
  },
  {
+  "id": "gh:ikhode-technology/Telegram-Chatbot",
+  "kind": "code",
+  "name": "Telegram-Chatbot",
+  "owner": "ikhode-technology",
+  "host": "GitHub",
+  "url": "https://github.com/ikhode-technology/Telegram-Chatbot",
+  "about": "Khmer Telegram Ai Chatbot Using NN Model+KhmerNLTK",
+  "tasks": [
+   "Search and question answering"
+  ],
+  "stars": 8,
+  "licence": "MIT",
+  "updated": "2026-06-29"
+ },
+ {
   "id": "gh:netra-ai-lab/AkaraAlpha",
   "kind": "code",
   "name": "AkaraAlpha",
@@ -314,6 +724,36 @@
   "stars": 7,
   "licence": "MIT",
   "updated": "2026-12-26"
+ },
+ {
+  "id": "gh:seanghay/khmer-address-parser",
+  "kind": "code",
+  "name": "khmer-address-parser",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmer-address-parser",
+  "about": "Khmer Neural Address Parser",
+  "tasks": [
+   "Tagging, parsing and entities"
+  ],
+  "stars": 7,
+  "licence": "Apache-2.0",
+  "updated": "2026-03-19"
+ },
+ {
+  "id": "gh:realsannimith/khmer-dub-skills",
+  "kind": "code",
+  "name": "khmer-dub-skills",
+  "owner": "realsannimith",
+  "host": "GitHub",
+  "url": "https://github.com/realsannimith/khmer-dub-skills",
+  "about": "Claude Code skill: dub dramas and clips into Khmer with free Edge TTS, and make Khmer subtitles from Khmer speech",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "stars": 7,
+  "licence": "MIT",
+  "updated": "2026-10-31"
  },
  {
   "id": "hf:dataset:kimleang123/khmer-text-dataset",
@@ -348,6 +788,21 @@
   "updated": "2026-10-25"
  },
  {
+  "id": "gh:lyfeyvutha/nllb-200-distilled-350M-en-km",
+  "kind": "code",
+  "name": "nllb-200-distilled-350M-en-km",
+  "owner": "lyfeyvutha",
+  "host": "GitHub",
+  "url": "https://github.com/lyfeyvutha/nllb-200-distilled-350M-en-km",
+  "about": "A lightweight distilled version of the NLLB-200 model optimized for English to Khmer (en-km) translation.",
+  "tasks": [
+   "Machine translation"
+  ],
+  "stars": 7,
+  "licence": "CC0-1.0",
+  "updated": "2025-06-03"
+ },
+ {
   "id": "hf:model:vitouphy/wav2vec2-xls-r-300m-khmer",
   "kind": "model",
   "name": "wav2vec2-xls-r-300m-khmer",
@@ -378,19 +833,34 @@
   "updated": "2026-03-20"
  },
  {
-  "id": "gh:realsannimith/khmer-dub-skills",
+  "id": "gh:Chandaro/BacII-Math-AI",
   "kind": "code",
-  "name": "khmer-dub-skills",
-  "owner": "realsannimith",
+  "name": "BacII-Math-AI",
+  "owner": "Chandaro",
   "host": "GitHub",
-  "url": "https://github.com/realsannimith/khmer-dub-skills",
-  "about": "Claude Code skill: dub dramas and clips into Khmer with free Edge TTS, and make Khmer subtitles from Khmer speech",
+  "url": "https://github.com/Chandaro/BacII-Math-AI",
+  "about": "Open Khmer math AI for Cambodia's BacII exam: 108K worked solutions in Khmer, verified by SymPy, and a fine-tuned Gemma 3 12B model",
   "tasks": [
-   "Speech synthesis"
+   "Language models"
   ],
   "stars": 6,
   "licence": "MIT",
-  "updated": "2026-10-31"
+  "updated": "2026-11-11"
+ },
+ {
+  "id": "gh:Socret360/kfc",
+  "kind": "code",
+  "name": "kfc",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/kfc",
+  "about": "A library to convert khmer unicode text to limon format",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 6,
+  "licence": "GPL-3.0",
+  "updated": "2020-10-21"
  },
  {
   "id": "hf:dataset:SoyVitou/khmer-handwritten-dataset-4.2k",
@@ -473,6 +943,111 @@
   "updated": "2026-03-17"
  },
  {
+  "id": "gh:trinhhungfischer/khmer-viet-machine-translation",
+  "kind": "code",
+  "name": "khmer-viet-machine-translation",
+  "owner": "trinhhungfischer",
+  "host": "GitHub",
+  "url": "https://github.com/trinhhungfischer/khmer-viet-machine-translation",
+  "about": "Machine Translate using OpenNMT for Khmer-Vietnamese Translation",
+  "tasks": [
+   "Machine translation"
+  ],
+  "stars": 6,
+  "licence": "MIT",
+  "updated": "2022-02-22"
+ },
+ {
+  "id": "gh:cadt-g6/khmer_fingerspelling",
+  "kind": "code",
+  "name": "khmer_fingerspelling",
+  "owner": "cadt-g6",
+  "host": "GitHub",
+  "url": "https://github.com/cadt-g6/khmer_fingerspelling",
+  "about": "Khmer fingerspelling image classification",
+  "tasks": [
+   "Sign language"
+  ],
+  "stars": 6,
+  "licence": "MIT",
+  "updated": "2022-12-08"
+ },
+ {
+  "id": "gh:seanghay/khmercut-rs",
+  "kind": "code",
+  "name": "khmercut-rs",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmercut-rs",
+  "about": "A Blazingly Fast Khmer Word Segmentation Tool written in Rust",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 6,
+  "licence": "MIT",
+  "updated": "2025-04-27"
+ },
+ {
+  "id": "gh:seanghay/khmerpronounce",
+  "kind": "code",
+  "name": "khmerpronounce",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmerpronounce",
+  "about": "Khmer Pronounciation Toolkit",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 6,
+  "licence": "Apache-2.0",
+  "updated": "2024-06-03"
+ },
+ {
+  "id": "gh:danhhong/limon_unicode_converter",
+  "kind": "code",
+  "name": "limon_unicode_converter",
+  "owner": "danhhong",
+  "host": "GitHub",
+  "url": "https://github.com/danhhong/limon_unicode_converter",
+  "about": "For conversion of Khmer text limon fonts to Unicode text",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 6,
+  "licence": "",
+  "updated": "2020-11-24"
+ },
+ {
+  "id": "gh:sbbic/sbbic-khmer-spelling-checker-for-ms-word",
+  "kind": "code",
+  "name": "sbbic-khmer-spelling-checker-for-ms-word",
+  "owner": "sbbic",
+  "host": "GitHub",
+  "url": "https://github.com/sbbic/sbbic-khmer-spelling-checker-for-ms-word",
+  "about": "A Khmer spelling checker Addin for Microsoft Word 2010-2013",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 6,
+  "licence": "GPL-2.0",
+  "updated": "2018-04-09"
+ },
+ {
+  "id": "gh:NanoCode012/alpaca-khmer",
+  "kind": "code",
+  "name": "alpaca-khmer",
+  "owner": "NanoCode012",
+  "host": "GitHub",
+  "url": "https://github.com/NanoCode012/alpaca-khmer",
+  "about": "",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 5,
+  "licence": "",
+  "updated": "2023-03-29"
+ },
+ {
   "id": "gh:SokhengDin/anaksor-ocr",
   "kind": "code",
   "name": "anaksor-ocr",
@@ -486,6 +1061,50 @@
   "stars": 5,
   "licence": "Apache-2.0",
   "updated": "2026-12-29"
+ },
+ {
+  "id": "gh:sengtha/gemini-khmer-translator",
+  "kind": "code",
+  "name": "gemini-khmer-translator",
+  "owner": "sengtha",
+  "host": "GitHub",
+  "url": "https://github.com/sengtha/gemini-khmer-translator",
+  "about": "An AI-powered pipeline using Gemini 2.5 and 3.1 TTS to automatically translate English videos into natural Khmer voice-overs and perfectly timed WebVTT subtitle",
+  "tasks": [
+   "Speech synthesis",
+   "Machine translation"
+  ],
+  "stars": 5,
+  "licence": "MIT",
+  "updated": "2026-05-15"
+ },
+ {
+  "id": "gh:IDRI-LAB/khmer-nlp-toolkits",
+  "kind": "code",
+  "name": "khmer-nlp-toolkits",
+  "owner": "IDRI-LAB",
+  "host": "GitHub",
+  "url": "https://github.com/IDRI-LAB/khmer-nlp-toolkits",
+  "about": "",
+  "tasks": [],
+  "stars": 5,
+  "licence": "MIT",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "gh:khmerlang/Khmer2Romanized",
+  "kind": "code",
+  "name": "Khmer2Romanized",
+  "owner": "khmerlang",
+  "host": "GitHub",
+  "url": "https://github.com/khmerlang/Khmer2Romanized",
+  "about": "",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 5,
+  "licence": "MIT",
+  "updated": "2019-09-22"
  },
  {
   "id": "hf:dataset:kimleang123/khmer_question_answer",
@@ -519,6 +1138,36 @@
   "updated": "2021-10-21"
  },
  {
+  "id": "gh:seanghay/khmerpunctuate",
+  "kind": "code",
+  "name": "khmerpunctuate",
+  "owner": "seanghay",
+  "host": "GitHub",
+  "url": "https://github.com/seanghay/khmerpunctuate",
+  "about": "Punctuation Restoration for Khmer language",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 5,
+  "licence": "MIT",
+  "updated": "2024-07-23"
+ },
+ {
+  "id": "gh:Trey314159/KhmerSyllableReordering",
+  "kind": "code",
+  "name": "KhmerSyllableReordering",
+  "owner": "Trey314159",
+  "host": "GitHub",
+  "url": "https://github.com/Trey314159/KhmerSyllableReordering",
+  "about": "Reorder syllables in Khmer script for the purposes of search.",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 5,
+  "licence": "MIT",
+  "updated": "2021-09-21"
+ },
+ {
   "id": "hf:dataset:SoyVitou/KhmerSynthetic1M",
   "kind": "dataset",
   "name": "KhmerSynthetic1M",
@@ -530,6 +1179,21 @@
   "stars": 5,
   "licence": "apache-2.0",
   "updated": "2026-02-01"
+ },
+ {
+  "id": "gh:ericvida/khtransliterator",
+  "kind": "code",
+  "name": "khtransliterator",
+  "owner": "ericvida",
+  "host": "GitHub",
+  "url": "https://github.com/ericvida/khtransliterator",
+  "about": "A transliteration tool for Khmer. Using the Vida Phonetic System",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 5,
+  "licence": "",
+  "updated": "2020-12-04"
  },
  {
   "id": "hf:model:seanghay/Qwen3-ASR-0.6B-Khmer-v4",
@@ -547,6 +1211,36 @@
   "updated": "2026-07-10"
  },
  {
+  "id": "gh:Socret360/akara-android",
+  "kind": "code",
+  "name": "akara-android",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/akara-android",
+  "about": "The AKARA (អក្ខារា) project aims to give developers the power to easily add multi-language word suggestions support to their applications. AKARA Android brings ",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 4,
+  "licence": "MIT",
+  "updated": "2022-06-24"
+ },
+ {
+  "id": "gh:Socret360/akara-python",
+  "kind": "code",
+  "name": "akara-python",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/akara-python",
+  "about": "An Open-Source Khmer Spell Check Tool.",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2022-05-22"
+ },
+ {
   "id": "hf:dataset:sengtha/iany-khmer-voice",
   "kind": "dataset",
   "name": "iany-khmer-voice",
@@ -560,6 +1254,36 @@
   "stars": 4,
   "licence": "cc-by-sa-4.0",
   "updated": "2026-07-19"
+ },
+ {
+  "id": "gh:varmansvn/kast",
+  "kind": "code",
+  "name": "kast",
+  "owner": "varmansvn",
+  "host": "GitHub",
+  "url": "https://github.com/varmansvn/kast",
+  "about": "Khmer Auto Suggest Tool",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2014-01-01"
+ },
+ {
+  "id": "gh:pigeon-media/khmer-auto-zwsp",
+  "kind": "code",
+  "name": "khmer-auto-zwsp",
+  "owner": "pigeon-media",
+  "host": "GitHub",
+  "url": "https://github.com/pigeon-media/khmer-auto-zwsp",
+  "about": "Automatically insert ZWSP for Khmer language ",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 4,
+  "licence": "MIT",
+  "updated": "2022-10-29"
  },
  {
   "id": "gh:LaySopanha/Khmer-Handwritten-Dataset",
@@ -586,7 +1310,8 @@
   "url": "https://github.com/Khmer-NLP/khmer-nlp",
   "about": "Khmer Natural Language Processing (KHNLP)",
   "tasks": [
-   "Word segmentation"
+   "Word segmentation",
+   "Tagging, parsing and entities"
   ],
   "stars": 4,
   "licence": "GPL-3.0",
@@ -623,6 +1348,21 @@
   "updated": "2026-12-10"
  },
  {
+  "id": "gh:koompi/khmer-spellchecker",
+  "kind": "code",
+  "name": "khmer-spellchecker",
+  "owner": "koompi",
+  "host": "GitHub",
+  "url": "https://github.com/koompi/khmer-spellchecker",
+  "about": "Khmer Spellcheckers",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2018-08-29"
+ },
+ {
   "id": "hf:model:khmerttsopensource/khmer-tts",
   "kind": "model",
   "name": "khmer-tts",
@@ -634,6 +1374,21 @@
   "stars": 4,
   "licence": "cc-by-nc-4.0",
   "updated": "2026-05-01"
+ },
+ {
+  "id": "gh:linsok/Khmer-Word-Segmentation",
+  "kind": "code",
+  "name": "Khmer-Word-Segmentation",
+  "owner": "linsok",
+  "host": "GitHub",
+  "url": "https://github.com/linsok/Khmer-Word-Segmentation",
+  "about": "",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 4,
+  "licence": "",
+  "updated": "2026-11-11"
  },
  {
   "id": "hf:dataset:mrrtmob/khmer_english_ocr_image_line",
@@ -649,6 +1404,36 @@
   "stars": 4,
   "licence": "cc-by-4.0",
   "updated": "2026-01-19"
+ },
+ {
+  "id": "gh:darhnoel/khmerime",
+  "kind": "code",
+  "name": "khmerime",
+  "owner": "darhnoel",
+  "host": "GitHub",
+  "url": "https://github.com/darhnoel/khmerime",
+  "about": "Khmer input method engine for seamless roman-to-khmer typing.",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 4,
+  "licence": "MIT",
+  "updated": "2026-12-29"
+ },
+ {
+  "id": "gh:Heang-Dev/KROMA.STUDIO",
+  "kind": "code",
+  "name": "KROMA.STUDIO",
+  "owner": "Heang-Dev",
+  "host": "GitHub",
+  "url": "https://github.com/Heang-Dev/KROMA.STUDIO",
+  "about": "Turn any video into a Khmer video: subtitles, translation, character voices and one-click posting. Desktop app for macOS, Windows and Linux.",
+  "tasks": [
+   "Speech synthesis"
+  ],
+  "stars": 4,
+  "licence": "MIT",
+  "updated": "2026-12-02"
  },
  {
   "id": "gh:rifatul-rifat/Pretrained-BERT-model-for-Khmer-language",
@@ -674,12 +1459,26 @@
   "url": "https://github.com/RyanQuey/python-heroku-khmer-speech-to-text",
   "about": "API for Cambodian speech recognition built with Django. Processes files, converts audio encoding if needed, optimizes configuration for the file, sends to Googl",
   "tasks": [
-   "Speech recognition",
-   "Spelling and normalisation"
+   "Speech recognition"
   ],
   "stars": 4,
   "licence": "",
   "updated": "2023-07-11"
+ },
+ {
+  "id": "gh:erc-dharma/tfc-khmer-epigraphy",
+  "kind": "code",
+  "name": "tfc-khmer-epigraphy",
+  "owner": "erc-dharma",
+  "host": "GitHub",
+  "url": "https://github.com/erc-dharma/tfc-khmer-epigraphy",
+  "about": "This repository assembles data produced by the project Corpus des inscriptions khmères (before and during the DHARMA project).",
+  "tasks": [
+   "Handwriting and manuscripts"
+  ],
+  "stars": 4,
+  "licence": "CC-BY-4.0",
+  "updated": "2026-12-30"
  },
  {
   "id": "hf:model:vitouphy/wav2vec2-xls-r-1b-khmer",
@@ -758,6 +1557,21 @@
   "updated": "2026-03-27"
  },
  {
+  "id": "gh:chemvatho/Khmer-acoustic-model",
+  "kind": "code",
+  "name": "Khmer-acoustic-model",
+  "owner": "chemvatho",
+  "host": "GitHub",
+  "url": "https://github.com/chemvatho/Khmer-acoustic-model",
+  "about": "First open-source Khmer acoustic model trained on 137 hours of speech. Includes pronunciation dictionary (29,204 IPA entries), pre-trained MFA model, and Google",
+  "tasks": [
+   "Speech recognition"
+  ],
+  "stars": 3,
+  "licence": "MIT",
+  "updated": "2026-02-23"
+ },
+ {
   "id": "hf:dataset:seanghay/khmer-hanuman-100k",
   "kind": "dataset",
   "name": "khmer-hanuman-100k",
@@ -786,6 +1600,66 @@
   "updated": "2022-02-22"
  },
  {
+  "id": "gh:darongmean/khmer-romanize",
+  "kind": "code",
+  "name": "khmer-romanize",
+  "owner": "darongmean",
+  "host": "GitHub",
+  "url": "https://github.com/darongmean/khmer-romanize",
+  "about": "Experimental on Khmer input method using roman script.",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 3,
+  "licence": "EPL-1.0",
+  "updated": "2015-03-10"
+ },
+ {
+  "id": "gh:Alujack/khmer-tokenizer",
+  "kind": "code",
+  "name": "khmer-tokenizer",
+  "owner": "Alujack",
+  "host": "GitHub",
+  "url": "https://github.com/Alujack/khmer-tokenizer",
+  "about": "",
+  "tasks": [
+   "Word segmentation"
+  ],
+  "stars": 3,
+  "licence": "Apache-2.0",
+  "updated": "2026-07-20"
+ },
+ {
+  "id": "gh:Seavleu/khmer-utils",
+  "kind": "code",
+  "name": "khmer-utils",
+  "owner": "Seavleu",
+  "host": "GitHub",
+  "url": "https://github.com/Seavleu/khmer-utils",
+  "about": "A 🇰🇭 utility library for number formatting, currency display, date localization, text normalization, and script transliteration, built for Cambodian developers.",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 3,
+  "licence": "MIT",
+  "updated": "2025-04-04"
+ },
+ {
+  "id": "gh:chamnap/khmer_unicode_converter",
+  "kind": "code",
+  "name": "khmer_unicode_converter",
+  "owner": "chamnap",
+  "host": "GitHub",
+  "url": "https://github.com/chamnap/khmer_unicode_converter",
+  "about": "Khmer Unicode Converter",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2016-04-30"
+ },
+ {
   "id": "hf:dataset:rinabuoy/khmerpolarity_reasoning",
   "kind": "dataset",
   "name": "khmerpolarity_reasoning",
@@ -799,19 +1673,19 @@
   "updated": "2025-09-04"
  },
  {
-  "id": "gh:phesophy2/KONKMENG-FULLSTACK-APPLICATION",
+  "id": "gh:nguonly/KHWR.kNN",
   "kind": "code",
-  "name": "KONKMENG-FULLSTACK-APPLICATION",
-  "owner": "phesophy2",
+  "name": "KHWR.kNN",
+  "owner": "nguonly",
   "host": "GitHub",
-  "url": "https://github.com/phesophy2/KONKMENG-FULLSTACK-APPLICATION",
-  "about": "What is KONKMENG? KONKMENG is a bilingual (Khmer/English) AI-powered code analysis tool that helps Khmer developers understand, debug, and improve their code th",
+  "url": "https://github.com/nguonly/KHWR.kNN",
+  "about": "Khmer Handwriting Recognition",
   "tasks": [
-   "Machine translation"
+   "Handwriting and manuscripts"
   ],
   "stars": 3,
   "licence": "",
-  "updated": "2026-03-27"
+  "updated": "2012-11-18"
  },
  {
   "id": "hf:model:Nukthean/krama-asr-khmer",
@@ -842,6 +1716,37 @@
   "stars": 3,
   "licence": "cc-by-nc-4.0",
   "updated": "2023-09-01"
+ },
+ {
+  "id": "gh:chornrithborey/name-entity-recognition-khmer-chatbot",
+  "kind": "code",
+  "name": "name-entity-recognition-khmer-chatbot",
+  "owner": "chornrithborey",
+  "host": "GitHub",
+  "url": "https://github.com/chornrithborey/name-entity-recognition-khmer-chatbot",
+  "about": "",
+  "tasks": [
+   "Tagging, parsing and entities",
+   "Search and question answering"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2022-11-19"
+ },
+ {
+  "id": "gh:GKLMIP/Pretrained-Models-For-Khmer",
+  "kind": "code",
+  "name": "Pretrained-Models-For-Khmer",
+  "owner": "GKLMIP",
+  "host": "GitHub",
+  "url": "https://github.com/GKLMIP/Pretrained-Models-For-Khmer",
+  "about": "",
+  "tasks": [
+   "Language models"
+  ],
+  "stars": 3,
+  "licence": "",
+  "updated": "2021-10-12"
  },
  {
   "id": "hf:dataset:muyleanging/Sota-ASR-Khmer-Data",
@@ -1189,6 +2094,21 @@
   "stars": 2,
   "licence": "apache-2.0",
   "updated": "2024-07-22"
+ },
+ {
+  "id": "gh:Socret360/akara-ios",
+  "kind": "code",
+  "name": "akara-ios",
+  "owner": "Socret360",
+  "host": "GitHub",
+  "url": "https://github.com/Socret360/akara-ios",
+  "about": "Multi-Language Word Suggestions Toolkit for iOS",
+  "tasks": [
+   "Spelling and normalisation"
+  ],
+  "stars": 1,
+  "licence": "MIT",
+  "updated": "2022-10-05"
  },
  {
   "id": "hf:model:GKLMIP/bert-khmer-base-uncased",

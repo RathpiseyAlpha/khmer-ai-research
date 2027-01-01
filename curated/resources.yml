@@ -1,5 +1,24 @@
-# Open models and datasets whose names do not say Khmer, so the weekly search for that word misses them.
-# Everything whose name holds "search" and that belongs to "owner" is listed, whatever its downloads and likes.
+# What the weekly search for the word "khmer" on Hugging Face and GitHub gets wrong, put right by hand. Every entry gives a reason.
+#
+# search + owner: on Hugging Face, list everything of this owner whose name holds this word, whatever its downloads and likes.
+# repo: on GitHub, list this project, whatever its stars. "tasks" and "about" are for a project that does not describe itself;
+#       take "about" from its own pages.
+# skip: on GitHub, leave this project out.
 - search: TrorYong
   owner: KrorngAI
   reason: Speech recognition for Khmer and English, and text recognition for Khmer. Asked for by the site's owner on 31 December 2026
+- repo: Socret360/claws
+  tasks: [Word segmentation]
+  about: Fast and lightweight Khmer word segmentation using GNN
+  reason: The project has no description on GitHub; this one is from its page on PyPI. Asked for by the site's owner on 1 January 2027
+- repo: Socret360/akara-ios
+  tasks: [Spelling and normalisation]
+  about: Multi-Language Word Suggestions Toolkit for iOS
+  reason: Khmer and English word suggestions, the iPhone twin of akara-android, with fewer than 3 stars and no description. Asked for by the site's owner on 1 January 2027
+- repo: Chandaro/BacII-Math-AI
+  tasks: [Language models]
+  reason: Worked solutions in Khmer and a model trained on them; its long list of topics hides the task from the search
+- skip: OpenInstituteCambodia/open-khmer-school
+  reason: A typeface for handwriting books, not handwriting recognition
+- skip: mrsieve/nexus-ai-assistant
+  reason: A tutor for the Python programming language; Khmer is only one of its topics
