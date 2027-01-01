@@ -3,10 +3,12 @@
  *   GET  /            readers of every article, for the blog page
  *   GET  /<article>   its likes, its readers, its comments that have been let through
  *   POST /<article>   {do: "like" | "unlike" | "read", who} or {do: "comment", name, text}
+ *   /review           the page where the editor lets comments through (review.js)
  * The body is sent as plain text, so a browser asks once and not twice; the Origin check stands in for the second question.
- * The network address is used for the limits and never stored. A comment waits until the editor lets it through (comments.mjs).
+ * The network address is used for the limits and never stored. A comment waits until the editor lets it through (/review or comments.mjs).
  */
 import PAGES from '../pages.json';
+import { review } from './review.js';
 
 const MOST = { name: 60, text: 2000, bytes: 16_000, waiting: 300, given: 200 };
 const WHO = /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/;
@@ -25,6 +27,7 @@ export default {
     } });
     try {
       const page = new URL(request.url).pathname.slice(1);
+      if (page === 'review') return await review(request, env);   // before everything else, and never open to other websites
       if (page && !PAGES.includes(page)) return answer(404, { error: 'page' });
       if (request.method === 'GET') return answer(200, await (page ? article(env.DB, page) : all(env.DB)));
       if (request.method !== 'POST' || !page) return answer(405, { error: 'method' });

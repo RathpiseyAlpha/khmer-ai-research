@@ -16,7 +16,14 @@ Run these in `talk/`. They need a free Cloudflare account; the free plan must no
 
 ## Read the comments
 
-Nothing appears on the site before you have let it through, and nobody sends you a message when one arrives. Look every few days:
+Nothing appears on the site before you have let it through, and nobody sends you a message when one arrives. Look every few days.
+
+On a phone or a computer, open `/review` at the address of the service and sign in with the password. A device stays signed in for 30 days.
+
+- Set the password, or a new one: `npm run password` in `talk/`. A new one signs out every device, so use it when a phone is lost.
+- The address is not secret, the password is. Cloudflare keeps a random key and a fingerprint of the password, never the password (`src/review.js`, `password.mjs`). Without a password the page stays shut.
+
+Without the page, on this computer:
 
     npm run comments
     npm run comments -- shown

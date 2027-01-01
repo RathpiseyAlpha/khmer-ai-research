@@ -8,11 +8,12 @@
   // Off on purpose: request logs can hold network addresses, and the About page says that we store none.
   "observability": { "enabled": false },
   // Only pages from these addresses may write, and only they may read from a browser.
-  "vars": { "ORIGINS": "https://rathpiseyalpha.github.io" },
+  "vars": { "ORIGINS": "https://rathpiseyalpha.github.io", "BLOG": "https://rathpiseyalpha.github.io/khmer-ai-research/blog/" },
   "d1_databases": [{ "binding": "DB", "database_name": "khmer-ai-research-talk", "database_id": "8a8b45f6-fa15-49bf-82fe-e1f7c37abde4", "migrations_dir": "migrations" }],
   // Per network address and minute. Whole classes share one address here, so the first limit is wide.
   "ratelimits": [
     { "name": "WRITES", "namespace_id": "2701", "simple": { "limit": 120, "period": 60 } },
-    { "name": "COMMENTS", "namespace_id": "2702", "simple": { "limit": 5, "period": 60 } }
+    { "name": "COMMENTS", "namespace_id": "2702", "simple": { "limit": 5, "period": 60 } },
+    { "name": "TRIES", "namespace_id": "2703", "simple": { "limit": 5, "period": 60 } }
   ]
 }
